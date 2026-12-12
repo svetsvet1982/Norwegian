@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 3
+title: 오보 (Feilen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 실리에(SILJE) · 변호사 외위빈(ØYVIND) · 에밀리(EMILIE)
+situation: 린데베르그 측 변호사가 «사슬» 기사에서 한 가지 오류를 지적한다. 스티안 하겐이 닫았다고 쓴 214건 중 5건은 다른 직원이 닫은 것이었다. 마그누스는 실리에의 «전부»라는 말을 교차 확인하지 않았음을 인정하고, 인게르와 함께 정정문을 낸다.
+goal: ① 정정·사과 어휘 ② 책임 인정 표현 ③ 수량·비율 표현 ④ 원칙 vs 현실
+phon: 담담하지만 무거운 어조
+culture: 노르웨이 언론윤리강령(Vær Varsom-plakaten)은 «오류는 신속하고 눈에 띄게 정정하라»고 명시한다. 정정은 원 기사와 같은 자리에 싣는 것이 원칙이다(턴 {T:rettelsen}).
+#TURNS
+## 도입 — 편지
+ØYVIND|Vi har fått en e-post.|이메일이 왔어요.
+MAGNUS|Fra Wiig og Strand?|«빅 & 스트란»에서요?
+ØYVIND|Ja. Med punkt én.|네. 첫 번째 항목이 있어요.
+MAGNUS|Les.|읽어요.
+ØYVIND|«Det er faktisk feil at Stian Hagen lukket samtlige 214 varsler.»|"스티안 하겐이 214건 전부를 종결했다는 것은 사실과 다릅니다."
+MAGNUS|Hva?|뭐라고요?
+ØYVIND|«Fem ble lukket av en annen ansatt.»|"다섯 건은 다른 직원이 종결했습니다."
+MAGNUS|Fem.|다섯 건요.
+ØYVIND|Ja.|네.
+MAGNUS|Det kan ikke stemme.|사실일 리 없어요.
+ØYVIND|Hvorfor ikke?|왜요?
+MAGNUS|Fordi vår kilde sa «alle».|우리 취재원이 "전부"라고 했으니까요.
+ØYVIND|Vår kilde. Ikke deres bevis.|우리 취재원이죠. 그들의 증거가 아니라.
+MAGNUS|Jeg ringer Sander.|샌더에게 전화할게요.
+ØYVIND|Gjør det.|그러세요.
+## 장면 A — 확인
+SANDER|Jeg har sjekket notatene hennes.|그녀 노트를 확인했어요.
+MAGNUS|Og?|그리고요?
+SANDER|Side fire til ni. Hun skriver «S.H.» på tohundre og ni.|4쪽부터 9쪽까지요. "S.H."는 209건에 적혀 있어요.
+MAGNUS|Og de fem andre?|나머지 다섯은요?
+SANDER|Der står «T.L.»|거기엔 "T.L."이라고 있어요.
+MAGNUS|Hvem er T.L.?|T.L.이 누구죠?
+SANDER|Jeg vet ikke.|몰라요.
+MAGNUS|Hva skrev vi?|우린 뭐라고 썼죠?
+SANDER|«Han lukket alle de 214.»|"그는 214건 전부를 종결했다."
+MAGNUS|Det er feil.|오류네요.
+SANDER|Det er feil.|오류예요.
+MAGNUS|Hvorfor så jeg det ikke?|왜 내가 못 봤죠?
+SANDER|Fordi hun sa det slik.|그녀가 그렇게 말했으니까요.
+MAGNUS|Og jeg trodde henne.|그리고 나는 그녀를 믿었고요.
+SANDER|Det gjorde jeg også.|저도 그랬어요.
+MAGNUS|Men det er vi som signerer.|하지만 서명하는 건 우리예요.
+SANDER|Ja.|네.
+MAGNUS|Jeg skulle ha lest notatene selv.|노트를 직접 읽었어야 했어요.
+SANDER|Du leste dem.|읽으셨잖아요.
+MAGNUS|Jeg leste dem raskt.|급히 읽었죠.
+SANDER|Vi var i ferd med å publisere.|발행 직전이었어요.
+MAGNUS|Det er ikke en unnskyldning.|그건 변명이 안 돼요.
+SANDER|Nei.|네.
+MAGNUS|Det er en forklaring.|설명일 뿐이죠.
+SANDER|Det er en forklaring. Ikke en unnskyldning.|설명이지 변명이 아니에요.
+MAGNUS|Du har lært.|배웠네요.
+SANDER|Jeg har lært av deg.|당신에게서 배웠어요.
+## 장면 B — 결정
+INGER|Hvor stor er feilen?|오류 크기가 어때요?
+MAGNUS|Fem av tohundreogfjorten.|214 중 5건이에요.
+INGER|To komma tre prosent.|2.3%네요.
+MAGNUS|Ja.|네.
+INGER|Det er liten. Men det er ikke ingenting.|작아요. 하지만 없는 건 아니죠.
+MAGNUS|Nei.|네.
+INGER|Endrer det bildet?|전체 그림이 바뀌나요?
+MAGNUS|Nei. Det endrer ikke at to hundre og ni er lukket av én person.|아니요. 한 사람이 209건을 종결했다는 사실은 안 바뀌어요.
+INGER|Men det endrer hva vi skrev.|하지만 우리가 쓴 건 바뀌죠.
+MAGNUS|Det gjør det.|그렇죠.
+INGER|Hva vil du gjøre?|어떻게 하고 싶어요?
+MAGNUS|Rette det.|정정해요.
+INGER|Hvordan?|어떻게요?
+MAGNUS|Med en rettelse. Øverst i artikkelen. Og på forsiden.|정정문으로요. 기사 맨 위, 그리고 1면에요.
+INGER|På forsiden?|1면에요?
+MAGNUS|Hvis vi retter, retter vi riktig.|정정하려면 제대로 해야죠.
+INGER|Det kommer til å bli brukt mot oss.|우리에게 불리하게 쓰일 거예요.
+MAGNUS|Ja.|네.
+INGER|Wiig og Strand vil si at alt er upålitelig.|«빅 & 스트란»은 전부 신뢰할 수 없다고 말할 거고요.
+MAGNUS|De vil si det uansett.|어차피 그렇게 말할 거예요.
+INGER|Men nå har de et ankerfeste.|하지만 이제 구실이 생겼죠.
+MAGNUS|Ja.|네.
+INGER|Er du sikker på at du vil?|정말 그렇게 하고 싶어요?
+MAGNUS|Jeg ville aldri gjort noe annet.|다른 건 절대 안 해요.
+INGER|Bra.|좋아요.
+ØYVIND|Teksten?|문안은요?
+MAGNUS|«I en tidligere versjon av denne saken sto det at Stian Hagen hadde lukket samtlige 214 varsler. Riktig er at han lukket 209. Fem ble lukket av en annen ansatt. Vi beklager feilen.»|"이 기사의 앞선 판에서 스티안 하겐이 214건 전부를 종결했다고 썼습니다. 정확히는 209건입니다. 나머지 5건은 다른 직원이 종결했습니다. 오류에 대해 사과드립니다."
+ØYVIND|Det er klart.|명확하네요.
+INGER|Det er pent.|깔끔하네요.
+MAGNUS|Det er sant.|사실이니까요.
+INGER|Det er det viktigste.|그게 가장 중요하죠.
+## 장면 C — 실리에
+SILJE|Jeg har sett rettelsen.|정정문 봤어요.
+MAGNUS|Ja.|네.
+SILJE|Det er min feil.|제 잘못이에요.
+MAGNUS|Nei.|아니에요.
+SILJE|Jeg sa «alle».|제가 "전부"라고 했잖아요.
+MAGNUS|Og jeg skrev «alle».|그리고 제가 "전부"라고 썼죠.
+SILJE|Jeg hadde vært trøtt. Jeg skrev notatene sent.|지쳐 있었어요. 노트를 늦은 밤에 썼거든요.
+MAGNUS|Det betyr ikke at du lyver.|그렇다고 거짓말한 건 아니에요.
+SILJE|Det føles slik.|그렇게 느껴져요.
+MAGNUS|Du ga oss riktige opplysninger. Vi skulle ha kontrollert.|올바른 정보를 줬어요. 우리가 대조했어야 했죠.
+SILJE|Det er ikke det samme.|같은 게 아니잖아요.
+MAGNUS|Nei. Men det er sant.|아니죠. 하지만 사실이에요.
+SILJE|Hva sier de på banken?|은행에서는 뭐라고 해요?
+MAGNUS|Hva sier de?|뭐라고 하는데요?
+SILJE|De ser etter lekkasjen.|유출자를 찾고 있어요.
+MAGNUS|Hvem mistenker de?|누굴 의심하죠?
+SILJE|Noen som skrev for hånd.|손으로 쓴 사람이요.
+MAGNUS|Å nei.|이런.
+SILJE|De kan ikke vite det.|그들이 알 수는 없어요.
+MAGNUS|Er du redd?|무서워요?
+SILJE|Ja.|네.
+MAGNUS|Vil du ut?|빠져나올래요?
+SILJE|Jeg vet ikke.|모르겠어요.
+MAGNUS|Du må ikke bestemme nå.|지금 결정할 필요 없어요.
+SILJE|Takk.|고마워요.
+MAGNUS|Og Silje.|그리고 실리에.
+SILJE|Ja?|네?
+MAGNUS|Takk for at du ringte om den feilen.|그 오류에 대해 알려 줘서 고마워요.
+SILJE|Jeg ringte ikke.|전 전화 안 했는데요.
+MAGNUS|Å?|아?
+SILJE|Det var Sander.|샌더였죠.
+MAGNUS|Det er en annen sak.|그건 다른 얘기네요.
+SILJE|Han sa at det var viktig at du fikk høre det fra oss.|당신이 우리에게서 직접 듣는 게 중요하다고 했어요.
+MAGNUS|Det var snilt av ham.|친절했네요.
+## 장면 D — 밤
+EMILIE|Du har rettet en feil.|아빠 오류 정정했네.
+MAGNUS|Hvor har du det fra?|어디서 봤어?
+EMILIE|Det står på forsiden.|1면에 있어.
+MAGNUS|Du leser forsiden?|1면을 읽어?
+EMILIE|Jeg leser alt du skriver.|아빠가 쓴 건 다 읽어.
+MAGNUS|Jeg trodde ikke det.|그런 줄 몰랐어.
+EMILIE|Du vet mye. Men du vet ikke alt.|아빠는 많이 알지만 전부는 몰라.
+MAGNUS|Er det ikke litt flaut?|조금 창피하지 않아?
+EMILIE|At du har rett?|아빠가 옳은 게?
+MAGNUS|At jeg tok feil.|내가 틀렸다는 게.
+EMILIE|Nei. Det er ikke flaut.|아니. 창피하지 않아.
+MAGNUS|Hvorfor ikke?|왜?
+EMILIE|Fordi du sa det selv.|아빠가 직접 말했으니까.
+MAGNUS|Det er en god regel.|좋은 원칙이네.
+EMILIE|Jeg har den fra deg.|아빠한테서 배웠어.
+MAGNUS|Du har mange fra meg.|넌 나한테서 많이 배웠구나.
+EMILIE|Og noen fra mamma.|엄마한테서도 조금.
+MAGNUS|Og noen fra deg selv.|그리고 네 스스로에게서도.
+EMILIE|Det også.|그것도요.
+MAGNUS|Det var en lang dag.|긴 하루였어.
+EMILIE|Gå og legg deg.|가서 자.
+MAGNUS|Det skal jeg.|그럴게.
+EMILIE|Godnatt, pappa.|잘 자, 아빠.
+#WORDS
+feil (en)|오류|feilen
+rettelse (en)|정정|rettelsen
+samtlige|전부의|samtlige
+varsel (et)|경보·알림|varsler
+opplysning (en)|정보|opplysninger
+kontrollere|대조 확인하다|kontrollert
+upålitelig|신뢰할 수 없는|upålitelig
+ankerfeste (et)|구실·고정점|ankerfeste
+forklaring (en)|설명|forklaring
+unnskyldning (en)|변명·사과|unnskyldning
+flau|창피한|flaut
+trøtt|지친|trøtt
+beklage|유감을 표하다|beklager
+prosent|퍼센트|prosent
+#GRAMMAR
+### 1. 수동 과거
+- `Fem ble lukket av en annen ansatt.` (턴 {T:Fem ble lukket}) — 수동.
+
+### 2. 가정 과거
+- `Jeg skulle ha lest notatene selv.` (턴 {T:Jeg skulle ha lest}) — 해야 했는데 안 한 일.
+
+### 3. 대조
+- `Det er en forklaring. Ikke en unnskyldning.` (턴 {T:Ikke en unnskyldning}) — 구분.
+#EXPR
+Jeg skulle ha lest notatene selv.|직접 읽었어야 했어요.|책임을 인정할 때|skulle ha lest
+Det er en forklaring. Ikke en unnskyldning.|설명이지 변명이 아니에요.|책임을 회피하지 않을 때|Ikke en unnskyldning
+Hvis vi retter, retter vi riktig.|정정하려면 제대로 해야죠.|정정의 원칙|retter vi riktig
+De vil si det uansett.|어차피 그렇게 말할 거예요.|상대의 공세를 예측할 때|uansett
+Det er det viktigste.|그게 가장 중요해요.|우선순위를 말할 때|det viktigste
+Jeg har den fra deg.|그건 아빠한테서 배웠어요.|가족 간 애정 표현|fra deg
+Du vet mye. Men du vet ikke alt.|많이 알지만 전부는 몰라요.|격려 섞인 지적|ikke alt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg skulle ha lest notatene selv.`
+2. `Det er en forklaring. Ikke en unnskyldning.`
+3. `Hvis vi retter, retter vi riktig.`
+#NEXT
+10부 4화 「심의」 — 잠입 취재가 언론윤리 심의(PFU)에 회부된다. 린데베르그 쪽 대리인이 «기만»을 문제 삼는다.

@@ -228,3 +228,9 @@
 - 133: Henning: 룩셈부르크 실소유자 보관본: Nordre Kapital = 저지 재단 + «K. Melbye, 1959년생» = Kjell Melbye(투자자·전 선주). Melbye Invest: Nordhavn Bank 11%, L.P. 49%(Lindeberg 51%), Nordhavn Frakt(키로스 경유), Havnelogistikk(Nordhavn Frakt 소유), Fjellvik은 은행 채무. Jon Erik: devil's advocate; 분류: 아는 것/믿는 것/모르는 것. 마지막: Harald 전화. Emilie 「Snømannen」 200쪽(ep133), 340쪽(ep135).
 - 134: Harald(71, 전 회사법 교수; Lindeberg는 옛 제자): Nordhavn Frakt 이사 8년, 연 40만; 의사록 8년 치 사본 제공; L.P.에 연 약 1,400만 «strategisk rådgivning»(보고서 없음); 이름 비공개 요구. Bjarne(보안책임자)도 이사였음. Magnus 거부(«lyve ved utelatelse»).
 - 135: Jon Erik inhabil로 제외, 결별(«Da er det slutt»). 1부 제목 «Kjeden. Del én.» / «Pengene fant veien.» 일요일 게재. 멜뷔 «ingen kommentar», L.P. «våre advokater». Wiig & Strand 서한(명예훼손·철회·사과·배상). Emilie: «Jeg er stolt av deg.» 10부 1화 청문으로 이어짐.
+
+## 10부 ep136–139
+- 136 청문(의회 조사위, 위원장 Ingvild Aas, 위원 Per Olav·Siri): Magnus 증언(출처 보호), Lindeberg 증언(«aldri brutt noen lov», Hagen은 «he sluttet», Melbye 49% 인정). 복도에서 Fredrik이 «Hils datteren din» — 위협. Emilie 시청.
+- 137 후일담: 배상제도 만장일치(130명, 약 2억); Gunborg(남편 Odd Haugen, 이름 실명 요청); Eide 부부 라프스카우스, 412,000+보상, Hvaler 여행; Landi(Randi) 증언 초안 3쪽, 불면.
+- 138 오보: «214 전부» → 실제 Stian Hagen 209건, 5건은 «T.L.»; 1면 정정; Silje 불안, 은행이 «손으로 쓴 사람» 색출 중.
+- 139: PFU 진정(Wiig & Strand, 4.15/4.17), 답변서 3테스트(공익·필요·비례), Trine 반대 의견 회의록에 남김, Sander 죄책감, Nora 통화(첫째 날 Magnus, 둘째 날 Nora; 크리스마스 6주 뒤).

@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 1
+title: 청문 (Høringen)
+cast: 마그누스(MAGNUS) · 위원장 잉비 오스(INGVILD) · 위원 페르 올라브(PER OLAV) · 위원 시리(SIRI) · 프레드릭 린데베르그(FREDRIK) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 복지급여 사태와 «사슬» 보도를 다룰 의회 조사위원회의 공개 청문이 시작된다. 마그누스는 증인으로 불려 취재 경위와 취재원 보호의 한계를 설명하고, 이어 프레드릭 린데베르그가 증언대에 선다. 복도에서 두 사람이 짧게 마주친다.
+goal: ① 청문·증언 어휘 ② 격식 있는 질문과 답변 ③ 정중한 방어 ④ 증거 vs 의견 구분
+phon: 격식 있는 공적 어조
+culture: 노르웨이 의회의 **공개 청문**은 생중계되고, 증인은 «진실을 말할 의무»가 있다. 취재원 보호는 언론에 인정된 권리지만 법정에서는 한계가 있다(턴 {T:Kildevernet}).
+#TURNS
+## 도입 — 입구
+INGER|Er du nervøs?|긴장돼요?
+MAGNUS|Nei.|아니요.
+INGER|Du lyver.|거짓말이네요.
+MAGNUS|Litt.|조금요.
+INGER|Det er greit. Du skal være det.|괜찮아요. 긴장해야 정상이에요.
+MAGNUS|Skal jeg si noe spesielt?|특별히 말할 게 있어요?
+INGER|Svar på det du blir spurt om.|묻는 것에만 답해요.
+MAGNUS|Og ikke mer.|그 이상은 말고요.
+INGER|Og ikke mindre.|그 이하도 말고요.
+MAGNUS|Det er en smal sti.|좁은 길이네요.
+INGER|Du har gått smalere.|더 좁은 길도 걸었잖아요.
+## 장면 A — 증언
+INGVILD|Høringen er åpnet.|청문을 개시합니다.
+INGVILD|Vi hører i dag Magnus Halvorsen, journalist.|오늘 기자 마그누스 할보르센의 증언을 듣겠습니다.
+INGVILD|Du er innkalt som vitne. Du vet hva det innebærer?|증인으로 소환됐습니다. 그 의미를 아십니까?
+MAGNUS|Jeg vet at jeg skal si sannheten.|사실대로 말해야 한다는 건 압니다.
+INGVILD|Og du aksepterer?|수락합니까?
+MAGNUS|Det gjør jeg.|그렇습니다.
+INGVILD|Begynn med en kort redegjørelse.|짧은 경위 설명부터 시작하세요.
+MAGNUS|Vi begynte i fjor høst med en anonym konvolutt.|작년 가을 익명의 봉투에서 시작했습니다.
+MAGNUS|I den lå en side som navnga et rådgivningsfirma.|그 안에 자문 회사 이름이 적힌 한 장이 있었습니다.
+MAGNUS|Vi fulgte pengene og papirene. Vi spurte alle parter.|우리는 돈과 서류를 따라갔고, 모든 당사자에게 물었습니다.
+MAGNUS|Vi publiserte det vi kunne dokumentere.|문서로 입증할 수 있는 것만 보도했습니다.
+INGVILD|Takk. Spørsmål fra komiteen.|감사합니다. 위원회 질문 있습니다.
+PER OLAV|Halvorsen, du sier «alle parter».|할보르센 씨, "모든 당사자"라고 하셨죠.
+MAGNUS|Ja.|네.
+PER OLAV|Var det alle?|전부였습니까?
+MAGNUS|Alle vi kunne identifisere.|우리가 확인할 수 있는 모두였습니다.
+PER OLAV|Hvem var ikke med?|누가 빠졌습니까?
+MAGNUS|Kildene som ba om å være anonyme.|익명을 요청한 취재원들입니다.
+PER OLAV|Er de «parter»?|그들도 "당사자"입니까?
+MAGNUS|De er mennesker. Ikke parter.|사람이지 당사자는 아닙니다.
+PER OLAV|Det er et poetisk svar.|시적인 답변이군요.
+MAGNUS|Det er et ærlig svar.|솔직한 답변입니다.
+PER OLAV|Jeg vil vite hvem de er.|나는 그들이 누군지 알고 싶습니다.
+MAGNUS|Det kan jeg ikke si.|말할 수 없습니다.
+MAGNUS|Kildevernet er en rettighet. Og en forutsetning.|취재원 보호는 권리이자 전제입니다.
+PER OLAV|For hva?|무엇의 전제입니까?
+MAGNUS|For at noen skal tørre å fortelle det.|누군가 감히 말할 수 있도록 하는 전제입니다.
+PER OLAV|Jeg kan tvinge deg.|내가 강제할 수 있습니다.
+MAGNUS|Det kan du prøve.|시도해 보실 수는 있습니다.
+INGVILD|Per Olav.|페르 올라브.
+PER OLAV|Beklager, leder.|죄송합니다, 위원장님.
+INGVILD|Siri, du hadde et spørsmål.|시리, 질문 있었죠.
+SIRI|Ja. Magnus Halvorsen, i artiklene skriver dere «det vi vet, tror og ikke vet».|네. 할보르센 씨, 기사에서 "아는 것, 믿는 것, 모르는 것"을 구분하셨죠.
+MAGNUS|Det stemmer.|맞습니다.
+SIRI|Er det en metode?|방법론입니까?
+MAGNUS|Det er en holdning.|태도입니다.
+SIRI|Forklar.|설명해 주십시오.
+MAGNUS|Vi forplikter oss til å skille.|우리는 구분하겠다고 스스로 약속합니다.
+SIRI|Og hvis dere tar feil?|틀리면요?
+MAGNUS|Da retter vi det. Raskt og synlig.|그러면 정정합니다. 빠르게, 눈에 띄게.
+SIRI|Har det skjedd?|그런 적 있습니까?
+MAGNUS|Ja.|네.
+SIRI|Hvor mange ganger?|몇 번입니까?
+MAGNUS|Tre ganger i år.|올해 세 번이요.
+SIRI|Hva var det?|무엇이었습니까?
+MAGNUS|En feil dato. En feil tittel. Og et tall som var tre prosent for høyt.|틀린 날짜, 틀린 직함, 3% 높게 쓴 수치입니다.
+SIRI|Er det mye?|많은 건가요?
+MAGNUS|Det er for mye. Men det er ikke ingenting.|너무 많죠. 하지만 없는 건 아닙니다.
+INGVILD|Da har vi en kort pause.|짧은 휴정합니다.
+## 장면 B — 린데베르그
+INGVILD|Høringen gjenopptas.|청문을 재개합니다.
+INGVILD|Vi hører Fredrik Lindeberg.|프레드릭 린데베르그의 증언을 듣겠습니다.
+INGVILD|Du er innkalt som vitne.|증인으로 소환됐습니다.
+FREDRIK|Jeg er glad for å bidra.|기여하게 돼 기쁩니다.
+FREDRIK|Jeg vil gjerne si noe først.|먼저 말씀드리고 싶은 게 있습니다.
+FREDRIK|Min virksomhet har aldri brutt noen lov.|제 회사는 어떤 법도 어긴 적이 없습니다.
+FREDRIK|Vi har hatt oppdrag for det offentlige og for det private.|우리는 공공과 민간 모두의 의뢰를 맡았습니다.
+FREDRIK|Vi har levert det vi har sagt.|말한 만큼 납품했습니다.
+FREDRIK|Det som skrives i avisen, er insinuasjoner.|신문에 쓰이는 건 암시일 뿐입니다.
+PER OLAV|Har dere vært rådgiver for Nordhavn Bank?|«노르드하운 은행»의 자문이었습니까?
+FREDRIK|Vi har hatt et oppdrag.|의뢰를 맡은 적이 있습니다.
+PER OLAV|Og for tilsynet?|그리고 감독 기관 쪽은요?
+FREDRIK|Vi har ikke hatt oppdrag for tilsynet.|감독 기관 의뢰는 없었습니다.
+PER OLAV|Men for banken som tilsynet kontrollerte.|하지만 감독 기관이 감독한 은행의 의뢰는 있었죠.
+FREDRIK|Det er ikke uvanlig.|드문 일이 아닙니다.
+PER OLAV|Var Kjell Melbye din medeier?|켈 멜뷔가 공동 소유자입니까?
+FREDRIK|Han eier førtini prosent. Det er offentlig.|49%를 소유합니다. 공개된 사실입니다.
+PER OLAV|Er han også i Nordhavn Bank?|«노르드하운 은행»에도 있습니까?
+FREDRIK|Det må du spørre ham om.|그건 그에게 물으십시오.
+PER OLAV|Du vet det.|당신은 알잖습니까.
+FREDRIK|Jeg kommenterer ikke andres eierskap.|다른 사람의 소유에 대해선 논평하지 않습니다.
+SIRI|Hr. Lindeberg, ble alarmer lukket på oppdrag fra dere?|린데베르그 씨, 귀사의 의뢰로 경보가 종결됐습니까?
+FREDRIK|Nei.|아닙니다.
+SIRI|Kjenner du Stian Hagen?|스티안 하겐을 압니까?
+FREDRIK|Han var ansatt hos oss. Han har sluttet.|우리 직원이었고 그만뒀습니다.
+SIRI|Og nå sitter han i banken.|그리고 지금은 은행에 있죠.
+FREDRIK|Det er hans valg.|그의 선택입니다.
+SIRI|Og du har ikke snakket med ham?|그와 이야기한 적 없습니까?
+FREDRIK|Ikke om dette.|이 건으로는 없습니다.
+## 장면 C — 복도
+FREDRIK|Halvorsen.|할보르센.
+MAGNUS|Lindeberg.|린데베르그.
+FREDRIK|Du gjorde det pent.|잘하셨더군요.
+FREDRIK|Jeg sa ingenting uriktig.|저는 틀린 말은 하나도 안 했습니다.
+MAGNUS|Du sa ingenting.|아무 말도 안 했죠.
+FREDRIK|Det er ikke ulovlig.|그건 불법이 아닙니다.
+MAGNUS|Nei. Det er bare ikke svar.|그렇죠. 답이 아닐 뿐이에요.
+FREDRIK|Du er en flink journalist.|훌륭한 기자시네요.
+FREDRIK|Jeg mener det. Det er derfor jeg synes det er synd.|진심입니다. 그래서 안타까운 겁니다.
+MAGNUS|Synd?|안타깝다고요?
+FREDRIK|At du har brukt så mye tid på noe som ikke finnes.|존재하지 않는 걸 쫓느라 그렇게 시간을 쓰신 게요.
+MAGNUS|Det finnes.|존재합니다.
+FREDRIK|Vi får se.|두고 보죠.
+FREDRIK|Hils datteren din.|따님에게 안부 전해 주세요.
+MAGNUS|Hva sa du?|뭐라고 했죠?
+FREDRIK|Jeg hilser. Det er høflig.|안부를 전하는 겁니다. 예의 아닙니까.
+MAGNUS|Hvordan vet du at jeg har en datter?|제게 딸이 있는 걸 어떻게 알죠?
+FREDRIK|Det står i profilen din. «Far til Emilie.»|프로필에 나옵니다. "에밀리의 아버지."
+MAGNUS|Jeg skrev ikke den.|제가 쓴 게 아닌데요.
+FREDRIK|Noen gjorde.|누군가 썼겠죠.
+MAGNUS|Jeg skal ikke svare på det.|거기엔 답하지 않겠습니다.
+FREDRIK|Det er klokt.|현명하시군요.
+FREDRIK|God dag, Halvorsen.|좋은 하루 보내세요, 할보르센.
+## 장면 D — 집
+EMILIE|Du var på TV.|아빠 TV에 나왔어.
+MAGNUS|Så du?|봤어?
+EMILIE|Hele tiden. Jeg satt med kamille.|처음부터 끝까지. 캐모마일 마시면서.
+MAGNUS|Hva synes du?|어땠어?
+EMILIE|Du var rolig.|침착했어.
+MAGNUS|Jeg var redd.|무서웠어.
+EMILIE|Det så ikke sånn ut.|그렇게 안 보였어.
+MAGNUS|Jeg øver.|연습 중이야.
+EMILIE|Hvem var han den andre?|그 다른 사람은 누구야?
+MAGNUS|Lindeberg.|린데베르그.
+EMILIE|Han så glatt ut.|매끈해 보이더라.
+MAGNUS|Det er han.|그래.
+EMILIE|Jeg liker ham ikke.|난 싫어.
+MAGNUS|Det trenger du ikke.|그럴 필요 없어.
+EMILIE|Er det trygt?|안전한 거야?
+MAGNUS|Jeg skal sørge for det.|내가 책임질게.
+EMILIE|Du sier alltid det.|아빠는 늘 그렇게 말해.
+MAGNUS|Og denne gangen mener jeg det.|이번엔 진심이야.
+#WORDS
+høring (en)|청문|Høringen
+vitne (et)|증인|vitne
+redegjørelse (en)|경위 설명|redegjørelse
+forutsetning (en)|전제|forutsetning
+innkalle|소환하다|innkalt
+gjenoppta|재개하다|gjenopptas
+insinuasjon (en)|암시|insinuasjoner
+eierskap (et)|소유|eierskap
+medeier (en)|공동 소유자|medeier
+virksomhet (en)|사업·기업|virksomhet
+uriktig|틀린|uriktig
+glatt|매끈한|glatt
+forplikte|약속하다|forplikter
+uvanlig|드문|uvanlig
+#GRAMMAR
+### 1. 수동 `bli` + 분사
+- `Du er innkalt som vitne.` (턴 {T:innkalt som vitne}) — 상태 수동.
+
+### 2. 가정적 반문
+- `Og hvis dere tar feil?` (턴 {T:Og hvis dere tar feil}) — 조건 질문.
+
+### 3. 부정
+- `Jeg sa ingenting uriktig.` (턴 {T:ingenting uriktig}) — 부정 대명사.
+#EXPR
+Svar på det du blir spurt om.|묻는 것에만 답하세요.|증언 요령|blir spurt om
+Det er en holdning.|태도입니다.|방법론이 아닌 가치임을 말할 때|en holdning
+Det kan du prøve.|시도해 보셔도 좋습니다.|협박에 응수할 때|Det kan du prøve
+Det er ikke svar.|답이 아니에요.|회피를 지적할 때|ikke svar
+Vi får se.|두고 보죠.|결론을 미룰 때|Vi får se
+Jeg skal sørge for det.|내가 책임질게.|가족을 안심시킬 때|sørge for det
+Jeg øver.|연습 중이야.|농담 섞어 인정할 때|Jeg øver
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Svar på det du blir spurt om.`
+2. `Det er ikke svar.`
+3. `Vi får se.`
+#NEXT
+10부 2화 「후일담」 — 복지 피해자들의 배상 소식과 란디 바켄의 근황. 1부의 인물들이 돌아온다.
