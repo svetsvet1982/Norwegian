@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 10
+title: 보호 (Kilden)
+cast: 토르 아르네(TOR ARNE) · 마그누스(MAGNUS) · 변호사 외위빈(ØYVIND) · 테아 로렌첸(THEA, L.P. 컨설턴트, 34세) · 인게르(INGER)
+situation: 조사위원회가 토르 아르네에게 «L.P. 내부 정보원의 이름을 밝히라»고 요청한다. 정보원은 테아(T.L.)다. 그녀는 은행의 경보 5건을 종결했다. 토르 아르네는 거부하려 하지만 테아가 먼저 나서겠다고 한다. 누구를 지키는가에 대한 선택이 남는다.
+goal: ① 취재원 보호 어휘 ② 선택 앞의 갈등 표현 ③ 법적 의무와 양심 ④ 진솔한 고백
+phon: 낮고 조심스러운 어조
+culture: 노르웨이 법에서 기자는 **kildevern**을 가지며, 법정에서도 취재원 공개를 거부할 수 있다. 다만 «사안이 중대하고 달리 입증할 수 없을 때» 법원이 예외를 둘 수 있다(턴 {T:kildevernet}).
+#TURNS
+## 도입 — 편지
+TOR ARNE|Jeg har fått et brev.|편지를 받았어요.
+MAGNUS|Fra komiteen?|위원회에서요?
+TOR ARNE|Ja. Jeg skal i lukket høring på torsdag.|네. 목요일에 비공개 청문에 나가요.
+MAGNUS|Hvorfor lukket?|왜 비공개죠?
+TOR ARNE|Fordi de skal spørre om kilder.|취재원에 대해 물을 거라서요.
+MAGNUS|Hvilke?|어떤 취재원요?
+TOR ARNE|Den som ga meg opplysningene om L.P. i fjor.|작년에 L.P.에 대해 정보를 준 사람이요.
+MAGNUS|Å.|아.
+TOR ARNE|Ja.|네.
+MAGNUS|Du sa aldri hvem det var.|당신은 누군지 한 번도 말 안 했죠.
+TOR ARNE|Nei.|네.
+MAGNUS|Og du kommer ikke til å gjøre det nå.|지금도 말하지 않겠죠.
+TOR ARNE|Nei.|네.
+MAGNUS|Da trenger du Øyvind.|그럼 외위빈이 필요해요.
+TOR ARNE|Jeg har ringt ham.|전화해 뒀어요.
+## 장면 A — 변호사
+ØYVIND|Du har rett til å nekte.|거부할 권리가 있어요.
+TOR ARNE|Det vet jeg.|알아요.
+ØYVIND|Men komiteen kan be retten tvinge deg.|하지만 위원회가 법원에 강제를 요청할 수 있어요.
+TOR ARNE|Og hva skjer da?|그러면 어떻게 되죠?
+ØYVIND|Retten avgjør om hensynet til saken veier tyngre enn kildevernet.|법원이 사안의 중요성이 취재원 보호보다 무거운지 판단해요.
+TOR ARNE|Og hvis den gjør?|그러면요?
+ØYVIND|Da kan du få en bot. Eller fengsel.|벌금이나 징역을 받을 수 있죠.
+TOR ARNE|Fengsel.|징역이요.
+ØYVIND|Det er ikke vanlig. Men det har skjedd.|흔치 않아요. 하지만 있었던 일이죠.
+TOR ARNE|Hvor lenge?|얼마나요?
+ØYVIND|Til du svarer. Eller til saken er ferdig.|답할 때까지, 아니면 사건이 끝날 때까지요.
+TOR ARNE|Jeg svarer ikke.|전 답하지 않아요.
+ØYVIND|Da blir det vanskelig.|그럼 어려워져요.
+TOR ARNE|Det vet jeg.|알아요.
+ØYVIND|Jeg skal forsvare deg.|제가 변호할게요.
+TOR ARNE|Takk.|고마워요.
+ØYVIND|Men én ting.|하지만 한 가지.
+TOR ARNE|Ja?|네?
+ØYVIND|Spør kilden først.|취재원에게 먼저 물으세요.
+TOR ARNE|Om hva?|무엇을요?
+ØYVIND|Om hun vil være anonym.|익명이길 원하는지요.
+TOR ARNE|Jeg har ikke sagt at det er en hun.|제가 여자라고 말한 적 없는데요.
+ØYVIND|Nei.|그렇죠.
+## 장면 B — 테아
+THEA|Tor Arne.|토르 아르네.
+TOR ARNE|Thea.|테아.
+THEA|Kan vi sitte her?|여기 앉을까요?
+TOR ARNE|Det er et tennishall.|테니스장인데요.
+THEA|Ingen hører oss her.|여기선 아무도 못 들어요.
+TOR ARNE|Det er klokt.|현명하네요.
+THEA|Jeg har hørt at de skal ringe deg.|당신이 소환된다고 들었어요.
+TOR ARNE|Hvem sa det?|누가 그래요?
+THEA|Fredrik.|프레드릭요.
+TOR ARNE|Hva sa han?|뭐라고 했죠?
+THEA|«Tor Arne vil få problemer.»|"토르 아르네가 곤란해질 거야."
+TOR ARNE|Han sa ikke mer?|더는 안 했나요?
+THEA|«Og de som snakket med ham.»|"그리고 그와 얘기한 사람들도."
+THEA|Jeg vil si det nå.|이제 말할게요.
+TOR ARNE|Hva?|무엇을요?
+THEA|At det var meg.|저였다고요.
+TOR ARNE|Du må ikke.|그러지 마요.
+THEA|Jo.|아뇨.
+TOR ARNE|Hvorfor?|왜요?
+THEA|Fordi jeg lukket fem av alarmene.|제가 경보 다섯 건을 종결했으니까요.
+TOR ARNE|T.L.|T.L.
+THEA|Thea Lorentzen. Det er meg.|테아 로렌첸. 접니다.
+TOR ARNE|Jeg visste det.|알고 있었어요.
+THEA|Jeg vet at du visste.|알아요.
+TOR ARNE|Hvorfor skal du si det?|왜 말하려는 거죠?
+THEA|Fordi jeg ikke vil at du skal gå i fengsel for meg.|나 때문에 당신이 감옥에 가는 건 싫으니까요.
+TOR ARNE|Jeg går ikke i fengsel.|감옥에 안 가요.
+THEA|Du går hvis du ikke svarer.|답하지 않으면 가요.
+TOR ARNE|Det er mitt valg.|내 선택이에요.
+THEA|Og dette er mitt.|이건 제 선택이고요.
+TOR ARNE|Du risikerer jobben din.|일자리를 잃을 수 있어요.
+THEA|Jeg har sagt opp.|이미 사표 냈어요.
+TOR ARNE|Når?|언제요?
+THEA|I går.|어제요.
+TOR ARNE|Hva sa Fredrik?|프레드릭이 뭐라던가요?
+THEA|«Du gjør en feil.»|"실수하는 거야."
+TOR ARNE|Det sier han alltid.|그는 늘 그렇게 말하죠.
+TOR ARNE|Hva vil du si til komiteen?|위원회에 뭘 말할 거예요?
+THEA|At jeg ble bedt om å lukke dem. Av Fredrik. Pr. e-post.|프레드릭이 닫으라고 했다고요. 이메일로요.
+TOR ARNE|Har du e-posten?|이메일 갖고 있어요?
+THEA|Jeg har en kopi.|사본이 있어요.
+TOR ARNE|Hva står det i den?|거기 뭐라고 쓰여 있죠?
+THEA|«Lukk disse. K.M. har bekreftet.»|"이것들을 닫아. K.M.이 확인했어."
+TOR ARNE|K.M. har bekreftet.|K.M.이 확인했다.
+THEA|Ja.|네.
+TOR ARNE|Det er det.|그게 핵심이네요.
+THEA|Ja.|네.
+TOR ARNE|Du må ha en advokat.|변호사가 필요해요.
+THEA|Jeg har ikke råd.|여유가 없어요.
+TOR ARNE|Vi ordner det.|우리가 해결할게요.
+## 장면 C — 선택
+INGER|Hva har skjedd?|무슨 일이에요?
+TOR ARNE|Thea vil gå frem selv.|테아가 직접 나서겠대요.
+INGER|Med navn?|실명으로요?
+TOR ARNE|Med navn.|실명으로요.
+INGER|Det er modig.|용감하네요.
+TOR ARNE|Og dumt.|그리고 어리석고요.
+INGER|Begge deler.|둘 다죠.
+TOR ARNE|Hva gjør jeg?|전 어떻게 하죠?
+INGER|Hva vil du?|뭘 원해요?
+TOR ARNE|Jeg vil ikke at hun skal ta dette alene.|그녀가 혼자 감당하게 하고 싶지 않아요.
+INGER|Da gjør du det sammen med henne.|그럼 같이 하세요.
+TOR ARNE|Hvordan?|어떻게요?
+INGER|Du går i høringen og sier ikke et ord om kilden.|청문에 가서 취재원에 대해 한마디도 하지 마요.
+TOR ARNE|Og hun?|그녀는요?
+INGER|Hun går i en annen høring. Åpen.|그녀는 다른 청문에 가요. 공개로요.
+TOR ARNE|Og så møtes dere?|그리고 둘이 만나는 거죠?
+INGER|Og så møtes dere i gangen.|복도에서 만나는 거죠.
+TOR ARNE|Det er en plan.|계획이네요.
+INGER|Det er en plan.|계획이에요.
+MAGNUS|Jeg har noe jeg vil si.|할 말이 있어요.
+INGER|Si.|말해요.
+MAGNUS|Tor Arne.|토르 아르네.
+TOR ARNE|Ja?|네?
+MAGNUS|Du har aldri gitt meg opp.|당신은 한 번도 나를 포기하지 않았어요.
+TOR ARNE|Det var jobben min.|그게 제 일이었죠.
+## 장면 D — 밤
+TOR ARNE|Jeg har aldri sagt dette til noen.|이 얘길 누구에게도 한 적 없어요.
+MAGNUS|Hva?|뭘요?
+TOR ARNE|Da jeg jobbet i Sentrum, hadde jeg en kollega.|센트룸에 있을 때 동료가 하나 있었어요.
+MAGNUS|Ja?|네?
+TOR ARNE|Han fortalte meg noe. Jeg bar det videre til sjefen.|그가 내게 뭔가를 말했고, 난 상사에게 전했죠.
+MAGNUS|Og?|그래서요?
+TOR ARNE|Han ble avskjediget.|그는 해고됐어요.
+MAGNUS|Å.|아.
+TOR ARNE|Jeg vet ikke hvor han er nå.|지금 어디 있는지 몰라요.
+MAGNUS|Det er derfor.|그래서군요.
+TOR ARNE|Det er derfor jeg aldri sier navn.|그래서 절대 이름을 말하지 않는 거죠.
+MAGNUS|Jeg forstår.|이해해요.
+TOR ARNE|Du forstår ikke alt.|전부 이해하진 못하죠.
+MAGNUS|Nei.|네.
+TOR ARNE|Men du lytter.|하지만 들어 주잖아요.
+MAGNUS|Det er det jeg kan.|제가 할 수 있는 거예요.
+TOR ARNE|Det er mye.|그건 큰 거예요.
+#WORDS
+kilde (en)|취재원·출처|kilde
+kildevern (et)|취재원 보호|kildevernet
+lukket høring (en)|비공개 청문|lukket høring
+tvinge|강제하다|tvinge
+bot (en)|벌금|bot
+fengsel (et)|감옥|fengsel
+avgjøre|판단하다|avgjør
+hensyn (et)|고려|hensynet
+anonym|익명의|anonym
+kopi (en)|사본|kopi
+avskjedige|해고하다|avskjediget
+bekrefte|확인하다|bekreftet
+modig|용감한|modig
+gang (en)|복도|gangen
+#GRAMMAR
+### 1. 간접 의문
+- `Spør kilden først om hun vil være anonym.` (턴 {T:Om hun vil være anonym}) — 간접 질문.
+
+### 2. 수동
+- `Han ble avskjediget.` (턴 {T:Han ble avskjediget}) — 수동 과거.
+
+### 3. 양보
+- `Jeg vet at du visste.` (턴 {T:du visste}) — 시제 일치.
+#EXPR
+Jeg svarer ikke.|전 답하지 않아요.|취재원 보호 입장|Jeg svarer ikke
+Jeg skal forsvare deg.|제가 변호할게요.|동료를 지지할 때|forsvare deg
+Du går hvis du ikke svarer.|답하지 않으면 가요.|위험을 경고할 때|hvis du ikke svarer
+Det er mitt valg. Og dette er mitt.|내 선택이고, 이건 당신 선택이죠.|서로의 자율을 인정|Det er mitt valg
+Det er det jeg kan.|제가 할 수 있는 거예요.|겸손히 답할 때|det jeg kan
+Du har aldri gitt meg opp.|한 번도 포기하지 않았어요.|고마움을 표현할 때|gitt meg opp
+Det er mye.|그건 큰 거예요.|작은 것의 가치를 말할 때|Det er mye
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg svarer ikke.`
+2. `Det er mitt valg.`
+3. `Du har aldri gitt meg opp.`
+#NEXT
+10부 11화 「12월」 — 시상식 준비. 오슬로 시청의 보안 점검에서 올라브가 마그누스를 막아서고, 이사벨의 가족이 도착한다.

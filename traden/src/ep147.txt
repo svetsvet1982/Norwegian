@@ -1,0 +1,182 @@
+#META
+part: 10부 「Granskingen」
+num: 12
+title: 입장 (Inntoget)
+cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 비야르네(BJARNE) · 루시아(LUCÍA) · 위원장(FORMANN) · 인게르(INGER)
+situation: 12월 10일 아침. 마그누스는 «묻고 나서 결정한다»는 약속을 지켜 에밀리에게 시청에 갈 의향을 다시 묻는다. 시청 앞에서 비야르네가 에밀리를 향해 속삭이는 말에 마그누스는 침착함을 유지한다. 위원장이 이사벨의 불참을 알리고, 루시아가 홀로 입장한다.
+goal: ① 의식·행사 어휘 ② 약속을 지키는 대화 ③ 협박에 침착히 대응 ④ 공적 발언의 형식
+phon: 아침의 낮은 어조 → 의식의 격식 어조
+culture: 평화상 시상식은 오슬로 시청 홀에서 12월 10일 오후에 열리며, 수상자가 불참하면 대리인이 상을 받을 수 있다. 본문의 위원회와 인물은 허구다(턴 {T:Prisen mottas}).
+#TURNS
+## 도입 — 아침
+MAGNUS|Emilie.|에밀리.
+EMILIE|Mm.|응.
+MAGNUS|Jeg skal spørre deg om noe.|물어볼 게 있어.
+EMILIE|Jeg vet. Du lovet.|알아. 약속했잖아.
+MAGNUS|Bjarne står ved døren. Mannen fra i går.|비야르네가 문 앞에 서 있을 거야. 어제 그 남자.
+EMILIE|Er det den som kjenner stemmen din?|아빠 목소리를 안다는 사람?
+MAGNUS|Ja.|응.
+EMILIE|Er det farlig?|위험해?
+MAGNUS|Jeg tror ikke at han gjør noe i dag.|오늘 뭔가 할 것 같진 않아.
+EMILIE|Men du vet ikke.|하지만 모르잖아.
+MAGNUS|Nei.|응.
+EMILIE|Vil du at jeg skal bli hjemme?|내가 집에 있길 바라?
+MAGNUS|Jeg vil at du skal velge.|네가 선택하길 바라.
+EMILIE|Jeg vil komme.|가고 싶어.
+MAGNUS|Er du sikker?|확실해?
+EMILIE|Jeg er sikker.|확실해.
+MAGNUS|Da kommer du.|그럼 가자.
+EMILIE|Takk for at du spurte.|물어봐 줘서 고마워.
+## 장면 A — 시청 앞
+NORA|Jeg går med dere.|내가 같이 갈게.
+MAGNUS|Du trenger ikke.|그럴 필요 없어.
+NORA|Jo.|아니, 있어.
+MAGNUS|Greit.|알았어.
+EMILIE|Se, så mange mennesker.|봐, 사람이 이렇게 많아.
+MAGNUS|Det er en stor dag.|큰 날이잖아.
+EMILIE|Er det alltid slik?|늘 이래?
+MAGNUS|Hvert år.|매년.
+EMILIE|Det er vakkert.|아름답다.
+NORA|Det er kaldt.|춥다.
+MAGNUS|Det også.|그것도 맞아.
+EMILIE|Se. Fakler.|봐, 횃불.
+MAGNUS|Folk går i tog.|사람들이 행렬을 지어 걸어.
+EMILIE|Hva heter det?|뭐라고 불러?
+MAGNUS|Fakkeltog.|횃불 행렬.
+EMILIE|Det er fint.|예쁘네.
+BJARNE|Magnus Halvorsen.|마그누스 할보르센.
+MAGNUS|Bjarne.|비야르네.
+BJARNE|Dette er datteren din.|이쪽이 따님이군요.
+MAGNUS|Ja.|네.
+BJARNE|Hun ligner på deg.|당신을 닮았네요.
+MAGNUS|Hun ligner på moren sin.|엄마를 닮았어요.
+BJARNE|Hyggelig å treffe deg, Emilie.|만나서 반가워요, 에밀리.
+EMILIE|Hvorfor vet du hva jeg heter?|내 이름을 어떻게 알아요?
+BJARNE|Din far sa det.|아버지가 말했죠.
+EMILIE|Det gjorde han ikke.|아닌데요.
+BJARNE|Da må jeg ha lest det.|그럼 읽었나 보네요.
+EMILIE|Hvor?|어디서요?
+BJARNE|Det har jeg glemt.|잊었어요.
+NORA|Gå, Emilie.|가자, 에밀리.
+EMILIE|Jeg vil bare—|난 그냥—
+NORA|Nå.|지금.
+MAGNUS|Bjarne.|비야르네.
+BJARNE|Ja?|네?
+MAGNUS|Hvis du kommer nær henne igjen, går jeg til politiet.|그 애에게 다시 가까이 오면 경찰에 가겠어요.
+BJARNE|Jeg har ikke gjort noe.|전 아무것도 안 했는데요.
+MAGNUS|Du har sagt hennes navn.|그 애 이름을 말했죠.
+BJARNE|Det er ikke ulovlig.|불법이 아닙니다.
+MAGNUS|Nei. Men det er ikke tilfeldig.|네. 하지만 우연도 아니에요.
+BJARNE|Du er en stolt mann.|자존심이 센 분이군요.
+MAGNUS|Jeg er en far.|전 아버지예요.
+BJARNE|Det er også en svakhet.|그것도 약점이죠.
+MAGNUS|Det er en styrke. Du vil ikke forstå det.|힘이에요. 당신은 이해 못 하겠지만요.
+BJARNE|Vi får se.|두고 보죠.
+MAGNUS|Ja. Vi får se.|네. 두고 보죠.
+## 장면 B — 경찰
+MAGNUS|Du har hørt alt?|다 들었어요?
+POLITI|Vi hørte alt.|다 들었습니다.
+MAGNUS|Og du kan gjøre noe?|조치할 수 있나요?
+POLITI|Vi kan ha en samtale med ham.|그와 면담을 할 수 있습니다.
+MAGNUS|Det er alt?|그게 전부예요?
+POLITI|Foreløpig.|지금으로선요.
+MAGNUS|Vil han få komme inn?|그가 들어올 수 있나요?
+POLITI|Han har vakt. Han er ansatt av sikkerhetsfirmaet.|근무 중이에요. 보안 업체 직원입니다.
+MAGNUS|Hvilket firma?|무슨 업체요?
+POLITI|Det vet jeg ikke.|모릅니다.
+MAGNUS|Finn ut.|알아내요.
+POLITI|Vi skal sjekke.|확인하겠습니다.
+MAGNUS|Takk.|고맙습니다.
+POLITI|Og hold deg i nærheten av familien.|가족 곁에 계십시오.
+MAGNUS|Det er det jeg gjør.|그러고 있어요.
+## 장면 C — 홀
+INGER|Du kom.|왔군요.
+MAGNUS|Det gjorde jeg.|왔어요.
+INGER|Er alt i orden?|괜찮아요?
+MAGNUS|Det er noe jeg må fortelle deg etterpå.|나중에 말해 줄 게 있어요.
+INGER|Er det alvorlig?|심각해요?
+MAGNUS|Det kan bli det.|그럴 수도 있어요.
+INGER|Sett deg.|앉아요.
+MAGNUS|Hvor?|어디요?
+INGER|Rad ni. Der.|9열이요. 저기.
+EMILIE|Pappa, se på taket.|아빠, 천장 봐.
+MAGNUS|Det er et stort rom.|큰 홀이야.
+EMILIE|Det er maleriene.|그림들이야.
+MAGNUS|Munch.|뭉크.
+EMILIE|Er det Munch?|뭉크야?
+MAGNUS|Nei. Men det er i samme tid.|아니. 하지만 같은 시대 작품이야.
+EMILIE|Du vet alt.|아빠는 다 아네.
+MAGNUS|Det vet jeg ikke.|그렇진 않아.
+## 장면 D — 개막
+FORMANN|Mine damer og herrer.|신사 숙녀 여러분.
+FORMANN|Velkommen til årets utdeling.|올해 시상식에 오신 걸 환영합니다.
+FORMANN|Det er i år en spesiell utdeling.|올해는 특별한 시상식입니다.
+FORMANN|Prisvinneren kan ikke være til stede.|수상자는 참석할 수 없습니다.
+FORMANN|Årsaken er trygghet.|이유는 안전입니다.
+FORMANN|Hun er i live. Hun er i frihet.|그녀는 살아 있고 자유롭습니다.
+FORMANN|Hun sender sine hilsener.|그녀가 인사를 전합니다.
+FORMANN|Prisen mottas av hennes datter.|상은 그녀의 딸이 받습니다.
+FORMANN|Lucía Navarro.|루시아 나바로.
+LUCÍA|(går frem)|(앞으로 나선다)
+EMILIE|Pappa.|아빠.
+MAGNUS|Ja?|응?
+EMILIE|Hun er ikke mye eldre enn meg.|저 사람, 나랑 별로 안 차이 나.
+MAGNUS|Hun er tjuefire.|스물넷이야.
+EMILIE|Det er ikke så gammelt.|그리 많은 나이 아니네.
+MAGNUS|Nei.|응.
+EMILIE|Tenk å gjøre det.|저걸 해내다니.
+MAGNUS|Det må være veldig tungt.|정말 무거울 거야.
+EMILIE|Ja.|응.
+NORA|Er du redd?|무서워?
+EMILIE|Litt.|조금.
+NORA|Jeg også.|나도.
+EMILIE|Men jeg vil være her.|그래도 여기 있고 싶어.
+NORA|Det er greit.|괜찮아.
+INGER|(hvisker) Magnus. Se på døren.|(속삭이며) 마그누스. 문 쪽을 봐요.
+MAGNUS|(hvisker) Jeg ser ham.|(속삭이며) 보고 있어요.
+INGER|(hvisker) Han står der fortsatt.|(속삭이며) 아직 저기 서 있네요.
+MAGNUS|(hvisker) Han kommer ikke til å gjøre noe her.|(속삭이며) 여기서 뭘 하진 않을 거예요.
+INGER|(hvisker) Men han vil at vi skal se ham.|(속삭이며) 하지만 우리가 자기를 보길 원해요.
+MAGNUS|(hvisker) Ja.|(속삭이며) 네.
+LUCÍA|Takk. Mange takk.|감사합니다. 정말 감사합니다.
+LUCÍA|Jeg har ikke mye å si.|제가 말할 건 많지 않아요.
+LUCÍA|Men jeg har noe å lese.|하지만 읽을 게 있어요.
+EMILIE|Pappa, nå begynner det.|아빠, 이제 시작해.
+MAGNUS|Ja. Nå begynner det.|응. 이제 시작해.
+#WORDS
+utdeling (en)|시상|utdeling
+prisvinner (en)|수상자|Prisvinneren
+mottas|수령되다|mottas
+fakkeltog (et)|횃불 행렬|Fakkeltog
+fakkel (en)|횃불|Fakler
+trygghet (en)|안전|trygghet
+hilsen (en)|인사|hilsener
+spesiell|특별한|spesiell
+vakt (en)|근무|vakt
+styrke (en)|강점|styrke
+svakhet (en)|약점|svakhet
+tak (et)|천장|taket
+#GRAMMAR
+### 1. 수동 -s
+- `Prisen mottas av hennes datter.` (턴 {T:Prisen mottas}) — 수동.
+
+### 2. 부정 명령
+- `Hold deg i nærheten.` — 명령.
+
+### 3. 조건
+- `Hvis du kommer nær henne igjen …` (턴 {T:Hvis du kommer nær henne}) — 조건.
+#EXPR
+Jeg vil at du skal velge.|네가 선택하길 바라.|존중을 보일 때|skal velge
+Det er ikke tilfeldig.|우연이 아니에요.|의도를 지적할 때|ikke tilfeldig
+Jeg er en far.|전 아버지예요.|협박에 응수할 때|en far
+Det er en styrke.|그건 힘이에요.|약점이라 불릴 때|en styrke
+Vi får se.|두고 보죠.|결전을 예고할 때|Vi får se
+Tenk å gjøre det.|저걸 해내다니.|감탄할 때|Tenk å gjøre det
+Det må være veldig tungt.|정말 무거울 거예요.|공감할 때|veldig tungt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg vil at du skal velge.`
+2. `Det er ikke tilfeldig.`
+3. `Det er en styrke.`
+#NEXT
+10부 13화 「대치」 — 시상식 직전의 마지막 폭로를 두고 최종 대치. 린데베르그가 거래를 제안하고, 마그누스는 보도 시점을 결정해야 한다.

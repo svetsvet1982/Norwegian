@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 13
+title: 대치 (Oppgjøret)
+cast: 마그누스(MAGNUS) · 프레드릭 린데베르그(FREDRIK) · 켈 멜뷔(MELBYE) · 인게르(INGER) · 욘 에릭(JON ERIK) · 테아(THEA)
+situation: 연설 전 막간. 복도에서 린데베르그가 마그누스에게 거래를 제안한다: 소송 취하와 하랄의 면책을 약속하는 대신 «마지막 기사»를 내지 말라는 것. 마그누스는 시상식이 끝날 때까지 보도를 미루겠다는 선까지만 양보하고, 그 뒤 멜뷔에게 마지막 반론 기회를 준다. 팀은 자정 발행을 결정한다.
+goal: ① 거래·협박 어휘 ② 보도 시점 판단 ③ 단호한 거절 ④ 합리적 양보 표현
+phon: 낮고 팽팽한 어조
+culture: 노르웨이 언론윤리상 **reaksjonsplikt**(반론 기회 제공 의무)는 비판받는 당사자에게 반론할 기회를 주는 것이다. 시간적 여유 없이 게재하는 것은 비판받는다(턴 {T:Han har fått spørsmålene}).
+#TURNS
+## 도입 — 복도
+FREDRIK|Halvorsen.|할보르센.
+MAGNUS|Lindeberg.|린데베르그.
+FREDRIK|Kan jeg få et ord?|한 마디 해도 될까요?
+MAGNUS|Det er pause.|막간이에요.
+FREDRIK|Kort.|짧게요.
+MAGNUS|Gå.|하세요.
+## 장면 A — 제안
+FREDRIK|Jeg har et forslag.|제안이 있습니다.
+MAGNUS|Hører.|듣고 있어요.
+FREDRIK|Jeg trekker stevningen.|소송을 취하하겠습니다.
+MAGNUS|Å.|아.
+FREDRIK|Og jeg lover at ingen vil gå etter Harald.|그리고 하랄에게는 아무도 책임을 묻지 않을 겁니다.
+MAGNUS|Hvem er «ingen»?|"아무도"가 누구죠?
+FREDRIK|Ingen av mine. Og ingen av mine venner.|제 쪽 사람 누구도, 제 친구들 누구도요.
+MAGNUS|Og hva ber du om?|그리고 뭘 요구하죠?
+FREDRIK|At den siste artikkelen ikke kommer.|마지막 기사가 나가지 않는 것.
+MAGNUS|Hvilken siste artikkel?|어떤 마지막 기사요?
+FREDRIK|Du vet.|아시잖아요.
+MAGNUS|Si det.|말해 봐요.
+FREDRIK|Den om lekkasjen.|유출에 관한 기사요.
+MAGNUS|Hva vet du om den?|그에 대해 뭘 아시죠?
+FREDRIK|At du har e-posten fra Thea.|당신이 테아의 이메일을 갖고 있다는 거요.
+MAGNUS|Hvordan vet du det?|어떻게 알죠?
+FREDRIK|Jeg kjenner henne.|그녀를 압니다.
+MAGNUS|Du kjente henne.|알았었죠.
+FREDRIK|Hun er ung. Hun gjør feil.|젊어서 실수하는 겁니다.
+MAGNUS|Hun gjorde det du ba henne om.|당신이 시킨 걸 한 거죠.
+FREDRIK|Hun gjorde det hun trodde var riktig.|옳다고 믿은 걸 한 겁니다.
+MAGNUS|Hun sa «Lukk disse».|"이것들을 닫아"라고 했잖아요.
+FREDRIK|Det er en instruksjon fra en leder. Ikke et lovbrudd.|상사의 지시일 뿐 위법이 아닙니다.
+MAGNUS|«K.M. har bekreftet.»|"K.M.이 확인했다."
+FREDRIK|Det er en e-post. Ikke en dom.|이메일이지 판결이 아닙니다.
+MAGNUS|Nei. Men det er en kjede.|네. 하지만 사슬이죠.
+FREDRIK|Du ser kjeder overalt.|당신은 어디서나 사슬을 보는군요.
+MAGNUS|Jeg ser dem der de finnes.|있는 곳에서 봐요.
+FREDRIK|Dette kan ødelegge mye.|이건 많은 걸 망칠 수 있습니다.
+MAGNUS|Hva?|무엇을요?
+FREDRIK|Kvelden. For henne.|이 밤을요. 그녀에게는요.
+MAGNUS|For Isabel?|이사벨에게요?
+FREDRIK|For datteren hennes. Som står der inne.|저기 서 있는 그 딸에게요.
+MAGNUS|Du bruker henne.|그녀를 이용하는군요.
+FREDRIK|Jeg sier hva som kan skje.|무슨 일이 일어날 수 있는지 말하는 겁니다.
+MAGNUS|Du sier hva du kan få til å skje.|당신은 일어나게 만들 수 있는 걸 말하는 거죠.
+FREDRIK|Det er en alvorlig beskyldning.|심각한 비난이군요.
+MAGNUS|Det er en alvorlig setning.|심각한 말이죠.
+FREDRIK|Jeg ber deg om å tenke på dem.|그들을 생각해 달라고 부탁합니다.
+MAGNUS|Det gjør jeg. Hele tiden.|그래요. 늘 생각해요.
+FREDRIK|Da utsetter du.|그럼 미루세요.
+MAGNUS|Til når?|언제까지요?
+FREDRIK|Til neste år.|내년까지요.
+MAGNUS|Nei.|안 돼요.
+FREDRIK|Hva da?|그럼요?
+MAGNUS|Jeg venter til seremonien er over. Det er alt.|시상식이 끝날 때까지 기다릴게요. 그게 전부예요.
+FREDRIK|Og så?|그리고요?
+MAGNUS|Og så publiserer vi.|그다음에 보도합니다.
+FREDRIK|Du er sta.|고집이 세군요.
+MAGNUS|Jeg er presis.|정확한 겁니다.
+FREDRIK|Jeg skal tenke på det.|생각해 보죠.
+MAGNUS|Gjør det.|그러세요.
+## 장면 B — 회의
+INGER|Hva sa han?|뭐라고 했어요?
+MAGNUS|Han tilbyr en byttehandel.|거래를 제안했어요.
+INGER|Stevningen mot taushet.|소송 취하와 침묵의 교환이죠.
+MAGNUS|Og beskyttelse av Harald.|그리고 하랄의 보호요.
+INGER|Det siste er ekkelt.|마지막이 불쾌하네요.
+MAGNUS|Ja.|네.
+JON ERIK|Jeg har snakket med pappa.|아버지와 얘기했어요.
+MAGNUS|Og?|그래서요?
+JON ERIK|Han sier: «Publiser.»|"내라"고 하세요.
+MAGNUS|Er det han som sier det?|아버지가 직접요?
+JON ERIK|Han ba meg si det.|저에게 전하라고 했어요.
+INGER|Dette er ikke hans beslutning.|이건 그분이 결정할 일이 아니에요.
+JON ERIK|Nei. Men han vil at dere skal vite.|아니죠. 하지만 알아 두길 원해요.
+INGER|Det gjør vi.|알겠어요.
+MAGNUS|Hva sier juristen?|변호사는 뭐라고 해요?
+ØYVIND|Jeg har lest e-posten. Den er ekte.|이메일을 읽었어요. 진짜예요.
+MAGNUS|Er den nok?|충분한가요?
+ØYVIND|Sammen med de andre dokumentene, ja.|다른 문서와 함께라면요.
+INGER|Svarfrist til Melbye?|멜뷔에게 반론 기한은요?
+MAGNUS|Han har fått spørsmålene.|질문은 받았어요.
+INGER|Men han har ikke svart.|하지만 답은 없었죠.
+MAGNUS|Nei.|네.
+INGER|Spør ham en gang til.|한 번 더 물어요.
+MAGNUS|Nå?|지금요?
+INGER|Nå. Han er her.|지금요. 그가 여기 있어요.
+## 장면 C — 멜뷔
+MAGNUS|Kjell Melbye?|켈 멜뷔 씨죠?
+MELBYE|Ja.|네.
+MAGNUS|Magnus Halvorsen. Jeg har sendt deg spørsmål.|마그누스 할보르센입니다. 질문을 보냈죠.
+MELBYE|Jeg har sett dem.|봤습니다.
+MAGNUS|Du svarte ikke.|답이 없었어요.
+MELBYE|Jeg svarer ikke på slike ting.|그런 일엔 답하지 않습니다.
+MAGNUS|Du eier Nordre Kapital.|노르드레 캐피탈을 소유하시죠.
+MELBYE|Det er offentlig.|공개된 사실입니다.
+MAGNUS|Og Kyros Holding.|키로스 홀딩도요.
+MELBYE|Det kan stemme.|그럴 수도 있겠죠.
+MAGNUS|Og du vet at penger fra Kyros Holding ble brukt til å satse på vinneren.|키로스 홀딩의 돈이 수상자에게 베팅하는 데 쓰였다는 건 알고 있나요?
+MELBYE|Jeg vet ikke hva som skjer i alle selskapene mine.|내 모든 회사에서 벌어지는 일을 다 알진 못합니다.
+MAGNUS|Det er en kjent setning.|익숙한 문장이네요.
+MELBYE|Den er ofte sann.|그건 자주 사실이죠.
+MAGNUS|Er den sann her?|여기서도 사실인가요?
+MELBYE|Det kan jeg ikke si.|말할 수 없습니다.
+MAGNUS|Kan du si noe om «K.M. har bekreftet»?|"K.M.이 확인했다"에 대해 말씀해 주실 수 있나요?
+MELBYE|Det betyr ingenting.|아무 의미도 없습니다.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+MELBYE|Det er forbokstaver. Det finnes mange K.M.|머리글자죠. K.M.은 많아요.
+MAGNUS|Det finnes ikke så mange i denne saken.|이 사건에선 그리 많지 않죠.
+MELBYE|Det er din tolkning.|당신의 해석이군요.
+MAGNUS|Det er et spørsmål.|질문입니다.
+MELBYE|Og svaret mitt er «ingen kommentar».|제 답은 "논평 없음"입니다.
+MAGNUS|Noterer jeg.|기록할게요.
+MELBYE|God kveld.|좋은 저녁 보내세요.
+MAGNUS|God kveld.|좋은 저녁요.
+## 장면 D — 테아
+THEA|Magnus.|마그누스.
+MAGNUS|Thea.|테아.
+THEA|Jeg har hørt at Fredrik snakket med deg.|프레드릭이 당신과 얘기했다고 들었어요.
+MAGNUS|Ja.|네.
+THEA|Hva ville han?|뭘 원했죠?
+MAGNUS|At jeg skulle la være.|제가 안 쓰길요.
+THEA|Og du?|그리고 당신은요?
+MAGNUS|Jeg venter til seremonien er over.|시상식이 끝날 때까지 기다려요.
+THEA|Det er riktig.|옳은 판단이에요.
+MAGNUS|Du er sikker på at du vil være med?|정말 함께하겠어요?
+THEA|Jeg sa opp for tre uker siden.|삼 주 전에 사표를 냈어요.
+MAGNUS|Det er ikke svaret.|그건 답이 아닌데요.
+THEA|Ja. Jeg er sikker.|네. 확실해요.
+MAGNUS|Da sender vi ved midnatt.|그럼 자정에 보내요.
+THEA|Ved midnatt.|자정에요.
+MAGNUS|Du kunne ha gått hjem.|집에 가도 됐을 텐데요.
+THEA|Jeg vil høre talen.|연설을 듣고 싶어요.
+MAGNUS|Det vil jeg også.|저도요.
+THEA|Da setter vi oss.|그럼 앉죠.
+MAGNUS|Ja. Nå begynner siste del.|네. 이제 마지막 부분이 시작돼요.
+#WORDS
+byttehandel (en)|거래·맞교환|byttehandel
+stevning (en)|소장|stevningen
+beskyldning (en)|비난|beskyldning
+instruksjon (en)|지시|instruksjon
+lovbrudd (et)|법 위반|lovbrudd
+utsette|미루다|utsetter
+seremoni (en)|의식|seremonien
+midnatt (en)|자정|midnatt
+tolkning (en)|해석|tolkning
+forbokstav (en)|머리글자|forbokstaver
+alvorlig|심각한|alvorlig
+sta|고집 센|sta
+ekkel|불쾌한|ekkelt
+presis|정확한|presis
+#GRAMMAR
+### 1. 수동 과거분사
+- `Det er bekreftet.` — 상태.
+- `Han har fått spørsmålene.` (턴 {T:Han har fått spørsmålene}) — 완료.
+
+### 2. 명령형 완곡
+- `Spør ham en gang til.` (턴 {T:Spør ham en gang til}) — 명령.
+
+### 3. 조건
+- `Hvis du utsetter, kan det koste.` — 조건.
+#EXPR
+Han tilbyr en byttehandel.|거래를 제안했어요.|흥정을 정리할 때|byttehandel
+Det er en e-post. Ikke en dom.|이메일이지 판결이 아니에요.|증거의 한계 말할 때|Ikke en dom
+Du sier hva du kan få til å skje.|당신은 일어나게 만들 수 있는 걸 말하는 거죠.|협박을 지적할 때|få til å skje
+Jeg venter til seremonien er over.|시상식이 끝날 때까지 기다릴게요.|양보의 선을 그을 때|er over
+Det er din tolkning.|당신의 해석이군요.|방어적 응수|din tolkning
+Da sender vi ved midnatt.|그럼 자정에 보내요.|결정을 확정할 때|ved midnatt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er din tolkning.`
+2. `Jeg venter til seremonien er over.`
+3. `Da sender vi ved midnatt.`
+#NEXT
+10부 14화 「침묵」 — 수상 연설과 침묵의 장면. 루시아가 어머니의 편지를 읽는다. 마그누스는 한 가지를 깨닫는다.

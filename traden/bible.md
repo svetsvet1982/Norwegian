@@ -234,3 +234,14 @@
 - 137 후일담: 배상제도 만장일치(130명, 약 2억); Gunborg(남편 Odd Haugen, 이름 실명 요청); Eide 부부 라프스카우스, 412,000+보상, Hvaler 여행; Landi(Randi) 증언 초안 3쪽, 불면.
 - 138 오보: «214 전부» → 실제 Stian Hagen 209건, 5건은 «T.L.»; 1면 정정; Silje 불안, 은행이 «손으로 쓴 사람» 색출 중.
 - 139: PFU 진정(Wiig & Strand, 4.15/4.17), 답변서 3테스트(공익·필요·비례), Trine 반대 의견 회의록에 남김, Sander 죄책감, Nora 통화(첫째 날 Magnus, 둘째 날 Nora; 크리스마스 6주 뒤).
+
+## 10부 ep140–148
+- 140: Sander 경찰 조사(변호인 Birgit Sæther; 수사관 Bjørn): «Simen Lunde» 문서위조 혐의, 솔직 진술, 누나 Olea. 기소 여부 수 주.
+- 141: Wiig & Strand 소장(800만 크로네), 광고주 3곳 «avvente»(분기 600만), Ole Christian 합의 권유→Inger 거부, 우편함에 «Far til Emilie» 출력물+«Bli hjemme». Emilie에게 사실 말함(Nora 집으로).
+- 142: 이사회(의장 Karl Fredrik Holm) «midlertidig» 사퇴 요구, Inger 거부; 편집국 23/30 연대 편지(Maiken).
+- 143: 프로그네르 공원 부녀 산책; Emilie 「Snømannen」 완독; «물어봐 주기» 약속; Emilie은 12월 10일 시청 가고 싶어 함.
+- 144: Harald가 청문에서 실명 증언 결심; Jon Erik–Magnus 화해, 조건부 복귀(L.P. 건 제척).
+- 145: Tor Arne 비공개 청문 소환; Thea Lorentzen(T.L., L.P. 컨설턴트, 경보 5건 종결, 사표) 이메일 «Lukk disse. K.M. har bekreftet.»; Tor Arne 과거 죄책감.
+- 146: 12/9 시청: Olav가 출입증 철회, Lucía(이사벨 딸 24세)·Camila 초대(«가족의 손님»); Tunje 정직; Bjarne가 «외부 보안» 조끼로 등장, Magnus 목소리 «mamma» 기억.
+- 147: 12/10: Emilie 선택해 동행(Nora 함께), Bjarne가 Emilie 이름 언급→Magnus 경고; 경찰 확인; 위원장: Isabel 불참, Lucía 대리 수상.
+- 148: 막간: Fredrik 거래 제안(소송 취하+Harald 면책↔마지막 기사 보류) → 시상식 끝까지만 연기, 자정 발행; Melbye «ingen kommentar»; Thea 합류.
