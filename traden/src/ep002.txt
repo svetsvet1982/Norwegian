@@ -1,0 +1,231 @@
+#META
+part: 1부 「Feilen」
+num: 2
+title: 결심 (Beslutningen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 솔베이(SOLVEIG) · 아르네(ARNE) · 카리(KARI, 48, 에이데 부부의 딸, 베르겐) · 베리트 하우겐(BERIT, 79)
+situation: 화요일. 판결 서른 건 중 스물여덟 건에서 같은 문장이 반복된다는 것을 확인한 마그누스가 에이데 부부에게 전화해 실명으로 나설지 묻는다. 딸 카리를 설득하고, 이웃 베리트와도 통화한다. 편집국에는 정체불명의 익명 제보가 도착한다.
+goal: ① 재귀동사(`bestemme seg`, `skamme seg`, `ta seg tid`) ② 조건절이 앞에 올 때의 도치(`Hvis dere vil, kan jeg …`) ③ 부정 대명사 `ingen / ingenting / noe` ④ 과거(`døde i fjor`)와 현재완료(`har ventet i seks år`)의 구분
+phon: `tjueåtte`(28)의 tj 소리, 노부부와 베리트는 또렷하고 느리게, 카리는 베르겐 사람이라 약간 노래하듯 억양이 올라간다
+culture: 노르웨이 기자는 취재원에게 **인용문 확인(sitatsjekk)**은 허락하되 기사 전체를 미리 보여 주지는 않는 것이 관행이다(턴 {T:Ikke hele artikkelen}). `lapskaus`는 고기와 채소를 넣은 전통 스튜로, 걱정이 있을 때 만들어 주는 '위로 음식'이다(턴 {T:lapskaus}).
+#TURNS
+## 도입 — 화요일 아침, 노란 줄이 그어진 판결문
+SANDER|God morgen. Jeg har skrevet ut alle de tretti dommene.|좋은 아침이에요. 판결 서른 건을 전부 출력했어요.
+MAGNUS|Du har skrevet dem ut? Vi har da skjermer.|출력했다고? 우리한테는 화면이 있잖아.
+SANDER|Jeg tenker bedre på papir. Og dessuten kan jeg tegne på dem.|저는 종이로 봐야 생각이 잘 돼요. 게다가 위에 표시도 할 수 있고요.
+MAGNUS|Hva har du tegnet?|뭘 표시했는데?
+SANDER|Alt som er likt, har jeg strøket under med gult.|같은 부분은 전부 노란색으로 밑줄을 쳤어요.
+MAGNUS|Det ser ut som en gul vegg.|노란 벽처럼 보이는데.
+SANDER|Nettopp. Det er nesten hele begrunnelsen som går igjen.|바로 그거예요. 판결 이유 거의 전체가 반복돼요.
+MAGNUS|Hvor mange ganger står setningen om at tiltalte ikke kunne være uvitende?|"피고인이 몰랐을 리 없다"는 문장은 몇 번 나오지?
+SANDER|Tjueåtte av tretti. Jeg har telt to ganger.|서른 건 중 스물여덟 건요. 두 번 세어 봤어요.
+MAGNUS|Det er ikke en dommer som skriver sånn. Det er en mal.|판사가 쓰는 방식이 아니야. 틀에서 나온 거지.
+SANDER|Men hvem lager malen? Retten eller aktoratet?|그런데 틀은 누가 만들죠? 법원이에요, 검찰이에요?
+MAGNUS|Det er spørsmålet. Vi må ikke gjette, vi må vite.|그게 문제지. 추측하지 말고 알아내야 해.
+SANDER|Skal jeg ringe aktoratet?|검찰에 전화할까요?
+MAGNUS|Ikke ennå. Først må jeg ringe Solveig. Hun skulle tenke over saken i natt.|아직은 아니야. 먼저 솔베이에게 전화해야 해. 간밤에 생각해 보겠다고 했거든.
+SANDER|Da henter jeg kaffe. Du trenger den.|그럼 제가 커피를 가져올게요. 필요하실 거예요.
+## 장면 A — 스피커폰, 사게네의 부엌
+MAGNUS|God morgen, fru Eide. Beklager at jeg ringer så tidlig igjen.|안녕하세요, 에이데 부인. 또 이렇게 일찍 전화드려 죄송합니다.
+SOLVEIG|Du forstyrrer ikke. Vi har sittet ved kjøkkenbordet siden klokka seks.|방해 안 돼요. 우리는 여섯 시부터 부엌 식탁에 앉아 있었어요.
+MAGNUS|Fikk dere sove i natt?|지난밤에 주무셨어요?
+SOLVEIG|Jeg sov ikke noe særlig. Arne snorket, som vanlig.|별로 못 잤어요. 아르네는 늘 그렇듯 코를 골았고요.
+ARNE|Jeg hører det, Solveig. Jeg sitter jo ved siden av deg.|다 들려요, 솔베이. 바로 옆에 앉아 있잖소.
+MAGNUS|Så godt å høre dere begge to. Har dere kommet frem til noe?|두 분 목소리를 같이 들으니 좋네요. 결론에 이르셨나요?
+SOLVEIG|Jeg vil gjerne fortelle historien vår, men jeg er redd for hva folk skal si.|우리 이야기를 하고 싶긴 한데, 사람들이 뭐라고 할지 무서워요.
+MAGNUS|Det forstår jeg. Hva er det du er mest redd for?|이해합니다. 무엇이 가장 두려우세요?
+SOLVEIG|At naboene tror at vi har svindlet. Jeg har bodd her i førti år.|이웃들이 우리가 사기를 쳤다고 믿는 거요. 여기서 사십 년을 살았거든요.
+MAGNUS|Hvis dere vil, kan jeg skrive at dere er anmeldt, men at dere selv mener at dere har fulgt reglene.|원하시면, 고발당했지만 두 분은 규칙을 따랐다고 생각한다고 쓸 수 있어요.
+ARNE|Mener? Vi har fulgt reglene. Vi har notatet!|"생각한다"라니? 우린 규칙을 따랐소. 메모도 있잖소!
+MAGNUS|Ja, og det kommer jeg til å skrive også. Men jeg må ha kontroll på fakta.|네, 그것도 쓸 겁니다. 다만 사실관계는 제가 확인해야 해요.
+SOLVEIG|Hva betyr det i praksis?|그게 실제로 어떤 뜻이에요?
+MAGNUS|At jeg sjekker notatet ditt mot samtalelogger, og at jeg snakker med Trygdedirektoratet.|부인의 메모를 통화 기록과 대조하고, 트뤼그데 청과도 이야기한다는 뜻이에요.
+SOLVEIG|Og hvis de sier at vi lyver?|그들이 우리가 거짓말한다고 하면요?
+MAGNUS|Da skriver jeg hva de sier, og hva dere har på papir. Leserne kan se forskjellen.|그럼 그들의 주장과 두 분이 가진 서류를 함께 쓰겠습니다. 독자가 차이를 볼 수 있어요.
+ARNE|Får vi lese det før det kommer på trykk?|인쇄되기 전에 우리가 읽어 볼 수 있습니까?
+MAGNUS|Dere kan lese sitatene deres. Ikke hele artikkelen, det er en regel hos oss.|두 분의 인용문은 읽으실 수 있어요. 기사 전체는 안 됩니다. 저희 규칙이에요.
+SOLVEIG|Det høres rettferdig ut.|공정하게 들리네요.
+ARNE|Solveig, jeg har bestemt meg. Jeg vil ikke skamme meg over noe jeg ikke har gjort.|솔베이, 나는 결심했소. 하지도 않은 일로 부끄러워하고 싶지 않아요.
+SOLVEIG|Da gjør vi det. Du kan bruke navnene våre.|그럼 그렇게 하죠. 우리 이름을 써도 돼요.
+MAGNUS|Takk. Det betyr mye, og jeg skal ta godt vare på det.|고맙습니다. 큰 의미가 있고, 소중히 다루겠습니다.
+SOLVEIG|Men Kari må få vite det. Hun blir redd.|하지만 카리에게는 알려야 해요. 걱정할 거예요.
+MAGNUS|Kari, datteren i Bergen? Vil hun snakke med meg?|베르겐에 있는 따님이요? 저와 이야기해 주실까요?
+SOLVEIG|Hun har fri i dag. Jeg ringer henne nå, så kan vi snakke sammen alle fire.|오늘 쉬는 날이에요. 지금 걸어서 네 명이 같이 이야기해요.
+MAGNUS|Bra. Jeg blir på linjen.|좋습니다. 끊지 않고 기다릴게요.
+SOLVEIG|Et øyeblikk. Jeg må finne telefonen hennes i adresseboken.|잠깐만요. 주소록에서 딸 번호를 찾아야 해서요.
+ARNE|Den ligger ved siden av brødkassen. Der har du lagt alt siden 1998.|빵통 옆에 있잖소. 1998년부터 거기 다 두었으니까.
+SOLVEIG|Nei, jeg har den her. Vent litt.|아니에요, 여기 있어요. 조금만 기다려요.
+MAGNUS|Ta den tiden dere trenger.|필요한 만큼 시간 쓰세요.
+## 장면 B — 베르겐에서 온 목소리
+KARI|Hei mamma, hei pappa. Hva skjer? Hvorfor ringer dere klokka ni på en tirsdag?|엄마, 아빠, 안녕. 무슨 일이에요? 왜 화요일 아홉 시에 전화하세요?
+SOLVEIG|Vi har en journalist på linjen. Han heter Magnus Halvorsen.|기자분이 통화에 같이 계셔. 마그누스 할보르센 씨라고.
+KARI|En journalist? Mamma, hva har dere gjort?|기자요? 엄마, 무슨 일을 벌이셨어요?
+MAGNUS|Hei, Kari. Jeg skal forklare. Foreldrene dine har bedt meg om å lytte til saken deres.|안녕하세요, 카리 씨. 제가 설명드릴게요. 부모님께서 사건에 귀 기울여 달라고 하셨어요.
+KARI|Jeg vil ikke at saken skal i avisen. Pappa er syk.|저는 이 일이 신문에 나는 걸 원하지 않아요. 아빠는 편찮으시잖아요.
+ARNE|Jeg er syk, men jeg er ikke dum, Kari.|나는 아프지만 바보는 아니다, 카리.
+KARI|Det har jeg aldri sagt, pappa. Jeg er bare redd.|그런 말은 한 적 없어요, 아빠. 그냥 무서워서 그래요.
+MAGNUS|Det er helt naturlig. Kan jeg få spørre hva du er mest redd for?|아주 자연스러운 일이에요. 가장 무서운 게 뭔지 여쭤봐도 될까요?
+KARI|At det blir verre. At Trygdedirektoratet blir sinte, og at politiet tar det som en trussel.|상황이 더 나빠지는 거요. 트뤼그데 청이 화를 내고, 경찰이 위협으로 받아들이는 것요.
+MAGNUS|Jeg skjønner. Men en sak som er offentlig, er ofte tryggere enn en som ligger skjult.|이해합니다. 하지만 공개된 사건은 숨겨진 사건보다 오히려 안전한 경우가 많아요.
+KARI|Hvorfor skulle det være det?|왜 그렇죠?
+MAGNUS|Fordi det er flere som ser på. Det blir vanskeligere å gjøre feil i det stille.|더 많은 사람이 지켜보니까요. 조용히 잘못을 저지르기가 더 어려워져요.
+KARI|Det der er en pen formulering. Men jeg kjenner dere journalister. Dere skriver det dere vil.|말은 그럴듯하네요. 하지만 기자분들을 알아요. 쓰고 싶은 대로 쓰잖아요.
+MAGNUS|Det er en rimelig frykt. Derfor lover jeg én ting: Dere får lese sitatene før publisering.|합리적인 우려입니다. 그래서 한 가지 약속드립니다. 인용문은 발행 전에 읽으실 수 있어요.
+KARI|Du sa til mamma at du ikke lover noe.|엄마한테는 아무것도 약속하지 않는다고 하셨잖아요.
+MAGNUS|Det stemmer. Dette er ikke et løfte om innholdet, det er en arbeidsregel.|맞아요. 이건 내용에 대한 약속이 아니라 업무 규칙입니다.
+KARI|Pappa, er du helt sikker?|아빠, 정말 확실하세요?
+ARNE|Jeg har aldri vært mer sikker. Jeg var skipsmekaniker i trettifem år. Jeg vet når en maskin er feil innstilt.|이렇게 확실한 적이 없다. 삼십오 년 동안 선박 정비공이었다. 기계가 잘못 맞춰져 있으면 안다.
+KARI|Så systemet er feil innstilt?|그러니까 시스템이 잘못 맞춰져 있다는 거예요?
+ARNE|Ja. Det er det jeg tror.|그래. 내 생각은 그렇다.
+SOLVEIG|Kari, jeg har notatene. Jeg har alt.|카리, 내게 메모가 있어. 전부 있어.
+KARI|Jeg vet det, mamma. Du skriver ned alt, selv når du kjøper brød.|알아요, 엄마. 빵을 살 때도 전부 적으시잖아요.
+SOLVEIG|Det er derfor vi kan bevise det.|그래서 우리가 증명할 수 있는 거야.
+KARI|Ok. Ok, det er rimelig nok. Men jeg vil være med på neste samtale.|알았어요. 알았어요, 그럴 만하네요. 하지만 다음 통화에는 저도 함께할게요.
+MAGNUS|Det er selvfølgelig greit. Her er nummeret mitt. Ring når du vil.|물론 괜찮습니다. 제 번호예요. 언제든 전화하세요.
+KARI|Jeg skriver det ned. Hvor lang tid kommer artikkelen til å ta?|적어 둘게요. 기사는 얼마나 걸릴까요?
+MAGNUS|Noen dager. Vi vil sjekke alt grundig først.|며칠 걸려요. 먼저 전부 꼼꼼히 확인할 겁니다.
+KARI|Mamma, pappa, jeg kommer til Oslo i helgen.|엄마, 아빠, 이번 주말에 오슬로에 갈게요.
+SOLVEIG|Å, det blir hyggelig! Jeg lager lapskaus.|어머, 좋겠구나! 랍스카우스 끓여 줄게.
+KARI|Ikke gjør det for stort, mamma. Jeg kommer ikke for å spise.|너무 크게 벌이지 마세요, 엄마. 먹으러 가는 게 아니에요.
+ARNE|Hun lager alltid lapskaus når hun er bekymret.|이 사람은 걱정될 때마다 랍스카우스를 끓이지.
+SOLVEIG|Det er ikke sant!|그렇지 않아요!
+KARI|Det er sant, mamma.|맞아요, 엄마.
+MAGNUS|Jeg lar dere snakke sammen. Takk for at du tok deg tid, Kari.|가족끼리 이야기하세요. 시간 내 주셔서 고맙습니다, 카리 씨.
+KARI|Takk for at du ringte. Ta godt vare på dem.|전화해 주셔서 감사해요. 부모님을 잘 부탁드려요.
+## 장면 C — 베리트의 전화
+BERIT|Hallo, er det journalisten? Det er Berit Haugen. Solveig ga meg nummeret ditt.|여보세요, 기자분이세요? 베리트 하우겐이에요. 솔베이가 번호를 줬어요.
+MAGNUS|Ja, det er Magnus Halvorsen. Takk for at du ringer, fru Haugen.|네, 마그누스 할보르센입니다. 전화 주셔서 감사합니다, 하우겐 부인.
+BERIT|Jeg er ikke vant til å snakke med aviser. Jeg ringte nesten ikke.|신문사와 이야기하는 데 익숙하지 않아요. 하마터면 전화를 안 할 뻔했어요.
+MAGNUS|Det er helt greit. Du bestemmer selv hvor mye du vil si.|괜찮습니다. 얼마나 말할지는 부인이 정하세요.
+BERIT|Mannen min døde i fjor. Så kom brevet forrige uke.|남편은 작년에 죽었어요. 그러고 나서 지난주에 편지가 왔죠.
+MAGNUS|Det var leit å høre. Hva sto det i brevet?|안타까운 일이네요. 편지에는 뭐라고 쓰여 있었나요?
+BERIT|At han har mottatt tillegg som han ikke hadde krav på. 287 000 kroner.|남편이 받을 자격이 없는 보충금을 받았다고요. 28만 7천 크로네.
+MAGNUS|Han hadde ikke krav på det? Hvorfor ikke?|받을 자격이 없었다고요? 왜죠?
+BERIT|Fordi vi bodde i Portugal i åtte måneder hvert år. Det står i brevet.|우리가 해마다 여덟 달을 포르투갈에서 살았으니까요. 편지에 그렇게 쓰여 있어요.
+MAGNUS|Åtte måneder. Det er mer enn seks.|여덟 달이라. 여섯 달보다 길군요.
+BERIT|Ja, men vi trodde ikke at det gjaldt oss. Han hadde lungesykdom.|네, 하지만 우리에게는 해당이 안 된다고 생각했어요. 남편은 폐 질환이 있었거든요.
+MAGNUS|Spurte dere noen på forhånd?|사전에 누군가에게 물어보셨나요?
+BERIT|Han ringte, tror jeg. Men det er seks år siden. Jeg har ingen notater.|남편이 전화했던 것 같아요. 하지만 육 년 전 일이에요. 메모는 없어요.
+MAGNUS|Det er forståelig. Mange har ikke notater så lenge tilbake.|이해합니다. 그렇게 오래전 일의 메모는 대부분 없죠.
+BERIT|Solveig har så mye orden. Det har ikke jeg.|솔베이는 정리가 참 잘 돼 있잖아요. 저는 안 그래요.
+MAGNUS|Det spiller ingen rolle. Det er din historie som teller først.|상관없어요. 먼저 중요한 건 부인의 이야기예요.
+BERIT|Tror du at jeg kan få pengene tilbake? Eller i hvert fall slippe å betale?|돈을 돌려받을 수 있을 거라고 보세요? 아니면 적어도 갚지 않아도 될까요?
+MAGNUS|Jeg kan ikke love noe. Men jeg kan lete etter hvem som kan svare på det.|약속은 못 드려요. 하지만 그걸 답해 줄 수 있는 사람은 찾아보겠습니다.
+BERIT|Det er mer enn andre har sagt til meg.|다른 사람들이 해 준 말보다 낫네요.
+MAGNUS|Kan jeg ringe deg igjen i morgen?|내일 다시 전화드려도 될까요?
+BERIT|Ja, men ring etter klokka ti. Jeg går til trening om morgenen.|네, 하지만 10시 이후에 하세요. 아침에는 운동하러 가요.
+MAGNUS|Trening? Imponerende.|운동이요? 대단하세요.
+BERIT|Jeg er 79, ikke 99.|저는 79세지 99세가 아니에요.
+MAGNUS|Beklager, fru Haugen. Jeg skal huske det.|죄송합니다, 하우겐 부인. 기억해 두겠습니다.
+BERIT|Ha en fin dag, unge mann.|좋은 하루 보내요, 젊은이.
+## 장면 D — 편집국, 아직 이름 없는 메시지
+INGER|Hvordan gikk det med Eide-paret?|에이데 부부는 어떻게 됐나요?
+MAGNUS|De vil stå frem med navn. Og datteren er med på laget, nesten.|실명으로 나서겠대요. 그리고 딸도 거의 같은 편이에요.
+INGER|Nesten? Det betyr ikke noe i en publiseringssak.|"거의"는 발행 문제에서 아무 의미가 없어요.
+MAGNUS|Hun er redd, men hun kommer til Oslo i helgen.|겁은 내지만 이번 주말에 오슬로에 올 거예요.
+INGER|Og den andre kvinnen, Berit Haugen?|그리고 다른 여성, 베리트 하우겐은요?
+MAGNUS|Hun ringte selv. Hun har ingen dokumenter, men en lik historie.|본인이 직접 전화했어요. 서류는 없지만 비슷한 사연이에요.
+INGER|Ikke nok. Jeg trenger en kilde som kan fortelle hvordan systemet fungerer innenfra.|충분하지 않아요. 시스템이 내부에서 어떻게 돌아가는지 말해 줄 취재원이 필요해요.
+SANDER|Jeg tror jeg har noe. Se her.|제가 뭔가 찾은 것 같아요. 이걸 보세요.
+MAGNUS|Hva er det?|그게 뭐야?
+SANDER|En anonym melding kom inn på tipsadressen i natt. Fra en avsender som kaller seg «R».|간밤에 제보 주소로 익명 메시지가 들어왔어요. 'R'이라고만 밝힌 발신인이에요.
+INGER|Hva står det?|뭐라고 쓰여 있죠?
+SANDER|«Jeg har ventet i seks år på at noen skulle stille de riktige spørsmålene.»|"6년 동안 누군가 제대로 된 질문을 던지기를 기다렸습니다."
+MAGNUS|Seks år. Det er like lenge som Berits mann sist ringte.|육 년이라. 베리트의 남편이 마지막으로 전화한 때와 같네.
+INGER|Det kan være tilfeldig.|우연일 수도 있어요.
+MAGNUS|Det kan det. Men jeg liker ikke tilfeldigheter.|그럴 수도 있죠. 하지만 저는 우연을 좋아하지 않아요.
+INGER|Svar på meldingen, men vær forsiktig. Ikke bruk din vanlige telefon.|메시지에 답하되 조심해요. 평소 쓰는 전화는 쓰지 마세요.
+SANDER|Jeg har en egen krypteringsløsning. Skal jeg sette den opp?|암호화 도구를 따로 갖고 있어요. 설정해 드릴까요?
+MAGNUS|Ja takk. Og Sander, hvem er den beste advokaten for en sak som denne?|네, 부탁해. 그리고 샌더, 이런 사건에 제일 좋은 변호사가 누굴까?
+SANDER|Henrik Aune. Han har vunnet to saker mot det offentlige på samme tema.|헨릭 아우네요. 같은 주제로 국가를 상대로 두 건 이긴 사람이에요.
+MAGNUS|Send meg nummeret hans.|번호 보내 줘.
+INGER|Magnus, det er tirsdag ettermiddag. Du har bare i morgen igjen.|마그누스, 화요일 오후예요. 내일 하루 남았어요.
+MAGNUS|Jeg vet det. Jeg skal skrive til R i dag og avtale et møte.|알아요. 오늘 R에게 메시지를 보내 만날 약속을 잡을게요.
+SANDER|Det er gjort. Svarer vedkommende, får du beskjed.|설정 끝났어요. 답이 오면 알려 드릴게요.
+INGER|Og Magnus, ikke gjør noe dumt.|그리고 마그누스, 어리석은 짓은 하지 말아요.
+MAGNUS|Jeg gjør aldri noe dumt, Inger. Bare noe uvanlig.|저는 어리석은 짓은 안 해요, 인게르. 특이한 짓을 할 뿐이죠.
+#WORDS
+strøke under (strøket)|밑줄을 긋다|strøket under
+gå igjen|반복되다, 거듭 나오다|går igjen
+tiltalte (en)|피고인|tiltalte
+uvitende|모르는, 알지 못하는|uvitende
+aktorat (et)|검찰, 기소 측|aktoratet
+gjette|추측하다|gjette
+kontroll (en)|통제, 확인|kontroll på fakta
+samtalelogg (en)|통화 기록|samtalelogger
+sitat (et)|인용문|sitatene
+publisering (en)|발행, 공개|publisering
+svindle|사기 치다|har svindlet
+skamme seg|부끄러워하다|skamme meg
+rimelig frykt|합리적인 우려|rimelig frykt
+trussel (en)|위협|trussel
+formulering (en)|표현, 문구|formulering
+grundig|꼼꼼한|grundig
+skipsmekaniker (en)|선박 정비공|skipsmekaniker
+bevise|증명하다|bevise
+krav på (ha krav på)|~에 대한 자격·권리|krav på
+lungesykdom (en)|폐 질환|lungesykdom
+forståelig|이해할 만한|forståelig
+orden (en)|정리, 질서|så mye orden
+kilde (en)|취재원, 출처|en kilde som
+anonym|익명의|anonym melding
+tipsadresse (en)|제보 메일 주소|tipsadressen
+krypteringsløsning (en)|암호화 도구|krypteringsløsning
+advokat (en)|변호사|advokaten
+naturlig|자연스러운|naturlig
+imponerende|인상적인|Imponerende
+#GRAMMAR
+### 1. 재귀동사 — `meg / deg / seg`
+노르웨이어에는 목적어가 주어 자신인 동사가 많다. 재귀대명사는 주어에 맞춰 바뀐다(jeg → **meg**, du → **deg**, han/hun/de → **seg**).
+| 동사 | 뜻 | 이 화의 문장 |
+|---|---|---|
+| bestemme seg | 마음먹다, 결심하다 | `Jeg **har bestemt meg**.` (턴 {T:har bestemt meg}) |
+| skamme seg | 부끄러워하다 | `Jeg vil ikke **skamme meg** over noe jeg ikke har gjort.` |
+| ta seg tid | 시간을 내다 | `Takk for at du **tok deg** tid.` (턴 {T:tok deg tid}) |
+- 3인칭: `Hun bestemte **seg**.` (그녀는 결심했다) · 복수: `De skammer **seg**.`
+- 연습: `Han har bestemt seg.` / `Vi tar oss tid.`(우리는 시간을 낸다 — 1인칭 복수는 `oss`)
+
+### 2. 조건절이 앞에 오면 주절은 동사가 먼저
+조건절(`Hvis …`)이 문장 맨 앞에 오면 그 절 전체가 **첫 번째 요소**다. 따라서 주절은 동사가 바로 이어진다(V2의 연장).
+- `Hvis dere vil, **kan** jeg skrive …` (턴 {T:Hvis dere vil, kan jeg skrive}) — `kan jeg`(동사 + 주어)
+- 순서를 바꾸면: `Jeg kan skrive …, hvis dere vil.` (주어 + 동사)
+- 틀린 문장: ~~`Hvis dere vil, jeg kan skrive`~~
+
+### 3. 부정 대명사 `ingen / ingenting / noe`
+| 형태 | 뜻 | 예 |
+|---|---|---|
+| **ingen** + 명사 | 아무 ~도 없다 | `Jeg har **ingen** notater.` (턴 {T:Jeg har ingen notater}) / `Det spiller **ingen** rolle.` (턴 {T:Det spiller ingen rolle}) |
+| **ingenting** | 아무것도 | `Jeg lover **ingenting**.` (1화) |
+| ikke … **noe** | 아무것도 (동사 부정 + noe) | `Jeg kan ikke love **noe**.` (턴 {T:Jeg kan ikke love noe}) |
+- `ingenting`과 `ikke … noe`는 뜻이 같다. `ikke … noe`가 구어에서 더 흔하다.
+
+### 4. 과거형 vs 현재완료
+- **과거형**: 끝난 시점이 분명할 때. `Mannen min **døde** i fjor.` (턴 {T:døde i fjor})
+- **현재완료**: 지금까지 이어지거나 지금과 연결될 때. `Jeg **har ventet** i seks år.` (턴 {T:Jeg har ventet i seks år}) / `Jeg **har bodd** her i førti år.` (턴 {T:Jeg har bodd her i førti år})
+- 지금도 이어지는 기간 → `har + 과거분사 + i + 기간`. 한국어 "~해 왔다"와 비슷하다.
+- 연습: `Vi har sittet ved kjøkkenbordet siden klokka seks.` (턴 {T:Vi har sittet ved kjøkkenbordet}) — 지금도 앉아 있다.
+#EXPR
+Du forstyrrer ikke.|방해 안 돼요.|전화·방문을 사과하는 상대에게|Du forstyrrer ikke
+Det forstår jeg.|이해합니다.|공감을 표현할 때|Det forstår jeg
+Det høres rettferdig ut.|공정하게 들리네요.|제안을 받아들일 때|Det høres rettferdig ut
+Jeg har bestemt meg.|결심했어요.|결정을 선언할 때|har bestemt meg
+Du bestemmer selv.|당신이 정하세요.|상대에게 결정권을 줄 때|Du bestemmer selv
+Det er helt naturlig.|아주 자연스러운 일이에요.|두려움·망설임을 안심시킬 때|Det er helt naturlig
+Det er en rimelig frykt.|합리적인 우려예요.|상대의 걱정을 인정할 때|Det er en rimelig frykt
+Jeg kan ikke love noe.|약속은 못 해요.|확답을 피할 때|Jeg kan ikke love noe
+Det spiller ingen rolle.|상관없어요.|걱정을 덜어 줄 때|Det spiller ingen rolle
+Ta den tiden dere trenger.|필요한 만큼 시간 쓰세요.|기다려 줄 때|Ta den tiden dere trenger
+Takk for at du tok deg tid.|시간 내 주셔서 감사합니다.|통화·면담을 마칠 때|tok deg tid
+Jeg blir på linjen.|끊지 않고 기다릴게요.|전화 통화 중|Jeg blir på linjen
+Det kan det.|그럴 수도 있죠.|상대의 가능성을 인정하되 반론할 때|Det kan det
+Ikke gjør noe dumt.|어리석은 짓은 하지 마.|걱정 섞인 당부|ikke gjør noe dumt
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg har bestemt meg. Jeg vil ikke skamme meg over noe jeg ikke har gjort.`
+2. `Hvis dere vil, kan jeg skrive at dere er anmeldt.`
+3. `Jeg har ventet i seks år på at noen skulle stille de riktige spørsmålene.`
+
+**바꿔 말하기**
+- `Hvis du vil, kan jeg …` → 제안 문장 3개 만들기 (예: 도와주다, 데려다주다, 전화하다).
+- `Jeg har ingen …` → 명사를 바꿔 3문장 (tid, penger, planer).
+#NEXT
+1부 3화 「제보자」 — 수요일 저녁, 비겔란 공원에서 익명의 R을 만난다. 마그누스는 아직 모르지만, 그녀가 말하는 숫자 하나가 이후 모든 것을 바꾼다.

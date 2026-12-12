@@ -1,0 +1,233 @@
+#META
+part: 1부 「Feilen」
+num: 3
+title: 제보자 (Tipseren)
+cast: 마그누스(MAGNUS) · 에밀리(EMILIE, 16, 딸) · 샌더(SANDER) · 란디(RANDI, 50대, 전직 복지청 직원, 처음에는 'R')
+situation: 수요일 저녁. 딸이 차려 준 저녁을 먹고 나온 마그누스가 샌더에게 안전 확인을 부탁한 뒤, 비겔란 공원에서 익명의 제보자 R을 만난다. R은 2019년에 쓴 메모가 사라진 이야기와 "해석 메모 14번"이라는 숫자를 알려 준다.
+goal: ① 시간 표현 전치사(`om / for … siden / i / innen / på`) ② 조언·의무의 `burde`와 `skal` ③ 명령형과 부정 명령(`Ikke + 동사`) ④ 비교·최상급(`bedre … enn`, `det beste`)
+phon: 저녁 공원 장면이라 목소리를 낮추고 천천히. `Monolitten`은 [모노리텐], 강세는 -li-에. `forsiktig`의 sj 소리와 `-ig`는 [이]로 약하게
+culture: 노르웨이에서는 기자의 **취재원 보호(kildevern)**가 법으로 정해져 있고, 언론윤리강령도 취재원 신원을 지킬 의무를 강조한다(턴 {T:Kildevernet er lovfestet}). 오슬로의 트램(`trikk`)과 공원은 저녁 약속 장소로 흔하다.
+#TURNS
+## 도입 — 수요일 저녁, 그뤼네르뢰카의 부엌
+EMILIE|Pappa, maten er ferdig. Jeg har laget pasta med tomatsaus.|아빠, 저녁 다 됐어요. 토마토소스 파스타 만들었어요.
+MAGNUS|Takk, vennen min. Du er flink.|고마워, 우리 딸. 잘했네.
+EMILIE|Det er bare pasta. Det er ikke akkurat kunst.|그냥 파스타예요. 예술 작품은 아니잖아요.
+MAGNUS|For meg er det kunst, spesielt etter en dag som i dag.|나한테는 예술이야, 특히 오늘 같은 날을 보낸 뒤에는.
+EMILIE|Hva gjorde du i dag da?|오늘은 뭘 하셨는데요?
+MAGNUS|Jeg snakket med eldre mennesker som har fått store regninger fra staten.|국가에서 큰 청구서를 받은 어르신들과 이야기했어.
+EMILIE|Det høres kjedelig ut.|지루하게 들려요.
+MAGNUS|Det er egentlig ikke kjedelig. Det er urettferdig.|사실 지루하진 않아. 부당한 거지.
+EMILIE|Det er litt mer interessant. Skal du ut i kveld?|그건 좀 더 흥미롭네요. 오늘 저녁에 나가세요?
+MAGNUS|Hvordan vet du det?|어떻게 알았어?
+EMILIE|Du har tatt på deg den gode jakka, og du ser stadig på klokka.|좋은 재킷을 입으셨고 계속 시계를 보시잖아요.
+MAGNUS|Du burde bli detektiv. Jeg skal treffe en kilde klokka åtte.|넌 탐정이 돼야겠다. 8시에 취재원을 만나야 해.
+EMILIE|En kilde? Er det farlig?|취재원이요? 위험해요?
+MAGNUS|Nei, det er bare en samtale i en park. Du trenger ikke å være redd.|아니, 공원에서 이야기하는 것뿐이야. 걱정 안 해도 돼.
+EMILIE|Jeg er ikke redd. Jeg vil bare at du skal spise først.|걱정 안 해요. 그냥 먼저 드셨으면 해서요.
+## 장면 A — 트램 정류장과 비겔란 공원
+MAGNUS|Sander, jeg er på vei. Trikken til Frogner går om to minutter.|샌더, 출발했어. 프로그네르행 트램이 2분 뒤에 와.
+SANDER|Husk å sende meg en melding når du er fremme.|도착하면 꼭 메시지 보내 주세요.
+MAGNUS|Det skal jeg gjøre. Og hvis jeg ikke har meldt meg innen klokka ti, ringer du Inger.|그럴게. 그리고 10시까지 연락이 없으면 인게르에게 전화해.
+SANDER|Du høres ut som en film. Er det ikke litt mye?|영화 같으세요. 너무 과하지 않아요?
+MAGNUS|Det er bedre å være forsiktig enn å være dum.|어리석은 것보다는 조심하는 편이 나아.
+SANDER|Hva sa R i den siste meldingen?|R은 마지막 메시지에서 뭐라고 했어요?
+MAGNUS|«Møt meg ved Monolitten klokka åtte. Jeg har grå lue og en svart sekk.»|"8시에 모놀리텐 옆에서 만나요. 회색 모자를 쓰고 검은 배낭을 메고 있습니다."
+SANDER|Monolitten? I Vigelandsparken? Det er mørkt der om kvelden.|모놀리텐이요? 비겔란 공원에서요? 저녁엔 어두운데요.
+MAGNUS|Det er kanskje poenget.|아마 그게 요점이겠지.
+SANDER|Jeg liker det ikke. Skal jeg komme med deg?|마음에 안 들어요. 제가 같이 갈까요?
+MAGNUS|Nei, kilden vil ha én person. Men takk for tilbudet.|아니, 취재원은 한 명만 원해. 그래도 제안은 고마워.
+SANDER|Ok. Lykke til. Jeg sitter her med telefonen.|알겠어요. 행운을 빌어요. 전화기 들고 여기 앉아 있을게요.
+MAGNUS|Takk, Sander. Jeg skal ikke gjøre noe dumt.|고마워, 샌더. 어리석은 짓은 안 할게.
+SANDER|Det sa Inger også, og du svarte «bare uvanlig».|인게르도 그렇게 말했는데, 마그누스 씨는 "특이한 짓만"이라고 답하셨잖아요.
+MAGNUS|Du hørte det?|그걸 들었어?
+SANDER|Alle hørte det. Veggene er tynne.|다 들었죠. 벽이 얇으니까요.
+MAGNUS|Da går jeg. Trikken kommer.|그럼 간다. 트램이 오네.
+MAGNUS|Det er kaldt her. Mørkt også.|여긴 춥네. 어둡기도 하고.
+RANDI|Du kommer sju minutter for tidlig.|7분 일찍 오셨네요.
+MAGNUS|Beklager, jeg er vant til å komme for tidlig. Er det deg som er R?|죄송합니다, 일찍 오는 데 익숙해서요. R이 당신인가요?
+RANDI|Jeg heter ikke R. Men foreløpig er det nok at du kaller meg det.|제 이름은 R이 아니에요. 하지만 당분간은 그렇게 불러도 충분해요.
+MAGNUS|Greit. Jeg heter Magnus. Hyggelig å treffe deg.|좋아요. 저는 마그누스입니다. 만나서 반갑습니다.
+RANDI|Det er for tidlig å si at det er hyggelig. La oss gå litt. Jeg vil ikke stå stille.|반갑다고 하기엔 일러요. 좀 걸어요. 가만히 서 있고 싶지 않아요.
+MAGNUS|Gjerne. Hvor?|좋아요. 어디로요?
+RANDI|Rundt dammen. Der er det få folk.|연못 주위로요. 거기는 사람이 적어요.
+MAGNUS|Jeg skal ikke ta opp noe. Jeg har ikke notatblokk fremme.|녹음은 하지 않을게요. 수첩도 꺼내 놓지 않았어요.
+RANDI|Takk. Det betyr noe.|고마워요. 의미가 있어요.
+MAGNUS|Kan jeg stille deg ett spørsmål først?|먼저 한 가지 질문해도 될까요?
+RANDI|Ja.|네.
+MAGNUS|Hvorfor akkurat nå? Hvorfor skriver du til oss i dag, og ikke for fem år siden?|왜 하필 지금이죠? 5년 전이 아니라 오늘 왜 우리에게 연락하셨나요?
+## 장면 B — 연못을 한 바퀴
+RANDI|Fordi en venninne av meg kjenner Berit Haugen. Hun fortalte at en journalist hadde ringt henne.|제 친구가 베리트 하우겐을 알아요. 기자가 전화를 걸었다고 하더군요.
+MAGNUS|Oslo er en liten by.|오슬로는 작은 도시예요.
+RANDI|Altfor liten. Jeg jobbet i Trygdedirektoratet i tjuefire år.|너무 작죠. 저는 트뤼그데 청에서 24년 일했어요.
+MAGNUS|Som hva?|어떤 일을 하셨죠?
+RANDI|Saksbehandler. Til slutt var jeg seniorrådgiver på avdelingen for utenlandssaker.|사건 처리 담당이었어요. 마지막에는 해외 사건 부서의 선임 자문관이었고요.
+MAGNUS|Og du sluttet?|그리고 그만두셨나요?
+RANDI|For tre år siden. Jeg orket ikke mer.|3년 전에요. 더는 견딜 수 없었어요.
+MAGNUS|Hva orket du ikke mer?|무엇을 더는 견딜 수 없었나요?
+RANDI|Å se hvordan vi behandlet folk. Og å tie.|우리가 사람들을 대하는 방식을 보는 것, 그리고 입을 다무는 것이요.
+MAGNUS|Hva er det du vil si til meg?|저에게 하고 싶은 말이 뭔가요?
+RANDI|At det ikke er enkeltsaker. At reglene ble tolket feil, i flere år, og at noen visste det.|이건 개별 사건이 아니라는 거예요. 규칙이 여러 해 동안 잘못 해석되었고, 누군가는 그걸 알았다는 거요.
+MAGNUS|Hvem visste det?|누가 알았죠?
+RANDI|Jeg visste det. I 2019 skrev jeg et notat til lederne mine.|저는 알았어요. 2019년에 상사들에게 메모를 썼거든요.
+MAGNUS|Hva sto det i notatet?|메모에 뭐라고 쓰여 있었나요?
+RANDI|At tolkningen vi brukte, ikke stemte med EØS-reglene. At vi anmeldte folk for noe de hadde lov til.|우리가 쓰던 해석이 EØS 규칙과 맞지 않는다고요. 사람들이 해도 되는 일을 우리가 고발하고 있었다고요.
+MAGNUS|Og hva skjedde med notatet?|그 메모는 어떻게 됐나요?
+RANDI|Jeg sendte det til tre ledere. Ingen svarte. Etter noen uker var det borte fra intranettet.|상사 세 명에게 보냈어요. 아무도 답하지 않았죠. 몇 주 뒤 사내 인트라넷에서 사라졌어요.
+MAGNUS|Borte? Slettet?|사라졌다고요? 삭제됐나요?
+RANDI|Jeg vet ikke. Men tolkningsnotatet som ble brukt etterpå, er nummer fjorten. Husk det tallet.|몰라요. 하지만 그 뒤에 쓰인 해석 메모는 14번이에요. 그 숫자를 기억해 두세요.
+MAGNUS|Fjorten. Jeg skriver det ikke ned, jeg husker det.|14번이요. 적지 않고 기억할게요.
+RANDI|Hva gjør du hvis noen presser deg til å si hvem jeg er?|누가 압박해서 제가 누구인지 말하라고 하면 어떻게 하실 건가요?
+MAGNUS|Jeg sier ingenting. Kildevernet er lovfestet, og jeg tar det på alvor.|아무 말도 하지 않습니다. 취재원 보호는 법으로 정해져 있고, 저는 그걸 진지하게 받아들입니다.
+RANDI|Loven kan ikke hindre at jeg mister jobben eller vennene mine.|법이 제가 일자리나 친구를 잃는 걸 막아 주지는 못해요.
+MAGNUS|Du har allerede sluttet i jobben din. Men du har rett i at vennene kan være et problem.|일은 이미 그만두셨죠. 하지만 친구 문제는 맞는 말씀이에요.
+RANDI|Jeg har bare tre venner igjen i systemet. De har små barn og huslån.|그 조직에 남은 친구는 세 명뿐이에요. 어린 자녀와 주택 대출이 있고요.
+MAGNUS|Vi kan avtale at ingen detaljer i artikkelen kan peke på deg.|기사의 어떤 세부 내용도 당신을 가리키지 않도록 약속할 수 있어요.
+RANDI|Det er et fint løfte. Men jeg har hørt fine løfter før.|좋은 약속이네요. 하지만 좋은 약속은 전에도 들어 봤어요.
+MAGNUS|Jeg skal ikke love mer enn jeg kan holde.|지킬 수 있는 것 이상은 약속하지 않겠습니다.
+RANDI|Det er faktisk det beste jeg har hørt i kveld.|사실 오늘 밤 들은 말 중 가장 좋네요.
+MAGNUS|Kan jeg spørre hvorfor du valgte oss, og ikke en annen avis?|왜 다른 신문이 아니라 저희를 고르셨는지 물어봐도 될까요?
+RANDI|Fordi du skrev en sak for noen år siden om en kvinne som ble kastet ut av leiligheten sin. Du ringte henne tre ganger etter at saken var ute.|몇 년 전에 아파트에서 쫓겨난 여성에 관한 기사를 쓰셨죠. 기사가 나간 뒤에도 그분께 세 번 전화하셨고요.
+MAGNUS|Hvordan vet du det?|그걸 어떻게 아세요?
+RANDI|Hun er søsteren min.|그분이 제 여동생이에요.
+MAGNUS|Det visste jeg ikke.|몰랐어요.
+RANDI|Det er sånn man vet at noen er til å stole på.|그래서 믿을 만한 사람인지 알 수 있는 거죠.
+## 장면 C — 열다섯 쪽과 외부 자문사
+MAGNUS|Hva trenger du fra meg nå?|이제 저에게 필요한 게 뭔가요?
+RANDI|Tid. Jeg har flere dokumenter, men jeg må ta dem ut i små biter.|시간요. 문서가 더 있지만 조금씩 꺼내야 해요.
+MAGNUS|Hvor mange dokumenter snakker vi om?|문서가 몇 개쯤인가요?
+RANDI|Nok til å fylle en bokhylle. Men det som betyr noe, er kanskje femten sider.|책장 하나를 채울 만큼요. 하지만 중요한 건 아마 열다섯 쪽쯤일 거예요.
+MAGNUS|Femten sider kan være mer enn nok.|열다섯 쪽이면 충분하고도 남을 수 있어요.
+RANDI|Jeg gir deg første del på fredag. Ikke før.|첫 부분은 금요일에 드릴게요. 그 전엔 안 돼요.
+MAGNUS|Det er etter fristen min, men jeg skal snakke med sjefen min.|제 마감 이후지만 상사와 이야기해 볼게요.
+RANDI|Hun må forstå at dette ikke kan hastes.|그분은 이게 서두를 수 없는 일이라는 걸 이해해야 해요.
+MAGNUS|Hun er hard, men hun er rettferdig. Hun vil lese dokumentene med egne øyne.|엄격하지만 공정한 사람이에요. 문서를 자기 눈으로 읽고 싶어 할 겁니다.
+RANDI|Det er greit. Én ting til. Dette handler ikke bare om Trygdedirektoratet.|괜찮아요. 한 가지 더요. 이건 트뤼그데 청만의 문제가 아니에요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+RANDI|Det var en ekstern rådgiver med i prosessen. Jeg så navnet bare én gang, i en e-post.|과정에 외부 자문사가 있었어요. 이메일에서 이름을 딱 한 번 봤어요.
+MAGNUS|Husker du navnet?|이름이 기억나세요?
+RANDI|Ikke ennå. Jeg så bare en forkortelse i en e-post. Jeg må finne den igjen.|아직요. 이메일에서 약자만 봤어요. 그걸 다시 찾아야 해요.
+MAGNUS|En ekstern rådgiver. Det er interessant.|외부 자문사라. 흥미롭네요.
+RANDI|Ikke skriv noe om det ennå. Det kan skremme dem.|아직 그건 쓰지 마세요. 그들을 놀라게 할 수 있어요.
+MAGNUS|Jeg skriver ingenting før jeg har bevis.|증거가 생기기 전에는 아무것도 쓰지 않습니다.
+RANDI|Og vær forsiktig med telefonen din.|그리고 전화기를 조심하세요.
+MAGNUS|Det har jeg allerede snakket med kollegaen min om.|그건 이미 동료와 이야기했어요.
+RANDI|Bra. Er du alltid så forsiktig?|좋아요. 항상 그렇게 신중하세요?
+MAGNUS|Nei, men jeg har en datter som venter hjemme.|아뇨, 하지만 집에서 기다리는 딸이 있어서요.
+RANDI|Hvor gammel er hun?|몇 살인가요?
+MAGNUS|Seksten. Hun lagde pasta til meg i dag.|열여섯이에요. 오늘 저에게 파스타를 만들어 줬어요.
+RANDI|Da skal du ikke la henne vente. Jeg heter Randi, forresten.|그럼 딸을 기다리게 하지 마세요. 참, 제 이름은 란디예요.
+MAGNUS|Takk, Randi. Jeg skal passe godt på det.|고마워요, 란디. 잘 간직할게요.
+## 장면 D — 집으로
+MAGNUS|Sander, jeg er ute av parken. Alt er greit.|샌더, 공원에서 나왔어. 다 괜찮아.
+SANDER|Pust ut. Hvordan gikk det?|숨 돌리세요. 어땠어요?
+MAGNUS|Hun er ekte. Hun heter Randi. Mer vet jeg ikke ennå.|진짜야. 이름은 란디. 아직 그 이상은 몰라.
+SANDER|Hva har hun?|뭘 갖고 있대요?
+MAGNUS|Et notat fra 2019 som forsvant, og et tall: fjorten.|사라진 2019년 메모, 그리고 숫자 하나. 14.
+SANDER|Fjorten? Hva betyr det?|14요? 무슨 뜻이에요?
+MAGNUS|Tolkningsnotat nummer fjorten. Kan du lete etter det i dommene i morgen?|해석 메모 14번. 내일 판결문에서 찾아봐 줄 수 있어?
+SANDER|Jeg gjør det første jeg gjør i morgen. Gå hjem nå.|내일 제일 먼저 할게요. 이제 집에 가세요.
+MAGNUS|Ja. Jeg tar trikken.|응. 트램 타고 갈게.
+SANDER|Skriv til Inger før du legger deg.|주무시기 전에 인게르에게 메시지 쓰세요.
+MAGNUS|Det skal jeg gjøre. God natt, Sander.|그럴게. 잘 자, 샌더.
+EMILIE|Du kom tidlig. Jeg trodde du ville komme etter midnatt.|일찍 오셨네요. 자정 넘어서 오실 줄 알았어요.
+MAGNUS|Midnatt? Det var bare en samtale i en park.|자정이라니? 공원에서 이야기한 것뿐인데.
+EMILIE|Var kilden din hyggelig?|취재원은 좋은 분이셨어요?
+MAGNUS|Hun var forsiktig. Og modig.|신중한 분이었어. 그리고 용감하고.
+EMILIE|Modig hvordan?|용감하다니요?
+MAGNUS|Hun risikerer mye ved å snakke med meg.|나랑 이야기하는 것만으로도 위험을 크게 감수하는 거야.
+EMILIE|Hvorfor gjør hun det da?|그런데 왜 하는 거예요?
+MAGNUS|Fordi hun mener at noen må vite det.|누군가는 알아야 한다고 생각하니까.
+EMILIE|Det høres ut som deg.|아빠 같은 말이네요.
+MAGNUS|Kanskje. Eller jeg liker å tro det.|그럴지도. 아니면 내가 그렇게 믿고 싶은 거겠지.
+EMILIE|Pappa, du har saus på jakka. Tomatsaus.|아빠, 재킷에 소스 묻었어요. 토마토소스요.
+MAGNUS|Å nei. Den var ny.|아이쿠. 새 재킷인데.
+EMILIE|Da får du lære å spise forsiktigere.|그럼 더 조심해서 드시는 법을 배우셔야죠.
+MAGNUS|Ja, ja. God natt, vennen min. Og takk for maten.|그래, 그래. 잘 자, 우리 딸. 저녁 고마웠어.
+#WORDS
+detektiv (en)|탐정|detektiv
+kilde (en)|취재원|en kilde
+forsiktig|조심스러운, 신중한|bedre å være forsiktig
+foreløpig|당분간, 일단|foreløpig
+dam (en)|연못|dammen
+saksbehandler (en)|사건 처리 담당자|Saksbehandler
+seniorrådgiver (en)|선임 자문관|seniorrådgiver
+avdeling (en)|부서|avdelingen
+orke|견디다, 힘이 나다|orket
+tie|침묵하다|å tie
+enkeltsak (en)|개별 사건|enkeltsaker
+tolke / tolkning (en)|해석하다 / 해석|tolket feil
+leder (en)|상사, 관리자|lederne
+intranett (et)|사내 인트라넷|intranettet
+slette (slettet)|삭제하다|Slettet
+tolkningsnotat (et)|해석 메모|Tolkningsnotat
+presse|압박하다|presser
+kildevern (et)|취재원 보호|Kildevernet
+lovfestet|법으로 정해진|lovfestet
+hindre|막다|hindre
+huslån (et)|주택 대출|huslån
+peke på|~을 가리키다|peke på
+løfte (et)|약속|løfte
+stole på|신뢰하다|stole på
+frist (en)|마감, 기한|fristen
+ekstern rådgiver (en)|외부 자문사(자문역)|ekstern rådgiver
+forkortelse (en)|약자, 줄임말|forkortelse
+bevis (et)|증거|før jeg har bevis
+modig|용감한|modig
+risikere|위험을 감수하다|risikerer
+#GRAMMAR
+### 1. 시간 표현의 전치사
+| 전치사 | 뜻 | 이 화의 문장 |
+|---|---|---|
+| **om** + 시간 | ~ 뒤에(미래) | `Trikken går **om to minutter**.` (턴 {T:om to minutter}) |
+| **for … siden** | ~ 전에(과거) | `**For tre år siden**. Jeg orket ikke mer.` (턴 {T:tre år siden}) |
+| **i** + 기간 | ~ 동안 | `Jeg jobbet **i tjuefire år**.` (턴 {T:i tjuefire år}) |
+| **innen** | ~까지(기한) | `**innen klokka ti**` (턴 {T:innen klokka ti}) |
+| **på** + 요일 | ~요일에 | `**på fredag**` (턴 {T:på fredag}) |
+- `for fem år siden`(5년 전)과 `i fem år`(5년 동안)는 다르다. 영어와 같은 구분이다.
+- 연습: `Jeg kommer om en time.` / `Vi møttes for to uker siden.` / `Jeg bodde der i fem år.`
+
+### 2. `burde`(해야 한다 — 조언)와 `skal`(할 거다 — 약속·계획)
+- `Du **burde** bli detektiv.` (턴 {T:Du burde bli detektiv}) — 넌 탐정이 되는 게 좋겠다. (충고·농담)
+- `Jeg **skal** ikke ta opp noe.` (턴 {T:Jeg skal ikke ta opp noe}) — 녹음하지 않을 거예요. (약속)
+- `Da **skal** du ikke la henne vente.` (턴 {T:skal du ikke la henne vente}) — 그럼 딸을 기다리게 하지 마세요. (강한 권유)
+- `burde`는 부드러운 충고, `må`(~해야 한다)는 필요, `skal`은 약속이나 예정이다.
+
+### 3. 명령형과 부정 명령 `Ikke + 동사`
+- 명령형은 동사 원형에서 -e를 뗀 형태에 가깝다: `komme → kom`, `skrive → skriv`, `huske → husk`.
+- `**Husk** det tallet.` (턴 {T:Husk det tallet}) / `**Vær** forsiktig med telefonen din.` (턴 {T:vær forsiktig})
+- 부정은 `Ikke + 동사`: `**Ikke skriv** noe om det ennå.` (턴 {T:Ikke skriv noe om det ennå})
+- `være`의 명령형은 불규칙: `Vær snill å …`(~해 주세요), `Vær forsiktig`(조심하세요).
+
+### 4. 비교와 최상급
+| 형태 | 예 |
+|---|---|
+| **bedre … enn** | `Det er **bedre** å være forsiktig **enn** å være dum.` (턴 {T:bedre å være forsiktig}) |
+| **mer … enn** | `Jeg skal ikke love **mer enn** jeg kan holde.` (턴 {T:ikke love mer enn}) |
+| **det beste** (최상급) | `Det er **det beste** jeg har hørt i kveld.` (턴 {T:det beste jeg har hørt}) |
+- `god → bedre → best`는 불규칙. 대부분의 형용사는 `-ere / -est`(`hard → hardere → hardest`)지만 긴 형용사는 `mer / mest`를 쓴다.
+#EXPR
+Jeg er på vei.|가는 중이에요.|이동 중에 상황을 알릴 때|jeg er på vei
+Husk å sende meg en melding.|메시지 보내는 거 잊지 마.|안전·연락을 당부할 때|Husk å sende meg en melding
+Det er bedre å være forsiktig enn å være dum.|어리석은 것보다 조심하는 게 낫다.|신중함을 설명할 때|bedre å være forsiktig
+Takk for tilbudet.|제안 감사합니다.|정중하게 거절할 때|takk for tilbudet
+Det betyr noe.|그건 의미가 있어요.|작은 배려에 고마워할 때|Det betyr noe
+Det er for tidlig å si.|말하기엔 아직 일러요.|성급한 판단을 피할 때|for tidlig å si
+Jeg orket ikke mer.|더는 못 견디겠더라고요.|그만둔 이유를 설명할 때|Jeg orket ikke mer
+Jeg tar det på alvor.|진지하게 받아들여요.|약속·책임을 강조할 때|tar det på alvor
+Jeg skal ikke love mer enn jeg kan holde.|지킬 수 있는 것 이상은 약속하지 않을게요.|신뢰를 얻을 때|ikke love mer enn
+Det er det beste jeg har hørt.|내가 들은 말 중 제일 좋아요.|칭찬·감사를 표현할 때|det beste jeg har hørt
+Det visste jeg ikke.|그건 몰랐어요.|새 사실을 알게 됐을 때|Det visste jeg ikke
+Du trenger ikke å være redd.|걱정하지 않아도 돼요.|안심시킬 때|Du trenger ikke å være redd
+Pust ut.|숨 돌려요.|긴장을 풀어 줄 때|Pust ut
+Ja, ja.|그래, 그래.|가볍게 인정하고 넘길 때|Ja, ja
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er bedre å være forsiktig enn å være dum.`
+2. `For tre år siden. Jeg orket ikke mer.`
+3. `Husk det tallet. Ikke skriv noe om det ennå.`
+
+**바꿔 말하기**
+- `om … minutter / for … siden / i … år` → 자신의 일정을 각각 한 문장씩.
+- `Det er bedre å … enn å …` → 일상 상황 3문장 (예: 일찍 자다 / 늦게 자다).
+#NEXT
+1부 4화 「같은 문장」 — 목요일. 샌더가 밤새 찾아낸 숫자를 들고, 두 사람은 해외 체류로 유죄 판결을 받은 한 남자를 카페에서 만난다.

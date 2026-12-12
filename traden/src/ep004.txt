@@ -1,0 +1,230 @@
+#META
+part: 1부 「Feilen」
+num: 4
+title: 같은 문장 (Den samme setningen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 셸 오베 스트란(KJELL OVE, 68, 전직 트럭 운전사) · 인게르(INGER, 전화)
+situation: 목요일. 샌더가 판결 스물다섯 건에 "해석 메모 14"가 인용된다는 사실을 찾아낸다. 두 사람은 해외 체류로 유죄 판결을 받은 셸 오베 스트란을 카페에서 만나, 법정에서 반복되는 똑같은 문장과 그가 보관해 온 서류의 단서를 확인한다. 마감이 지나 인게르에게 전화로 추궁당한다.
+goal: ① 수동 `bli + 과거분사`(`ble anmeldt`, `ble dømt`) ② 관계절 `som`과 `det (jeg) …` ③ `noe å + 동사`(`noe å skjule`) ④ 의문사 의문문의 어순(`Hvorfor ble du da anmeldt?`)
+phon: `Skedsmokorset`의 sk 소리, `uføretrygd` [위푀레트뤼그], 셸 오베는 낮고 느린 목소리로 한 글자씩 또박또박(법정 문장 인용 부분)
+culture: 노르웨이에서는 형사 사건에서 변호인이 없으면 법원이 **국선 변호인(oppnevnt forsvarer)**을 지정하지만, 준비 시간이 매우 짧을 수 있다는 점이 오랫동안 논쟁거리다. 판결문은 대부분 공개되지만 행정기관의 내부 **해석 메모(tolkningsnotat)**는 별도의 정보공개 청구(`innsyn`)를 해야 볼 수 있다(턴 {T:søkt innsyn}).
+#TURNS
+## 도입 — 카페로 가는 길
+SANDER|Jeg søkte i dag tidlig, og jeg har noe. «Tolkningsnotat 14» står i tjuefem av tretti dommer.|오늘 아침 일찍 검색했는데 나온 게 있어요. 서른 건 중 스물다섯 건에 "해석 메모 14"가 나와요.
+MAGNUS|Tjuefem? Det er mye mer enn tilfeldig.|스물다섯 건이라니. 우연이라기엔 너무 많아.
+SANDER|Og alle bruker det på samme måte: som den eneste grunnen til at tiltalte burde ha visst.|그리고 전부 같은 방식으로 써요. 피고인이 "알았어야 했다"는 유일한 근거로요.
+MAGNUS|Er notatet offentlig?|그 메모는 공개돼 있어?
+SANDER|Nei. Jeg har søkt innsyn, men svaret kommer ikke før om tre uker.|아뇨. 정보공개를 청구했는데 답은 3주 뒤에나 와요.
+MAGNUS|Tre uker er altfor lenge.|3주는 너무 길어.
+SANDER|Det er loven. De har rett til å bruke tid.|법이 그래요. 그들은 시간을 쓸 권리가 있어요.
+MAGNUS|Men vi har ikke rett til å vente. Vi snakker med mannen i dag.|하지만 우리에게 기다릴 권리는 없지. 오늘 그분을 만나자.
+SANDER|Kjell Ove Strand. Han er 68 og bor i Skedsmokorset.|셸 오베 스트란. 68세이고 셰즈모코르세트에 살아요.
+MAGNUS|Hvorfor kom han inn til byen?|왜 시내까지 나왔대?
+SANDER|Han har et møte hos advokaten sin klokka tolv. Han sa at han gjerne ville møte oss først.|12시에 변호사와 약속이 있대요. 그 전에 우리를 만나고 싶다고 했어요.
+MAGNUS|Det er bra at han vil snakke. De fleste vil ikke.|이야기하겠다니 다행이야. 대부분은 안 하려 하거든.
+SANDER|Han skrev i e-posten: «Jeg har ingenting å skjule, men mye å skamme meg over.»|그분이 메일에 이렇게 썼어요. "숨길 건 없지만 부끄러운 건 많습니다."
+MAGNUS|Det er en setning jeg skal huske.|기억해 둘 문장이네.
+SANDER|Der er kafeen. Er det ham ved vinduet?|카페 저기예요. 창가에 앉은 분인가요?
+## 장면 A — 창가 자리의 남자
+MAGNUS|Kjell Ove Strand? Jeg heter Magnus. Dette er Sander.|셸 오베 스트란 씨? 마그누스입니다. 이쪽은 샌더예요.
+KJELL OVE|Ja, det er meg. Sett dere. Jeg har bestilt kaffe. Jeg visste ikke hva dere drikker.|네, 접니다. 앉으세요. 커피를 시켜 놨어요. 뭘 드시는지 몰라서요.
+MAGNUS|Kaffe er helt fint. Takk for at du ville møte oss.|커피면 충분합니다. 만나 주셔서 감사합니다.
+KJELL OVE|Jeg har ikke snakket med noen om dette på lenge. Kona mi vil ikke at jeg skal.|이 일을 누구에게도 말한 지 오래됐어요. 아내는 제가 말하는 걸 원치 않고요.
+MAGNUS|Vet hun at du er her?|오늘 여기 오신 걸 아세요?
+KJELL OVE|Hun vet det. Hun er hjemme og ber. Hun er ikke så glad i aviser.|알아요. 집에서 기도하고 있죠. 신문은 별로 좋아하지 않아요.
+MAGNUS|Hva ber hun om?|무엇을 위해 기도하시죠?
+KJELL OVE|At jeg ikke kommer i fengsel. Jeg fikk en betinget dom, men aktoratet har anket den. De vil ha ubetinget.|제가 감옥에 가지 않기를요. 집행유예를 받았는데 검찰이 항소했어요. 실형을 원해요.
+SANDER|Kan vi starte fra begynnelsen? Hva skjedde?|처음부터 시작해 볼까요? 무슨 일이 있었나요?
+KJELL OVE|Jeg var lastebilsjåfør i tretti år. Så ble ryggen min ødelagt.|저는 30년간 트럭 운전사로 일했어요. 그러다 허리가 망가졌죠.
+MAGNUS|Og så fikk du uføretrygd?|그래서 장애연금을 받게 되었군요?
+KJELL OVE|Ja, for seks år siden. Legen sa at jeg måtte holde meg varm og i ro.|네, 육 년 전에요. 의사가 몸을 따뜻하게 하고 안정을 취하라고 했어요.
+SANDER|Derfor reiste du til Spania?|그래서 스페인으로 가셨나요?
+KJELL OVE|Ikke flyttet. Vi hadde en liten leilighet i Torrevieja. Fem måneder om vinteren.|이사한 게 아니에요. 토레비에하에 작은 아파트가 있었어요. 겨울에 다섯 달이요.
+MAGNUS|Visste Trygdedirektoratet om det?|트뤼그데 청은 알고 있었나요?
+KJELL OVE|Jeg sendte et skjema hver sommer. Jeg skrev adressen i Spania i feltet «midlertidig opphold».|매년 여름에 서식을 보냈어요. 스페인 주소를 "임시 체류" 칸에 적었고요.
+SANDER|Skrev du den ærlig?|솔직하게 적으셨나요?
+KJELL OVE|Hver eneste gang. Jeg har kopier.|매번 그랬죠. 사본이 있어요.
+MAGNUS|Hvorfor ble du da anmeldt?|그런데 왜 고발당했나요?
+KJELL OVE|Fordi de sa at «midlertidig» betydde under seks måneder. Men det står ikke noe sted.|"임시"가 6개월 미만이라는 뜻이라고 했거든요. 그런데 그런 말은 어디에도 없어요.
+MAGNUS|Står det ikke i loven?|법에 쓰여 있지 않나요?
+KJELL OVE|Det står i et notat. Ikke i loven. Advokaten min har lett overalt.|메모에 쓰여 있죠. 법에는 없어요. 변호사가 사방을 뒤졌어요.
+SANDER|Et notat? Kan det være «tolkningsnotat 14»?|메모요? "해석 메모 14"일 수 있나요?
+KJELL OVE|Hvordan vet du det? Det er akkurat det jeg fikk høre i retten.|그걸 어떻게 아세요? 법정에서 제가 들은 게 바로 그거예요.
+MAGNUS|Det er bare en gjetning, men det er et tall vi har sett før.|추측일 뿐이지만, 우리가 전에 본 숫자예요.
+KJELL OVE|Så dere vet mer enn meg.|그럼 두 분이 저보다 더 많이 아시는군요.
+MAGNUS|Nei, vi vet mindre. Men vi vet at du ikke er alene.|아뇨, 더 적게 압니다. 다만 당신이 혼자가 아니라는 건 알죠.
+KJELL OVE|Det er første gang noen har sagt det.|그 말을 해 주는 사람은 처음이에요.
+SANDER|Skal vi bestille noe å spise? Du ser sliten ut.|뭐 좀 시킬까요? 피곤해 보이세요.
+KJELL OVE|Ta en kanelbolle. De er gode her.|시나몬 롤 드세요. 여기 맛있어요.
+## 장면 B — 법정의 이십 분
+MAGNUS|Fortell om rettssaken. Hvordan var den?|재판 이야기를 해 주세요. 어땠나요?
+KJELL OVE|Den varte i to dager. Jeg hadde en oppnevnt forsvarer som jeg møtte tjue minutter før.|이틀 걸렸어요. 국선 변호인을 재판 이십 분 전에야 만났죠.
+SANDER|Tjue minutter?|이십 분이요?
+KJELL OVE|Han var snill, men han hadde ti andre saker den uken.|친절한 분이었지만 그 주에 다른 사건이 열 건이나 있었어요.
+MAGNUS|Hvem snakket mest i retten?|법정에서 누가 가장 많이 말했나요?
+KJELL OVE|Aktor. Hun leste høyt fra et ark. Det hørtes ut som om hun hadde lest det før.|검사요. 종이를 소리 내어 읽었어요. 전에 읽어 본 것처럼 들렸죠.
+SANDER|Husker du hva hun sa?|뭐라고 했는지 기억나세요?
+KJELL OVE|«Tiltalte kunne ikke være uvitende om at oppholdet i utlandet oversteg det tillatte.» Jeg husker det ord for ord.|"피고인은 해외 체류가 허용된 기간을 넘었다는 것을 몰랐을 리 없다." 한 글자도 안 틀리고 기억해요.
+SANDER|Det er den setningen. Den som står i tjueåtte dommer.|그 문장이에요. 스물여덟 건의 판결문에 나오는 그 문장.
+KJELL OVE|Står den i andre dommer også?|다른 판결문에도 나온다고요?
+MAGNUS|Ja, ord for ord. Det er kanskje ikke juss, men kopiering.|네, 한 글자도 다르지 않게요. 법리라기보다 복사일지도 몰라요.
+KJELL OVE|Jeg har tenkt det samme, men jeg våget ikke si det.|저도 같은 생각을 했지만 감히 말하지 못했어요.
+MAGNUS|Hva sa dommeren da?|그럼 판사는 뭐라고 했나요?
+KJELL OVE|Han spurte om jeg hadde noe å tilføye. Jeg sa: «Jeg har gjort alt riktig.» Han nikket og skrev.|덧붙일 말이 있느냐고 물었어요. 저는 "전 다 제대로 했습니다"라고 했죠. 그는 고개를 끄덕이고 뭔가를 적었어요.
+SANDER|Fikk du lov til å forklare deg?|해명할 기회는 있었나요?
+KJELL OVE|Femten minutter. Så var det over.|십오 분이요. 그걸로 끝이었어요.
+MAGNUS|Hva var straffen?|형량은 얼마였나요?
+KJELL OVE|Ni måneder betinget og seks hundre og førti tusen i erstatning.|집행유예 9개월과 배상금 64만 크로네요.
+SANDER|Det er nesten like mye som Eide-paret skylder.|에이데 부부가 갚아야 할 액수랑 비슷하네요.
+MAGNUS|Mer. Og han ble dømt for noe som kanskje ikke var straffbart.|더 많아. 그리고 이 사람은 어쩌면 처벌 대상이 아닌 일로 유죄 판결을 받은 거야.
+KJELL OVE|Kanskje? Jeg vet ikke hva jeg skal tro lenger.|"어쩌면"이라고요? 이제 뭘 믿어야 할지 모르겠어요.
+MAGNUS|Jeg bruker ordet fordi jeg ikke vil si mer enn jeg kan bevise.|증명할 수 있는 것 이상은 말하고 싶지 않아서 쓰는 단어예요.
+KJELL OVE|Jeg forstår. Det er mer ærlig enn det jeg har hørt fra andre.|이해해요. 다른 사람들에게 들은 말보다 정직하네요.
+SANDER|Hva skjedde etter dommen?|판결 후엔 어떻게 되셨나요?
+KJELL OVE|Naboene sluttet å hilse. Jeg mistet plassen min i jaktlaget.|이웃들이 인사를 안 하기 시작했어요. 사냥 모임에서도 자리를 잃었고요.
+MAGNUS|Jaktlaget?|사냥 모임이요?
+KJELL OVE|Jeg har vært med i tjuefem år. De sa det var «bedre for stemningen».|이십오 년 동안 함께했어요. "분위기를 위해서"라더군요.
+SANDER|Det er grusomt.|끔찍하네요.
+KJELL OVE|Det verste var datteren min. Hun sluttet å ringe i halvannet år.|가장 힘들었던 건 딸이에요. 1년 반 동안 전화를 안 했어요.
+MAGNUS|Ringer hun nå?|지금은 전화하나요?
+KJELL OVE|Hun ringte i forrige måned. Hun hadde lest noe på nettet om at flere var i samme situasjon.|지난달에 전화했어요. 비슷한 처지의 사람이 여럿이라는 글을 인터넷에서 읽었대요.
+MAGNUS|Hva sa hun?|뭐라고 했나요?
+KJELL OVE|«Pappa, jeg tror på deg.» Jeg gråt i tre timer.|"아빠, 난 아빠를 믿어요." 저는 세 시간을 울었어요.
+SANDER|Ingen blir mindre mann av å gråte.|우는 걸로 사람이 작아지지는 않아요.
+KJELL OVE|Det burde vennene mine på jaktlaget ha lært.|사냥 모임 친구들이 배웠어야 할 말이네요.
+## 장면 C — 여백의 메모
+MAGNUS|Hvem er advokaten din?|변호사는 누구세요?
+KJELL OVE|Henrik Aune. Han har ikke sendt regning ennå. Jeg tror han vil ta saken gratis.|헨릭 아우네예요. 아직 청구서를 안 보냈어요. 무료로 맡을 생각인 것 같아요.
+SANDER|Det er den samme jeg tenkte å ringe.|제가 전화하려던 바로 그 변호사네요.
+MAGNUS|Da kan du hilse ham fra oss. Og spørre om han vil snakke med oss i dag.|그럼 저희 안부를 전해 주시고, 오늘 저희와 이야기할 수 있는지 물어봐 주세요.
+KJELL OVE|Jeg skal gjøre det. Vil dere bruke navnet mitt i avisen?|그렇게 할게요. 신문에 제 이름을 쓰실 건가요?
+MAGNUS|Bare hvis du selv ønsker det. Du må tenke deg godt om.|원하시는 경우에만요. 충분히 생각해 보셔야 해요.
+KJELL OVE|Jeg har tenkt i to år. Dere kan bruke det.|이 년간 생각했어요. 써도 됩니다.
+SANDER|Og kona di?|부인께서는요?
+KJELL OVE|Jeg snakker med henne i kveld. Hun er sta, men hun er ikke urettferdig.|오늘 저녁에 이야기할게요. 고집스럽지만 불공정한 사람은 아니에요.
+MAGNUS|Da avtaler vi at du ringer meg i morgen tidlig, med ja eller nei.|그럼 내일 아침에 전화로 승낙 여부를 알려 주시는 걸로 하죠.
+KJELL OVE|Det passer. Her er skjemaene mine fra de siste fem årene.|좋습니다. 이게 최근 5년간의 제 서식들이에요.
+SANDER|Kan jeg ta bilde av dem?|사진을 찍어도 될까요?
+KJELL OVE|Selvfølgelig. Ta alt.|물론이죠. 전부 찍으세요.
+MAGNUS|Vent. Her står det noe i margen: «Veiledning gitt pr. telefon 12.10.»|잠깐만요. 여백에 이렇게 쓰여 있네요. "전화로 안내함, 10월 12일."
+KJELL OVE|Det var en saksbehandler som skrev det da jeg ringte. Hun sa at alt var i orden.|제가 전화했을 때 담당자가 적은 거예요. 모든 게 문제없다고 했어요.
+SANDER|Så de visste, og de skrev det ned selv.|그러니까 그들은 알고 있었고, 직접 적어 두기까지 했네요.
+KJELL OVE|Og så anmeldte de meg likevel.|그런데도 저를 고발했죠.
+MAGNUS|Det er viktig. Veldig viktig.|중요해요. 아주 중요합니다.
+KJELL OVE|Er det bra?|좋은 건가요?
+MAGNUS|Det er bevis på at feilen ikke bare var din.|잘못이 당신만의 것이 아니었다는 증거예요.
+KJELL OVE|Jeg har ventet to år på at noen skulle si det.|이 년 동안 누군가 그 말을 해 주길 기다렸어요.
+SANDER|Vi gjør så godt vi kan.|저희가 최선을 다할게요.
+KJELL OVE|Det holder for meg.|저에겐 그거면 충분해요.
+MAGNUS|Takk for tilliten, Kjell Ove.|믿어 주셔서 감사합니다, 셸 오베 씨.
+KJELL OVE|Det er jeg som skal takke. Jeg har ikke vært så lett i hodet på lenge.|감사는 제가 해야죠. 이렇게 마음이 가벼운 건 오랜만이에요.
+## 장면 D — 거리에서 걸려 온 전화
+MAGNUS|Det var bra. Jeg tror han er ekte.|좋았어. 진짜인 것 같아.
+SANDER|Skjemaene er gull. Spesielt notatet i margen.|서식들이 보물이에요. 특히 여백의 메모요.
+MAGNUS|Skriv ned alle datoer og navn før du glemmer dem.|잊기 전에 날짜와 이름을 전부 적어 둬.
+SANDER|Jeg har allerede gjort det. Jeg har en tabell.|벌써 했어요. 표로 정리했어요.
+MAGNUS|Selvfølgelig har du en tabell.|당연히 표가 있겠지.
+SANDER|Jeg elsker tabeller. De lyver ikke.|저는 표가 좋아요. 거짓말을 안 하거든요.
+MAGNUS|Folk lyver. Tabeller viser det bare.|거짓말은 사람이 하지. 표는 그걸 보여 줄 뿐이고.
+INGER|Magnus, hvor er du? Fristen din gikk ut i går.|마그누스, 어디예요? 마감은 어제 끝났어요.
+MAGNUS|Jeg vet det. Men nå har jeg tre mennesker som forteller det samme, og et tall som går igjen i tjuefem dommer.|알아요. 하지만 이제 같은 이야기를 하는 사람이 셋이고, 판결 스물다섯 건에 반복되는 숫자가 있어요.
+INGER|Hva slags tall?|어떤 숫자요?
+MAGNUS|Notat fjorten. Det står i tjuefem av tretti dommer, og det er ikke offentlig.|메모 14번이요. 판결 서른 건 중 스물다섯 건에 나오는데 공개되지 않았어요.
+INGER|Hvordan vet du at det er et notat?|그게 메모인 건 어떻게 알죠?
+MAGNUS|En kilde sa det. Det er alt jeg kan si nå.|취재원이 말해 줬어요. 지금은 그게 전부예요.
+INGER|Jeg liker ikke «en kilde». Jeg liker dokumenter.|"취재원 한 명"은 마음에 안 들어요. 저는 문서가 좋아요.
+MAGNUS|Jeg får dokumenter på fredag.|금요일에 문서를 받아요.
+INGER|Da får du til mandag. Ikke en time mer.|그럼 월요일까지 줄게요. 한 시간도 더는 안 돼요.
+MAGNUS|Takk, Inger.|고마워요, 인게르.
+INGER|Og Magnus, er du helt sikker på at du ikke blir blind av dette?|그리고 마그누스, 이 일에 눈이 멀지 않을 자신 있어요?
+MAGNUS|Hva mener du med det?|무슨 뜻이에요?
+INGER|Det er sånn man blir når man har bestemt seg for hvem som er skurken.|누가 악당인지 미리 정해 놓으면 그렇게 되거든요.
+MAGNUS|Jeg har ikke bestemt meg ennå.|아직 정하지 않았어요.
+INGER|Bra. Fortsett slik. Ha en fin dag.|좋아요. 계속 그렇게 해요. 좋은 하루 보내요.
+SANDER|Hun er skarp i dag.|오늘 인게르 날카로우시네요.
+MAGNUS|Hun er alltid skarp. Det er derfor hun er sjefen vår.|늘 날카로워. 그래서 우리 상사인 거고.
+SANDER|Skal vi ta lunsj? Jeg er fortsatt sulten, selv etter kanelbollen.|점심 먹을까요? 시나몬 롤을 먹고도 아직 배가 고파요.
+#WORDS
+lastebilsjåfør (en)|트럭 운전사|lastebilsjåfør
+uføretrygd (en)|장애연금|uføretrygd
+midlertidig|임시의|midlertidig
+opphold (et)|체류|oppholdet
+skjema (et)|서식, 양식|et skjema
+innsyn (et)|정보공개(열람)|søkt innsyn
+betinget dom (en)|집행유예 판결|betinget dom
+anke|항소하다|anket
+erstatning (en)|배상금|erstatning
+aktor (en)|검사|Aktor
+oppnevnt forsvarer (en)|국선 변호인|oppnevnt forsvarer
+rettssak (en)|재판|rettssaken
+tilføye|덧붙이다|noe å tilføye
+straffbar|처벌 대상이 되는|straffbart
+dømme (dømt)|유죄를 선고하다|ble dømt
+gjetning (en)|추측|gjetning
+juss (en)|법(학), 법리|juss
+kopiering (en)|복사|kopiering
+margen (en)|여백|margen
+veiledning (en)|안내, 지도|Veiledning
+bevis på|~의 증거|bevis på
+ærlig|정직한, 솔직한|ærlig
+grusom|끔찍한|grusomt
+jaktlag (et)|사냥 모임|jaktlaget
+halvannet år|1년 반|halvannet år
+gratis|무료로|gratis
+sta|고집 센|er sta
+tabell (en)|표|tabell
+skurk (en)|악당|skurken
+#GRAMMAR
+### 1. 수동: `bli + 과거분사`
+행위자가 중요하지 않거나 당한 일을 말할 때 쓴다. `bli`의 과거형 `ble` + 과거분사.
+| 문장 | 뜻 |
+|---|---|
+| `Hvorfor **ble** du da **anmeldt**?` (턴 {T:Hvorfor ble du da anmeldt}) | 그런데 왜 고발당하셨나요? |
+| `Han **ble dømt** for noe som kanskje ikke var straffbart.` (턴 {T:ble dømt for}) | 그는 처벌 대상이 아닐 수도 있는 일로 유죄 판결을 받았다. |
+- 지금 상태는 `er` + 과거분사(`er anmeldt`), 변화·사건은 `bli`(`ble anmeldt`, `er blitt anmeldt`). 2화의 `er blitt`와 연결된다.
+- 행위자를 밝히려면 `av`: `anmeldt av Trygdedirektoratet`.
+
+### 2. 관계절 `som`과 `det jeg …`
+- **주어 역할의 som**은 생략할 수 없다: `Den **som** står i tjueåtte dommer.` (턴 {T:Den som står i tjueåtte dommer}) / `en saksbehandler **som** skrev det` (턴 {T:en saksbehandler som skrev det})
+- **목적어 역할의 som**은 생략 가능: `Det er akkurat det **jeg fikk høre** i retten.` (턴 {T:Det er akkurat det jeg fikk høre}) — 앞의 `som`이 생략되어 있다 (`det (som) jeg fikk høre`).
+- `Dette er det beste (som) jeg har hørt.` 같은 문장도 마찬가지다.
+- 연습: `Jeg kjenner en mann som bor i Bergen.` / `Boka (som) jeg leste, var god.`
+
+### 3. `noe å + 동사` — "~할 것"
+- `noe å tilføye`(덧붙일 것) (턴 {T:noe å tilføye}) / `ingenting å skjule`(숨길 것 없음) (턴 {T:Jeg har ingenting å skjule}) / `noe å spise`(먹을 것) (턴 {T:noe å spise})
+- 구조: `noe / ingenting / mye + å + 동사원형`. 영어의 `something to eat`와 같다.
+- 연습: `Jeg har mye å gjøre.`(할 일이 많다) / `Har du noe å drikke?`
+
+### 4. 의문사 의문문의 어순
+**의문사 + 동사 + 주어**의 순서다(동사가 두 번째 자리).
+| 의문사 | 동사 | 주어 | 예 |
+|---|---|---|---|
+| Hvorfor | ble | du | `Hvorfor ble du da anmeldt?` |
+| Hva | skjedde | — | `Hva skjedde etter dommen?` (턴 {T:Hva skjedde etter dommen}) |
+| Hvem | snakket | — | `Hvem snakket mest i retten?` (턴 {T:Hvem snakket mest i retten}) |
+- `da`는 여기서 "그런데/그럼"의 뉘앙스를 주는 구어 불변화사다.
+#EXPR
+Sett dere.|앉으세요.|손님·동석자를 앉게 할 때|Sett dere
+Takk for at du ville møte oss.|만나 주셔서 감사합니다.|인터뷰를 시작할 때|Takk for at du ville møte oss
+Jeg har ingenting å skjule.|숨길 게 없어요.|결백을 주장할 때|Jeg har ingenting å skjule
+Ord for ord.|한 글자도 다르지 않게.|반복·일치를 강조할 때|ord for ord
+Jeg vet ikke hva jeg skal tro lenger.|이제 뭘 믿어야 할지 모르겠어요.|혼란스러울 때|Jeg vet ikke hva jeg skal tro lenger
+Men vi vet at du ikke er alene.|하지만 당신이 혼자가 아니라는 건 알아요.|위로할 때|du ikke er alene
+Det er bevis på at …|~라는 증거예요.|결론의 근거를 말할 때|Det er bevis på
+Jeg har tenkt i to år.|이 년 동안 생각했어요.|오래 고민했음을 말할 때|Jeg har tenkt i to år
+Vi gjør så godt vi kan.|최선을 다할게요.|약속은 못 해도 노력을 말할 때|Vi gjør så godt vi kan
+Det holder for meg.|저에겐 그거면 충분해요.|만족을 표현할 때|Det holder for meg
+Takk for tilliten.|믿어 주셔서 감사합니다.|취재원·고객에게|Takk for tilliten
+Det er jeg som skal takke.|감사는 제가 해야죠.|감사를 되돌려줄 때|Det er jeg som skal takke
+Jeg har ikke bestemt meg ennå.|아직 정하지 않았어요.|결정을 보류할 때|Jeg har ikke bestemt meg ennå
+Fortsett slik.|그렇게 계속해요.|격려·당부할 때|Fortsett slik
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Hvorfor ble du da anmeldt?` → `Hva skjedde etter dommen?` → `Hvem snakket mest i retten?`
+2. `Jeg har ingenting å skjule, men mye å skamme meg over.`
+3. `Det er bevis på at feilen ikke bare var din.`
+
+**바꿔 말하기**
+- `Jeg har noe å + 동사` → 3문장 (gjøre, si, spørre).
+- `Hvorfor ble du …?` → 수동형으로 3문장 (invitert, valgt, sendt hjem).
+#NEXT
+1부 5화 「패턴」 — 금요일. 란디가 약속한 첫 문서가 도착하고, 샌더의 표는 숫자 하나에서 시작해 패턴 전체로 커진다.
