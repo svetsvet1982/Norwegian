@@ -1,0 +1,192 @@
+#META
+part: 6부 「Skuddene」
+num: 10
+title: 발칸 경로 (Balkanruta)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 전직 갱 가담자 케네스(KENNETH, 24) · 경찰 갱단 대응반 힐데 브렌나(HILDE) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 마그누스와 샌더는 «무기가 어떻게 거리에 닿는가»를 취재한다. 동부 지구 청소년센터에서 전직 갱 가담자 케네스를 만나고, 경찰 갱단 대응반의 힐데에게서 «발칸 경로»라는 말이 사실 한 개의 길이 아니라 여러 개의 느슨한 연결이라는 설명을 듣는다. 케네스는 «거기엔 가게가 없어요. 사람만 있어요»라고 말한다. 한편 마그누스는 이번 총격 용의자와 갱의 직접 연결은 확인되지 않았음을 분명히 한다.
+goal: ① 갱·불법 시장 어휘 ② 일반화 경계 표현 ③ 부정 대명사 `ingen/ingenting` 구문 ④ 낙인찍기를 피하는 보도
+phon: 낮은 목소리, 조심스러운 어조
+culture: 노르웨이 언론은 가해자·집단의 **bakgrunn**(배경) 언급에 신중하다. 범죄를 특정 집단의 특성으로 일반화하지 않는 것이 보도 윤리다(턴 {T:ikke en kultur}).
+#TURNS
+## 도입 — 연결
+SANDER|Jeg har lest alt jeg finner om «Balkanruta».|"발칸 경로"에 대해 찾을 수 있는 건 다 읽었어요.
+MAGNUS|Og?|그래서요?
+SANDER|Det er ikke én rute. Det er mange små.|하나의 경로가 아니에요. 작은 것이 많아요.
+MAGNUS|Det stemmer med det Roar sa.|순데가 한 말과 맞네요.
+SANDER|Han sa «kjede». Jeg tror «nett» er riktigere.|그는 "사슬"이라고 했죠. 저는 "그물"이 더 맞다고 봐요.
+MAGNUS|Et nett.|그물.
+SANDER|Der ingen kjenner alle ledd.|아무도 모든 고리를 알지 못하는.
+MAGNUS|Det er det som gjør det vanskelig.|그래서 어려운 거죠.
+SANDER|For politiet og for oss.|경찰에게도, 우리에게도요.
+MAGNUS|Vi må være forsiktige.|조심해야 해요.
+SANDER|Med hva?|뭘요?
+MAGNUS|Vi har ingen kobling mellom gjerningsmannen og et gjengmiljø.|가해자와 갱 환경 사이의 연결은 아직 없어요.
+SANDER|Det er sant.|맞아요.
+MAGNUS|Og vi skriver ikke at det finnes.|그리고 있다고 쓰지 않아요.
+SANDER|Vi skriver om våpenmarkedet. Ikke om ham.|우리는 무기 시장에 대해 써요. 그에 대해서가 아니라.
+MAGNUS|Nettopp.|바로 그거예요.
+SANDER|Jeg har en kontakt på Grønland.|그뢴란에 아는 사람이 있어요.
+MAGNUS|Hvem?|누구죠?
+SANDER|En ungdomsarbeider. Han kjenner en som har gått ut av miljøet.|청소년 지도사요. 환경에서 빠져나온 사람을 알아요.
+MAGNUS|Vi tar det.|만나죠.
+## 장면 A — 센터
+KENNETH|Sett dere.|앉으세요.
+MAGNUS|Takk for at du ville møte oss.|만나 줘서 고마워요.
+KENNETH|Jeg gjør det ikke for dere.|당신들을 위해서가 아니에요.
+MAGNUS|Hvorfor da?|그럼 왜죠?
+KENNETH|Fordi folk sier ting om oss uten å vite.|사람들이 우리에 대해 모르면서 말하니까요.
+MAGNUS|Det vil vi ikke gjøre.|우린 그러지 않으려고 해요.
+KENNETH|Det sier alle.|다들 그렇게 말하죠.
+MAGNUS|Da får du vurdere oss etter det vi skriver.|그럼 우리가 쓴 걸로 평가하세요.
+KENNETH|Greit.|좋아요.
+SANDER|Hvor gammel var du da du begynte?|몇 살에 시작했어요?
+KENNETH|Femten.|열다섯요.
+SANDER|Og nå er du?|지금은요?
+KENNETH|Tjuefire. Jeg har vært ute i to år.|스물넷요. 나온 지 2년 됐어요.
+SANDER|Hva fikk deg ut?|뭐가 당신을 나오게 했죠?
+KENNETH|Min lillebror.|제 동생요.
+SANDER|Hva skjedde?|무슨 일이 있었죠?
+KENNETH|Han ble spurt om samme ting som jeg ble.|저한테 한 것과 같은 걸 동생한테 물었어요.
+MAGNUS|Du ville ikke at han skulle gjøre det.|동생이 그러길 원치 않았군요.
+KENNETH|Nei.|네.
+MAGNUS|Hvordan fikk du han ut av det?|어떻게 동생을 빼냈죠?
+KENNETH|Jeg gikk selv. Så ville han ikke.|제가 나갔어요. 그러니 동생도 안 하더라고요.
+MAGNUS|Det var modig.|용감했네요.
+KENNETH|Det var ikke modig. Det var redd.|용감한 게 아니라 무서워서였어요.
+## 장면 B — 시장
+SANDER|Vi vil forstå hvordan et våpen kommer til gata.|무기가 어떻게 거리에 닿는지 이해하고 싶어요.
+KENNETH|Det finnes ikke en butikk.|가게는 없어요.
+SANDER|Nei?|그래요?
+KENNETH|Det er ingen butikk. Det er bare folk.|가게가 없어요. 사람만 있어요.
+MAGNUS|Folk som kjenner folk.|아는 사람이 아는 사람을 아는 식이군요.
+KENNETH|Ja. Og du må kjenne riktig person.|네. 그리고 맞는 사람을 알아야 해요.
+SANDER|Hvordan finner man den?|어떻게 그 사람을 찾죠?
+KENNETH|Du gjør det ikke. De finner deg.|찾는 게 아니에요. 그들이 당신을 찾아요.
+SANDER|Hva koster det?|값은 얼마죠?
+KENNETH|Det er ikke et tall jeg vil si.|말하고 싶지 않은 숫자예요.
+SANDER|Hvorfor ikke?|왜요?
+KENNETH|Fordi det er ikke hele prisen.|그게 전체 가격이 아니니까요.
+MAGNUS|Hva er resten?|나머지는 뭐죠?
+KENNETH|At du skylder noen.|누군가에게 빚지는 거예요.
+MAGNUS|Og det varer lenge.|그리고 오래 가고요.
+KENNETH|Det varer til du ikke kan mer.|더는 못 할 때까지 가요.
+SANDER|Er det noen som velger det frivillig?|자발적으로 선택하는 사람이 있나요?
+KENNETH|Du tror du velger. Du velger ikke.|선택한다고 생각해요. 선택하는 게 아니에요.
+MAGNUS|Det er en setning vi må få med.|그건 꼭 실어야 할 문장이에요.
+KENNETH|Bruk den. Men ikke navnet mitt.|쓰세요. 하지만 제 이름은 말고요.
+MAGNUS|Det lover jeg.|약속해요.
+KENNETH|Dere må ikke skrive at alle er sånn.|모두가 그렇다고 쓰면 안 돼요.
+SANDER|Vi skal ikke.|우린 안 해요.
+KENNETH|Jeg kjenner folk som aldri har rørt noe. Som jobber. Som går på skole.|아무것도 만진 적 없는 사람도 알아요. 일하고, 학교 다니는 사람요.
+MAGNUS|Det skal stå i teksten.|그건 글에 들어갈 거예요.
+KENNETH|Bra.|좋아요.
+## 장면 C — 경찰
+HILDE|Brenna.|브렌나입니다.
+MAGNUS|Takk for tiden. Vi snakker om våpenmarkedet.|시간 내 주셔서 감사합니다. 무기 시장 이야기입니다.
+HILDE|Dere vet at jeg ikke kan snakke om saken.|사건에 대해서는 말할 수 없는 거 아시죠.
+MAGNUS|Det vet vi. Vi spør generelt.|압니다. 일반적으로 묻겠습니다.
+HILDE|Greit.|좋아요.
+MAGNUS|Hva er «Balkanruta»?|"발칸 경로"가 뭡니까?
+HILDE|Et ord som er blitt for stort.|너무 커져 버린 말입니다.
+MAGNUS|Hva mener du?|무슨 뜻입니까?
+HILDE|Det finnes ingen rute. Det finnes mange små veier.|경로는 없습니다. 작은 길이 많죠.
+SANDER|Og de endrer seg?|그리고 바뀌고요?
+HILDE|Hele tiden. Det er det som er vanskelig.|계속요. 그게 어려운 점입니다.
+MAGNUS|Hvem står bak?|누가 뒤에 있습니까?
+HILDE|Det er mange. Ikke én organisasjon. Ikke én nasjonalitet.|많습니다. 한 조직도 아니고 한 국적도 아닙니다.
+MAGNUS|Det er viktig å få med.|그건 꼭 실어야겠네요.
+HILDE|Ja. Det er ikke en kultur. Det er et marked.|네. 문화가 아니라 시장입니다.
+SANDER|Et marked med etterspørsel.|수요가 있는 시장이죠.
+HILDE|Alltid. Og etterspørselen kommer også fra Norge.|언제나요. 그리고 수요는 노르웨이에서도 나옵니다.
+MAGNUS|Det er ikke en enkel setning å skrive.|쓰기 쉬운 문장은 아니군요.
+HILDE|Nei. Men den er riktig.|아니죠. 하지만 맞는 말입니다.
+MAGNUS|Hva ville dere gjort annerledes?|뭘 다르게 하시겠습니까?
+HILDE|Flere folk. Bedre samarbeid. Mer tid.|인력, 더 나은 협력, 더 많은 시간요.
+MAGNUS|Det samme som alle sier.|다들 말하는 것과 같네요.
+HILDE|Fordi det er sant.|사실이니까요.
+MAGNUS|Og lovverket?|법은요?
+HILDE|Det er ikke lovverket som mangler. Det er folk til å følge det opp.|부족한 건 법이 아닙니다. 그걸 따라갈 사람이죠.
+MAGNUS|Kan jeg sitere det?|인용해도 될까요?
+HILDE|Du kan sitere meg på «Det er ikke lovverket som mangler».|"부족한 건 법이 아닙니다"로 인용해도 됩니다.
+## 장면 D — 편집국
+INGER|Hva har dere?|뭐가 있죠?
+SANDER|En kilde som vil være anonym. En politikilde på record.|익명을 원하는 취재원 하나. 실명으로 인용 가능한 경찰 하나요.
+INGER|Bra. To kilder.|좋아요. 두 사람이네요.
+MAGNUS|Og vi har tre ting vi ikke skriver.|그리고 쓰지 않을 것이 세 가지 있어요.
+INGER|Hvilke?|뭐죠?
+MAGNUS|Ingen metode. Ingen kobling til gjerningsmannen. Ingen generalisering.|방법 없음. 가해자와의 연결 없음. 일반화 없음.
+INGER|Skriv det ned.|적어 두세요.
+MAGNUS|Det gjør jeg.|그럴게요.
+INGER|Hvor lang blir saken?|기사는 얼마나 길어질까요?
+MAGNUS|Åtte tusen tegn. Kanskje ti.|8천 자. 어쩌면 1만 자요.
+INGER|Det er mye.|많네요.
+MAGNUS|Det trenger plass.|지면이 필요해요.
+INGER|Hva er vinkelen?|각도는요?
+MAGNUS|«Det finnes ingen butikk». Det er tittelen.|"가게는 없다". 그게 제목이에요.
+MAGNUS|Den er ikke min. Den er hans.|제 게 아니에요. 그 사람 거예요.
+INGER|Da bruker vi den.|그럼 그걸 쓰죠.
+MAGNUS|Men uten navn.|이름 없이요.
+INGER|Selvfølgelig.|물론이죠.
+## 장면 E — 집
+EMILIE|Pappa, jeg lagde middag.|아빠, 내가 저녁 만들었어.
+MAGNUS|Du lagde middag?|네가 저녁을 했다고?
+EMILIE|Pasta. Det er ikke vanskelig.|파스타. 어렵지 않아.
+MAGNUS|Det er fint.|근사하다.
+EMILIE|Du ser sliten ut.|피곤해 보여.
+MAGNUS|Det er en lang sak.|긴 기사거든.
+EMILIE|Er det den om våpen?|무기 기사야?
+MAGNUS|Ja.|응.
+EMILIE|Du sa det var vanskelig å få tak i våpen.|무기 구하기 어렵다고 했잖아.
+MAGNUS|Jeg sa det er ikke enkelt.|쉽지 않다고 했지.
+EMILIE|Men det er mulig.|하지만 가능하다고.
+MAGNUS|Du husker.|기억하는구나.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠으니까.
+MAGNUS|Spis nå.|이제 먹자.
+EMILIE|Det er litt for lite salt.|소금이 좀 적어.
+MAGNUS|Det er perfekt.|완벽해.
+#WORDS
+gjeng (en)|갱|gjengmiljø
+våpenmarked (et)|무기 시장|våpenmarkedet
+rute (en)|경로|Balkanruta
+nett (et)|그물, 망|nett
+ledd (et)|고리, 단계|ledd
+ungdomsarbeider (en)|청소년 지도사|ungdomsarbeider
+miljø (et)|환경, 집단|miljøet
+etterspørsel (en)|수요|etterspørsel
+lovverk (et)|법체계|lovverket
+generalisering (en)|일반화|generalisering
+kobling (en)|연결|kobling
+gjerningsmann (en)|가해자|gjerningsmannen
+frivillig|자발적으로|frivillig
+skylde|빚지다|skylder
+#GRAMMAR
+### 1. 부정 대명사·부정 표현
+- `Det finnes ingen rute.` (턴 {T:Det finnes ingen rute}) — `ingen + 명사`: 어떤 ~도 없다.
+- `Ingen kjenner alle ledd.` — 문두 `ingen`: 아무도 ~않는다.
+
+### 2. 일반화 경계
+- `Det er ikke en kultur. Det er et marked.` (턴 {T:ikke en kultur}) — `ikke … men` 대비로 낙인을 피한다.
+- `Dere må ikke skrive at alle er sånn.` — 전칭 `alle` 경계.
+
+### 3. 인용 허락 표현
+- `Du kan sitere meg på «…».` (턴 {T:sitere meg på}) — `sitere + 사람 + på + 구절`.
+#EXPR
+Det er ikke en kultur. Det er et marked.|문화가 아니라 시장입니다.|낙인을 피해 정리할 때|ikke en kultur
+Det finnes ingen butikk. Det er bare folk.|가게는 없어요. 사람만 있어요.|비공식 시장을 말할 때|bare folk
+Du velger ikke.|선택하는 게 아니에요.|구조적 강제를 말할 때|Du velger ikke
+Du kan sitere meg på …|…로 인용해도 됩니다.|인용 범위를 정할 때|sitere meg på
+Vi spør generelt.|일반적으로 묻습니다.|사건 언급 불가인 취재원에게|spør generelt
+Det er ikke lovverket som mangler.|부족한 건 법이 아니에요.|문제의 위치를 바로잡을 때|lovverket som mangler
+Jeg har det fra deg.|아빠한테 배웠어.|가족 사이에서|fra deg
+Det er ikke modig. Det var redd.|용감한 게 아니라 무서워서였어요.|겸손하게 정정할 때|Det var redd
+Ingen kjenner alle ledd.|아무도 모든 고리를 알지 못해요.|구조의 복잡함을 말할 때|alle ledd
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er ikke en kultur. Det er et marked.`
+2. `Det finnes ingen rute.`
+3. `Du kan sitere meg på dette.`
+
+**바꿔 말하기**
+- `Det finnes ingen X` → 3문장.
+#NEXT
+6부 11화 「법안」 — 감시 확대안과 시민 자유. 총격 이후 정부가 감시 권한 확대 법안을 내놓고, 마그누스는 «안전과 자유» 사이의 오래된 논쟁을 취재한다.

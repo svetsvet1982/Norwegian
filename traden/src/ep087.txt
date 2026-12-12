@@ -1,0 +1,191 @@
+#META
+part: 6부 「Skuddene」
+num: 12
+title: 공동체 (Fellesskapet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 모스크 공동체 대변인 대신 «문화센터 대표» 시리 몰란(SIRI) · 인게르(INGER) · 토네(TONE) · 에밀리(EMILIE)
+situation: 총격 후 특정 소수자 공동체에 대한 온라인 혐오 댓글이 폭증한다. 용의자는 노르웨이인 41세이며 어느 공동체와도 연결되지 않았지만, 첫 48시간 동안 잘못된 소문이 번졌다. 마그누스와 샌더는 문화센터 대표 시리를 만나 «가장 먼저 의심받은 사람들»의 이야기를 듣는다. 편집국은 댓글란 운영 규칙을 정한다.
+goal: ① 혐오·소문 어휘 ② 정정·사과 표현 ③ 수동태 `blir + p.p.` ④ 책임 있는 댓글 관리
+phon: 차분하지만 단호한 어조
+culture: 노르웨이에서 **hatprat**(혐오 발언)는 형법 185조의 대상이 될 수 있으나, 구체적 판단은 법원이 한다. 편집국은 **moderering**(댓글 관리) 지침을 둔다(턴 {T:moderere}).
+#TURNS
+## 도입 — 댓글
+TONE|Vi har over tre tusen kommentarer siden i går.|어제부터 댓글이 3천 개가 넘어요.
+MAGNUS|Hva slags?|어떤 건데요?
+TONE|Mange er greie. Men en del er ikke det.|괜찮은 게 많아요. 하지만 일부는 아니에요.
+MAGNUS|Hvem rammes?|누가 표적이죠?
+TONE|En bestemt gruppe. Som ikke har noe med saken å gjøre.|특정 집단요. 사건과 아무 상관 없는데도요.
+MAGNUS|Gjerningsmannen er norsk.|가해자는 노르웨이인이에요.
+TONE|Det vet vi. Men folk leser ikke alltid så langt.|알죠. 하지만 사람들이 끝까지 읽진 않아요.
+MAGNUS|Første natt var det rykter.|첫날 밤에 소문이 돌았죠.
+TONE|Ja. Og de ble delt tusenvis av ganger.|네. 수천 번 공유됐어요.
+MAGNUS|Vi delte ingen.|우린 하나도 공유하지 않았어요.
+TONE|Nei. Men noen har ikke glemt dem.|네. 하지만 잊지 않은 사람들이 있어요.
+MAGNUS|Hva gjør vi med kommentarfeltet?|댓글란은 어떻게 하죠?
+TONE|Jeg foreslår at vi stenger det på de sakene som handler om gruppen.|그 집단에 관한 기사에는 닫자고 제안해요.
+MAGNUS|Det er en tøff beslutning.|힘든 결정이죠.
+TONE|Ja. Men vi har et ansvar.|네. 하지만 우리에게 책임이 있어요.
+MAGNUS|Jeg vil snakke med noen som har sett det på nært hold.|가까이서 본 사람과 이야기하고 싶어요.
+TONE|Hvem?|누구요?
+MAGNUS|Siri Molland. Hun leder et kultursenter i bydelen.|시리 몰란요. 그 동네 문화센터를 이끌어요.
+TONE|Ring henne.|전화해 봐요.
+MAGNUS|Gjør jeg.|할게요.
+## 장면 A — 문화센터
+SIRI|Dere kom.|오셨네요.
+MAGNUS|Takk for at vi fikk komme.|와도 된다고 해 줘서 고맙습니다.
+SIRI|Jeg ville egentlig ikke.|사실은 원치 않았어요.
+MAGNUS|Hvorfor ikke?|왜요?
+SIRI|Fordi dere skrev første natt også.|첫날 밤에도 당신들이 썼으니까요.
+MAGNUS|Vi skrev om skuddene. Ikke om dem.|총격에 대해 썼어요. 그들이 아니라요.
+SIRI|Andre skrev om dem.|다른 곳은 그들에 대해 썼죠.
+MAGNUS|Det vet jeg.|알아요.
+SIRI|Det var en dame som ikke torde gå ut av huset i to dager.|이틀 동안 집 밖에 못 나온 부인이 있었어요.
+MAGNUS|Hvorfor?|왜요?
+SIRI|Fordi noen hadde skrevet at «de» sto bak.|"그들"이 배후라고 누가 썼으니까요.
+SANDER|Hvem skrev det?|누가 썼죠?
+SIRI|Ingen vet. Men mange trodde det.|아무도 몰라요. 하지만 많이들 믿었어요.
+SANDER|Og da politiet sa at det var en norsk mann?|경찰이 노르웨이 남성이라고 했을 때는요?
+SIRI|Da var det for sent. Folk glemmer rettelser.|이미 늦었죠. 사람들은 정정을 잊어요.
+MAGNUS|Det stemmer. Vi har forskning på det.|맞아요. 그에 대한 연구가 있어요.
+SIRI|Dere har forskning. Vi har en nabo som ikke hilser lenger.|당신들은 연구가 있죠. 우리는 인사를 안 하게 된 이웃이 있고요.
+MAGNUS|Det er en sterk setning.|강한 말이네요.
+SIRI|Det er ikke en setning. Det er hverdagen vår.|문장이 아니에요. 우리의 일상이에요.
+MAGNUS|Beklager.|죄송합니다.
+SIRI|Det hjelper ikke å beklage.|사과해도 도움이 안 돼요.
+MAGNUS|Nei. Men jeg mener det.|네. 하지만 진심이에요.
+SIRI|Hva vil dere ha fra meg?|저한테서 원하는 게 뭐죠?
+MAGNUS|Det du vil fortelle.|말하고 싶은 것요.
+SIRI|Jeg vil fortelle at dette er en vanlig by med vanlige folk.|이곳은 평범한 사람들이 사는 평범한 도시라고 말하고 싶어요.
+MAGNUS|Det skal stå.|그건 실을게요.
+SIRI|Og at ingen skal stå til ansvar for noe de ikke har gjort.|그리고 하지 않은 일에 대해 아무도 책임지지 않아야 한다고요.
+MAGNUS|Det også.|그것도요.
+## 장면 B — 이름 없이
+SIRI|Dere må forstå at mange ikke vil snakke.|많은 사람이 말하고 싶어 하지 않는다는 걸 이해하셔야 해요.
+SANDER|Det forstår vi.|이해해요.
+SIRI|Noen har blitt ringt til midt på natten.|한밤중에 전화받은 사람도 있어요.
+SANDER|Av hvem?|누구한테요?
+SIRI|Ukjente. De sa ikke noe. De pustet bare.|모르는 사람요. 말은 안 하고 숨소리만 냈어요.
+SANDER|Har dere meldt det?|신고했나요?
+SIRI|Noen har. Politiet tok det alvorlig.|일부는요. 경찰이 심각하게 받아들였어요.
+MAGNUS|Det er godt å høre.|다행이네요.
+SIRI|Men det er ikke nok.|하지만 충분하진 않아요.
+MAGNUS|Hva trengs?|뭐가 필요하죠?
+SIRI|At dere ikke bare kommer når noe skjer.|뭔가 일어날 때만 오지 않는 것요.
+MAGNUS|Det er en rettferdig kritikk.|정당한 비판이네요.
+SIRI|Det er ikke kritikk. Det er en invitasjon.|비판이 아니에요. 초대예요.
+MAGNUS|Til hva?|무슨 초대요?
+SIRI|Til å komme på en vanlig tirsdag.|평범한 화요일에 오라는 거예요.
+MAGNUS|Jeg skal komme.|가겠습니다.
+SIRI|Lov?|약속해요?
+MAGNUS|Lov.|약속해요.
+SIRI|Du kan ta med datteren din.|따님도 데려와도 돼요.
+MAGNUS|Hvordan vet du at jeg har en datter?|제게 딸이 있는 건 어떻게 아세요?
+SIRI|Jeg leste profilen din.|당신 프로필을 읽었어요.
+MAGNUS|Du har gjort leksene dine.|숙제를 하셨네요.
+SIRI|Det er vi som blir nødt til.|우린 그래야만 하니까요.
+## 장면 C — 회의
+INGER|Hva sier hun?|뭐라고 하나요?
+MAGNUS|At rettelser blir glemt.|정정은 잊힌다고요.
+INGER|Det vet vi.|알죠.
+MAGNUS|Men hun sier også at vi ikke kommer før noe skjer.|하지만 우리가 뭔가 일어나기 전에는 오지 않는다고도 해요.
+INGER|Det er sant.|맞는 말이네요.
+MAGNUS|Jeg vil gjøre noe med det.|그걸 바꾸고 싶어요.
+INGER|Hva?|뭘요?
+MAGNUS|En serie. Om hverdagen. Ikke om krisen.|연재요. 위기가 아니라 일상에 대해서요.
+INGER|Hvem skal skrive den?|누가 쓰죠?
+MAGNUS|Jeg og Sander.|저와 샌더요.
+INGER|Og Mathias?|마티아스는요?
+MAGNUS|Mathias tar fotografiene.|마티아스가 사진을 맡아요.
+INGER|Det er en plan.|계획이네요.
+MAGNUS|Jeg trenger bare tid.|시간만 있으면 돼요.
+INGER|Jeg skal gi deg tid.|시간을 줄게요.
+TONE|Og kommentarfeltet?|그리고 댓글란은요?
+INGER|Vi stenger det på de tre sakene.|그 기사 셋에는 닫죠.
+TONE|Jeg skal moderere resten selv.|나머지는 제가 직접 관리할게요.
+INGER|Du trenger hjelp.|도움이 필요할 거예요.
+TONE|Jeg har to studenter.|학생 둘이 있어요.
+INGER|Bra.|좋아요.
+TONE|Reglene er enkle. Ingen generalisering. Ingen oppfordring til vold. Ingen navn.|규칙은 간단해요. 일반화 금지. 폭력 선동 금지. 실명 금지.
+INGER|Skriv det på en side.|한 쪽에 적어요.
+TONE|Halv side.|반 쪽요.
+INGER|Du lærer.|배우네요.
+## 장면 D — 밤
+EMILIE|Pappa, jeg hørte at det var folk som ble stygt behandlet.|아빠, 어떤 사람들이 못되게 대접받았다고 들었어.
+MAGNUS|Ja. Uten grunn.|응. 이유도 없이.
+EMILIE|På skolen sa en gutt noe.|학교에서 한 남자애가 뭐라고 했어.
+MAGNUS|Hva sa han?|뭐라고 했는데?
+EMILIE|Det vil jeg ikke gjenta.|되풀이하고 싶지 않아.
+MAGNUS|Det er greit.|괜찮아.
+EMILIE|Jeg sa at det var feil. Og at han skulle slutte.|틀렸다고 말했어. 그만하라고도.
+MAGNUS|Det var modig.|용감했네.
+EMILIE|Det var ikke modig. Det var bare riktig.|용감한 게 아니라 그냥 옳은 거였어.
+MAGNUS|Det er det samme noen ganger.|가끔은 같아.
+EMILIE|Du sier det samme som Kenneth.|케네스랑 같은 말 하네.
+MAGNUS|Hvem?|누구?
+EMILIE|Ingenting. Jeg leste notatene dine.|아무것도 아냐. 아빠 메모를 읽었어.
+MAGNUS|Emilie.|에밀리.
+EMILIE|Jeg la dem tilbake.|제자리에 놨어.
+MAGNUS|Det er et brudd på kildevernet.|그건 취재원 보호 위반이야.
+EMILIE|Jeg skal ikke fortelle det videre.|누구한테도 말 안 할게.
+MAGNUS|Det er nesten like ille.|그것도 거의 똑같이 나빠.
+EMILIE|Beklager, pappa.|미안해, 아빠.
+MAGNUS|Jeg tar notatene med meg nå.|이제 메모는 가져갈 거야.
+EMILIE|Greit.|알겠어.
+EMILIE|Skal jeg få lov til å møte Siri en dag?|언젠가 시리 씨를 만나도 될까?
+MAGNUS|Hvis hun vil. Jeg spør henne.|그분이 원하면. 내가 물어볼게.
+EMILIE|Hvorfor?|왜냐고?
+EMILIE|Fordi jeg vil vite hvordan det er.|어떤지 알고 싶으니까.
+MAGNUS|Du vil bli en god journalist.|넌 좋은 기자가 될 거야.
+EMILIE|Jeg vil ikke bli journalist.|기자 안 될 거야.
+MAGNUS|Nei?|그래?
+EMILIE|Jeg vil bli lege.|의사가 될 거야.
+MAGNUS|Det er også bra.|그것도 좋지.
+EMILIE|Du sa det raskt.|빨리 말하네.
+MAGNUS|Jeg har lært av deg.|너한테 배웠지.
+EMILIE|Hva da?|뭘?
+MAGNUS|Å ikke ville bestemme.|결정하려 하지 않는 법.
+#WORDS
+rykte (et)|소문|rykter
+kommentarfelt (et)|댓글란|kommentarfeltet
+moderere|관리·중재하다|moderere
+rettelse (en)|정정|rettelser
+hverdag (en)|일상|hverdagen
+kultursenter (et)|문화센터|kultursenter
+oppfordring (en)|선동, 권유|oppfordring
+vold (en)|폭력|vold
+beklage|사과하다, 유감이다|Beklager
+invitasjon (en)|초대|invitasjon
+rammes|타격받다|rammes
+nabo (en)|이웃|nabo
+profil (en)|프로필|profilen
+brudd (et)|위반, 파열|brudd
+#GRAMMAR
+### 1. 수동태 blir + p.p.
+- `Rettelser blir glemt.` (턴 {T:rettelser blir glemt}) — `blir + 과거분사`: 동작 수동.
+- `De ble delt tusenvis av ganger.` — 과거 수동.
+
+### 2. 정정·사과
+- `Beklager.` (턴 {T:Beklager.}) — 짧은 사과. `Jeg mener det`로 진심 보강.
+- `Det hjelper ikke å beklage.` — 가주어 `det` + 부정사.
+
+### 3. 의무 `blir nødt til`
+- `Det er vi som blir nødt til.` (턴 {T:blir nødt til}) — 어쩔 수 없이 ~해야 한다.
+#EXPR
+Folk glemmer rettelser.|사람들은 정정을 잊어요.|정정의 한계를 말할 때|glemmer rettelser
+Det er ikke en setning. Det er hverdagen vår.|문장이 아니라 우리의 일상이에요.|말의 무게를 정정할 때|hverdagen vår
+Det er ikke kritikk. Det er en invitasjon.|비판이 아니라 초대예요.|상대의 의도를 풀어 줄 때|en invitasjon
+Du har gjort leksene dine.|숙제를 하셨군요.|준비된 상대에게|gjort leksene dine
+Det er vi som blir nødt til.|우린 그래야만 해요.|구조적 강제를 말할 때|blir nødt til
+Ingen skal stå til ansvar for noe de ikke har gjort.|하지 않은 일의 책임은 아무도 지지 않아요.|집단 낙인을 반박할 때|stå til ansvar
+Det hjelper ikke å beklage.|사과해도 도움이 안 돼요.|사과에 대한 반응|hjelper ikke å beklage
+Det var ikke modig. Det var bare riktig.|용감한 게 아니라 옳은 거였어요.|겸손하게 말할 때|bare riktig
+Jeg tar notatene med meg.|메모는 가져가겠어요.|보안을 위해|tar notatene med meg
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Rettelser blir glemt.`
+2. `Det er ikke kritikk. Det er en invitasjon.`
+3. `Det var ikke modig. Det var bare riktig.`
+
+**바꿔 말하기**
+- `X blir glemt / delt / sendt` → 3문장.
+#NEXT
+6부 13화 「청문」 — 국회 청문회와 책임의 분산. 총격 대응 실패에 대해 PST·경찰·정부가 서로 책임을 미루는 가운데, 마그누스는 청문회장에서 방청한다.

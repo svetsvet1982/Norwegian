@@ -156,3 +156,9 @@
 - 81 Politimester Åse Rustad: siktet 41 år, norsk, Oslo; ikke navngitt. PST-talsperson Martin Bakke: siktede var kjent for PST fra tidligere sak (avsluttet). Inger: ingen navn, ingen tolkning. Tor Arnes kilde «Bjørn» (tidl. analyseenhet): dissens-rutine; sak avsluttet for 14 mnd siden; avdelingsleder = den som overtok etter Ragnhild. Sander: avslått innsynskrav 2023/4471.
 - 82 Anonym betjent Ida: PST-varsel for 14 mnd siden sendt til gammel felles postkasse (før politireformen), ikke lest. Ekspert Eirik Holm: gråsone, «falle mellom to stoler», tre rapporter uten oppfølging. Plan: spør PST/politi (24 t frist, 3 spørsmål). Emilie: kamille.
 - 83 Arkivet: Magnus' artikkel 14. okt 2014 «PST: Ingen konkret trussel mot Norge» (én kilde). Inger (da nyhetsredaktør) stoppet en historie (ikke nok bekreftet; PST hadde fått tips 4 uker før mann med gassflaske). Sander: frasen «ingen konkret trussel» i 45 artikler siden 2010; graf. Tone: selvransakelsesartikkel; Inger skriver selv.
+
+## ep84–87 (6부 9–12화)
+- ep84: 경찰 «개조된 권총, 일련번호 제거». Sander: 판결 6건, 발칸 출신·스웨덴 경유(방법은 비공개). Roar Sunde(퇴직 세관 간부, 36년): 화물차 1/20 검사, «Risikoanalyse og magefølelse». 규칙: 방법(fremgangsmåte)은 쓰지 않는다. Emilie "Jeg skal bli hjemme."
+- ep85: Kenneth(24, 전직 갱 가담자, 동생 때문에 탈퇴): «Det finnes ingen butikk. Det er bare folk.» 경찰 Hilde Brenna: «Det er ikke en kultur. Det er et marked.» / «Det er ikke lovverket som mangler.» 기사 제목 «Det finnes ingen butikk», 가해자와 갱의 연결은 쓰지 않음.
+- ep86: 법안(감시 확대), 의견수렴 2주. 국가비서관 Ola Berg; 변호사 Kari Sør «Lover laget i frykt blir stående». Inger 사설. Nora와 통화(전처). Emilie «Jeg har ikke noe å skjule.»
+- ep87: 문화센터 대표 Siri Molland, 댓글란 3건 닫음, Tone moderering 규칙. Magnus "평범한 화요일에 오라" 약속. Emilie은 의사가 되고 싶다; 아빠 메모를 몰래 읽음(취재원 보호 문제).
