@@ -36,3 +36,7 @@
 - 12화(화): 청 측 법무법인 서신(4쪽, "bevisst praksis" 인상, 영업일 5일 내 철회 요구·PFU/소송 시사). 토네가 목요일까지 반박 답신. 청이 innsyn 10건을 "organinternt"로 거부 → 부처에 klage + 시민옴부즈맨 준비. 청 문서과 **Bjørn**이 "경영진 지시"를 흘림. 통제위가 장관·청장 redegjørelse 요청 의결(10일 기한, 다수결). 샌더가 공개 기록에서 2019년 3분기 "ekstern bistand, prosessgjennomgang" 청구서 180만 NOK, 하단에 **"L.P."**(발신자 가려짐) 발견 — Inger에게는 아직 비밀.
 - 13화(수): 에밀리와 저녁. Linn 할머니에게 아우네 번호 전달(200,000 NOK 초과 환수). 마그누스는 해리 홀레를 "풀어 쓴 말"로만 언급(직접 인용 없음). 란디 문자: 목요일 12시 Deichman 4번 서가 "생물학 뒤" 3부.
 - 진행: 14 내부 문서(목) → 15 두 번째 보도.
+
+## 해리 홀레 원문 참고 (사용자 제공)
+- 원문 텍스트는 스크래치패드(`hh/`)에만 보관, 저장소에는 넣지 않는다. 8권: Kakerlakkene, Snømannen, Panserhjerte, Frelseren, Marekors, Nemesis? 아님 — Nattens (제공분: Kakerlakkene, Marekors, Sorgenfri, Torst, Nådeskudd, Frelseren, Panserhjerte, Snømannen).
+- 인용 규칙: 장면당 한 문장 이내, 원문 대조 후 정확히 옮기고 출처(책명)를 에피소드에 표기. 확인되지 않은 문장은 풀어 쓰기만 한다.
