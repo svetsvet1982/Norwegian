@@ -1,0 +1,192 @@
+#META
+part: 7부 「Smuglerne」
+num: 2
+title: 허가 서류 (Tillatelsen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 외무부 허가과 공무원 카트리네 홀름(KATRINE) · 전직 세관원 로아르(ROAR) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 열람 청구로 받은 수출 허가 서류 묶음. 최종 사용자 증명서(sluttbrukererklæring)의 서명란이 같은 필체로 반복되고, 날짜는 모두 같은 주에 몰려 있다. 샌더와 트리네는 형식은 완벽하지만 내용이 비어 있다고 판단한다. 외무부 공무원은 «절차는 따랐다»고만 말한다. 마그누스는 «서류는 항상 맞다»는 로아르의 말을 떠올린다.
+goal: ① 서류·허가 어휘 ② 이상 패턴을 가리키는 표현 ③ 비교급·최상급 ④ 형식과 실질의 구분
+phon: 서류를 한 장씩 넘기는 신중한 어조
+culture: 노르웨이의 무기 수출은 외무부 허가가 필요하고, 수입국의 **sluttbruker**(최종 사용자)가 재수출하지 않겠다는 증명서가 요구된다. 그러나 현지 확인은 제한적이다(턴 {T:sluttbruker}).
+#TURNS
+## 도입 — 서류 더미
+SANDER|Innsynet kom.|열람 자료가 왔어요.
+MAGNUS|Hvor mye?|얼마나요?
+SANDER|Fire hundre og tolv sider.|412쪽이에요.
+MAGNUS|Det er mye.|많네요.
+TRINE|Det er mindre enn jeg trodde.|생각보다 적어요.
+SANDER|Vi starter med hvert land.|국가별로 시작하죠.
+MAGNUS|Hvordan sorterer vi?|어떻게 분류하죠?
+SANDER|Etter dato. Så etter mottaker.|날짜순으로요. 그다음 수신자별로요.
+MAGNUS|Gjør det.|그러세요.
+TRINE|Jeg tar de første hundre.|저는 처음 백 쪽 맡을게요.
+SANDER|Jeg tar de neste.|저는 다음 걸요.
+## 장면 A — 서명란
+SANDER|Se på denne.|이걸 봐요.
+MAGNUS|Hva?|뭐죠?
+SANDER|Underskriften. Den er nesten identisk på ni erklæringer.|서명이요. 증명서 아홉 장에서 거의 똑같아요.
+MAGNUS|Ni forskjellige land?|아홉 나라가 다 다른 건가요?
+SANDER|Tre land. Ni dokumenter.|세 나라. 문서 아홉 장이요.
+MAGNUS|Forskjellige personer?|서로 다른 사람들이죠?
+SANDER|Ifølge navnetrekket, ja.|서명 이름란에 따르면요.
+MAGNUS|Men samme hånd.|하지만 같은 필체.
+SANDER|Det ser slik ut.|그렇게 보여요.
+TRINE|Det kan skyldes en kopimaskin.|복사기 때문일 수 있어요.
+SANDER|Det kan også skyldes at noen har skrevet dem.|누군가 직접 썼기 때문일 수도 있고요.
+MAGNUS|Vi sier ikke det.|그렇게는 말하지 않아요.
+SANDER|Vi sier ikke det.|말하지 않아요.
+TRINE|Vi sier at de ligner.|비슷하다고만 해요.
+MAGNUS|Og datoene?|날짜는요?
+SANDER|Alle ni er datert i samme uke.|아홉 장 모두 같은 주에 날짜가 적혀 있어요.
+MAGNUS|Ni dokumenter, tre land, én uke.|문서 아홉 장, 세 나라, 한 주.
+SANDER|Ja.|네.
+TRINE|For raskt.|너무 빨라요.
+MAGNUS|Hvor lang tid bør det ta?|보통 얼마나 걸려야 하죠?
+TRINE|Uker. Noen ganger måneder.|몇 주요. 때로는 몇 달이요.
+MAGNUS|Fordi de må inn gjennom ambassader.|대사관을 거쳐야 하니까요.
+TRINE|Ja. Og stemples.|네. 그리고 도장도 받아야 하고요.
+SANDER|Alle er stemplet.|전부 도장이 찍혀 있어요.
+MAGNUS|Av hvem?|누가 찍었죠?
+SANDER|Av en ambassade. Samme stempel.|대사관이요. 같은 도장이에요.
+SANDER|Ja.|네.
+## 장면 B — 외무부
+KATRINE|Holm.|홀름입니다.
+MAGNUS|Magnus Halvorsen i Hovedstadsposten.|"수도신문"의 마그누스 할보르센입니다.
+KATRINE|Jeg har fått mailen din.|메일 받았어요.
+MAGNUS|Jeg har noen spørsmål om sluttbrukererklæringer.|최종 사용자 증명서에 대해 몇 가지 묻고 싶어요.
+KATRINE|Det er en standardprosess.|표준 절차입니다.
+MAGNUS|Hvordan kontrolleres de?|어떻게 검증됩니까?
+KATRINE|Vi vurderer dokumentasjonen.|서류를 심사합니다.
+MAGNUS|Og stedet?|현지는요?
+KATRINE|Vi kan ikke reise rundt og sjekke hver gang.|매번 가서 확인할 순 없습니다.
+MAGNUS|Hvor ofte reiser dere?|얼마나 자주 가십니까?
+KATRINE|Det har jeg ikke tall på.|수치는 없습니다.
+MAGNUS|Har dere gjort det i det hele tatt?|한 번이라도 하셨나요?
+KATRINE|Det er vanskelig å si.|말하기 어렵습니다.
+MAGNUS|Ni dokumenter i en uke. Er det vanlig?|한 주에 서류 아홉 장. 흔한가요?
+KATRINE|Det kan skje.|있을 수 있습니다.
+MAGNUS|Er det dere som godkjenner?|승인은 귀 부처가 합니까?
+KATRINE|Vi gir tillatelse ut fra en samlet vurdering.|종합적 판단에 따라 허가합니다.
+MAGNUS|Av hvem?|누구의 판단이죠?
+KATRINE|Av saksbehandleren. Og avdelingen.|담당자와 부서입니다.
+MAGNUS|Navn?|이름은요?
+KATRINE|Jeg kan ikke oppgi det.|말씀드릴 수 없습니다.
+MAGNUS|Er prosessen fulgt?|절차는 지켜졌습니까?
+KATRINE|Ja. Prosessen er fulgt.|네. 절차는 지켜졌습니다.
+MAGNUS|Er det nok?|그걸로 충분합니까?
+KATRINE|Det er det regelverket krever.|규정이 요구하는 만큼입니다.
+MAGNUS|Takk, Katrine.|고맙습니다, 카트리네.
+KATRINE|Du har gjort leksene dine.|숙제를 해 오셨네요.
+MAGNUS|Det prøver vi.|노력합니다.
+KATRINE|Det er ikke alle som gjør.|다들 그러진 않죠.
+MAGNUS|Er det en kompliment?|칭찬인가요?
+KATRINE|Det er en observasjon.|관찰입니다.
+## 장면 C — 로아르
+ROAR|Sunde.|순데입니다.
+MAGNUS|Roar, jeg har en ting jeg vil vise deg.|로아르, 보여 드릴 게 있어요.
+ROAR|Jeg kommer til byen i morgen.|내일 시내에 가요.
+MAGNUS|Kafe?|카페요?
+ROAR|Nei. Et sted med bord.|아니요. 탁자 있는 곳으로요.
+MAGNUS|Biblioteket.|도서관요.
+ROAR|Bra.|좋아요.
+MAGNUS|Her er ni dokumenter. Alle er stemplet.|문서 아홉 장이에요. 전부 도장이 찍혀 있어요.
+MAGNUS|Hva ser du?|뭐가 보이세요?
+ROAR|Det er pent.|말끔하네요.
+MAGNUS|Pent?|말끔하다고요?
+ROAR|For pent. Ekte stempler er sjelden så like.|너무 말끔해요. 진짜 도장은 이렇게 똑같지 않아요.
+MAGNUS|Det kan være kopier.|복사본일 수 있죠.
+ROAR|Kopier gir tydelige kanter. Se her.|복사본은 가장자리가 분명해요. 여기 보세요.
+ROAR|Men jeg skal ikke si mer. Jeg er ingen ekspert på stempler.|하지만 더 말하진 않겠어요. 도장 전문가가 아니니까요.
+MAGNUS|Hvem er?|누가 전문가죠?
+ROAR|Finn en dokumentekspert. Ikke en jeg anbefaler. Finn en selv.|문서 감정가를 찾으세요. 제가 추천하는 사람 말고 직접 찾으세요.
+MAGNUS|Hvorfor ikke?|왜요?
+ROAR|Fordi det blir bedre da.|그게 더 나아서요.
+MAGNUS|Det forstår jeg.|이해해요.
+ROAR|Papirene er alltid riktige. Til noen ser på dem lenge nok.|서류는 항상 맞아요. 누군가 충분히 오래 들여다볼 때까지는요.
+MAGNUS|Det er en ny setning.|새 문장이네요.
+ROAR|Jeg lærer av deg.|당신에게 배우죠.
+MAGNUS|Hva skjer nå?|이제 어떻게 되죠?
+ROAR|Nå venter vi. Og ser etter flere.|이제 기다려요. 더 많은 걸 찾죠.
+## 장면 D — 편집회의
+INGER|Hva har vi?|뭐가 있죠?
+SANDER|Ni dokumenter. Mulig falske stempler.|문서 아홉 장. 도장이 가짜일 수 있어요.
+INGER|«Mulig».|"일 수 있다".
+SANDER|Ja. Vi har ikke bevist noe.|네. 입증한 건 없어요.
+INGER|Hva er neste steg?|다음 단계는요?
+TRINE|En sakkyndig. Jeg kjenner en i Bergen.|감정가요. 베르겐에 한 명 알아요.
+INGER|Er hun uavhengig?|독립적인가요?
+TRINE|Ja. Og hun er ikke billig.|네. 그리고 싸지 않아요.
+INGER|Hvor mye?|얼마나요?
+TRINE|Femten tusen.|1만 5천요.
+INGER|Greit. Bestill.|좋아요. 의뢰하세요.
+TRINE|Takk.|감사합니다.
+INGER|Hva sier juristene?|법무팀은 뭐라고 해요?
+MAGNUS|At vi ikke skal bruke ordet «forfalsket» før vi har en rapport.|보고서가 나오기 전엔 "위조"라는 단어를 쓰지 말라고요.
+INGER|Enig.|동의해요.
+MAGNUS|Vi sier «bemerkelsesverdige likheter».|"주목할 만한 유사성"이라고 해요.
+INGER|Det er tamt.|밋밋하네요.
+MAGNUS|Det er trygt.|안전해요.
+INGER|Jeg liker ikke trygt.|안전한 건 싫어요.
+MAGNUS|Du liker riktig.|옳은 걸 좋아하죠.
+INGER|Ja. Og noen ganger er det det samme.|네. 그리고 가끔은 같은 거죠.
+## 장면 E — 밤
+EMILIE|Pappa, hva er en sluttbruker?|아빠, 최종 사용자가 뭐야?
+MAGNUS|Den som til slutt bruker noe.|마지막에 뭔가를 쓰는 사람.
+EMILIE|Som meg og en pizza?|나랑 피자 같은 거?
+MAGNUS|Omtrent. Du er sluttbruker av pizza.|비슷해. 넌 피자의 최종 사용자지.
+EMILIE|Og du er sluttbruker av te.|아빠는 차의 최종 사용자고.
+MAGNUS|Ja.|응.
+EMILIE|Men i ditt tilfelle er det noe farligere.|아빠 경우엔 더 위험한 거잖아.
+MAGNUS|Det er det. Men ikke for meg.|맞아. 하지만 나한테는 아니야.
+EMILIE|For hvem da?|그럼 누구한테?
+MAGNUS|For dem som ikke vet hvem som bruker det.|누가 쓰는지 모르는 사람들한테.
+EMILIE|Det høres skummelt ut.|으스스하게 들려.
+EMILIE|Skal du være forsiktig?|조심할 거야?
+MAGNUS|Det skal jeg.|그럴 거야.
+EMILIE|Du sier «jeg skal» som en som ikke skal.|아빠는 "그럴 거야"를 안 그럴 사람처럼 말해.
+MAGNUS|Jeg skal virkelig.|정말로 그럴 거야.
+#WORDS
+sluttbruker (en)|최종 사용자|sluttbruker
+underskrift (en)|서명|Underskriften
+stempel (et)|도장|stempel
+ambassade (en)|대사관|ambassader
+saksbehandler (en)|담당자|saksbehandleren
+regelverk (et)|규정|regelverket
+dokumentasjon (en)|서류, 문서|dokumentasjonen
+forfalsket|위조된|forfalsket
+sakkyndig (en)|감정가, 전문가|sakkyndig
+bemerkelsesverdig|주목할 만한|bemerkelsesverdige
+identisk|동일한|identisk
+godkjenne|승인하다|godkjenner
+innsyn (et)|열람|Innsynet
+#GRAMMAR
+### 1. 비교급
+- `Det er mindre enn jeg trodde.` (턴 {T:mindre enn jeg trodde}) — `mindre enn`: ~보다 적은.
+- `For pent.` (턴 {T:For pent}) — `for + 형용사`: 지나치게.
+
+### 2. 부사 `omtrent`·`nesten`
+- `nesten identisk` (턴 {T:nesten identisk}) — 거의.
+- `Omtrent.` — 대략 그렇다.
+
+### 3. 의무 / 금지
+- `Vi skal ikke bruke ordet «forfalsket».` (턴 {T:ikke skal bruke ordet}) — `skal ikke`: 금지의 합의.
+#EXPR
+Det er for pent.|너무 말끔해요.|위조를 의심할 때|For pent
+Papirene er alltid riktige. Til noen ser på dem lenge nok.|서류는 항상 맞아요. 누군가 오래 들여다보기 전까지는요.|서류 검증의 한계를 말할 때|lenge nok
+Vi sier at de ligner.|비슷하다고만 말해요.|판단을 유보할 때|de ligner
+Prosessen er fulgt.|절차는 지켜졌어요.|공무원의 공식 답변|Prosessen er fulgt
+Det er det regelverket krever.|규정이 요구하는 만큼이에요.|책임을 규정에 돌릴 때|regelverket krever
+Det er ikke en kompliment. Det er en observasjon.|칭찬이 아니라 관찰이에요.|사무적인 어조로|en observasjon
+Jeg liker ikke trygt.|안전한 건 싫어요.|편집장의 성향|ikke trygt
+Du liker riktig.|옳은 걸 좋아하죠.|농담 섞인 답변|Du liker riktig
+Ikke bevist noe.|입증한 게 없어요.|확인 전 단계에서|bevist noe
+Finn en selv.|직접 찾으세요.|취재원 독립성을 말할 때|Finn en selv
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er for pent.`
+2. `Prosessen er fulgt.`
+3. `Jeg liker ikke trygt.`
+
+**바꿔 말하기**
+- `For + 형용사` → for raskt, for pent, for stille 3문장.
+#NEXT
+7부 3화 「엔지니어」 — 내부고발자가 만나자고 한다. Fjellvik 생산 라인의 전직 엔지니어가 샌더에게 암호화 메일을 보낸다. 마그누스는 «이번에도 이름이 사라질 수 있다»는 위험을 설명한다.

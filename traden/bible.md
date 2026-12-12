@@ -167,3 +167,9 @@
 - ep88: 국회 청문회. PST 청장 Marianne Krog «ansvaret ikke tydelig plassert»; 경찰청장 Lars «rutiner»; 장관 «ansvar, men ikke for noe». Sander의 표. Emilie: «ingen sa jeg».
 - ep89: 추모 특집 «De som er savnet». Marit(카스페르 실명·사진), Sverre(«En ung kvinne»). Hole 인용(Frelseren): «Det er første gang jeg hører deg prioritere de levende foran de døde.» (인용 슬롯 6부 14화 사용 완료). Emilie는 의사가 되고 싶다.
 - ep90: 법정 기록에 탄약 로트 «7-19-C»; Fjellvik 2021 수출보고서에 중동 수출·sluttbrukererklæring; 경찰 Linn Vest 확인·부인 모두 거절; Roar «Papirene er alltid riktige»; 변호사 Øyvind Stor; Inger가 8주 부여(매주 보고). Emilie: 일요일에 쉬겠다 약속.
+
+## ep91–94 (7부 1–4화)
+- ep91: 팀: Magnus, Sander, Jon Erik(돈), 트리네 솔하임(해운·금융 기자, 운송 담당), Inger(매주). 벽 문구 «Hypotese er ikke funn.» Fjellvik 수출 3배, «utvalgte markeder»; 신생 해운사 «Nordhavn Frakt»(사서함); 2019 보도자료 사진 간판 «…ordhavn»(«kanskje»). Jon Erik 아버지가 Havnelogistikk 이사 → 이해상충 공개. Emilie 일요일 산책(아케르강).
+- ep92: 열람 412쪽. 증명서 9장·3개국·같은 주·같은 서명/도장 → «bemerkelsesverdige likheter», «forfalsket» 금지. 외무부 Katrine Holm «Prosessen er fulgt». Roar: «Papirene er alltid riktige. Til noen ser på dem lenge nok.» 감정가(베르겐) 15,000 의뢰.
+- ep93: Håkon Berge(52, 전 품질관리 엔지니어, 15년·2년 전 퇴사) — «kassert» 상태 로트를 봤다, 서류 없음, «peker, ikke bevis». Øyvind 규칙 5개.
+- ep94: Sander 위장 «Simen Lunde»(27세로 설정), Havnelogistikk 지원. 신호 «Husk melk»=노랑, «Mamma ringte»=빨강; 15분 후 구출. 누나 Olea에 통화.

@@ -1,0 +1,190 @@
+#META
+part: 7부 「Smuglerne」
+num: 3
+title: 엔지니어 (Ingeniøren)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 전직 품질관리 엔지니어 호콘 베르게(HÅKON, 52) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 에밀리(EMILIE)
+situation: 샌더의 암호화 수신함에 Fjellvik Ammunisjon의 전직 품질관리 엔지니어가 만나자는 메시지를 보낸다. 마그누스와 샌더는 만남 전에 취재원 보호 절차를 정한다. 만남에서 호콘은 «내부 로트 기록상 7-19-C는 폐기 처리로 표시돼 있었다»고 말하지만, 서류를 가지고 오지는 않는다. 그는 «이름이 사라지는 걸 두 번 봤다»며 보호를 요구한다. 마그누스는 내부고발자 보호법의 한계를 솔직히 설명한다.
+goal: ① 내부고발·취재원 보호 어휘 ② 위험 설명 표현 ③ 조건문 `hvis … så` ④ 약속하지 말아야 할 것
+phon: 낮은 목소리, 신중한 어조
+culture: 노르웨이 **varslerlov**(내부고발자 보호 규정)는 직장 내 공개적 신고를 보호하지만, 언론을 통한 외부 폭로의 보호는 요건이 까다롭다(턴 {T:Varslerloven}).
+#TURNS
+## 도입 — 메시지
+SANDER|Magnus, jeg har fått en melding.|마그누스, 메시지를 받았어요.
+MAGNUS|Fra hvem?|누구한테서요?
+SANDER|Via den krypterte innboksen.|암호화 수신함으로요.
+MAGNUS|Hva står det?|뭐라고 쓰여 있죠?
+SANDER|«Jeg har jobbet i Fjellvik. Jeg vil ikke gå til politiet.»|"펠비크에서 일했습니다. 경찰에는 가고 싶지 않습니다."
+MAGNUS|Mer?|더요?
+SANDER|«Jeg har noe jeg ikke kan få ut av hodet.»|"머릿속에서 떠나지 않는 게 있습니다."
+MAGNUS|Det er en vanlig åpning.|흔한 시작이죠.
+SANDER|Han vil møtes.|만나자고 해요.
+MAGNUS|Hvor?|어디서요?
+SANDER|Han foreslår et sted utenfor byen.|시 외곽의 장소를 제안해요.
+MAGNUS|Vi bestemmer stedet.|장소는 우리가 정해요.
+SANDER|Det sa jeg. Han godtok.|그렇게 말했어요. 받아들였어요.
+MAGNUS|Det er et godt tegn.|좋은 신호네요.
+## 장면 A — 준비
+INGER|Hvem er han?|누구죠?
+SANDER|Håkon Berge. Femtito. Ingeniør.|호콘 베르게. 52세. 엔지니어요.
+INGER|Hvor lenge i selskapet?|회사에 얼마나 있었죠?
+SANDER|Femten år. Sluttet for to år siden.|15년요. 2년 전에 그만뒀어요.
+INGER|Hvorfor?|왜요?
+SANDER|Han sier «uenighet». Mer vet jeg ikke.|"의견 충돌"이라고 해요. 그 이상은 몰라요.
+INGER|Er han sjekket?|확인했나요?
+SANDER|Tidligere stilling stemmer. LinkedIn og årsrapport.|이전 직책은 맞아요. 링크드인과 연례 보고서에요.
+MAGNUS|Jeg tar møtet. Sander er med.|제가 만나요. 샌더도 함께요.
+INGER|Og juristen?|법무는요?
+ØYVIND|Jeg har skrevet en liste.|목록을 적어 뒀어요.
+MAGNUS|Les den.|읽어요.
+ØYVIND|Ett. Ikke lov noe du ikke kan holde.|하나. 지킬 수 없는 건 약속하지 마세요.
+MAGNUS|Det vet jeg.|알아요.
+ØYVIND|To. Ikke ta imot dokumenter ved første møte.|둘. 첫 만남에서 문서를 받지 마세요.
+SANDER|Hvorfor ikke?|왜요?
+ØYVIND|Fordi du da kan bli en del av saken.|그러면 당신이 사건의 일부가 될 수 있으니까요.
+MAGNUS|Forstått.|알겠습니다.
+ØYVIND|Tre. Forklar loven ærlig.|셋. 법을 솔직하게 설명하세요.
+MAGNUS|Varslerloven.|내부고발자 보호법요.
+ØYVIND|Ja. Den er svakere enn folk tror.|네. 사람들 생각보다 약해요.
+MAGNUS|Det skal jeg si.|그렇게 말할게요.
+ØYVIND|Fire. Ikke ta opp lyd uten at han vet det.|넷. 그가 모르게 녹음하지 마세요.
+MAGNUS|Jeg gjør ikke det.|안 해요.
+ØYVIND|Fem. Dere må være to.|다섯. 둘이 함께여야 해요.
+MAGNUS|Det er vi.|그럴 겁니다.
+## 장면 B — 만남
+HÅKON|Dere kom.|오셨네요.
+MAGNUS|Magnus Halvorsen. Dette er Sander.|마그누스 할보르센입니다. 이쪽은 샌더예요.
+HÅKON|Jeg vet. Jeg har lest dere.|알아요. 두 분 글 읽었어요.
+MAGNUS|Takk for at du ville møte oss.|만나 줘서 고맙습니다.
+HÅKON|Jeg har tenkt på det i to år.|2년 동안 생각했어요.
+MAGNUS|Du må ikke fortelle noe du ikke er klar til.|준비되지 않은 건 말하지 않아도 돼요.
+HÅKON|Jeg vet. Men jeg vil.|알아요. 하지만 말하고 싶어요.
+MAGNUS|Før du begynner. Jeg må si noe.|시작하기 전에 할 말이 있어요.
+HÅKON|Si det.|하세요.
+MAGNUS|Loven beskytter deg bare delvis.|법은 당신을 부분적으로만 보호해요.
+HÅKON|Hva betyr det?|무슨 뜻이죠?
+MAGNUS|Hvis du varsler internt, er du bedre beskyttet.|내부로 신고하면 더 잘 보호돼요.
+HÅKON|Og hvis jeg går til dere?|그럼 당신들한테 오면요?
+MAGNUS|Da kan du være beskyttet. Men det er ikke sikkert.|보호될 수도 있어요. 하지만 확실하지 않아요.
+HÅKON|Det sa advokaten min også.|제 변호사도 그렇게 말했어요.
+MAGNUS|Du har snakket med en advokat?|변호사와 얘기했어요?
+HÅKON|En time. Det kostet fem tusen.|한 시간요. 5천 들었어요.
+MAGNUS|Det var klokt.|현명했네요.
+HÅKON|Jeg har sett navn forsvinne.|이름이 사라지는 걸 봤어요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+HÅKON|To ganger. Folk som sa fra. Så var de borte.|두 번요. 말을 한 사람들이요. 그러고 나서 사라졌죠.
+MAGNUS|Sluttet de?|그만뒀나요?
+HÅKON|De ble «omorganisert».|"조직 개편"됐죠.
+MAGNUS|Hva ville du fortelle?|무슨 얘기를 하고 싶었죠?
+HÅKON|At det finnes et system for batcher. Hver batch har en status.|배치 시스템이 있다는 거요. 배치마다 상태가 있어요.
+MAGNUS|Hva slags status?|어떤 상태요?
+HÅKON|Godkjent. Kassert. Under behandling.|승인. 폐기. 처리 중.
+MAGNUS|Og?|그리고요?
+HÅKON|Jeg så ett parti stå som «kassert».|한 로트가 "폐기"로 되어 있는 걸 봤어요.
+MAGNUS|Hvilket?|어느 거요?
+HÅKON|Jeg husker ikke tallet.|번호는 기억이 안 나요.
+MAGNUS|Er du sikker?|확실해요?
+HÅKON|På «kassert». Ikke på tallet.|"폐기"는요. 번호는 아니고요.
+MAGNUS|Og hva skjedde med det?|그 로트는 어떻게 됐죠?
+HÅKON|Det vet jeg ikke. Jeg sluttet før det.|몰라요. 그 전에 그만뒀어요.
+MAGNUS|Har du noe skriftlig?|서면 자료가 있나요?
+HÅKON|Jeg har ikke tatt noe med meg.|가져온 건 없어요.
+MAGNUS|Det er bra.|잘했어요.
+HÅKON|Hvorfor?|왜요?
+MAGNUS|Fordi du slipper å forklare hvordan.|어떻게 가져왔는지 설명하지 않아도 되니까요.
+HÅKON|Jeg tenkte likevel at det var feil.|그래도 틀렸다고 생각했어요.
+MAGNUS|Hva?|뭐가요?
+HÅKON|At jeg bare gikk.|그냥 나와 버린 거요.
+## 장면 C — 보호
+SANDER|Hva tror du?|어떻게 생각해요?
+MAGNUS|At han snakker sant.|그가 진실을 말한다고요.
+SANDER|Vi har ikke noe skriftlig.|서면은 없어요.
+MAGNUS|Nei. Og vi trenger det.|네. 그리고 필요해요.
+SANDER|Hvordan?|어떻게요?
+MAGNUS|Vi finner det andre steder.|다른 곳에서 찾아요.
+SANDER|Fra han?|그에게서요?
+MAGNUS|Ikke fra han. Aldri fra han.|그에게서가 아니에요. 절대로요.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Fordi han er den eneste som kan miste jobben to ganger.|그가 일자리를 두 번 잃을 수 있는 유일한 사람이니까요.
+SANDER|Han har allerede mistet den.|이미 잃었는데요.
+MAGNUS|Han kan miste ryktet.|평판을 잃을 수 있어요.
+SANDER|Og friheten.|자유도요.
+MAGNUS|Hvis vi gjør noe galt.|우리가 잘못하면요.
+SANDER|Så hva gjør vi?|그럼 어떻게 하죠?
+MAGNUS|Vi bruker ham som peker. Ikke som bevis.|그를 증거가 아니라 방향 지시자로 써요.
+SANDER|En peker.|방향 지시자.
+MAGNUS|Han peker på hvor vi skal lete.|어디를 찾아야 하는지 가리켜 주는 사람이에요.
+SANDER|Og hva skal vi lete etter?|그리고 무엇을 찾아야 하죠?
+MAGNUS|Et register. En logg. En rapport.|등록부, 기록, 보고서요.
+SANDER|Alt det finnes i selskapet.|전부 회사 안에 있어요.
+MAGNUS|Og noe finnes utenfor.|그리고 일부는 밖에 있어요.
+SANDER|Hos tilsynet.|감독 기관에요.
+MAGNUS|Hos revisoren.|회계감사인한테요.
+SANDER|Hos transportøren.|운송업체한테요.
+MAGNUS|Det er tre steder.|세 군데네요.
+## 장면 D — 밤
+MAGNUS|Inger, jeg har en rapport.|인게르, 보고드릴 게 있어요.
+INGER|Kjør på.|말해요.
+MAGNUS|Han bekrefter at parti-systemet finnes. Og at ett parti sto som kassert.|배치 시스템이 있고, 한 로트가 폐기로 표시돼 있었다고 확인해요.
+INGER|Men ingen papirer.|하지만 서류는 없죠.
+MAGNUS|Ingen.|없어요.
+INGER|Og du lovte ham ingenting.|그리고 아무것도 약속하지 않았고요.
+MAGNUS|Ingenting.|아무것도요.
+INGER|Bra.|좋아요.
+MAGNUS|Han spurte om beskyttelse.|보호에 대해 물었어요.
+INGER|Hva sa du?|뭐라고 했어요?
+MAGNUS|At vi gjør alt vi kan. Og at det ikke er alt.|우리가 할 수 있는 건 다 한다고, 하지만 그게 전부는 아니라고요.
+INGER|Det er ærlig.|솔직하네요.
+MAGNUS|Det er det eneste jeg kan si.|제가 말할 수 있는 건 그것뿐이에요.
+INGER|Du er blitt bedre til dette.|이 일에 능숙해졌네요.
+MAGNUS|Jeg er blitt eldre.|나이가 든 거예요.
+INGER|Det er det samme.|같은 거죠.
+MAGNUS|Jeg går hjem.|집에 갈게요.
+INGER|Kyss Emilie fra meg.|에밀리에게 안부 전해요.
+MAGNUS|Det gjør jeg ikke.|그건 안 해요.
+INGER|Hils da.|그럼 안부만요.
+MAGNUS|Det gjør jeg.|그건 할게요.
+#WORDS
+varsler (en)|내부고발자|varsler
+batch (en)|배치, 생산분|batcher
+kassert|폐기된|kassert
+ingeniør (en)|엔지니어|Ingeniør
+uenighet (en)|의견 충돌|uenighet
+omorganisere|조직 개편하다|omorganisert
+beskyttelse (en)|보호|beskyttelse
+beskytte|보호하다|beskytter
+peker (en)|가리키는 사람|peker
+register (et)|등록부|register
+logg (en)|기록|logg
+revisor (en)|회계감사인|revisoren
+tilsyn (et)|감독 기관|tilsynet
+#GRAMMAR
+### 1. 조건문 hvis … så
+- `Hvis du varsler internt, er du bedre beskyttet.` (턴 {T:Hvis du varsler internt}) — 조건절 + 도치.
+- `Hvis vi gjør noe galt.` — 불완전 절로 위험 암시.
+
+### 2. 부정 약속
+- `Ikke lov noe du ikke kan holde.` (턴 {T:Ikke lov noe}) — 부정 명령.
+- `Jeg lovte ham ingenting.` — `ingenting`: 아무것도.
+
+### 3. 비교
+- `Du er blitt bedre til dette.` (턴 {T:blitt bedre til dette}) — `bli bedre til`: ~에 능숙해지다.
+#EXPR
+Ikke lov noe du ikke kan holde.|지킬 수 없는 건 약속하지 마세요.|취재원과 만날 때|kan holde
+Loven beskytter deg bare delvis.|법은 당신을 부분적으로만 보호해요.|위험을 솔직히 말할 때|bare delvis
+Jeg har sett navn forsvinne.|이름이 사라지는 걸 봤어요.|경험을 말할 때|navn forsvinne
+Han er en peker. Ikke et bevis.|그는 증거가 아니라 방향 지시자예요.|취재원의 역할을 정할 때|Ikke som bevis
+Du slipper å forklare hvordan.|어떻게 가져왔는지 설명하지 않아도 돼요.|위험을 줄여 줄 때|slipper å forklare
+Jeg tenkte likevel at det var feil.|그래도 틀렸다고 생각했어요.|죄책감을 말할 때|likevel at det var feil
+Jeg lovte ham ingenting.|아무것도 약속하지 않았어요.|보고할 때|lovte ham ingenting
+Du er blitt bedre til dette.|이 일에 능숙해졌네요.|칭찬할 때|bedre til dette
+Det er det eneste jeg kan si.|제가 말할 수 있는 건 그것뿐이에요.|한계를 말할 때|det eneste jeg kan si
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Ikke lov noe du ikke kan holde.`
+2. `Loven beskytter deg bare delvis.`
+3. `Jeg lovte ham ingenting.`
+
+**바꿔 말하기**
+- `Hvis X, er Y bedre beskyttet.` → 3문장.
+#NEXT
+7부 4화 「위장 준비」 — 샌더의 신분과 법적 검토. 샌더가 Havnelogistikk에 «물류 사무직»으로 지원하기로 한다. 인게르의 마지막 경고와, 마그누스가 샌더의 가족에게 해야 할 말.

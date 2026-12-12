@@ -1,0 +1,189 @@
+#META
+part: 7부 「Smuglerne」
+num: 1
+title: 로트 번호 (Partinummeret)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 욘 에릭(JON ERIK) · 해운·금융 기자 트리네 솔하임(TRINE) · 에밀리(EMILIE)
+situation: 7부 시작. 8주의 취재 계획. 팀이 모인다: 마그누스, 샌더, 욘 에릭(재무 서류), 새로 합류한 해운·금융 기자 트리네. 모두 «Fjellvik Ammunisjon»의 공개 서류를 처음부터 다시 읽는다. 가설: 서류상 중동으로 수출된 로트가 다른 경로로 노르웨이에 돌아왔다. 마그누스는 «가설을 사실처럼 말하지 않는다»는 규칙을 팀 벽에 붙인다.
+goal: ① 취재 계획·역할 분담 어휘 ② 계획 표현 ③ 미래 표현 `skal / kommer til å` ④ 서류 읽기 방법
+phon: 계획 회의의 또렷한 어조
+culture: 노르웨이 기업은 **årsrapport**(연례 보고서)와 **Brønnøysundregistrene**(기업 등기)에 공개 정보를 남긴다. 탐사 취재의 첫 단계는 이 공개 자료를 읽는 일이다(턴 {T:Årsrapportene}).
+#TURNS
+## 도입 — 벽
+INGER|Her er teamet.|팀이 여기 있어요.
+MAGNUS|Fire personer.|네 명이네요.
+INGER|Fem, med meg.|저까지 다섯이죠.
+MAGNUS|Du er med?|함께하세요?
+INGER|Hver uke. Jeg sa det.|매주요. 말했잖아요.
+SANDER|Jeg har hengt opp et papir.|벽에 종이를 붙였어요.
+MAGNUS|Hva står der?|뭐라고 쓰여 있죠?
+SANDER|«Hypotese er ikke funn.»|"가설은 발견이 아니다."
+MAGNUS|Det var min setning.|제 문장인데요.
+SANDER|Nå er den på veggen.|이제 벽에 있네요.
+MAGNUS|Vi skal følge den.|지킬 거예요.
+INGER|Presenter planen.|계획을 발표해요.
+MAGNUS|Åtte uker. Fire spor.|8주. 네 갈래요.
+TRINE|Hva er sporene?|갈래가 뭐죠?
+MAGNUS|Produsenten. Papirene. Fraktene. Pengene.|제조사. 서류. 운송. 돈이에요.
+## 장면 A — 역할
+MAGNUS|Trine, du kjenner havn og shipping.|트리네, 항만과 해운은 당신이 알죠.
+TRINE|Ti år i bransjen.|10년 했어요.
+MAGNUS|Du tar fraktene.|운송을 맡아 줘요.
+TRINE|Hvem frakter for Fjellvik?|펠비크 화물은 누가 운송하죠?
+MAGNUS|Vi vet ikke.|몰라요.
+TRINE|Jeg finner det ut.|알아낼게요.
+MAGNUS|Jon Erik, du tar pengene.|욘 에릭, 돈을 맡아요.
+JON ERIK|Allerede i gang.|벌써 시작했어요.
+MAGNUS|Hva har du?|뭐가 있죠?
+JON ERIK|Årsrapportene til Fjellvik. Fem år.|펠비크 연례 보고서요. 5년치요.
+MAGNUS|Og?|그리고요?
+JON ERIK|Eksporten har tredoblet seg.|수출이 세 배가 됐어요.
+MAGNUS|Til hvilke land?|어느 나라들로요?
+JON ERIK|Det står ikke. Bare «utvalgte markeder».|안 나와 있어요. "선별된 시장"이라고만요.
+MAGNUS|Det er et tegn.|신호네요.
+JON ERIK|Det er ikke ulovlig.|불법은 아니에요.
+MAGNUS|Nei. Men det er stille.|아니죠. 하지만 조용해요.
+JON ERIK|Veldig stille.|아주 조용하죠.
+MAGNUS|Sander, du tar papirene.|샌더, 서류를 맡아요.
+SANDER|Eksportlisenser og sluttbrukererklæringer.|수출 허가와 최종 사용자 증명서요.
+MAGNUS|Som er offentlige?|공개 문서인가요?
+SANDER|Delvis. Resten krever innsyn.|부분적으로요. 나머지는 열람 청구가 필요해요.
+MAGNUS|Send krav i dag.|오늘 청구하세요.
+SANDER|Allerede skrevet.|이미 썼어요.
+## 장면 B — 서류 읽기
+TRINE|Jeg har gått gjennom skipsregisteret.|선박 등록부를 훑어봤어요.
+MAGNUS|Og?|그리고요?
+TRINE|Tre rederier står bak det meste av norsk våpenfrakt.|세 해운사가 노르웨이 무기 운송 대부분을 맡아요.
+MAGNUS|Hvem er de?|누구죠?
+TRINE|To kjenner jeg. Den tredje er ny.|둘은 알아요. 셋째는 새로 생겼어요.
+MAGNUS|Ny?|새로요?
+TRINE|Stiftet for fire år siden. Med en postboksadresse.|4년 전에 설립됐어요. 사서함 주소로요.
+MAGNUS|Navnet?|이름은요?
+TRINE|Nordhavn Frakt.|노르하운 프락트예요.
+MAGNUS|Nordhavn.|노르하운.
+TRINE|Det kan være tilfeldig.|우연일 수 있어요.
+TRINE|Det finnes en Nordhavn Bank også.|노르하운 은행도 있고요.
+MAGNUS|Vi har sett den før.|예전에 본 적 있죠.
+JON ERIK|Det er et vanlig navn.|흔한 이름이에요.
+TRINE|Ja. Det er det jeg frykter.|네. 그게 걱정이에요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+TRINE|At det er så vanlig at ingen ser på det.|너무 흔해서 아무도 안 본다는 거요.
+MAGNUS|Skriv det i veggkartet.|벽 지도에 적어요.
+TRINE|Jeg skriver «Nordhavn Frakt: sjekk eier».|"노르하운 프락트: 소유주 확인"이라고 쓸게요.
+MAGNUS|Bra.|좋아요.
+SANDER|Jeg har noe også.|저도 있어요.
+MAGNUS|Les.|읽어요.
+SANDER|En gammel pressemelding fra Fjellvik. 2019.|펠비크의 옛 보도자료예요. 2019년.
+MAGNUS|Hva står der?|뭐라고 쓰여 있죠?
+SANDER|«Vi har vunnet en ny kontrakt med en samarbeidspartner i Midtøsten.»|"우리는 중동의 협력사와 새 계약을 따냈다."
+MAGNUS|Navnet på partneren?|파트너 이름은요?
+SANDER|Ikke nevnt.|언급 없어요.
+MAGNUS|Typisk.|전형적이네요.
+SANDER|Men et bilde følger med.|하지만 사진이 붙어 있어요.
+MAGNUS|Hva viser det?|뭘 보여 주죠?
+SANDER|Tre menn i dress. Ingen navn. Men én står foran et skilt.|양복 입은 남자 셋이요. 이름은 없어요. 하지만 한 명이 간판 앞에 서 있어요.
+MAGNUS|Hva står på skiltet?|간판에 뭐라고 쓰여 있죠?
+SANDER|Halvparten. «…ordhavn».|절반만요. "…르하운".
+MAGNUS|Nordhavn.|노르하운.
+SANDER|Kanskje. Jeg sier «kanskje».|어쩌면요. "어쩌면"이라고 말해요.
+MAGNUS|Skriv «kanskje» på veggen.|벽에 "어쩌면"이라고 써요.
+SANDER|Med stor skrift.|큰 글씨로요.
+## 장면 C — 욘 에릭
+JON ERIK|Kan jeg snakke med deg?|얘기 좀 할까요?
+MAGNUS|Selvfølgelig.|물론이죠.
+JON ERIK|Jeg har tenkt på noe.|생각해 본 게 있어요.
+MAGNUS|Si det.|말해요.
+JON ERIK|Jeg er ikke lenger redd for å jobbe sammen med deg.|당신과 함께 일하는 게 이제 두렵지 않아요.
+MAGNUS|Det er godt å høre.|다행이네요.
+JON ERIK|Jeg var redd for at du ville ta alt.|당신이 전부 가져갈까 봐 걱정했어요.
+MAGNUS|Det gjorde jeg før.|예전에는 그랬죠.
+JON ERIK|Ja. Det gjorde du.|네. 그랬어요.
+MAGNUS|Jeg har lært noe.|배운 게 있어요.
+JON ERIK|Hva?|뭐요?
+MAGNUS|At jeg ikke er best alene.|혼자일 때 제일 낫지 않다는 거요.
+JON ERIK|Det er den mest ærlige setningen du har sagt.|당신이 한 말 중 가장 솔직한 문장이네요.
+MAGNUS|Jeg har hatt åtte uker til å øve.|연습할 시간이 8주 있었죠.
+JON ERIK|Jeg skal si noe til.|한 가지 더 말할게요.
+MAGNUS|Gjerne.|그러세요.
+JON ERIK|Faren min sitter i styret i et selskap som heter Havnelogistikk.|아버지가 하운로지스틱이라는 회사 이사회에 계세요.
+MAGNUS|Havnelogistikk.|하운로지스틱.
+JON ERIK|Ja.|네.
+MAGNUS|Er det en kobling?|연결이 있나요?
+JON ERIK|Jeg vet ikke. Men jeg har et ansvar for å si det.|모르겠어요. 하지만 말해야 할 책임이 있어요.
+MAGNUS|Det er riktig av deg.|옳은 행동이에요.
+JON ERIK|Du kan ta meg av saken.|저를 사건에서 빼도 돼요.
+MAGNUS|Vi gjør ikke det ennå.|아직은 안 그래요.
+JON ERIK|Hvorfor ikke?|왜요?
+MAGNUS|Fordi vi ikke vet noe.|아는 게 없으니까요.
+JON ERIK|Og hvis vi finner noe?|그런데 뭔가 찾으면요?
+MAGNUS|Da snakker vi med Inger.|그땐 인게르와 얘기하죠.
+JON ERIK|Det er greit.|좋아요.
+MAGNUS|Takk for at du sa det.|말해 줘서 고마워요.
+JON ERIK|Det er det jeg ville forventet av deg.|당신한테 기대했을 법한 일이에요.
+MAGNUS|Av meg?|저한테요?
+JON ERIK|Nå. Ikke før.|지금은요. 예전엔 아니고요.
+## 장면 D — 일요일
+EMILIE|Pappa, det er søndag.|아빠, 일요일이야.
+MAGNUS|Jeg vet.|알아.
+EMILIE|Du lovte.|약속했잖아.
+MAGNUS|Jeg lovte å ta fri.|쉬겠다고 약속했지.
+EMILIE|Er du fri nå?|지금 쉬는 거야?
+MAGNUS|Jeg lukker laptopen.|노트북 닫을게.
+EMILIE|Jeg ser.|보고 있어.
+MAGNUS|Ferdig.|됐다.
+EMILIE|Skal vi gå en tur?|산책 갈래?
+MAGNUS|Gjerne. Hvor?|좋아. 어디로?
+EMILIE|Til Akerselva.|아케르강으로.
+MAGNUS|Da tar vi jakke.|그럼 재킷 입자.
+EMILIE|Det er varmt.|따뜻한데.
+MAGNUS|Det er ikke varmt. Det er april.|따뜻하지 않아. 4월이야.
+EMILIE|Jeg skal ikke snakke om jobben din.|아빠 일 얘기는 안 할게.
+MAGNUS|Du kan godt spørre.|물어봐도 돼.
+EMILIE|Jeg vil ikke.|싫어.
+MAGNUS|Hvorfor ikke?|왜?
+EMILIE|Fordi dette er søndag.|일요일이니까.
+MAGNUS|Det er en god regel.|좋은 규칙이다.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠지.
+#WORDS
+team (et)|팀|teamet
+spor (et)|갈래, 흔적|sporene
+produsent (en)|제조사|Produsenten
+frakt (en)|운송, 화물|fraktene
+eksportlisens (en)|수출 허가|Eksportlisenser
+årsrapport (en)|연례 보고서|Årsrapportene
+rederi (et)|해운사|rederier
+skipsregister (et)|선박 등록부|skipsregisteret
+samarbeidspartner (en)|협력사|samarbeidspartner
+styre (et)|이사회|styret
+postboksadresse (en)|사서함 주소|postboksadresse
+tredoblet|세 배가 된|tredoblet
+innsyn (et)|열람|innsyn
+tilfeldig|우연한|tilfeldig
+#GRAMMAR
+### 1. 현재완료 vs 단순 과거
+- `Allerede skrevet.` (턴 {T:Allerede skrevet}) — 완료된 일을 짧게.
+- `Eksporten har tredoblet seg.` (턴 {T:har tredoblet seg}) — `ha + p.p.`: 지금까지의 변화.
+
+### 2. 미래·의지 skal
+- `Vi skal følge den.` (턴 {T:Vi skal følge den}) — `skal`: 의지·약속.
+- `Jeg skal ikke snakke om jobben din.` — 부정 의지.
+
+### 3. 완곡 `kanskje`
+- `Jeg sier «kanskje».` (턴 {T:Jeg sier «kanskje»}) — 불확실성을 명시.
+#EXPR
+Hypotese er ikke funn.|가설은 발견이 아니에요.|취재 규칙을 정할 때|Hypotese er ikke funn
+Åtte uker. Fire spor.|8주. 네 갈래.|계획을 요약할 때|Fire spor
+Det er ikke ulovlig. Men det er stille.|불법은 아니에요. 하지만 조용해요.|이상 신호를 말할 때|Men det er stille
+Det er så vanlig at ingen ser på det.|너무 흔해서 아무도 보지 않아요.|위장된 평범함을 말할 때|ingen ser på det
+Jeg sier «kanskje».|"어쩌면"이라고 말해요.|불확실성을 분명히 할 때|Jeg sier «kanskje»
+Jeg har et ansvar for å si det.|말해야 할 책임이 있어요.|이해상충을 밝힐 때|ansvar for å si det
+Jeg er ikke best alene.|혼자일 때 제일 낫지 않아요.|협업을 인정할 때|best alene
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Hypotese er ikke funn.`
+2. `Det er ikke ulovlig. Men det er stille.`
+3. `Jeg har et ansvar for å si det.`
+
+**바꿔 말하기**
+- `Det er ikke X. Men det er Y.` → 3쌍.
+#NEXT
+7부 2화 「허가 서류」 — 최종 사용자 증명서의 허점. 샌더와 트리네가 열람 청구로 받은 서류를 읽으며 «서명란»의 이상한 반복을 발견한다.

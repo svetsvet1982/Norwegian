@@ -1,0 +1,191 @@
+#META
+part: 7부 「Smuglerne」
+num: 4
+title: 위장 준비 (Forberedelsene)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈 스토르(ØYVIND) · 샌더의 누나 올레아(OLEA) · 에밀리(EMILIE)
+situation: 취재의 한 갈래로 샌더가 항만 포워딩사 Havnelogistikk에 위장 입사하기로 한다. 인게르는 «세 번째 잠입»이라는 사실과 마지막 경고를 전하고, 외위빈은 위장 취재의 법적 한계(범죄 가담 금지, 함정 금지, 공익 비례)를 정리한다. 샌더는 가명·이력·«나가는 신호»를 연습하고, 마그누스는 샌더의 가족에게 어떻게 말할지 고민한다.
+goal: ① 위장 취재 어휘 ② 규칙·경계 표현 ③ 조동사 `måtte/kunne` ④ 안전 신호와 철수 기준
+phon: 낮고 신중한 어조
+culture: 노르웨이 언론은 **Vær Varsom-plakaten**에 따라 위장 취재를 «공익이 크고 다른 방법이 없을 때»만 허용한다. 편집장의 승인과 사후 설명 책임이 따른다(턴 {T:siste ressurs}).
+#TURNS
+## 도입 — 결정
+INGER|Jeg har lest forslaget ditt.|제안서 읽었어요.
+SANDER|Og?|그래서요?
+INGER|Det er gjennomtenkt.|잘 생각했네요.
+SANDER|Takk.|감사합니다.
+INGER|Det er ikke et kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.
+SANDER|Jeg skjønner.|알겠습니다.
+INGER|Dette er tredje gang du går undercover.|잠입은 이번이 세 번째예요.
+SANDER|Ja.|네.
+INGER|Første gang var en øvelse. Andre gang var en erfaring.|첫 번째는 연습이었어요. 두 번째는 경험이었죠.
+SANDER|Og tredje?|세 번째는요?
+INGER|Tredje er den som går galt.|세 번째가 잘못되는 거예요.
+SANDER|Det er overtro.|미신이에요.
+INGER|Det er statistikk.|통계예요.
+MAGNUS|Det er også erfaring.|그것도 경험이죠.
+INGER|Dette er siste ressurs. Ikke første.|이건 최후의 수단이에요. 첫 번째가 아니고요.
+SANDER|Vi har prøvd alle andre.|다른 건 다 시도했어요.
+## 장면 A — 법적 검토
+ØYVIND|Jeg vil gå gjennom reglene.|규칙을 짚겠습니다.
+SANDER|Vær så god.|하세요.
+ØYVIND|Ett. Du kan ikke begå en straffbar handling.|하나. 형사상 범죄를 저지를 수 없습니다.
+SANDER|Aldri.|절대로요.
+ØYVIND|Heller ikke «litt».|"조금"도 안 됩니다.
+SANDER|Heller ikke «litt».|"조금"도 안 되죠.
+ØYVIND|To. Du kan ikke lokke noen til å gjøre noe de ellers ikke ville gjort.|둘. 상대가 원래 하지 않을 일을 하도록 유인하면 안 됩니다.
+SANDER|Ingen fristelser.|유혹은 없어요.
+ØYVIND|Tre. Du kan ikke ta med deg dokumenter du ikke har rett til.|셋. 권리가 없는 문서는 가져올 수 없습니다.
+SANDER|Det vil jeg ikke.|가져오지 않을 거예요.
+ØYVIND|Hva gjør du da?|그럼 어떻게 하죠?
+SANDER|Jeg observerer. Og skriver ned det jeg selv ser og hører.|관찰해요. 제가 직접 보고 들은 걸 적어요.
+ØYVIND|Riktig. Du er et øye. Ikke en tyv.|맞습니다. 눈이지 도둑이 아니에요.
+SANDER|Et øye.|눈이요.
+ØYVIND|Fire. Opptak. Du kan ta opp samtaler du selv deltar i.|넷. 녹음. 본인이 참여하는 대화는 녹음할 수 있습니다.
+SANDER|Men ikke samtaler jeg ikke er en del av.|하지만 내가 참여하지 않는 대화는 안 되죠.
+ØYVIND|Nei.|안 됩니다.
+SANDER|Greit.|알겠습니다.
+ØYVIND|Fem. Alt du skriver må kunne forsvares i retten.|다섯. 쓰는 모든 건 법정에서 변호될 수 있어야 합니다.
+SANDER|Det er en høy terskel.|문턱이 높네요.
+ØYVIND|Den er ment å være høy.|높게 설계된 거예요.
+MAGNUS|Og hvis det blir farlig?|위험해지면요?
+ØYVIND|Da trekker vi deg ut.|그럼 철수시킵니다.
+SANDER|Hva regnes som farlig?|무엇이 위험으로 간주되죠?
+ØYVIND|Ved trusler. Ved at du må delta i noe straffbart. Ved at identiteten din blir kjent.|위협이 있을 때. 범죄에 참여해야 할 때. 신원이 드러날 때요.
+SANDER|Alle tre?|셋 다요?
+ØYVIND|Hver for seg.|각각이요.
+SANDER|Det er tydelig.|분명하네요.
+ØYVIND|Det må det være.|분명해야 하죠.
+SANDER|Skal jeg skrive under?|서명해야 하나요?
+ØYVIND|Ja. Her.|네. 여기요.
+SANDER|Takk. Da er det gjort.|감사합니다. 이걸로 끝났네요.
+## 장면 B — 신분
+SANDER|Jeg har valgt et navn.|이름을 정했어요.
+MAGNUS|Hvilket?|뭐죠?
+SANDER|Simen Lunde.|시멘 룬데요.
+MAGNUS|Hvorfor det?|왜 그거죠?
+SANDER|Fordi det er vanlig. Og fordi jeg liker det.|흔해서요. 그리고 마음에 들어서요.
+MAGNUS|Er det ekte?|실존하는 이름인가요?
+SANDER|Det finnes mange Simen Lunde i Norge. Ingen jeg kan utgi meg for.|노르웨이에 시멘 룬데는 많아요. 제가 사칭할 수 있는 사람은 없고요.
+MAGNUS|Du kan ikke bruke en ekte persons identitet.|실제 인물의 신원을 쓸 수 없어요.
+SANDER|Det vet jeg. Jeg har sjekket.|알아요. 확인했어요.
+MAGNUS|Alder?|나이는요?
+SANDER|Tjuesju.|스물일곱요.
+MAGNUS|Du er tretti.|서른이잖아요.
+SANDER|Jeg ser ung ut.|젊어 보이니까요.
+MAGNUS|Det gjør du.|그렇긴 하죠.
+SANDER|Utdanning?|학력은요?
+MAGNUS|Handelshøyskolen. Uferdig.|경영대 중퇴로요.
+SANDER|Det er sant for meg.|저한테는 사실이에요.
+MAGNUS|Det er det som er smart. Jo mer av deg selv, jo mindre må du huske.|그게 영리한 거죠. 자신을 많이 섞을수록 기억할 게 적어요.
+SANDER|Og hvorfor søker jeg jobb der?|그리고 왜 거기에 지원하죠?
+MAGNUS|Du er lei av byråkrati. Du vil ha noe praktisk.|관료제에 질렸어요. 실용적인 일을 원해요.
+SANDER|Det er ikke løgn.|거짓은 아니네요.
+MAGNUS|Nei.|아니죠.
+SANDER|Og hvis noen spør om familien?|가족에 대해 물으면요?
+MAGNUS|Du sier det du kan si uten å lyve. «Jeg har en søster.»|거짓말 없이 말할 수 있는 걸 말해요. "누나가 있어요."
+SANDER|Det er sant.|사실이죠.
+MAGNUS|Og du sier ikke hvor hun bor.|그리고 어디 사는지는 말하지 않고요.
+SANDER|Nei.|네.
+MAGNUS|Utgangssignal?|철수 신호는요?
+SANDER|Tre stikkord. «Gul» er alt vel. «Grønn» er jeg trenger en pause. «Rød» er hent meg.|암호 세 개요. "노랑"은 이상 없음, "초록"은 쉬고 싶음, "빨강"은 데리러 와요.
+MAGNUS|Og hvordan sender du dem?|어떻게 보내죠?
+SANDER|Som tilfeldige meldinger. «Husk melk» er gul.|무작위 메시지로요. "우유 사 와"가 노랑이에요.
+MAGNUS|Og rød?|빨강은요?
+SANDER|«Mamma ringte».|"엄마가 전화했어".
+MAGNUS|Og hvis du ikke kan sende?|보낼 수 없으면요?
+SANDER|Da gjør jeg ikke noe.|그럼 아무것도 안 해요.
+MAGNUS|Og vi?|그러면 우리는요?
+SANDER|Da kommer dere etter tjue minutter.|그럼 20분 뒤에 오세요.
+MAGNUS|Femten.|15분요.
+SANDER|Femten.|15분요.
+## 장면 C — 가족
+OLEA|Sander? Hei.|샌더? 안녕.
+SANDER|Hei, Olea. Er du hjemme?|안녕, 올레아. 집이야?
+OLEA|Ja. Hva er det?|응. 무슨 일이야?
+SANDER|Jeg skal være litt vanskelig å få tak i i noen uker.|몇 주 동안 연락이 잘 안 될 거야.
+OLEA|Hvorfor?|왜?
+SANDER|Jobb.|일 때문에.
+OLEA|Er det farlig?|위험해?
+SANDER|Nei.|아니.
+OLEA|Du sier nei veldig fort.|너 "아니"라고 너무 빨리 말한다.
+SANDER|Det er ikke farlig. Det er bare krevende.|위험하지 않아. 그냥 힘든 거야.
+OLEA|Er Magnus med?|마그누스도 있어?
+SANDER|Han er her.|여기 있어.
+MAGNUS|Hei, Olea.|안녕하세요, 올레아.
+OLEA|Hei, Magnus. Passer du på ham?|안녕하세요, 마그누스. 이 애 잘 돌봐 주실 거죠?
+MAGNUS|Det skal jeg.|그럴게요.
+OLEA|Lov?|약속해요?
+MAGNUS|Jeg lover ikke noe jeg ikke kan holde.|지킬 수 없는 건 약속하지 않습니다.
+OLEA|Det var en ærlig setning.|솔직한 말이네요.
+MAGNUS|Det jeg kan love er at jeg ringer deg hvis noe skjer.|약속할 수 있는 건, 무슨 일이 생기면 전화드린다는 거예요.
+OLEA|Det holder.|그거면 돼요.
+SANDER|Vi sees.|또 봐.
+OLEA|Ikke gjør noe dumt.|바보 같은 짓 하지 마.
+SANDER|Jeg skal ikke.|안 할게.
+OLEA|Hils mamma.|엄마한테 안부 전해.
+SANDER|Det gjør jeg.|그럴게.
+## 장면 D — 밤
+EMILIE|Pappa, Sander ringte meg.|아빠, 샌더가 나한테 전화했어.
+MAGNUS|Hva sa han?|뭐라고 했어?
+EMILIE|At han skal være borte noen uker.|몇 주 없을 거라고.
+MAGNUS|Det stemmer.|맞아.
+EMILIE|Er det på grunn av saken?|사건 때문이야?
+MAGNUS|Ja.|응.
+EMILIE|Er han i fare?|위험해?
+MAGNUS|Han er forberedt.|준비돼 있어.
+EMILIE|Det er ikke det samme.|그건 같은 게 아니야.
+MAGNUS|Nei. Det er ikke det samme.|아니. 같지 않지.
+EMILIE|Jeg liker ham.|난 그 사람 좋아.
+MAGNUS|Jeg også.|나도.
+EMILIE|Passer du på ham?|그 사람 잘 돌볼 거야?
+MAGNUS|Det er det jeg gjør.|그게 내가 하는 일이야.
+EMILIE|Jeg tror deg.|믿어.
+MAGNUS|Takk.|고맙다.
+EMILIE|Kamille?|캐모마일?
+MAGNUS|Kamille.|캐모마일.
+#WORDS
+undercover|잠입(한)|undercover
+straffbar|형사 처벌될 수 있는|straffbar
+lokke|유인하다|lokke
+fristelse (en)|유혹|fristelser
+observere|관찰하다|observerer
+tyv (en)|도둑|tyv
+opptak (et)|녹음|Opptak
+terskel (en)|문턱|terskel
+trekke ut|철수시키다|trekker vi deg ut
+identitet (en)|신원|identiteten
+utgangssignal (et)|철수 신호|Utgangssignal
+stikkord (et)|암호, 키워드|stikkord
+overtro (en)|미신|overtro
+krevende|힘든, 요구가 많은|krevende
+#GRAMMAR
+### 1. 조동사 kunne / måtte
+- `Du kan ikke begå en straffbar handling.` (턴 {T:Du kan ikke begå}) — `kunne`: 허용·가능, 부정은 금지.
+- `Alt du skriver må kunne forsvares i retten.` (턴 {T:må kunne forsvares}) — `måtte kunne + 수동`.
+
+### 2. 순서 표현
+- `Første gang var en øvelse. Andre gang var en erfaring.` (턴 {T:Første gang var en øvelse}) — 서수로 시퀀스.
+
+### 3. Jo mer … jo mindre
+- `Jo mer av deg selv, jo mindre må du huske.` (턴 {T:Jo mer av deg selv}) — 비례 비교.
+#EXPR
+Det er ikke et kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.|단호하게 알릴 때|en advarsel
+Tredje er den som går galt.|세 번째가 잘못되는 거예요.|징크스를 말할 때|som går galt
+Du er et øye. Ikke en tyv.|당신은 눈이지 도둑이 아니에요.|위장 취재의 역할을 정의할 때|Ikke en tyv
+Heller ikke «litt».|"조금"도 안 돼요.|예외를 막을 때|Heller ikke «litt»
+Den er ment å være høy.|높게 설계된 거예요.|기준의 의도를 설명할 때|ment å være høy
+Hver for seg.|각각이요.|조건을 개별로 둘 때|Hver for seg
+Jo mer av deg selv, jo mindre må du huske.|자신을 많이 섞을수록 기억할 게 적어요.|위장 요령|Jo mer av deg selv
+Du sier nei veldig fort.|너 "아니"라고 너무 빨리 말한다.|거짓을 눈치챌 때|nei veldig fort
+Jeg lover ikke noe jeg ikke kan holde.|지킬 수 없는 건 약속하지 않아요.|신뢰를 지킬 때|lover ikke noe
+Det er ikke det samme.|같은 게 아니에요.|준비와 안전을 구분할 때|ikke det samme
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Du er et øye. Ikke en tyv.`
+2. `Hver for seg.`
+3. `Jeg lover ikke noe jeg ikke kan holde.`
+
+**바꿔 말하기**
+- `Første gang var X. Andre gang var Y.` → 3쌍.
+#NEXT
+7부 5화 「입사」 — Havnelogistikk 신입 직원의 첫 주. «시멘 룬데»가 항만 사무실에 첫 출근하고, 서류와 실물 사이의 작은 어긋남을 처음으로 눈에 담는다.
