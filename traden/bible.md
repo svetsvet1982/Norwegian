@@ -70,3 +70,10 @@
 - 24화(2부9, 토): 편집국 화이트보드에 "고리"(서신→급여 중단→소득 상실→신고→빨간 점수→긴급 결정). 에밀리 동행. 아우네 사무실에서 세 가정: 볼(리세·루네), **Ingrid**(38, 페르 올라브 딸, 아들 Oskar 8세, 아버지가 빌린 5만 NOK 회수 → 집 상실 → 폐렴 → 신고), **Camilla**(34, 남편 Stian, 딸 Emma, AAP 환수, 조사 중). 솔베이가 케이크 지참, 격주 지지 모임. 욘 에릭: 3개 회사가 1개 지주회사 아래, 소유는 룩셈부르크 재단(발췌 1주 소요). 파나마 페이퍼스 언급.
 - 25화(2부10, 월): 예외적 관찰자로 방청(위원장 Eva Skog 허가, 비식별 조건). 힐데가 선서하에 "서식은 상태를 기록하고 원인은 기록하지 않는다". 아동심리 전문가는 귀가가 아이에게 최선일 가능성(지원 전제). 리세 증언 "Jeg klarte det ikke". 결정 1주 내 서면 통지. Marius 문자: 금요일 같은 장소.
 - 진행: 2부11 압박(화) → 12 윤리 → 13 청문 → 14 재회 → 15 단서.
+
+## Ep 26–30 (2부 말미)
+- 26: Terje Fosse (avdelingsleder) + HR Mona + tillitsvalgt Trine presser Marius/Hilde. Hilde går på record, møte fredag 9:00 med advokat.
+- 27: Hilde-intervju på record; Mias tegning brukes IKKE; Ingers lillebror Kristian (fosterhjem, elektriker i Bergen).
+- 28 (mandag): spørretime, Anne-Lise Dahl vs statsråd Henning Lie («jeg kommer tilbake»); kommunens «beklager … enkelte … opplevd … belastende»; Aune krever innsyn i algoritmen; Hilde «frifinnes fra tjeneste med full lønn».
+- 29 (fredag/lørdag): nemnda: 4 uker til, så ny vurdering; samvær 3x/uke, første hjemmebesøk hos Anne Grete & Per; Marius har sagt opp, går til frivillig org.; Mia tegner blå dør.
+- 30 (tirsdag): F.L. = «Senior rådgiver» på rammeavtalen og styremedlem i luxembourgsk stiftelse; frasen «systemdesign og faglig rådgivning» også i 2019-avtale i Trygdedirektoratet. Hypotese: F.L. = «Fredrik» fra del 1. Kommunen nekter innsyn («leverandørens immaterielle eiendom»). Serietittel «Tråden» fastsatt; del 1 lørdag. Frelseren-sitat (Møller, «tilfeldigheter og nyanser») brukt igjen.

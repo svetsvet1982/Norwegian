@@ -1,0 +1,219 @@
+#META
+part: 2부 「Barna」
+num: 11
+title: 압박 (Presset)
+cast: 마리우스(MARIUS) · 힐데 방(HILDE) · 부서장 테리에 포세(TERJE FOSSE, 52세, 아동·가족 부서장) · 인사 담당자(HR) · 아우네(AUNE) · 마그누스(MAGNUS) · 동료 산드라(SANDRA, 사회복지사)
+situation: 화요일. 법정 증언이 있은 다음 날 센터 분위기가 달라졌다. 부서장 테리에 포세가 마리우스와 힐데를 따로 불러 "외부와의 접촉", "이탈 반복"을 문제 삼는다. 마리우스는 서면 경고 가능성을 통보받고, 힐데는 "증언 내용의 사전 조율 누락"을 지적받는다. 마리우스는 아우네와 내부고발 상담을 받고, 힐데는 마그누스에게 전화해 공개 증언 의사를 밝힌다.
+goal: ① 조동사 + 완료 부정사 `må ha / kan ha / burde ha` ② 장소·사람 전치사 `hos / til / på / fra / av` ③ 이유 접속 `fordi / for` ④ 완곡한 경고·압박 어법(`Jeg ber om at …`, `Det forventes at …`)
+phon: 회의실은 평평하고 억제된 어조, 포세는 한 단어씩 눌러서, 힐데는 자제하다가 짧게 터뜨린다. 마리우스는 낮고 빠르게, 통화 때는 숨죽여
+culture: 노르웨이 공공 부문에서 **skriftlig advarsel(서면 경고)**은 인사 기록에 남는 공식 조치이며 **tillitsvalgt(노조 대표)**가 동석할 권리가 있다(턴 {T:tillitsvalgt}). **varslerbeskyttelse(내부고발 보호)**는 보복을 금지하지만 입증 부담이 크다는 지적이 있다. 직원이 언론에 직접 말하는 것은 법적으로 가능하나 조직은 **lojalitetsplikt(충성 의무)**을 근거로 압박하곤 한다.
+#TURNS
+## 도입 — 화요일 아침
+SANDRA|Marius, har du sett e-posten fra Terje?|마리우스, 테리에 메일 봤어?
+MARIUS|Hvilken?|무슨 메일?
+SANDRA|«Møte kl. 10, rom 3.14.» Det står både ditt og Hildes navn.|"10시 회의, 3.14호." 네 이름과 힐데 이름이 함께 있어.
+MARIUS|Jeg har ikke sett den.|못 봤어.
+SANDRA|Den kom klokka seks i dag. Terje sender aldri e-post klokka seks.|오늘 6시에 왔어. 테리에는 6시에 메일을 보내는 사람이 아닌데.
+MARIUS|Hva tror du det handler om?|무슨 일일 것 같아?
+SANDRA|Jeg vet ikke. Men Hilde har ikke snakket til noen siden i går.|몰라. 하지만 힐데는 어제부터 아무한테도 말을 안 했어.
+MARIUS|Hun var i nemnda i går.|어제 위원회에 있었잖아.
+SANDRA|At skjemaet ikke registrerer årsak.|서식이 원인을 기록하지 않는다고.
+MARIUS|Det er jo sant.|그건 사실이잖아.
+SANDRA|Det er derfor det er et problem.|그래서 문제인 거야.
+MARIUS|Skal du være med?|너도 가?
+SANDRA|Nei. Jeg er ikke invitert. Men jeg tar kaffe til deg.|아니. 초대받지 않았어. 하지만 커피는 가져다줄게.
+MARIUS|Takk. Jeg trenger det.|고마워. 필요해.
+SANDRA|Marius? Ikke si noe dumt.|마리우스? 어리석은 말은 하지 마.
+## 장면 A — 3.14호실
+FOSSE|Kom inn. Sett dere. Dette er Mona fra HR, og dette er Trine, tillitsvalgt.|들어오세요. 앉으세요. 이쪽은 인사팀 모나, 이쪽은 노조 대표 트리네입니다.
+MARIUS|Er det noe jeg skal være redd for?|제가 걱정해야 할 일인가요?
+FOSSE|Det er ikke et ord jeg bruker. Jeg vil bare ha en samtale.|제가 쓰는 말은 아니에요. 그냥 대화를 하자는 겁니다.
+HILDE|Terje, jeg ville gjerne vite hva dette handler om.|테리에, 이게 무슨 일인지 알고 싶습니다.
+FOSSE|Jeg kommer dit. Først en orientering. Det har kommet til min kunnskap at det har vært kontakt med pressen.|곧 말씀드리죠. 먼저 설명입니다. 언론과의 접촉이 있었다는 사실을 알게 됐습니다.
+HILDE|Jeg ga et pressebesøk i forrige uke. Det var avtalt med kommunikasjonsavdelingen.|지난주에 언론 방문에 응했습니다. 홍보부서와 합의된 일이었습니다.
+FOSSE|Det vet jeg. Men utover det har det vært andre samtaler.|알아요. 하지만 그 외에도 다른 대화가 있었죠.
+FOSSE|Jeg kan ikke si. Men det er en bekymring.|말씀드릴 수 없습니다. 다만 우려가 있어요.
+MARIUS|Hvem har uttrykt bekymringen?|누가 우려를 표명했습니까?
+FOSSE|Det er ikke relevant.|관련 없는 일입니다.
+MARIUS|Det er relevant for meg.|제게는 관련 있습니다.
+FOSSE|Marius, jeg ber om at du er tillitsfull. Dette er en vennlig samtale.|마리우스, 신뢰를 가져 주세요. 우호적인 대화입니다.
+MARIUS|En vennlig samtale med HR og tillitsvalgt.|인사팀과 노조 대표가 있는 우호적인 대화군요.
+MARIUS|Jeg vil gjerne vite om dette er en disiplinærsak.|징계 사안인지 알고 싶습니다.
+HR|Det er ikke en disiplinærsak i dag. Men vi dokumenterer.|오늘은 징계 사안이 아닙니다. 하지만 기록은 합니다.
+MARIUS|Dokumenterer hva?|무엇을 기록합니까?
+HR|At det er avholdt en samtale. At det er gitt informasjon om lojalitetsplikten.|대화가 열렸다는 것. 충성 의무에 관한 정보가 제공됐다는 것을요.
+MARIUS|Har jeg brutt lojalitetsplikten?|제가 충성 의무를 어겼다는 겁니까?
+FOSSE|Vi sier ikke det. Vi sier at det forventes at ansatte går gjennom ledelsen når de har innspill.|그렇게 말하는 게 아닙니다. 직원이 의견이 있으면 경영진을 통해야 한다는 기대가 있다는 겁니다.
+MARIUS|Det har jeg gjort. Jeg skrev til Hilde i vår.|그렇게 했습니다. 봄에 힐데에게 썼어요.
+HILDE|Det stemmer. Jeg har mailen.|사실입니다. 메일이 있어요.
+FOSSE|Hilde, du skal ikke svare på Mariuss vegne.|힐데, 마리우스를 대신해 답하지 마세요.
+HILDE|Jeg svarer for meg selv. Jeg har mailen.|제 자신으로 답합니다. 저에게 메일이 있어요.
+FOSSE|Da tar vi det senere.|그럼 나중에 다루죠.
+TRINE|Jeg vil gjerne føre til referat at tillitsvalgt ikke var varslet på forhånd.|노조 대표가 사전에 통지받지 않았다는 점을 회의록에 남기고 싶습니다.
+FOSSE|Det noterer vi.|기록하죠.
+TRINE|Og at Marius har rett til å ha en advokat med seg i slike samtaler.|그리고 이런 대화에 변호사를 동반할 권리가 마리우스에게 있다는 점도요.
+FOSSE|Er det nødvendig?|필요합니까?
+MARIUS|Jeg tror det blir det.|필요해질 것 같네요.
+## 장면 B — 힐데와의 대화
+FOSSE|Marius, du kan gå. Hilde, bli igjen.|마리우스, 나가도 됩니다. 힐데는 남아요.
+MARIUS|Jeg venter utenfor.|밖에서 기다리겠습니다.
+HILDE|Nei, Marius. Gå og ta en pause. Dette er mitt.|아니, 마리우스. 가서 쉬어요. 이건 내 일이에요.
+MARIUS|Er du sikker?|확실하세요?
+FOSSE|Hilde, jeg er bekymret for hva som ble sagt i nemnda i går.|힐데, 어제 위원회에서 한 말이 걱정됩니다.
+HILDE|Jeg svarte på spørsmål under ed.|선서하에 질문에 답했습니다.
+FOSSE|Du sa at skjemaet ikke registrerer årsak. Det kan ha blitt oppfattet som kritikk av hele systemet.|서식이 원인을 기록하지 않는다고 했죠. 그게 시스템 전체에 대한 비판으로 받아들여질 수 있어요.
+HILDE|Det er en beskrivelse.|그건 기술입니다.
+FOSSE|En beskrivelse som kommer fra en teamleder. Det veier tungt.|팀장에게서 나온 기술이죠. 무게가 있어요.
+HILDE|Jeg har bare svart på det jeg ble spurt om.|질문받은 것에만 답했습니다.
+HILDE|Jeg har snakket med deg fire ganger. Hver gang sa du «vi skal se på det».|네 번 이야기했어요. 매번 "검토해 보겠다"고 하셨죠.
+HILDE|Det er presist.|정확한 말입니다.
+FOSSE|Jeg ber om at du i fremtiden koordinerer uttalelser med meg først.|앞으로는 발언을 먼저 저와 조율하길 요청합니다.
+HILDE|Når jeg er under ed, kan jeg ikke det.|선서 중일 때는 그럴 수 없습니다.
+FOSSE|Da gjelder det andre sammenhenger.|그럼 다른 맥락에는 적용됩니다.
+HILDE|Jeg skal tenke på det.|생각해 보겠습니다.
+FOSSE|Det er et ønske.|바람입니다.
+HILDE|Det hørtes ut som en trussel.|위협처럼 들렸습니다.
+FOSSE|Jeg beklager at du opplever det slik.|그렇게 느끼신다니 유감입니다.
+HILDE|Det er en klassisk setning. «Jeg beklager at du opplever det slik.»|전형적인 문장이에요. "그렇게 느끼신다니 유감입니다."
+HILDE|At den ikke er en unnskyldning. Den er en dør som lukkes.|사과가 아니라는 겁니다. 닫히는 문이에요.
+FOSSE|Du er sliten. Vi tar det en annen dag.|피곤하군요. 다른 날 합시다.
+HILDE|Det er greit. Men jeg vil ha referatet skriftlig.|좋습니다. 하지만 회의록은 서면으로 받겠습니다.
+FOSSE|Det får du.|드리겠습니다.
+HILDE|Takk for samtalen.|대화 감사합니다.
+MARIUS|Hilde? Du så sint ut da du kom ut.|힐데? 나왔을 때 화나 보였어요.
+HILDE|Jeg er ikke sint. Jeg er klar.|화난 게 아니에요. 정리됐어요.
+MARIUS|Klar til hva?|무엇을요?
+HILDE|Til å si det jeg har ventet med å si i tjuetre år.|23년 동안 말하길 미뤄 온 걸 말할 준비요.
+HILDE|Ikke si noe. Gå hjem. Ring en advokat. Jeg ringer en selv.|아무 말 말아요. 집에 가요. 변호사에게 전화하고, 나도 할게요.
+MARIUS|Hvem?|누구한테요?
+HILDE|Jeg skal ringe en journalist.|기자에게 전화할 거예요.
+## 장면 C — 아우네와 상담
+AUNE|Henrik Aune.|헨릭 아우네입니다.
+MARIUS|Hei. Mitt navn er Marius. Jeg har fått ditt nummer av en journalist.|안녕하세요. 마리우스입니다. 기자에게서 번호를 받았어요.
+AUNE|Jeg vet hvem du er. Eller, jeg vet ikke hvem du er, men jeg vet hvem du må være.|누군지 알아요. 아니, 누군지는 모르지만 누구일지는 알겠네요.
+MARIUS|Jeg har fått beskjed om at jeg kan få en skriftlig advarsel.|서면 경고를 받을 수 있다는 통보를 받았어요.
+AUNE|Hva skjedde?|무슨 일이 있었죠?
+MARIUS|Jeg ble kalt inn til et møte med HR og leder. De sa at det er bekymring om «ekstern kontakt».|인사팀과 팀장 회의에 불려 갔어요. "외부와의 접촉"에 대한 우려가 있다고 했어요.
+AUNE|Hva sa de om det i detalj?|구체적으로 뭐라고 했나요?
+MARIUS|Ingenting. Bare at det forventes at jeg går gjennom ledelsen.|아무것도요. 경영진을 통해야 한다는 기대가 있다고만요.
+AUNE|Det er ikke en lovlig begrensning. Du har rett til å ytre deg om forhold du mener er kritikkverdige.|합법적인 제한이 아니에요. 비판받을 만한 상황에 대해 말할 권리가 있습니다.
+MARIUS|Jeg vet. Men jeg tør ikke ta sjansen.|알아요. 하지만 위험을 감수할 용기가 안 나요.
+AUNE|Du trenger ikke ta noen sjanse i dag. Du trenger bare å dokumentere.|오늘은 위험을 질 필요 없어요. 기록하기만 하면 돼요.
+MARIUS|Hvordan?|어떻게요?
+AUNE|Skriv ned møtet så nøyaktig som mulig. Dato, klokkeslett, hvem som var til stede, hva som ble sagt.|회의를 가능한 한 정확히 적으세요. 날짜, 시각, 참석자, 발언 내용을요.
+MARIUS|Det kan jeg.|할 수 있어요.
+AUNE|Send det til meg i en kryptert melding. Og ikke slett noe, heller ikke den e-posten fra klokka seks.|암호화된 메시지로 보내세요. 아무것도 지우지 마시고, 6시 메일도요.
+MARIUS|Hvordan vet du om den?|그건 어떻게 아세요?
+AUNE|Jeg vet ikke. Jeg gjetter. Det er alltid en e-post som kommer for tidlig.|몰라요. 짐작이에요. 늘 너무 이른 시각에 오는 메일이 있죠.
+MARIUS|Du kan det der.|잘 아시네요.
+AUNE|Jeg har sett det mange ganger. Marius, én ting: Ikke svar på noe skriftlig før du har snakket med meg.|많이 봤어요. 마리우스, 하나만요. 저와 상의하기 전에는 서면으로 답하지 마세요.
+MARIUS|Det skal jeg ikke.|안 할게요.
+AUNE|Og Marius. Du er ikke alene. Det er alltid noen som står bak.|그리고 마리우스. 혼자가 아니에요. 늘 뒤에 서는 사람이 있어요.
+MARIUS|Hvem?|누구요?
+AUNE|Det finner du ut. Men du kommer til å bli overrasket.|알게 될 거예요. 하지만 놀라실 겁니다.
+MARIUS|Jeg er allerede overrasket.|이미 놀랐어요.
+AUNE|Da er du forberedt.|그럼 준비됐네요.
+## 장면 D — 힐데의 전화
+MAGNUS|Halvorsen.|할보르센입니다.
+HILDE|Hei, Magnus. Det er Hilde Vang.|안녕하세요, 마그누스. 힐데 방이에요.
+MAGNUS|Hilde. Jeg har tenkt på deg. Hvordan går det?|힐데. 생각하고 있었어요. 어떠세요?
+HILDE|Jeg har fått en samtale i dag. Jeg tror det kommer flere.|오늘 면담을 받았어요. 더 있을 것 같아요.
+MAGNUS|Fra hvem?|누구한테서요?
+HILDE|Fra ledelsen. Det handler om hva jeg sa i nemnda.|경영진이요. 위원회에서 한 말에 관한 거예요.
+HILDE|Nei. Men jeg ringer ikke for å bli trøstet. Jeg ringer for å si at jeg vil snakke.|아니요. 하지만 위로받으려고 전화한 게 아니에요. 말하고 싶다고 알리려고요.
+HILDE|Med fullt navn. Jeg har tjuetre år i bunnen. Jeg har ikke noe å bevise.|풀네임으로요. 23년 경력이 있어요. 증명할 게 없어요.
+HILDE|Jeg vet. Jeg har lest mine rettigheter. Jeg har lest dem tre ganger i kveld.|알아요. 제 권리를 읽었어요. 오늘 저녁에 세 번 읽었죠.
+MAGNUS|Vi må gjøre det riktig. Jeg vil at du snakker med Aune først.|올바르게 해야 해요. 먼저 아우네와 이야기해요.
+HILDE|Det har jeg tenkt. Han er allerede kontaktet av Marius.|그럴 생각이었어요. 마리우스가 이미 연락했더군요.
+HILDE|Jeg vet ikke noe. Jeg gjetter bare. Marius er ikke så dyktig til å skjule ting.|저는 아는 게 없어요. 짐작일 뿐이에요. 마리우스는 숨기는 데 서툴러요.
+HILDE|Og det var riktig. Men han har vært mer modig enn jeg trodde.|그게 맞아요. 하지만 그는 제가 생각한 것보다 용감했어요.
+MAGNUS|Skal vi møtes i morgen?|내일 만날까요?
+HILDE|Torsdag. Etter at jeg har snakket med Aune.|목요일에요. 아우네와 이야기한 뒤에요.
+MAGNUS|Torsdag. Hvor?|목요일. 어디서요?
+HILDE|Ikke på kontoret. Ikke i en kafé. Jeg kommer til deg.|사무실도, 카페도 말고요. 제가 찾아갈게요.
+MAGNUS|Til meg?|저한테요?
+HILDE|Til avisen. Jeg går inn hovedinngangen med navnet mitt. Jeg vil at alle skal se meg.|신문사로요. 정문으로 제 이름을 대고 들어갈 거예요. 모두가 보게 하고 싶어요.
+MAGNUS|Det er modig.|용감하네요.
+HILDE|Det er i hvert fall ærlig.|적어도 정직하죠.
+MAGNUS|Ha en god natt, Hilde.|잘 자요, 힐데.
+HILDE|Du også. Og Magnus? Takk for at du ikke skrev det slik som du kunne.|마그누스도요. 그리고 마그누스? 쓸 수 있었던 식으로 쓰지 않아 줘서 고마워요.
+HILDE|Du kunne ha laget meg til en skurk. Du gjorde det ikke.|저를 악당으로 만들 수 있었어요. 그러지 않았죠.
+MAGNUS|Du er ikke en skurk.|당신은 악당이 아니에요.
+HILDE|Det kan jeg godt være, hvis jeg velger det. Men i dag velger jeg noe annet.|원하면 될 수도 있었죠. 하지만 오늘은 다른 걸 택해요.
+MAGNUS|Vi ses torsdag. Jeg har kaffe klar.|목요일에 봐요. 커피를 준비해 둘게요.
+HILDE|Svart, uten sukker?|블랙, 설탕 없이요?
+MAGNUS|Hvordan visste du det?|어떻게 아셨어요?
+#WORDS
+tillitsvalgt (en)|노조 대표|tillitsvalgt
+orientering (en)|설명, 안내|orientering
+lojalitetsplikt (en)|충성 의무|lojalitetsplikten
+disiplinærsak (en)|징계 사안|disiplinærsak
+dokumentere|기록하다|dokumenterer
+innspill (et)|의견|innspill
+referat (et)|회의록|referat
+koordinere|조율하다|koordinerer
+uttalelse (en)|발언, 성명|uttalelser
+klassisk|전형적인|klassisk
+begrensning (en)|제한|begrensning
+ytre seg|의견을 표명하다|ytre deg
+kritikkverdig|비판받을 만한|kritikkverdige
+kryptert|암호화된|kryptert
+rettighet (en)|권리|rettigheter
+skurk (en)|악당|skurk
+trøste|위로하다|trøstet
+oppfatte|받아들이다, 인식하다|oppfattet
+presis|정확한|presist
+varsle|통지하다|varslet
+vennlig|우호적인|vennlig
+forberedt|준비된|forberedt
+overraske|놀라게 하다|overrasket
+#GRAMMAR
+### 1. 조동사 + 완료 부정사
+- `Det **kan ha blitt oppfattet** som kritikk.` (턴 {T:kan ha blitt oppfattet}) — 비판으로 받아들여졌을 수 있다.
+- `Du **kunne ha laget** meg til en skurk.` (턴 {T:kunne ha laget meg til en skurk}) — 저를 악당으로 만들 수도 있었다.
+- `Hun **må ha sagt** noe.` — 무언가 말했음이 틀림없다. 구조: 조동사 + `ha` + 과거분사.
+- `må ha`(확신), `kan ha`(가능성), `burde ha`(마땅히 했어야 함).
+
+### 2. 사람·장소 전치사 `hos / til / på / fra`
+| 전치사 | 용법 | 예 |
+|---|---|---|
+| **hos** | ~의 집에서/곁에서 | `Jeg bor hos Anne Grete.` |
+| **til** | ~에게/~로 | `Jeg kommer til deg.` (턴 {T:Jeg kommer til deg}) |
+| **på** | (기관·장소)에서 | `på kontoret`, `på sykehuset` |
+| **fra** | ~로부터 | `fra ledelsen` (턴 {T:Fra ledelsen}) |
+- 사람 앞에는 `hos`(장소), `til`(방향), `fra`(출처).
+
+### 3. 이유 접속 `fordi / for`
+- `fordi`는 종속절: `Det er relevant fordi det angår meg.`
+- `for`는 주절을 이어 "왜냐하면(그래서)": `Han gikk, for han var sliten.` 주어·동사 도치 없이 이어진다. 말투가 약간 문어적이다.
+- `Dette er mitt.` → `Det er derfor jeg svarer.` 처럼 `derfor`와 결합한다.
+
+### 4. 완곡한 압박 어법
+- `Jeg ber om at du …` — 요청 형태의 지시. `Det forventes at …` — 기대 형태의 압박.
+- `Jeg beklager at du opplever det slik.` (턴 {T:opplever det slik}) — 책임을 회피하는 전형적 사과.
+- 이런 문장은 직접 명령보다 공손해 보이지만 압박이다. 말투를 읽는 훈련이 중요하다.
+#EXPR
+Ikke si noe dumt.|어리석은 말은 하지 마.|긴장한 동료를 챙길 때|Ikke si noe dumt
+Er det noe jeg skal være redd for?|제가 걱정해야 할 일인가요?|불안한 회의 앞에서|skal være redd for
+Hvem har uttrykt bekymringen?|누가 우려를 표명했습니까?|출처를 따질 때|uttrykt bekymringen
+Det er presist.|정확한 말입니다.|반박에 맞설 때|Det er presist
+Det er et ønske.|바람입니다.|위협을 부드럽게 부인할 때|Det er et ønske
+Det er en dør som lukkes.|닫히는 문이에요.|형식적 사과를 비판할 때|dør som lukkes
+Jeg beklager at du opplever det slik.|그렇게 느끼신다니 유감입니다.|책임을 회피하는 전형적 사과|opplever det slik
+Jeg er ikke sint. Jeg er klar.|화난 게 아니에요. 정리됐어요.|결심을 말할 때|Jeg er klar
+Dette er mitt.|이건 제 일입니다.|도움을 거절할 때|Dette er mitt
+Du er ikke alene.|혼자가 아니에요.|위로할 때|Du er ikke alene
+Du kommer til å bli overrasket.|놀라실 거예요.|암시를 줄 때|bli overrasket
+Det er i hvert fall ærlig.|적어도 정직하죠.|결심의 성격을 말할 때|i hvert fall ærlig
+Jeg har ikke noe å bevise.|증명할 게 없어요.|자부심을 말할 때|ikke noe å bevise
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det kan ha blitt oppfattet som kritikk av hele systemet.`
+2. `Jeg beklager at du opplever det slik. — Den er ikke en unnskyldning. Den er en dør som lukkes.`
+3. `Jeg går inn hovedinngangen med navnet mitt. Jeg vil at alle skal se meg.`
+
+**바꿔 말하기**
+- `kan ha / må ha / burde ha + 과거분사` → 각각 1문장.
+- `hos / til / fra + 사람` → 3문장.
+#NEXT
+2부 12화 「윤리」 — 목요일. 힐데가 정문으로 신문사에 걸어 들어온다. 편집회의에서 아이들의 익명화를 둘러싸고 인게르와 마그누스가 충돌하고, 토네와 샌더가 윤리 원칙을 정리한다.

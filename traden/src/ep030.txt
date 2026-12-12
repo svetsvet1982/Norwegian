@@ -1,0 +1,211 @@
+#META
+part: 2부 「Barna」
+num: 15
+title: 단서 (Ledetråden)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 인게르(INGER) · 토네(TONE) · 아우네(AUNE) · 비아르네(BJARNE)
+situation: 화요일 밤. 편집국 회의실 화이트보드. 샌더의 그래프, 욘 에릭의 룩셈부르크 재단 서류, 비아르네의 조달 문서를 한자리에 놓자, 두 건의 서류에 같은 문구 "시스템 설계 자문 — F. L."이 반복된다. 이것이 1부의 문서(Fredrik)와 같은 사람일 수 있다는 의심이 처음으로 나온다. 인게르는 연재 제목을 「Tråden」으로 확정한다.
+goal: ① `å henge sammen med` 연결 표현 ② 가정법 `hvis … hadde …, ville …` ③ 관계절 `som / der / hvor` ④ 추측 표현 `kanskje, antakelig, trolig`
+phon: 밤 11시의 낮고 느린 말투. 점점 속도가 붙고 마지막엔 조용해진다
+culture: 노르웨이어 **«tråden»**은 "실"이며, `miste tråden`은 "맥락을 잃다", `følge tråden`은 "단서를 쫓다"라는 숙어이다. 시리즈 제목이 된 이유(턴 {T:Vi følger tråden}). 또 **holdingselskap(지주회사)**와 룩셈부르크 재단 구조는 노르웨이 탈세 보도에서 자주 나오는 틀이다.
+#TURNS
+## 도입 — 화요일 밤
+INGER|Er det noen som har spist?|누구 뭐 먹었어요?
+SANDER|Pizza. For to timer siden.|피자요. 두 시간 전에요.
+INGER|Da bestiller vi mer. Hva trenger dere?|그럼 더 시킵시다. 뭐가 필요해요?
+JON ERIK|Mer kaffe. Og et bord uten kaffekopper.|커피 더요. 그리고 커피잔 없는 테이블이요.
+INGER|Det er et stort ønske.|큰 소원이네요.
+MAGNUS|Jeg tar dem. Gi meg kruset.|제가 치울게요. 머그컵 줘요.
+SANDER|Jeg har tegnet alt på tavlen. Kan jeg vise dere?|칠판에 다 그려 놨어요. 보여 드려도 될까요?
+INGER|Vis.|보여 줘요.
+SANDER|Her har vi det vi vet. Fire bydeler. Samme opplæringsprogram. Samme leverandør.|여기 우리가 아는 것들이에요. 구 네 곳. 같은 교육 프로그램. 같은 업체.
+JON ERIK|Og her er eierskapet. Tre selskaper på Skøyen. Ett holdingselskap. En stiftelse i Luxembourg.|여기 소유 구조예요. 외위엔의 회사 셋. 지주회사 하나. 룩셈부르크의 재단 하나.
+BJARNE|Og her er avtalen. Rammeavtalen med de tre selskapene, 42 millioner kroner over tre år.|그리고 이게 계약이에요. 세 회사와의 기본 계약, 3년간 4,200만 크로네.
+INGER|Hva mangler?|뭐가 빠졌죠?
+MAGNUS|Navnet. Hvem som sitter i midten.|이름이요. 가운데 앉은 사람.
+INGER|Vi er nær.|가까워요.
+MAGNUS|Vi er nær.|가까워요.
+## 장면 A — 두 건의 서류
+JON ERIK|Jeg har fått utskriften fra Luxembourg. Stiftelsen har et styre på tre personer.|룩셈부르크 서류가 왔어요. 재단 이사회는 세 명이에요.
+TONE|Er det navn?|이름이 있어요?
+JON ERIK|To av dem er profesjonelle. Advokater som sitter i hundrevis av slike styrer.|두 명은 전문직이에요. 수백 개의 그런 이사회에 앉아 있는 변호사들이죠.
+SANDER|Og den tredje?|세 번째는요?
+JON ERIK|Initialer. «F.L.»|이니셜이요. "F.L."
+MAGNUS|Det samme som på rammeavtalen.|기본 계약서와 같네요.
+BJARNE|Ja. Under «Senior rådgiver». Jeg har bilde.|네. "시니어 어드바이저" 아래에요. 사진 있어요.
+SANDER|Så F.L. er både rådgiver for kommunen og styremedlem i stiftelsen som eier leverandøren?|그럼 F.L.은 시의 자문역이면서 공급업체를 소유한 재단의 이사라는 거예요?
+JON ERIK|Eller to personer med de samme initialene.|아니면 같은 이니셜을 가진 두 사람이거나요.
+MAGNUS|Det er det vi ikke kan skrive før vi vet.|알기 전엔 쓸 수 없는 부분이죠.
+TONE|Riktig. Hvis vi skriver at de er én person og tar feil, får vi søksmål.|맞아요. 같은 사람이라고 썼다가 틀리면 소송이에요.
+MAGNUS|Hvis vi hadde bare ett dokument, ville jeg ventet.|문서가 하나뿐이었다면 기다렸을 거예요.
+SANDER|Men vi har to. Og de har noe felles.|하지만 두 개예요. 공통점이 있고요.
+INGER|Hva?|뭔데요?
+SANDER|Begge avtalene bruker uttrykket «systemdesign og faglig rådgivning».|두 계약 모두 "시스템 설계 및 전문 자문"이라는 표현을 써요.
+MAGNUS|Det er et uvanlig uttrykk.|흔치 않은 표현이에요.
+SANDER|Jeg har søkt på det i åpne databaser. Det finnes tre ganger. Alle på den samme.|공개 데이터베이스에서 검색했어요. 세 번 나와요. 모두 같은 쪽이에요.
+INGER|Hvilken «samme»?|어느 "같은"요?
+SANDER|Rammeavtalen i bydelen. Rammeavtalen i en annen bydel. Og én fra 2019 hos en direktoratsavdeling.|구의 기본 계약, 다른 구의 기본 계약, 그리고 2019년 한 국 부서의 계약이요.
+MAGNUS|2019?|2019년이요?
+SANDER|Ja. Direktoratsavdeling. Jeg har ikke bekreftet hvilken.|네. 국 부서요. 어느 곳인지는 확인 안 했어요.
+MAGNUS|Jeg tror jeg vet.|알 것 같아요.
+SANDER|Hvilken?|어디요?
+MAGNUS|Den som sa «Dette kan ikke brukes».|"이건 쓸 수 없다"고 한 곳이요.
+INGER|Trygdedirektoratet.|트뤼그데 국이군요.
+MAGNUS|Det henger sammen. Det kan ikke være tilfeldig.|연결돼 있어요. 우연일 수 없어요.
+TONE|Tilfeldigheter finnes. Det er derfor vi må være forsiktige.|우연은 있어요. 그래서 조심해야 하죠.
+MAGNUS|«Det er tilfeldigheter og nyanser som skiller helten fra forbryteren.» Møller sier det til Harry i Frelseren.|"영웅과 범죄자를 가르는 건 우연과 뉘앙스다." 구원자에서 묄레르가 해리에게 하는 말이에요.
+TONE|Du siterer fortsatt.|아직도 인용하시네요.
+MAGNUS|Det er en vane. Den passer.|버릇이에요. 맞아떨어지잖아요.
+## 장면 B — 1부와의 연결
+JON ERIK|Husker du Fredrik fra første sak? Kvalitetssikreren?|첫 사건의 프레드리크 기억해요? 품질 검증자요.
+MAGNUS|Han som aldri hadde etternavn i noen papirer.|서류 어디에도 성이 없던 사람요.
+JON ERIK|Nettopp. Hva om F.L. er hans initialer?|맞아요. F.L.이 그의 이니셜이라면요?
+MAGNUS|Fredrik L.|프레드리크 L.
+SANDER|Det er en hypotese.|가설이죠.
+MAGNUS|Det er en god hypotese.|좋은 가설이에요.
+TONE|Det er bare en hypotese.|가설일 뿐이에요.
+INGER|Hva trenger vi for å kalle det mer enn en hypotese?|가설 이상이라고 부르려면 뭐가 필요하죠?
+MAGNUS|Én ting. En kilde som sier navnet. Eller ett dokument med fullt navn.|하나요. 이름을 말해 주는 취재원이나 전체 이름이 적힌 문서요.
+SANDER|Eller en betalingsstrøm.|아니면 지급 흐름이요.
+JON ERIK|Pengene går fra kommunen til selskapene. Fra selskapene til holdingselskapet. Fra holdingselskapet til stiftelsen. Det er en kjede.|돈은 시에서 회사로, 회사에서 지주회사로, 지주회사에서 재단으로 가요. 사슬이에요.
+BJARNE|Og stiftelsen utbetaler utbytte til noen.|그리고 재단은 누군가에게 배당을 줘요.
+JON ERIK|Til begunstigede. Det står ikke i utskriften. Men det står i et annet dokument som jeg ikke har enda.|수익자들에게요. 이 서류엔 안 나와요. 아직 못 구한 다른 문서에 있어요.
+MAGNUS|Hvem har det?|누가 갖고 있죠?
+JON ERIK|En revisor. Jeg skal spørre.|회계사요. 제가 물어볼게요.
+TONE|Vil han svare?|대답할까요?
+JON ERIK|Hvis jeg spør riktig, ja.|제대로 물으면요.
+MAGNUS|Hva er «riktig»?|"제대로"가 뭐죠?
+JON ERIK|At jeg ikke spør om det han ikke kan si. At jeg spør om det han kan bekrefte.|그가 말할 수 없는 걸 묻지 않고, 확인해 줄 수 있는 걸 묻는 거예요.
+MAGNUS|Du er blitt flink.|많이 늘었네요.
+JON ERIK|Jeg har hatt en god lærer.|좋은 선생님이 있었으니까요.
+MAGNUS|Det har du ikke. Jeg har bare en dårlig vane med å si ting høyt.|아니요. 그냥 말을 크게 하는 나쁜 버릇이 있을 뿐이죠.
+INGER|Han har en dårlig vane.|나쁜 버릇이라네요.
+JON ERIK|Det er også en måte å lære på.|그것도 배우는 한 방식이죠.
+SANDER|Jeg har et forslag. La oss skrive det som vi vet, ikke som vi tror.|제안이 있어요. 믿는 걸 말고 아는 걸 쓰죠.
+INGER|Hva vet vi?|우리가 아는 건요?
+SANDER|At tre selskaper deler adresse. At de eies av ett holdingselskap. At holdingselskapet eies av en luxembourgsk stiftelse. At to rammeavtaler bruker samme formulering.|세 회사가 주소를 공유한다는 것, 하나의 지주회사가 소유한다는 것, 그 지주회사를 룩셈부르크 재단이 소유한다는 것, 두 기본 계약이 같은 표현을 쓴다는 것이요.
+TONE|Det er nok til en artikkel.|기사 하나는 되겠네요.
+MAGNUS|Det er nok til en spørsmålsrekke.|질문 목록이 되겠죠.
+INGER|Hva er forskjellen?|차이가 뭐죠?
+MAGNUS|En artikkel påstår. En spørsmålsrekke inviterer.|기사는 주장하고, 질문 목록은 초대해요.
+## 장면 C — 아우네의 소식
+AUNE|Jeg ringer sent. Beklager.|늦게 전화해서 죄송해요.
+MAGNUS|Det går bra.|괜찮아요.
+AUNE|Kommunen har svart på innsynskravet. Tre timer før fristen.|시가 열람 청구에 답했어요. 기한 세 시간 전에요.
+MAGNUS|Hva sier den?|뭐라고요?
+AUNE|At algoritmen er «leverandørens immaterielle eiendom». At vekting og terskelverdier ikke utleveres. At kvalitetsgjennomgangene er «interne arbeidsdokumenter».|알고리듬은 "업체의 지적재산"이라는 거예요. 가중치와 임계값은 제공할 수 없고, 품질 검토는 "내부 업무 문서"라고요.
+MAGNUS|Altså nei.|그러니 거절이네요.
+AUNE|Altså nei. Jeg skal klage i morgen.|거절이죠. 내일 이의신청할게요.
+MAGNUS|Hvor lang tid tar det?|얼마나 걸려요?
+AUNE|Uker. Måneder, hvis de drar det ut. Men det er ikke det som er viktig.|몇 주요. 끌면 몇 달. 하지만 중요한 건 그게 아니에요.
+MAGNUS|Hva er viktig?|뭐가 중요하죠?
+AUNE|At de har skrevet «leverandørens immaterielle eiendom». Det betyr at kommunen innrømmer at den ikke eier verktøyet den bruker.|"업체의 지적재산"이라고 썼다는 거요. 시가 자기가 쓰는 도구를 소유하지 않는다고 인정한 거예요.
+MAGNUS|Det er en setning vi kan sitere.|인용할 수 있는 문장이네요.
+AUNE|Den kan du sitere. Den er offentlig.|그건 인용하세요. 공개 문서예요.
+MAGNUS|Takk, Henrik.|고마워요, 헨리크.
+AUNE|Sov litt, Magnus.|좀 자요, 마그누스.
+MAGNUS|Jeg har hørt det før.|전에도 들었어요.
+AUNE|Da hørte du feil. Det var en ordre.|잘못 들은 거예요. 명령이었어요.
+## 장면 D — 제목
+INGER|Jeg har et navn på serien.|연재 제목을 정했어요.
+SANDER|Endelig.|드디어요.
+INGER|«Tråden.»|"실."
+MAGNUS|Hvorfor?|왜요?
+INGER|Fordi det er det vi gjør. Vi følger tråden. Fra Volds, til fargene, til kommunen, til selskapene, til stiftelsen.|우리가 하는 일이니까요. 실을 따라가는 것. 폴드네 집에서 색깔로, 시로, 회사로, 재단으로요.
+SANDER|Og i det norske uttrykket?|노르웨이어 표현에선요?
+INGER|«Miste tråden» betyr at man mister oversikten. «Følge tråden» betyr at man er utholdende.|"실을 놓치다"는 맥락을 잃는다는 뜻이고, "실을 따라가다"는 끈기 있다는 뜻이에요.
+JON ERIK|Det passer oss.|우리한테 맞네요.
+TONE|Det passer også advokatene. Hvis vi mister tråden, mister vi saken.|변호사들에게도 맞아요. 실을 놓치면 사건을 잃으니까요.
+MAGNUS|Det passer. Tråden.|맞아요. 실.
+INGER|Da er det avgjort. Første del kommer på lørdag.|그럼 정했어요. 1부는 토요일에 나가요.
+MAGNUS|Lørdag?|토요일요?
+INGER|Hvorfor ikke?|안 될 이유가요?
+MAGNUS|Fordi vi ikke har navnet.|이름이 없잖아요.
+INGER|Vi har ikke navnet på mannen. Vi har navnet på systemet. Det er første del.|사람 이름은 없죠. 하지만 시스템 이름은 있어요. 그게 1부예요.
+MAGNUS|Og mannen?|그럼 사람은요?
+INGER|Kommer i del to. Eller tre.|2부나 3부에요.
+SANDER|Det er en lang tråd.|긴 실이네요.
+INGER|Det er det beste. Lange tråder er vanskelige å kutte.|그게 좋아요. 긴 실은 끊기 어려우니까요.
+MAGNUS|Jeg tror jeg tar en tur før jeg går hjem.|집에 가기 전에 한 바퀴 돌고 올게요.
+INGER|Ta jakke. Det er kaldt.|재킷 입어요. 추워요.
+MAGNUS|Jeg tar jakke.|입을게요.
+SANDER|Og Magnus?|그리고 마그누스?
+MAGNUS|Ja?|네?
+SANDER|Det var bra arbeid.|좋은 작업이었어요.
+MAGNUS|Det var bra arbeid av alle.|모두의 좋은 작업이었어요.
+JON ERIK|Det er også noe jeg skal huske.|그것도 기억해 둘게요.
+MAGNUS|Ute ved døren: Husk at vi ikke skriver for å vinne. Vi skriver for å bli stående.|문가에서: 이기려고 쓰는 게 아니라 버티려고 쓰는 거예요.
+INGER|Det er en god setning. Du kan bruke den i innledningen.|좋은 문장이에요. 서문에 쓰세요.
+MAGNUS|Jeg tror jeg beholder den til del tre.|3부까지 아껴 둘게요.
+INGER|Som du vil.|마음대로 해요.
+SANDER|Jeg tar pizzakartongene.|피자 상자는 제가 치울게요.
+BJARNE|Jeg tar de siste krusene.|남은 컵은 제가 치울게요.
+TONE|Jeg slukker lyset i møterommet.|회의실 불은 제가 끌게요.
+JON ERIK|Og jeg låser. Jeg har nøkkelen.|그럼 제가 잠글게요. 열쇠 있어요.
+MAGNUS|Da er vi ferdige for i dag.|그럼 오늘은 끝났네요.
+INGER|God natt, alle sammen.|모두 잘 자요.
+#WORDS
+eierskap (et)|소유 구조|eierskapet
+holdingselskap (et)|지주회사|holdingselskap
+stiftelse (en)|재단|stiftelse
+utskrift (en)|출력본, 등기 서류|utskriften
+styre (et)|이사회|styre
+initial (en)|이니셜|Initialer
+rådgiver (en)|자문역|rådgiver
+søksmål (et)|소송|søksmål
+hypotese (en)|가설|hypotese
+betalingsstrøm (en)|지급 흐름|betalingsstrøm
+utbytte (et)|배당|utbytte
+begunstiget|수익자|begunstigede
+revisor (en)|회계사|revisor
+spørsmålsrekke (en)|질문 목록|spørsmålsrekke
+påstå|주장하다|påstår
+immateriell|무형의|immaterielle
+innrømme|인정하다|innrømmer
+utholdende|끈기 있는|utholdende
+oversikt (en)|전체 파악|oversikten
+#GRAMMAR
+### 1. `henge sammen (med)` — 연결되다
+- `Det henger sammen.` (턴 {T:Det henger sammen}) — 앞뒤가 맞는다.
+- `Det henger sammen med leverandøren.` — 업체와 관련이 있다.
+- 비슷한 표현: `være knyttet til`, `ha sammenheng med`.
+
+### 2. 가정법 (조건문)
+- `Hvis vi skriver at de er én person og tar feil, får vi søksmål.` — 현실적 조건.
+- `Hvis vi hadde bare ett dokument, ville jeg ventet.` (턴 {T:Hvis vi hadde bare ett dokument}) — 비현실 조건: `hvis + hadde + …, ville + 동사`.
+- 조동사 `ville`은 결과절에 온다.
+
+### 3. 관계절 `som / der / hvor`
+- `Han som aldri hadde etternavn i noen papirer.` (턴 {T:Han som aldri hadde etternavn}) — 사람 수식.
+- `Den som sa «Dette kan ikke brukes».` — 대용 구문.
+- 장소는 `der / hvor`: `Stedet hvor vi møttes.`
+- 주어 역할의 관계대명사 `som`은 생략할 수 없다.
+
+### 4. 추측 표현
+- `kanskje` (아마도), `antakelig` (아마), `trolig` (십중팔구), `sannsynligvis` (개연성이 높게).
+- `Jeg tror jeg vet.` (턴 {T:Jeg tror jeg vet}) — 짐작이 확신으로 가는 중.
+- 기자의 어법: `Vi vet / Vi tror / Vi mener`를 구분한다.
+#EXPR
+Gi meg kruset.|머그컵 줘요.|뒷정리를 도울 때|Gi meg kruset
+Hva mangler?|뭐가 빠졌죠?|진행 상황을 점검할 때|Hva mangler
+Vi er nær.|가까워요.|목표에 근접했을 때|Vi er nær
+Det er en hypotese.|가설이에요.|확정하기 전에 선을 그을 때|en hypotese
+Det henger sammen.|연결돼 있어요.|단서가 맞물릴 때|henger sammen
+Tilfeldigheter finnes.|우연은 있어요.|성급한 결론을 경계할 때|Tilfeldigheter finnes
+En artikkel påstår. En spørsmålsrekke inviterer.|기사는 주장하고 질문은 초대한다.|보도 형식을 구분할 때|En spørsmålsrekke inviterer
+Altså nei.|그러니 거절이네요.|완곡한 문장을 정리할 때|Altså nei
+Den er offentlig.|공개 문서예요.|인용 가능 여부를 말할 때|Den er offentlig
+Det var en ordre.|명령이었어요.|부드러운 말을 정정할 때|en ordre
+Følge tråden.|실을 따라가다.|끈기 있게 추적할 때|Følge tråden
+Lange tråder er vanskelige å kutte.|긴 실은 끊기 어려워요.|오래 이어진 취재를 말할 때|vanskelige å kutte
+Det var bra arbeid.|좋은 작업이었어요.|동료에게 인정을 전할 때|bra arbeid
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Hvis vi hadde bare ett dokument, ville jeg ventet.`
+2. `En artikkel påstår. En spørsmålsrekke inviterer.`
+3. `Lange tråder er vanskelige å kutte.`
+
+**바꿔 말하기**
+- `Hvis jeg hadde …, ville jeg …` → 3문장.
+- `Han som …` → 3문장.
+#NEXT
+3부 「Systemet」 1화 — 병원 통합 플랫폼이 환자 정보를 놓쳤다는 한 의사의 제보로 새로운 연재가 시작된다. 마그누스는 「Tråden」 1부 발행 직후, 공공 IT와 컨설팅이라는 더 큰 무대로 발을 옮긴다.
