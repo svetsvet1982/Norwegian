@@ -130,7 +130,7 @@ MAGNUS|Nei. Men det er en annen kilde som peker i samme retning.|아니요. 하�
 SANDER|Beløpet er ikke sladdet. Det er 1,8 millioner.|금액은 가려지지 않았어요. 180만 크로네예요.
 MAGNUS|For tre måneder?|3개월치에요?
 SANDER|For tre måneder. Pluss mva.|3개월치요. 부가세 별도로요.
-MAGNUS|Det er mye å betale for «prosessgjennomgang».|"프로세스 검토" 치고는 큰 돈이네요.
+MAGNUS|Det er mye å betale for «prosessgjennomgang». «Følg pengene,» sier Møller til Harry i Frelseren.|"프로세스 검토" 치고는 큰 돈이네요. 『구원자』에서 묄레르가 해리에게 말하죠. "돈을 따라가라."
 SANDER|Vi kan bruke det i neste sak. Men først må det bekreftes.|다음 기사에 쓸 수 있어요. 하지만 먼저 확인해야 해요.
 MAGNUS|Vi sier ingenting til noen. Ikke engang til Inger i dag.|아무한테도 말하지 맙시다. 오늘은 인게르에게도요.
 SANDER|Hvorfor ikke?|왜요?

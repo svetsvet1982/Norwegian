@@ -38,5 +38,11 @@
 - 진행: 14 내부 문서(목) → 15 두 번째 보도.
 
 ## 해리 홀레 원문 참고 (사용자 제공)
-- 원문 텍스트는 스크래치패드(`hh/`)에만 보관, 저장소에는 넣지 않는다. 8권: Kakerlakkene, Snømannen, Panserhjerte, Frelseren, Marekors, Nemesis? 아님 — Nattens (제공분: Kakerlakkene, Marekors, Sorgenfri, Torst, Nådeskudd, Frelseren, Panserhjerte, Snømannen).
+- 원문 텍스트는 스크래치패드에만 보관(저장소 제외). 제공된 8권: Kakerlakkene, Snømannen, Panserhjerte, Frelseren, Marekors, Sorgenfri, Torst, Nådeskudd.
 - 인용 규칙: 장면당 한 문장 이내, 원문 대조 후 정확히 옮기고 출처(책명)를 에피소드에 표기. 확인되지 않은 문장은 풀어 쓰기만 한다.
+
+### 사용한 정확 인용 (원문 대조 완료)
+- ep6: Kakerlakkene — «Erfaring viser at sannheten ofte er vanskelig å skjule, byråsjef.»
+- ep11: Snømannen — «Alle har et mønster,» (Harry)
+- ep12: Frelseren — «Følg pengene,» (Møller → Harry)
+- 후보: Frelseren «Alle har en pris,» (악역 길스트룹 대사) — 3부 로비/컨설팅 장면용.

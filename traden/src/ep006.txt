@@ -101,10 +101,10 @@ MAGNUS|Det er ikke helt riktig. De betyr noe.|완전히 맞는 말은 아니야.
 JON ERIK|Hva da?|어떤 의미요?
 MAGNUS|At de er nervøse. En som ikke er nervøs, sier ikke at man skal tenke på tonen.|불안하다는 뜻이지. 불안하지 않은 사람은 어조를 생각하라는 말을 안 해.
 JON ERIK|Du har lest for mange krimbøker.|범죄소설을 너무 많이 읽으셨네요.
-MAGNUS|Det finnes en setning hos Nesbø om akkurat dette. Jeg husker den ikke ordrett.|네스뵈에 딱 이런 이야기를 하는 문장이 있어. 정확한 문구는 기억 안 나지만.
-JON ERIK|Så du sitter og siterer noe du ikke husker?|기억도 안 나는 걸 인용하고 계신 거예요?
-MAGNUS|Det er bedre enn å sitere feil. Jeg slår det opp i helgen.|틀리게 인용하는 것보단 낫지. 주말에 찾아볼게.
-JON ERIK|Jeg skriver det ned: Magnus Halvorsen innrømmer at han ikke husker.|적어 둘게요. 마그누스 할보르센, 기억 못 한다고 인정함.
+MAGNUS|Det finnes en setning om akkurat dette i Kakerlakkene av Nesbø: «Erfaring viser at sannheten ofte er vanskelig å skjule, byråsjef.»|네스뵈의 『바퀴벌레』에 딱 이런 문장이 있어. "경험상 진실은 숨기기 어려운 법이죠, 국장님."
+JON ERIK|Hvem sier det, og til hvem?|누가 누구에게 하는 말이에요?
+MAGNUS|Harry Hole, til en byråsjef i Bangkok. Jeg har slått det opp, så nå sitterer jeg riktig.|해리 홀레가 방콕의 국장급 관료에게 하는 말이야. 찾아봤으니 이번엔 정확히 인용하는 거야.
+JON ERIK|Jeg skriver det ned: Magnus Halvorsen siterer riktig for første gang.|적어 둘게요. 마그누스 할보르센, 처음으로 정확히 인용함.
 MAGNUS|Ha, ha. Du er morsom i dag.|하하. 오늘 재미있네요.
 JON ERIK|Seriøst nå. Kan jeg se svaret hennes når det kommer?|이제 진지하게요. 답변이 오면 저도 볼 수 있을까요?
 MAGNUS|Hvorfor?|왜요?
@@ -173,7 +173,6 @@ presis|정확한|presise
 nøytral|중립적인|nøytral
 sprengstoff (et)|폭발물, 폭발력|sprengstoff
 innrømme|인정하다|innrømmer
-ordrett|글자 그대로|ordrett
 #GRAMMAR
 ### 1. 격식체의 수동: `-s`형과 `vil bli + 과거분사`
 공문서나 보도문에서는 행위자를 숨기는 수동이 많이 쓰인다. 두 가지 형태가 있다.
@@ -210,7 +209,7 @@ Hva har det med saken å gjøre?|그게 이 건과 무슨 상관이죠?|질문�
 Jeg er nysgjerrig.|궁금해서요.|사적인 질문의 이유를 말할 때|Jeg er nysgjerrig
 Takk for samtalen.|통화 감사합니다.|전화를 마칠 때|Takk for samtalen
 Du ser ut som du har vært i krig.|전쟁이라도 치른 사람 같네요.|지친 사람에게 농담할 때|vært i krig
-Jeg husker den ikke ordrett.|정확한 문구는 기억 안 나요.|인용의 정확성을 밝힐 때|Jeg husker den ikke ordrett
+Erfaring viser at …|경험상 ~인 법이에요.|일반 법칙을 말할 때 (네스뵈 『Kakerlakkene』 인용)|Erfaring viser at
 Det er bedre enn å sitere feil.|틀리게 인용하는 것보다 나아요.|신중함을 말할 때|bedre enn å sitere feil
 Det er en nyhet i seg selv.|그 자체로 뉴스예요.|발언의 중요성을 짚을 때|Det er en nyhet i seg selv
 Ikke mer, ikke mindre.|더도 덜도 아니고.|정확성을 강조할 때|Ikke mer, ikke mindre
