@@ -1,0 +1,223 @@
+#META
+part: 1부 「Feilen」
+num: 12
+title: 정보공개 (Innsyn)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 헤게 몰란(HEGE) · 안네리세 달(ANNE-LISE) · 청 문서과 직원 비엔(BJØRN, 문서관리 담당)
+situation: 화요일. 청의 법률 자문역 이름으로 서신이 도착해 "의도적 관행"이라는 암시의 철회를 요구한다. 토네가 반박 답신을 작성한다. 마그누스와 욘 에릭이 메모 14의 초안과 이메일에 대한 정보공개를 청구했으나 청은 "내부 문서"라며 거부하고, 이들은 부처에 이의신청을 하고 시민옴부즈맨에도 진정을 준비한다. 안네리세 달 의원은 위원회가 보고를 요청하기로 했다고 알린다.
+goal: ① 형식적 접속사 `dersom`, `såfremt`와 기한 표현 `innen` ② 시간 전치사 `innen / i løpet av / om / etter` ③ 비교급·최상급 ④ 재귀 소유사 `sin / si / sitt / sine`
+phon: 법률 서신을 읽는 대목은 문어체 어조로 천천히 또박또박, 일상 대화는 짧고 빠르게. 토네는 건조하고 단호하게
+culture: 노르웨이의 **공개법(offentleglova)**은 누구에게나 정부 문서의 열람 권리를 준다. 다만 **내부 문서(organinternt dokument)**는 예외로 거부될 수 있고, 거부에 대해서는 상급 기관에 **이의신청(klage)**할 수 있다(턴 {T:klage}). **시민옴부즈맨(Sivilombudet)**은 행정의 위법·부당 처리를 무료로 조사하는 독립 기관이다.
+#TURNS
+## 도입 — 화요일 아침
+INGER|Brevet kom i går kveld. Det er fire sider.|서신이 어젯밤에 왔어요. 네 장이에요.
+MAGNUS|Fire sider for å si «ta det tilbake».|"철회하라"는 말을 하려고 네 장이나요.
+INGER|Fra et advokatfirma. Tone har lest det to ganger.|법무법인에서요. 토네가 두 번 읽었어요.
+TONE|Tre. Det er pent skrevet, men tomt.|세 번이요. 문장은 깔끔한데 속은 비었어요.
+MAGNUS|Hva krever de?|뭘 요구하나요?
+TONE|At vi trekker tilbake at praksisen er «bevisst». At vi navngir kilden vår. At vi beklager.|"의도적"이라는 표현을 철회하라, 취재원을 밝혀라, 사과하라는 거예요.
+MAGNUS|Vi har aldri skrevet «bevisst».|우리는 "의도적"이라고 쓴 적이 없어요.
+TONE|Nettopp. Det er derfor det er tomt.|바로 그래서 속이 빈 거죠.
+INGER|Skal du svare?|답신하실 건가요?
+TONE|Jeg svarer i ettermiddag. Kort og høflig.|오후에 답하겠습니다. 짧고 정중하게요.
+INGER|Frist?|기한은요?
+TONE|De vil ha svar innen fredag. Jeg gir dem det innen torsdag.|금요일까지 답을 달라고 해요. 목요일까지 드리겠습니다.
+SANDER|Hvorfor ikke bare ignorere det?|그냥 무시하면 안 되나요?
+TONE|Fordi det kan bli en sak om vi tier. Det er best å svare.|침묵하면 소송거리가 될 수 있어서요. 답하는 게 최선이에요.
+MAGNUS|Les det høyt for oss.|우리한테 소리 내서 읽어 주세요.
+TONE|Gjerne. Det er verd det.|좋아요. 읽을 가치가 있어요.
+## 장면 A — 서신
+TONE|«Vi representerer Trygdedirektoratet i ovennevnte sak.»|"우리는 위 사건에서 트뤼그데 청을 대리합니다."
+MAGNUS|Det er første gang jeg ser at et direktorat har egen advokat.|청이 자기 변호사를 두는 건 처음 보네요.
+TONE|Det skjer. Direktoratet bruker en ekstern leverandør.|있는 일이에요. 청이 외부 업체를 쓰죠.
+MAGNUS|Les videre.|계속 읽어 주세요.
+TONE|«Artikkelen gir inntrykk av at direktoratet bevisst har anmeldt personer uten rettslig grunnlag.»|"기사는 청이 법적 근거 없이 일부러 사람들을 고발했다는 인상을 줍니다."
+SANDER|Det står ikke i artikkelen.|기사에는 그렇게 안 쓰여 있어요.
+TONE|Det er poenget deres. De skriver «inntrykk».|그게 저쪽 논점이에요. "인상"이라고 쓰죠.
+MAGNUS|Inntrykk er ikke et ansvar for en avis.|인상은 신문이 책임질 영역이 아니에요.
+TONE|Ikke i seg selv. Men en overskrift kan gi et inntrykk. Vi må være forberedt.|그 자체로는 아니죠. 하지만 제목이 인상을 줄 수는 있어요. 대비해야 해요.
+TONE|«Dersom redaksjonen ikke trekker tilbake påstanden innen fem virkedager, vil direktoratet vurdere rettslige skritt.»|"편집국이 영업일 5일 이내에 주장을 철회하지 않으면 청은 법적 조치를 검토할 것입니다."
+MAGNUS|Hvilke rettslige skritt?|어떤 법적 조치요?
+TONE|Injuriesøksmål. Eller klage til Pressens Faglige Utvalg.|명예훼손 소송이든가 언론윤리위원회 진정이든가요.
+SANDER|Er det ikke PFU som ser på etikk?|언론윤리위는 윤리를 보는 곳 아닌가요?
+TONE|Jo. Det koster dem ingenting å klage. Det koster oss tid.|맞아요. 그들은 진정해도 돈이 안 들지만 우리는 시간이 들죠.
+MAGNUS|Er vi trygge?|우린 안전한가요?
+TONE|Vi har dokumenter, to uavhengige kontroller og tilsvar fra direktoratet. Det er det beste grunnlaget man kan ha.|문서, 독립된 두 번의 검증, 청의 반론이 있어요. 가질 수 있는 최선의 근거예요.
+INGER|Og kilden?|취재원은요?
+TONE|Kildevernet gjelder. Det er også lovfestet. De kan ikke tvinge oss.|취재원 보호는 법으로 정해져 있어요. 강제할 수 없어요.
+INGER|Men hvis de går til retten?|하지만 법원에 가면요?
+TONE|Da kan retten spørre. Men retten kan ikke kreve at vi svarer, bortsett fra i helt spesielle tilfeller.|법원이 물을 수는 있죠. 하지만 아주 특별한 경우를 제외하면 답을 요구할 수 없어요.
+MAGNUS|Hva er «helt spesielle tilfeller»?|"아주 특별한 경우"가 뭐죠?
+TONE|Noe som gjelder liv og helse, eller et alvorlig lovbrudd, og hvor det ikke finnes andre bevis.|생명이나 건강, 중대한 범죄와 관련됐으면서 다른 증거가 없는 경우예요.
+MAGNUS|Det er ikke vårt tilfelle.|우리 경우는 아니군요.
+TONE|Nei. Men vi må skrive riktig.|아니죠. 하지만 정확하게 써야 해요.
+MAGNUS|Vi gjør det.|그렇게 하고 있어요.
+TONE|Jeg vet. Det er derfor jeg sover bedre enn Hege Moland.|알아요. 그래서 제가 헤게 몰란보다 잘 자는 거예요.
+INGER|Hva gjør vi med påstanden om at vi har skrevet «bevisst»?|"의도적"이라고 썼다는 주장은 어떻게 하죠?
+TONE|Jeg skriver at vi står ved hvert eneste ord vi har trykket.|우리가 인쇄한 모든 단어를 책임진다고 쓰겠습니다.
+SANDER|Og at de er velkomne til å se på tallene.|그리고 수치를 직접 보셔도 좋다고요.
+TONE|Ja. Det er sant, og det er vennligere.|네. 사실이고 더 부드럽죠.
+## 장면 B — 거부 답변
+JON ERIK|Svaret fra direktoratet kom. Fem minutter før fristen.|청의 답변이 왔어요. 기한 5분 전에요.
+MAGNUS|Les det.|읽어 보세요.
+JON ERIK|«Anmodningen om innsyn avslås. Dokumentene er organinterne og unntatt offentlighet.»|"정보공개 청구는 거부합니다. 해당 문서는 기관 내부 문서로 공개 대상에서 제외됩니다."
+MAGNUS|Alle dokumentene?|전부요?
+JON ERIK|Alle. Utkastene, e-postene, møtereferatene. Det er ti dokumenter.|전부요. 초안, 이메일, 회의록. 열 건이에요.
+MAGNUS|Er ikke referatet fra et møte med eksterne ikke «organinternt»?|외부인이 참석한 회의록이 어떻게 "내부 문서"죠?
+JON ERIK|Det er akkurat det jeg skal skrive i klagen.|바로 그걸 이의신청서에 쓸 거예요.
+MAGNUS|Hvor sender vi klagen?|이의신청은 어디로 보내죠?
+JON ERIK|Til departementet. De er klageinstans.|부처로요. 거기가 이의신청 기관이에요.
+MAGNUS|Det er det samme departementet som ikke vet noe?|아무것도 모른다는 바로 그 부처 말이에요?
+JON ERIK|Samme departement. Det er et system som beskytter seg selv.|같은 부처예요. 스스로를 지키는 시스템이죠.
+MAGNUS|Jeg tar Sivilombudet i tillegg.|저는 시민옴부즈맨도 추가하겠어요.
+JON ERIK|Det tar måneder.|몇 달 걸려요.
+MAGNUS|Ja. Men det er en prosess som går framover.|네. 하지만 앞으로 나아가는 과정이에요.
+JON ERIK|Jeg setter opp en tidslinje. Sander kan hjelpe med en bedre mal.|타임라인을 만들게요. 샌더가 더 나은 양식을 도와줄 수 있어요.
+SANDER|Jeg lager den i kveld.|오늘 밤에 만들게요.
+JON ERIK|Og vi må ha en bedre begrunnelse. «Organinternt» er det svakeste argumentet de har.|그리고 더 나은 논거가 필요해요. "내부 문서"는 그들의 가장 약한 논거예요.
+MAGNUS|Skal vi ringe Bjørn?|비에른에게 전화할까요?
+JON ERIK|Hvem er Bjørn?|비에른이 누구죠?
+MAGNUS|Han jobber i dokumentavdelingen i direktoratet. Han stoler på journalister.|청 문서과에서 일하는 사람이에요. 기자를 신뢰해요.
+MAGNUS|Han har sin egen måte å jobbe på. Jeg ringer fra gangen.|그는 자기만의 방식이 있어요. 복도에서 걸게요.
+BJØRN|Dokumentavdelingen, Bjørn.|문서과, 비에른입니다.
+MAGNUS|Hei, Bjørn. Magnus Halvorsen, Hovedstadsposten. Har du to minutter?|안녕하세요, 비에른. 호베드스타스포스텐의 마그누스 할보르센입니다. 2분 있으세요?
+BJØRN|Jeg har ikke lov til å snakke med pressen. Det må gå gjennom kommunikasjonsavdelingen.|언론과 이야기하면 안 됩니다. 공보부서를 통해야 해요.
+MAGNUS|Jeg forstår. Jeg spør ikke om innholdet. Jeg spør om en fremgangsmåte.|이해합니다. 내용을 묻는 게 아니에요. 절차를 묻는 거예요.
+BJØRN|Hvilken fremgangsmåte?|어떤 절차요?
+MAGNUS|Hvem avgjør hva som er «organinternt»?|무엇이 "내부 문서"인지 누가 판단하나요?
+BJØRN|Saksbehandleren, med støtte fra jurist. Så godkjennes det av avdelingsleder.|담당자가 법률가의 지원을 받아서요. 그다음 부서장이 승인해요.
+MAGNUS|Er det alltid slik?|항상 그런가요?
+BJØRN|Ikke i denne saken. Der kom beskjeden fra ledelsen.|이 사건에서는 아니었어요. 경영진에서 지시가 내려왔죠.
+BJØRN|Jeg har ikke sagt noe. Ha en fin dag.|저는 아무 말도 안 했습니다. 좋은 하루 보내세요.
+MAGNUS|Han la på.|끊었어요.
+JON ERIK|Men han sa nok. Det var «ledelsen».|하지만 충분히 말했어요. "경영진"이라고요.
+MAGNUS|Det er ikke bevis. Det er en retning.|증거는 아니에요. 방향이에요.
+JON ERIK|Det er en retning å grave i.|파 볼 만한 방향이죠.
+## 장면 C — 의원의 소식
+ANNE-LISE|God morgen, Halvorsen. Jeg har nyheter. Komiteen vedtok å be om redegjørelse.|좋은 아침입니다, 할보르센 씨. 소식이 있어요. 위원회가 보고를 요청하기로 의결했어요.
+MAGNUS|Fra hvem?|누구에게서요?
+ANNE-LISE|Både statsråden og direktøren. Frist er ti dager.|장관과 청장 모두에게요. 기한은 10일이에요.
+MAGNUS|Det er raskere enn jeg trodde.|생각보다 빠르네요.
+ANNE-LISE|Det er fordi saken ble så synlig. Politikere liker å handle når andre ser på.|사건이 워낙 눈에 띄었으니까요. 정치인은 사람들이 볼 때 움직이길 좋아하죠.
+MAGNUS|Er dere enige i komiteen?|위원회 내에서 의견이 일치했나요?
+ANNE-LISE|Nesten. Ett parti ville vente. De sa at vi må «avvente mer informasjon».|거의요. 한 당은 기다리자고 했어요. "더 많은 정보를 기다려야 한다"고요.
+MAGNUS|Hvilket parti?|어느 당이죠?
+ANNE-LISE|Det kan du lese i protokollen når den blir offentlig.|의사록이 공개되면 읽어 보실 수 있어요.
+MAGNUS|Hvem satt i regjering i 2019?|2019년에 누가 집권했나요?
+ANNE-LISE|Du vet svaret. Jeg tenker at det er en grunn til at noen vil vente.|아시잖아요. 누군가 기다리자는 데에는 이유가 있겠죠.
+MAGNUS|Kan jeg skrive at komiteen er delt?|위원회가 갈렸다고 써도 될까요?
+ANNE-LISE|Du kan skrive at vedtaket var flertall. Det er sant og nøytralt.|결의가 다수결이었다고는 쓰실 수 있어요. 사실이고 중립적이죠.
+MAGNUS|Det gjør jeg. Takk.|그렇게 하겠습니다. 감사합니다.
+ANNE-LISE|Én ting til. Jeg vil møte noen av dem dere har intervjuet.|한 가지 더요. 인터뷰하신 분들을 몇 분 만나고 싶어요.
+MAGNUS|Det må de bestemme selv. Jeg kan spørre.|그분들이 직접 정해야 해요. 제가 물어볼 수는 있어요.
+ANNE-LISE|Jeg forstår. Si at jeg kommer på deres premisser.|이해해요. 그분들의 조건에 맞춰 가겠다고 전해 주세요.
+MAGNUS|Jeg skal si det.|전하겠습니다.
+ANNE-LISE|Og Halvorsen? Gratulerer med en god sak.|그리고 할보르센 씨? 좋은 기사 축하합니다.
+MAGNUS|Det er ikke ferdig ennå.|아직 끝나지 않았어요.
+ANNE-LISE|Det vet jeg. Det er derfor jeg gratulerer med starten.|알아요. 그래서 시작을 축하하는 거예요.
+MAGNUS|Takk for begge deler.|둘 다 고맙습니다.
+SANDER|Er det godt nytt?|좋은 소식이에요?
+MAGNUS|Det beste siden mandag. Komiteen krever redegjørelse innen ti dager.|월요일 이후 최고예요. 위원회가 10일 안에 보고를 요구해요.
+SANDER|Da må de svare.|그럼 답해야겠네요.
+## 장면 D — 저녁, 작은 발견
+SANDER|Magnus, kom og se. Jeg fant noe i den åpne journalen.|마그누스, 와서 보세요. 공개 기록에서 뭔가 찾았어요.
+MAGNUS|Hva?|뭔데요?
+SANDER|En faktura fra direktoratet. «Ekstern bistand, prosessgjennomgang, tredje kvartal 2019».|청의 청구서예요. "외부 지원, 프로세스 검토, 2019년 3분기".
+MAGNUS|Hvem er avsenderen?|발신자는요?
+SANDER|Navnet er sladdet, men det står «L.P.» nederst på siden.|이름은 가려졌는데 페이지 아래에 "L.P."라고 쓰여 있어요.
+MAGNUS|L.P. Det er det samme som «L og P» i Randis e-post.|L.P. 란디의 이메일에 있던 "L og P"와 같아요.
+SANDER|Er det sikkert?|확실해요?
+MAGNUS|Nei. Men det er en annen kilde som peker i samme retning.|아니요. 하지만 같은 방향을 가리키는 다른 출처예요.
+SANDER|Beløpet er ikke sladdet. Det er 1,8 millioner.|금액은 가려지지 않았어요. 180만 크로네예요.
+MAGNUS|For tre måneder?|3개월치에요?
+SANDER|For tre måneder. Pluss mva.|3개월치요. 부가세 별도로요.
+MAGNUS|Det er mye å betale for «prosessgjennomgang».|"프로세스 검토" 치고는 큰 돈이네요.
+SANDER|Vi kan bruke det i neste sak. Men først må det bekreftes.|다음 기사에 쓸 수 있어요. 하지만 먼저 확인해야 해요.
+MAGNUS|Vi sier ingenting til noen. Ikke engang til Inger i dag.|아무한테도 말하지 맙시다. 오늘은 인게르에게도요.
+SANDER|Hvorfor ikke?|왜요?
+MAGNUS|Fordi hun må kunne si «jeg vet ikke» hvis Hege ringer.|헤게가 전화하면 "모른다"고 말할 수 있어야 하니까요.
+SANDER|Det er smart. Og litt skummelt.|영리하네요. 그리고 조금 무섭고요.
+MAGNUS|Det er journalistikk.|그게 저널리즘이죠.
+SANDER|Skal vi gå hjem?|퇴근할까요?
+MAGNUS|Ja. Jeg har fått sakset en bit av en artikkel fra 1980-tallet, og den må leses i fred.|네. 1980년대 기사 한 토막을 받아 두었는데 조용히 읽어야 해요.
+SANDER|Er du på et nytt spor?|새로운 단서를 쫓는 건가요?
+MAGNUS|Nei. Jeg skal bare lese i sofaen. Men takk for at du spør.|아니요. 소파에서 읽기만 할 거예요. 물어봐 줘서 고마워요.
+SANDER|God natt, Magnus.|안녕히 주무세요, 마그누스.
+MAGNUS|God natt, Sander. Godt jobbet i dag.|잘 자요, 샌더. 오늘 수고했어요.
+#WORDS
+advokatfirma (et)|법무법인|advokatfirma
+krav (et)|요구|krever
+trekke tilbake|철회하다|trekker tilbake
+navngi|이름을 밝히다|navngir
+frist (en)|기한|Frist
+inntrykk (et)|인상|inntrykk
+virkedag (en)|영업일|virkedager
+rettslige skritt|법적 조치|rettslige skritt
+injuriesøksmål (et)|명예훼손 소송|Injuriesøksmål
+tvinge|강제하다|tvinge
+lovbrudd (et)|범죄, 법 위반|lovbrudd
+tilsvar (et)|반론|tilsvar
+anmodning (en)|청구, 요청|Anmodningen
+avslå|거부하다|avslås
+organintern|기관 내부의|organinterne
+unntatt offentlighet|공개 제외된|unntatt offentlighet
+utkast (et)|초안|Utkastene
+klageinstans (en)|이의신청 기관|klageinstans
+begrunnelse (en)|근거, 이유|begrunnelse
+fremgangsmåte (en)|절차, 방법|fremgangsmåte
+saksbehandler (en)|담당자|Saksbehandleren
+vedta|의결하다|vedtok
+flertall (et)|다수|flertall
+avvente|기다리다|avvente
+protokoll (en)|의사록|protokollen
+premiss (en)|조건, 전제|premisser
+sladde|(문서를) 가리다|sladdet
+beløp (et)|금액|Beløpet
+#GRAMMAR
+### 1. 형식적 조건 `dersom`과 기한 `innen`
+- `**Dersom** redaksjonen ikke trekker tilbake påstanden **innen** fem virkedager, vil direktoratet vurdere rettslige skritt.` (턴 {T:Dersom redaksjonen})
+- `dersom`은 `hvis`의 문어체 동의어다. 조건절이 앞에 오면 주절은 동사가 먼저(9화).
+- `innen + 기한` = ~까지(마감): `De vil ha svar **innen fredag**.` (턴 {T:innen fredag})
+
+### 2. 시간 전치사 `innen / i løpet av / om / etter`
+| 표현 | 뜻 | 예 |
+|---|---|---|
+| **innen** | ~까지, ~이내에 | `innen ti dager` (턴 {T:innen ti dager}) |
+| **i løpet av** | ~ 동안(중에) | `i løpet av uken` |
+| **om** | (지금부터) ~ 후에 | `om to dager` |
+| **etter** | ~ 후에 | `etter mandag` |
+- `innen`은 끝나는 시점, `i løpet av`는 그 기간 중 어느 때를 가리킨다.
+
+### 3. 비교급·최상급
+- `Det er **raskere** enn jeg trodde.` (턴 {T:raskere enn jeg trodde}) — 비교급 `-ere` + `enn`.
+- `Det er det **svakeste** argumentet.` (턴 {T:svakeste argumentet}) — 최상급 `-est`.
+- 불규칙: `god – bedre – best`, `mye – mer – mest`. `Det er en **bedre** måte.` / `det **beste** grunnlaget`.
+
+### 4. 재귀 소유사 `sin / si / sitt / sine`
+- `Han har **sin** egen måte å jobbe på.` (턴 {T:Han har sin egen måte}) — 주어 자신의 것.
+- 소유 대상이 주어와 같을 때만 쓴다: `Han tok **sin** jakke`(자기 재킷) vs `Han tok **hans** jakke`(다른 남자의 재킷).
+- `et system som beskytter **seg selv**`(턴 {T:beskytter seg selv})의 `seg selv`도 같은 재귀 구조다.
+#EXPR
+Det er pent skrevet, men tomt.|문장은 깔끔한데 속은 비었어요.|형식적이지만 알맹이 없는 글을 평할 때|pent skrevet, men tomt
+Nettopp. Det er derfor …|바로 그래서 ~예요.|이유를 짚을 때|Det er derfor det er tomt
+Det koster dem ingenting.|그들에게는 돈이 안 들어요.|비용의 비대칭을 말할 때|Det koster dem ingenting
+Vi står ved hvert eneste ord.|우리는 모든 단어를 책임져요.|보도의 정확성을 강조할 때|står ved hvert eneste ord
+Det er den beste grunnlaget …|가질 수 있는 최선의 근거예요.|논거를 강화할 때|beste grunnlaget
+De er velkomne til å …|~하셔도 좋습니다.|정중하게 초대할 때|velkomne til å
+Det er en retning å grave i.|파 볼 만한 방향이에요.|단서를 평가할 때|retning å grave i
+Jeg ringer fra gangen.|복도에서 전화할게요.|통화 장소를 말할 때|fra gangen
+Jeg har ikke sagt noe.|저는 아무 말도 안 했습니다.|공무원이 부인할 때|Jeg har ikke sagt noe
+Det er ikke bevis. Det er en retning.|증거가 아니라 방향이에요.|신중함을 표현할 때|Det er en retning
+på deres premisser|그들의 조건으로|상대에게 주도권을 줄 때|premisser
+Godt jobbet i dag.|오늘 수고했어요.|하루를 마칠 때|Godt jobbet i dag
+Det er smart. Og litt skummelt.|영리하네요. 그리고 조금 무섭고요.|전략을 평가할 때|litt skummelt
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `De vil ha svar innen fredag. Jeg gir dem det innen torsdag.`
+2. `Det er raskere enn jeg trodde.`
+3. `Han har sin egen måte å jobbe på.`
+
+**바꿔 말하기**
+- `innen + 요일/기간` → 3문장.
+- `sin / si / sitt / sine` → 주어에 맞춰 3문장.
+#NEXT
+1부 13화 「에밀리」 — 수요일 저녁. 마그누스의 집. 딸 에밀리와 저녁을 먹으며 친구 할머니가 서신을 받은 이야기를 듣고, 독서와 아버지의 일에 대한 대화를 나눈다.
