@@ -1,0 +1,190 @@
+#META
+part: 8부 「Vindmøllene」
+num: 3
+title: 변호사 (Advokaten)
+cast: 마그누스(MAGNUS) · 변호사 엘레 리스텐 우트시(ELLE RISTEN) · 사무 직원 안네(ANNE) · 마티아스(MATHIAS) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 트롬쇠의 작은 법률사무소. 판결을 이끈 변호사 엘레 리스텐은 «이긴 뒤의 싸움이 더 길다»고 말한다. 법원에는 집행 수단이 없고, 정치의 시간은 법의 시간과 다르다. 그녀는 국제 인권 기구에 낸 진정, 지역 내 분열, 그리고 «편지에서 반복되는 컨설팅 회사의 이름 약어»를 언급한다. 마그누스는 법과 정치의 간극을 처음으로 깊이 이해한다.
+goal: ① 소송·집행 어휘 ② 법과 정치의 구분 표현 ③ 비교·대조 접속사 ④ 장기전의 피로
+phon: 차분하고 지친 어조
+culture: 노르웨이 대법원 판결은 구속력이 있으나, 집행은 행정부에 달려 있다. **FNs menneskerettighetskomité**(유엔 인권위원회)는 노르웨이 정부에 권고를 내릴 수 있지만 강제할 수는 없다(턴 {T:menneskerettighetskomiteen}).
+#TURNS
+## 도입 — 사무실
+ANNE|Elle venter på deg.|엘레가 기다리고 있어요.
+MAGNUS|Takk.|고맙습니다.
+ANNE|Kaffe?|커피요?
+MAGNUS|Gjerne.|좋아요.
+ANNE|Hun er oppe siden fem. Det er det hun valgte.|새벽 5시부터 일어나 있어요. 그녀가 선택한 거예요.
+ELLE RISTEN|Magnus Halvorsen.|마그누스 할보르센.
+MAGNUS|Elle Risten Utsi.|엘레 리스텐 우트시.
+ELLE RISTEN|Bare Elle Risten.|그냥 엘레 리스텐이면 돼요.
+MAGNUS|Takk for at du tok deg tid.|시간 내 주셔서 감사합니다.
+ELLE RISTEN|Jeg har nok tid. Det er ikke det som mangler.|시간은 충분해요. 부족한 건 그게 아니에요.
+MAGNUS|Hva mangler?|뭐가 부족하죠?
+ELLE RISTEN|Vilje.|의지요.
+## 장면 A — 이긴 뒤
+MAGNUS|Du vant i Høyesterett.|대법원에서 이겼잖아요.
+ELLE RISTEN|Vi vant.|이겼죠.
+MAGNUS|Og så?|그리고요?
+ELLE RISTEN|Så begynte kampen.|그때부터 싸움이 시작됐어요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+ELLE RISTEN|Å vinne i retten er én ting.|법정에서 이기는 건 한 가지고요.
+MAGNUS|Og den andre?|다른 건요?
+ELLE RISTEN|Å få det gjennomført.|그걸 실행되게 하는 거예요.
+MAGNUS|Hvem gjennomfører?|누가 실행하죠?
+ELLE RISTEN|Regjeringen. Forvaltningen.|정부요. 행정부요.
+MAGNUS|Kan ikke domstolene tvinge dem?|법원이 강제할 수 없나요?
+ELLE RISTEN|Domstolene har ikke et politi.|법원에는 경찰이 없어요.
+MAGNUS|Det visste jeg ikke.|몰랐어요.
+ELLE RISTEN|Mange vet det ikke.|많은 사람이 몰라요.
+MAGNUS|Så dommen er en slags oppfordring.|그럼 판결은 일종의 권고인가요?
+ELLE RISTEN|Ikke helt. Den er bindende. Men den kan ignoreres.|꼭 그렇진 않아요. 구속력이 있죠. 하지만 무시될 수 있어요.
+MAGNUS|Av hvem?|누구에게요?
+ELLE RISTEN|Av dem som har makt til å gjøre det.|그럴 권력이 있는 사람들에게요.
+MAGNUS|Og det skjer.|그리고 그게 일어나고요.
+ELLE RISTEN|Det skjer her.|여기서 일어나죠.
+MAGNUS|Hva gjør du da?|그럼 뭘 하세요?
+ELLE RISTEN|Jeg skriver brev. Jeg ringer. Jeg møter folk.|편지를 써요. 전화하고요. 사람을 만나요.
+MAGNUS|Og noe mer?|그 밖에는요?
+ELLE RISTEN|Jeg har klaget til FN.|유엔에 진정을 냈어요.
+MAGNUS|Til FN?|유엔에요?
+ELLE RISTEN|Til menneskerettighetskomiteen.|인권위원회에요.
+MAGNUS|Og hva sa de?|그리고 뭐라고 했나요?
+ELLE RISTEN|At Norge har brutt sine forpliktelser.|노르웨이가 의무를 어겼다고요.
+MAGNUS|Og Norge?|노르웨이는요?
+ELLE RISTEN|Sa takk for innspillet.|의견 감사하다고 했죠.
+MAGNUS|Det var alt?|그게 다예요?
+ELLE RISTEN|Det var alt.|그게 다였어요.
+## 장면 B — 피로
+MAGNUS|Hvordan holder du ut?|어떻게 버티세요?
+ELLE RISTEN|Jeg vet ikke alltid at jeg gjør det.|항상 버티고 있다고 느끼진 않아요.
+MAGNUS|Har du vært nær ved å gi opp?|포기할 뻔한 적 있나요?
+ELLE RISTEN|Mange ganger.|여러 번요.
+MAGNUS|Hva stoppet deg?|뭐가 막았죠?
+ELLE RISTEN|Ante.|안테요.
+MAGNUS|Han vi møtte.|우리가 만난 그분요.
+ELLE RISTEN|Han ringte meg for to år siden. Etter en dårlig dag.|2년 전에 나쁜 날 전화했어요.
+MAGNUS|Hva sa han?|뭐라고 했죠?
+ELLE RISTEN|«Du kan ikke gi opp. Det er ikke ditt lov.»|"포기하면 안 돼요. 그건 당신 마음대로 할 수 없어요."
+MAGNUS|Det er sterkt.|강한 말이네요.
+ELLE RISTEN|Ja. Og det var sant.|네. 그리고 사실이었죠.
+MAGNUS|Hva gjør det med deg?|그게 당신에게 뭘 하죠?
+ELLE RISTEN|Det gjør meg både sterk og sliten.|강하게도, 지치게도 해요.
+MAGNUS|Begge deler.|둘 다요.
+ELLE RISTEN|Alltid begge deler.|언제나 둘 다예요.
+MAGNUS|Har du barn?|아이가 있나요?
+ELLE RISTEN|To.|둘요.
+MAGNUS|Hvor gamle?|몇 살이죠?
+ELLE RISTEN|Tolv og femten.|열두 살과 열다섯 살요.
+MAGNUS|Min er seksten.|제 딸은 열여섯이에요.
+ELLE RISTEN|Da vet du hvordan det er.|그럼 어떤 건지 아시겠네요.
+MAGNUS|Hva?|뭐가요?
+ELLE RISTEN|At du gjør alt for å gi dem noe bedre.|아이들에게 더 나은 걸 주려고 모든 걸 한다는 거요.
+MAGNUS|Og ikke vet om det hjelper.|그리고 도움이 되는지 모른다는 거요.
+ELLE RISTEN|Nettopp.|바로 그거예요.
+MAGNUS|Hva sier du til dem?|아이들에게 뭐라고 해요?
+ELLE RISTEN|At sannheten er viktigere enn å vinne.|진실이 이기는 것보다 중요하다고요.
+MAGNUS|Og tror de på det?|그걸 믿나요?
+ELLE RISTEN|Den eldste gjør det. Den yngste vil ha pizza.|큰애는요. 작은애는 피자를 원해요.
+MAGNUS|Det er helt normalt.|아주 정상이네요.
+ELLE RISTEN|Det er det.|그렇죠.
+## 장면 C — 단서
+ELLE RISTEN|Det er noe jeg vil vise deg.|보여 드릴 게 있어요.
+MAGNUS|Gjerne.|좋아요.
+ELLE RISTEN|Dette er et brev fra departementet.|부처에서 온 편지예요.
+MAGNUS|Hva står det?|뭐라고 쓰여 있죠?
+ELLE RISTEN|«Vi har engasjert en ekstern rådgiver for å bistå i prosessen.»|"절차를 지원하기 위해 외부 자문가를 선임했습니다."
+MAGNUS|Hvilken rådgiver?|어떤 자문가요?
+ELLE RISTEN|Det står ikke.|안 나와요.
+MAGNUS|Står det i andre brev?|다른 편지에는요?
+ELLE RISTEN|I ett. I bunnteksten. «L.P.»|한 통에요. 바닥글에요. "L.P."
+MAGNUS|L.P.|L.P.
+ELLE RISTEN|Er det noe du kjenner?|아시는 건가요?
+MAGNUS|Det kan være.|그럴 수도요.
+ELLE RISTEN|Hva er det?|뭐죠?
+MAGNUS|Lindeberg & Partnere.|린데베르그 & 파트너.
+ELLE RISTEN|Jeg har aldri hørt navnet.|그 이름은 들어 본 적 없어요.
+MAGNUS|Det har jeg.|전 들어 봤어요.
+ELLE RISTEN|Er det farlig?|위험한가요?
+MAGNUS|Jeg vet ikke ennå.|아직 모르겠어요.
+ELLE RISTEN|Er det et firma som bistår staten?|국가를 돕는 회사인가요?
+MAGNUS|Det er et firma som bistår mange.|많은 곳을 돕는 회사예요.
+ELLE RISTEN|Også dem som bygger møllene?|터빈을 짓는 쪽도요?
+MAGNUS|Det vet jeg ikke.|그건 모르겠어요.
+ELLE RISTEN|Kan du finne ut?|알아낼 수 있나요?
+MAGNUS|Jeg skal prøve.|해 볼게요.
+ELLE RISTEN|Det er alt jeg ber om.|제가 부탁하는 건 그게 전부예요.
+MAGNUS|Er det bare en bunntekst?|그냥 바닥글 하나죠?
+ELLE RISTEN|Ja.|네.
+MAGNUS|Det er nok å starte på.|시작하기엔 충분해요.
+## 장면 D — 밤
+INGER|Hva har du?|뭐 있죠?
+MAGNUS|«L.P.» i en bunntekst.|바닥글의 "L.P."요.
+INGER|Lindeberg.|린데베르그.
+MAGNUS|Kanskje.|어쩌면요.
+INGER|Hypotese.|가설이죠.
+MAGNUS|Ikke funn.|발견은 아니고요.
+INGER|Bra.|좋아요.
+MAGNUS|Men jeg vil se.|하지만 보고 싶어요.
+INGER|Gjør det.|하세요.
+MAGNUS|Jeg trenger Sander.|샌더가 필요해요.
+INGER|Han er hjemme.|집에 있어요.
+MAGNUS|Han er sliten.|지쳤어요.
+INGER|Han vil jobbe.|일하고 싶어 해요.
+MAGNUS|Er det sant?|그래요?
+INGER|Han ba om det.|그가 요청했어요.
+MAGNUS|Da tar vi ham med.|그럼 같이해요.
+EMILIE|Pappa, hvordan var advokaten?|아빠, 변호사님은 어땠어?
+MAGNUS|Sterk. Og sliten.|강하고 지쳐 있었어.
+EMILIE|Som deg.|아빠 같네.
+MAGNUS|Litt.|조금.
+EMILIE|Kan jeg møte henne en dag?|언젠가 만나도 돼?
+MAGNUS|Kanskje.|어쩌면.
+EMILIE|Jeg vil bli lege.|난 의사가 될 거야.
+MAGNUS|Jeg vet.|알아.
+EMILIE|Men jeg vil vite hvordan det er.|하지만 어떤지 알고 싶어.
+MAGNUS|Det er bra.|좋은 거야.
+#WORDS
+høyesterett (en)|대법원|Høyesterett
+gjennomføre|실행하다|gjennomført
+forvaltning (en)|행정|Forvaltningen
+domstol (en)|법원|Domstolene
+bindende|구속력 있는|bindende
+ignorere|무시하다|ignoreres
+klage|진정하다|klaget
+menneskerettighet (en)|인권|menneskerettighetskomiteen
+forpliktelse (en)|의무|forpliktelser
+ekstern|외부의|ekstern
+rådgiver (en)|자문가|rådgiver
+bistå|돕다|bistå
+bunntekst (en)|바닥글|bunnteksten
+#GRAMMAR
+### 1. 비교 접속
+- `Å vinne i retten er én ting. Å få det gjennomført er en annen.` (턴 {T:Å vinne i retten er én ting}) — `én … en annen`.
+- `Sannheten er viktigere enn å vinne.` — 비교급.
+
+### 2. 부정사 주어
+- `Å få det gjennomført.` (턴 {T:Å få det gjennomført}) — 부정사구 주어.
+
+### 3. 강조 구문
+- `Det er alt jeg ber om.` (턴 {T:Det er alt jeg ber om}) — 관계절.
+#EXPR
+Domstolene har ikke et politi.|법원에는 경찰이 없어요.|집행의 한계를 말할 때|ikke et politi
+Det kan ignoreres.|무시될 수 있어요.|판결의 취약성을 말할 때|kan ignoreres
+Det gjør meg både sterk og sliten.|강하게도 지치게도 해요.|감정의 양면을 말할 때|både sterk og sliten
+Alltid begge deler.|언제나 둘 다예요.|양면성을 말할 때|begge deler
+Sannheten er viktigere enn å vinne.|진실이 이기는 것보다 중요해요.|가치를 말할 때|viktigere enn å vinne
+Det er alt jeg ber om.|제가 부탁하는 건 그게 전부예요.|요청을 줄일 때|alt jeg ber om
+Det er nok å starte på.|시작하기엔 충분해요.|작은 단서를 평가할 때|å starte på
+Hypotese. Ikke funn.|가설이지 발견은 아니에요.|취재 원칙|Ikke funn
+Han ba om det.|그가 요청했어요.|동료의 의지를 말할 때|ba om det
+Vilje.|의지요.|부족한 것을 말할 때|Vilje
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Domstolene har ikke et politi.`
+2. `Det er alt jeg ber om.`
+3. `Alltid begge deler.`
+
+**바꿔 말하기**
+- `X er én ting. Y er en annen.` → 3쌍.
+#NEXT
+8부 4화 「회상」 — 판결이 나던 날의 법정. 엘레의 기억과 안테의 증언을 통해 판결 당일의 장면이 재구성된다. 마그누스는 «자기 판결의 날»을 떠올린다.
