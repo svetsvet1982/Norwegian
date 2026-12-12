@@ -1,0 +1,194 @@
+#META
+part: 6부 「Skuddene」
+num: 2
+title: 현장 (Åstedet)
+cast: 마그누스(MAGNUS) · 목격자 마티아스(MATHIAS) · 경찰관(BETJENT) · 사진기자(FOTOGRAF) · 커피를 나르는 노부인 비비(VIBEKE) · 욘 에릭(JON ERIK) · 인게르(INGER)
+situation: 새벽 5시. 마그누스는 통제선 바깥에서 목격자들을 만난다. 스물두 살 마티아스는 떨면서 "어떻게 말해야 할지 모르겠다"고 한다. 마그누스는 녹음하지 않고 카메라를 내려 둔 채 듣는다. 한편 한 사진기자가 망원렌즈로 부상자를 찍으려 해 갈등이 일어난다. 노부인 비비가 모두에게 따뜻한 커피를 건넨다.
+goal: ① 목격자 인터뷰의 조심스러운 어법 ② 현장 묘사 어휘(과장 없이) ③ `å våge / å orke` 구문 ④ 카메라 윤리 표현
+phon: 새벽 광장, 낮고 갈라진 목소리, 천천히
+culture: 노르웨이 언론윤리는 사건 현장에서 **hensyn**(배려)를 요구한다. 부상자와 유족을 찍거나 인터뷰하기 전에 **samtykke**와 **ro**를 확인한다. 현장 인근에서 **døgnåpen**(24시간) 시민 연락 창구가 열린다(턴 {T:Folk kommer}).
+#TURNS
+## 도입 — 통제선
+BETJENT|Dere må stå bak snora.|줄 뒤에 서 주세요.
+MAGNUS|Jeg er journalist. Hovedstadsposten.|기자입니다. 수도신문요.
+BETJENT|Jeg vet. Men dere må stå bak snora.|알아요. 하지만 줄 뒤에 서야 해요.
+MAGNUS|Hvor lenge blir det avsperret?|얼마나 통제되나요?
+BETJENT|Til tekniske undersøkelser er ferdige.|기술 조사가 끝날 때까지요.
+MAGNUS|Dager?|며칠요?
+BETJENT|Antakelig.|아마도요.
+MAGNUS|Er det mulig å snakke med noen fra pressetjenesten?|언론 담당과 이야기할 수 있을까요?
+BETJENT|De holder pressekonferanse klokka åtte.|8시에 기자회견을 해요.
+MAGNUS|Takk.|고마워요.
+BETJENT|Og herr journalist?|그리고 기자님?
+MAGNUS|Ja?|네?
+BETJENT|Ikke gå inn i folkemengden med kamera.|카메라 들고 군중 속으로 들어가지 마세요.
+MAGNUS|Jeg har ikke kamera.|카메라 없어요.
+BETJENT|Bra. De som har, har blitt bedt om å gå.|좋아요. 가진 분들은 가 달라고 했어요.
+MAGNUS|Hvorfor?|왜요?
+BETJENT|Fordi folk er sårbare.|사람들이 취약하니까요.
+## 장면 A — 마티아스
+VIBEKE|Vil du ha kaffe, gutten min?|커피 드릴까, 젊은이?
+MATHIAS|Jeg vet ikke. Jeg vet ikke om jeg kan drikke.|모르겠어요. 마실 수 있을지 모르겠어요.
+VIBEKE|Du kan holde den. Den varmer.|들고만 있어도 돼. 따뜻하니까.
+MATHIAS|Takk.|고맙습니다.
+MAGNUS|Unnskyld meg.|실례합니다.
+VIBEKE|Ja?|네?
+MAGNUS|Jeg er fra avisa. Jeg lurer på om jeg kan stå her sammen med dere.|신문사에서 왔어요. 여기 같이 서 있어도 될까요?
+VIBEKE|Du kan stå her. Men ikke skriv noe av det vi sier uten å spørre.|서 있어도 돼요. 하지만 우리가 하는 말을 묻지 않고 쓰진 마요.
+MAGNUS|Det skal jeg ikke.|안 해요.
+VIBEKE|Er det et løfte?|약속이에요?
+MAGNUS|Det er et løfte.|약속이에요.
+VIBEKE|Da får du kaffe også.|그럼 커피도 줄게요.
+MAGNUS|Takk.|고마워요.
+MATHIAS|Er du journalist?|기자예요?
+MAGNUS|Ja. Magnus.|네. 마그누스예요.
+MATHIAS|Jeg heter Mathias.|전 마티아스예요.
+MAGNUS|Hei, Mathias. Vil du snakke?|안녕, 마티아스. 이야기하고 싶어요?
+MATHIAS|Jeg vet ikke hvordan.|어떻게 해야 할지 모르겠어요.
+MAGNUS|Du trenger ikke å si noe.|아무 말도 안 해도 돼요.
+MATHIAS|Jeg vet ikke hvordan jeg skal si det.|뭐라고 말해야 할지 모르겠어요.
+MATHIAS|Men jeg vil.|하지만 하고 싶어요.
+MAGNUS|Da lytter jeg.|그럼 들을게요.
+MATHIAS|Jeg sto ved døra til baren.|바 문 옆에 서 있었어요.
+MAGNUS|Ja.|네.
+MATHIAS|Jeg hørte noe som lød som fyrverkeri.|폭죽 같은 소리가 들렸어요.
+MAGNUS|Ja.|네.
+MATHIAS|Og så ville ingen forstå.|그리고 아무도 이해하지 못했어요.
+MAGNUS|Hva mener du?|무슨 뜻이에요?
+MATHIAS|Alle sto og ventet. Som om vi ventet på neste smell.|모두 서서 기다렸어요. 다음 폭죽을 기다리듯이요.
+MAGNUS|Og så?|그리고요?
+MATHIAS|Så skrek noen. Og da forsto vi.|그때 누군가 소리쳤어요. 그제야 알았죠.
+MAGNUS|Du trenger ikke fortelle mer.|더 말 안 해도 돼요.
+MATHIAS|Jeg vil si noe til.|하나 더 말하고 싶어요.
+MAGNUS|Gjerne.|네.
+MATHIAS|Jeg løp ikke.|전 뛰지 않았어요.
+MATHIAS|Jeg sto stille. Jeg klarte ikke å bevege meg.|가만히 서 있었어요. 움직일 수가 없었어요.
+MAGNUS|Det er normalt.|자연스러운 일이에요.
+MATHIAS|Er det?|그래요?
+MAGNUS|Mange står stille. Kroppen bestemmer.|많은 사람이 멈춰요. 몸이 결정해요.
+MATHIAS|Jeg skammer meg.|부끄러워요.
+MAGNUS|Du trenger ikke å skamme deg.|부끄러워할 필요 없어요.
+MATHIAS|Det føles ikke slik.|그렇게 느껴지지 않아요.
+MAGNUS|Jeg vet. Det går over.|알아요. 지나갈 거예요.
+## 장면 B — 사진기자
+FOTOGRAF|Unnskyld, kan du flytte deg litt?|실례합니다. 좀 비켜 주실래요?
+MAGNUS|Hva skal du gjøre?|뭘 하려는 거죠?
+FOTOGRAF|Jeg trenger et bilde av ambulansen. Der borte.|저기 구급차 사진이 필요해요.
+MAGNUS|Er det noen i den?|안에 누가 있나요?
+FOTOGRAF|Det vet jeg ikke. Men det er et godt bilde.|모르겠어요. 하지만 좋은 사진이에요.
+MAGNUS|Du har et 400 mm. Du kan se inn.|400mm 렌즈를 쓰고 있어요. 안이 보여요.
+FOTOGRAF|Jeg ser ikke inn.|들여다보지 않아요.
+MAGNUS|Du sikter mot et vindu.|창을 겨누고 있어요.
+FOTOGRAF|Dette er jobben min.|이게 제 일이에요.
+MAGNUS|Og dette er hans verste natt.|그리고 이건 그 사람의 가장 끔찍한 밤이에요.
+FOTOGRAF|Hva mener du?|무슨 뜻이죠?
+MAGNUS|At det er et menneske i bilen. Ikke et motiv.|차 안에 사람이 있다는 뜻이에요. 소재가 아니라요.
+VIBEKE|Unge mann. Ta ned kameraet.|젊은이. 카메라 내려.
+FOTOGRAF|Jeg har rett til å fotografere.|사진 찍을 권리가 있어요.
+VIBEKE|Du har rett. Men du har ikke plikt.|권리는 있지. 하지만 의무는 없어.
+BETJENT|Vi ber alle fotografer om å gå.|모든 사진기자에게 떠나 달라고 요청합니다.
+FOTOGRAF|Dere kan ikke tvinge meg.|저를 강제할 순 없어요.
+BETJENT|Nei. Men jeg ber.|네. 하지만 부탁드려요.
+FOTOGRAF|Jeg tar ikke bildet.|사진 안 찍을게요.
+MAGNUS|Takk.|고마워요.
+FOTOGRAF|Ikke takk meg. Jeg gjør det ikke for deg.|고마워하지 마세요. 당신 때문이 아니에요.
+MAGNUS|For hvem?|누구를 위해서요?
+FOTOGRAF|For meg. Jeg vil ikke ha det i arkivet mitt.|저를 위해서요. 제 아카이브에 두고 싶지 않아요.
+## 장면 C — 비비
+VIBEKE|Du er snill, ung mann.|친절하네, 젊은이.
+MAGNUS|Jeg er ikke ung.|전 젊지 않아요.
+VIBEKE|Du er yngre enn meg.|나보단 어리잖아.
+MAGNUS|Det er sant.|그건 맞아요.
+VIBEKE|Jeg er syttifem.|난 일흔다섯이야.
+MAGNUS|Hva gjør du her?|여기서 뭐 하세요?
+VIBEKE|Jeg bor i det huset der. Jeg våknet av lyden.|저기 저 집에 살아. 소리에 깼어.
+MAGNUS|Og så kom du ned?|그래서 내려오셨어요?
+VIBEKE|Jeg tenkte at noen trenger kaffe.|누군가 커피가 필요할 거라고 생각했지.
+MAGNUS|Det var fint tenkt.|좋은 생각이에요.
+VIBEKE|Det var det eneste jeg kunne gjøre.|내가 할 수 있는 유일한 일이었어.
+MAGNUS|Det er ikke lite.|적은 게 아니에요.
+VIBEKE|Du kan skrive det.|그건 써도 돼.
+MAGNUS|Skrive hva?|뭘 써요?
+VIBEKE|At det kom en gammel dame med kaffe. Og ti til.|늙은 부인이 커피를 들고 왔다고. 그리고 열 명이 더 왔다고.
+MAGNUS|Ti til?|열 명 더요?
+VIBEKE|De kom da de så meg. De hadde termoser. Brød. Pledd.|나를 보고 왔어. 보온병, 빵, 담요를 가지고.
+MAGNUS|Folk kommer.|사람들이 오네요.
+VIBEKE|Folk kommer alltid. Det er det som er håpet.|사람들은 늘 와. 그게 희망이지.
+MAGNUS|Det kan jeg skrive.|그건 쓸 수 있어요.
+VIBEKE|Skriv det.|써요.
+## 장면 D — 광장 가장자리
+JON ERIK|Magnus, jeg er på Ullevål. Det er syv alvorlig skadet.|마그누스, 울레볼에 있어요. 중상자가 일곱이에요.
+MAGNUS|Syv?|일곱요?
+JON ERIK|Det var to. Nå er det syv. Og det er fortsatt «ikke bekreftet» på døde.|둘이었는데 이제 일곱이에요. 그리고 사망은 여전히 "확인되지 않음"이에요.
+MAGNUS|Fortsatt?|여전히요?
+JON ERIK|Jeg tror de venter på å varsle de pårørende.|유가족에게 통보하길 기다리는 것 같아요.
+MAGNUS|Det er riktig.|맞아요.
+MAGNUS|Ikke press dem.|재촉하지 마요.
+INGER|Magnus, hva har du?|마그누스, 뭐 있어요?
+MAGNUS|Et vitne. Og en gammel dame med kaffe.|목격자 하나. 그리고 커피를 든 노부인요.
+INGER|Er vitnet klar til å snakke?|목격자가 말할 준비가 됐나요?
+MAGNUS|Han har snakket. Men jeg har ikke tatt noe opp.|말했어요. 하지만 녹음하지 않았어요.
+INGER|Kan vi sitere?|인용할 수 있나요?
+MAGNUS|Jeg har ikke spurt.|묻지 않았어요.
+INGER|Spør ham om en time.|한 시간 뒤에 물어봐요.
+MAGNUS|Jeg skal vente til han er klar.|준비될 때까지 기다릴게요.
+INGER|Det kan ta en dag.|하루 걸릴 수도 있어요.
+MAGNUS|Da tar det en dag.|그럼 하루 걸리죠.
+MAGNUS|Inger.|인게르.
+INGER|Ja?|네?
+MAGNUS|Jeg tror jeg skriver noe annet enn vi trodde.|우리가 생각한 것과 다른 걸 쓸 것 같아요.
+INGER|Hva?|뭘요?
+MAGNUS|Om dem som kom med kaffe.|커피를 들고 온 사람들에 대해서요.
+INGER|Det er en god sak.|좋은 소재예요.
+MAGNUS|Det er ikke en sak. Det er en lyd.|소재가 아니에요. 소리예요.
+INGER|En lyd?|소리요?
+MAGNUS|Lyden av folk som kommer.|사람들이 오는 소리요.
+#WORDS
+snor (en)|통제 줄|snora
+folkemengde (en)|군중|folkemengden
+sårbar|취약한|sårbare
+vitne (et)|목격자|vitnet
+fyrverkeri (et)|폭죽|fyrverkeri
+smell (et)|쾅 하는 소리|smell
+skamme seg|부끄러워하다|skammer
+fotograf (en)|사진기자|fotograf
+motiv (et)|피사체|motiv
+plikt (en)|의무|plikt
+pårørende|유가족|pårørende
+termos (en)|보온병|termoser
+pledd (et)|담요|Pledd
+#GRAMMAR
+### 1. 조심스러운 청유
+- `Du trenger ikke å si noe.` (턴 {T:Du trenger ikke å si noe}) — ~할 필요 없다(허락 아닌 해방).
+- `Da lytter jeg.` — 그럼 들을게요.
+
+### 2. 권리와 의무
+- `Du har rett. Men du har ikke plikt.` (턴 {T:har ikke plikt}) — `rett`(권리)와 `plikt`(의무).
+
+### 3. 짧은 위로
+- `Kroppen bestemmer.` (턴 {T:Kroppen bestemmer}) — 몸이 결정한다.
+- `Det går over.` — 지나갈 거예요.
+#EXPR
+Du trenger ikke å si noe.|아무 말도 안 해도 돼요.|상대를 안심시킬 때|trenger ikke å si noe
+Da lytter jeg.|그럼 들을게요.|말을 받아 줄 때|lytter jeg
+Jeg skammer meg.|부끄러워요.|죄책감을 털어놓을 때|skammer meg
+Kroppen bestemmer.|몸이 결정해요.|얼어붙은 이유를 설명할 때|Kroppen bestemmer
+Det går over.|지나갈 거예요.|위로할 때|går over
+Du har rett. Men du har ikke plikt.|권리는 있지만 의무는 없어요.|윤리를 지적할 때|ikke plikt
+Det er ikke lite.|적은 게 아니에요.|작은 선행을 인정할 때|ikke lite
+Det er det som er håpet.|그게 희망이에요.|담담히 말할 때|håpet
+Ikke press dem.|재촉하지 마요.|취재 예의를 말할 때|Ikke press
+Jeg gjør det ikke for deg.|당신을 위해서가 아니에요.|거리를 둘 때|ikke for deg
+Det er en lyd.|소리예요.|새로운 관점을 말할 때|en lyd
+Lyden av folk som kommer.|사람들이 오는 소리.|시적으로 마무리할 때|folk som kommer
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Du trenger ikke å si noe.`
+2. `Kroppen bestemmer.`
+3. `Lyden av folk som kommer.`
+
+**바꿔 말하기**
+- `trenger ikke å + 부정사` → 3문장.
+- `Du har rett. Men du har ikke plikt.` → 변형 2개.
+#NEXT
+6부 3화 「지연」 — 경찰 대응이 17분 걸렸다는 의혹. 샌더의 시각표와 운영센터 녹취 요청. 경찰 대변인은 "검토 중"이라고 말하고, 마그누스는 퇴직 경찰관과 만난다.
