@@ -207,3 +207,10 @@
 - ep118: 의원 Vik 입장 선회; 재단 «Grønn Framtid» 이사 선임(3주 전). 기부자: Vestvind Energi, 펀드, 익명.
 - ep119: 이의 심판 기관이 부분 공개(2~7쪽, 부록 1). 비밀유지 조항, 철거 2035 포기, 자문가 = Lindeberg & Partnere(회사 부담). 요한 헨리크 «좋은 해법». 기사 제목 «Samme rådgiver. Tre parter.» 부처: «se nærmere på saken».
 - ep120: 정부 «beklager»(유감) 발표, 사과 아님. 비르가: 사과 = 행동. 엘레 리스텐이 UN에 진정. 요한 헨리크 사과 전화, 진정 지지 고려. 샌더: 익명 기부자 = 룩셈부르크 Nordre Kapital → 항구·무기·바람 «하나의 사슬». 9부 연결.
+
+## ep121–125 (9부 1–5화)
+- 121: Silje(38, Nordhavn Bank 준법감시 전 담당; 아이 9·11세; 3년 전 30쪽 보고서 묵살→«kvalitetssikring»으로 이동). 경보 214건 «falsk positiv»으로 종결(1월부터), 한 팀장이 종결, 외부 «rådgiver» 로고 L·P. 손으로 베낀 출력. 만남 그뤼네르뢰카. Emilie가 파스타(3번째).
+- 122: Trine의 벽 지도: 고객 8사→5사 Kyros Holding→Nordre Kapital(룩셈부르크)→저지 재단(수익자 불명), K.M. 미상, 1월 이후 2억1200만. 2021 과징금 3800만, 은행이 «uavhengig gjennomgang» 의뢰=L.P.(실리에 노트 10쪽). 종결자 이니셜 «S.H.». Nora가 Inger에게 «Magnus는 그 겨울 늘 부재»라 했음.
+- 123: Marit Østvik(의원 18년, 재무위) 가족회사 Østvik Invest AS(남편·아들) 2월 은행 지분 400만, 3월 보고기준 상향 제안, 찬성표. 주가 +25%. 등록부 비대상(배우자·자녀). Marit «몰랐다». 교수 Tuva: 인상이 핵심. Inger: Marit이 과거 «hei» 전화.
+- 124: Jakob Rud(전 보좌관 6년)→Torget 파트너(넉 달), Torget가 Nordhavn Bank와 «regulatorisk dialog» 계약(5월~). Hanne Torge «vi er åpne». L.P. «av og til».
+- 125: Torget 가을 만찬(아케르 브뤼게). Sander 위장 «Eirik Brenden»(32, 탈린 핀테크 분석가). 신호: «Husk paraplyen»=나가야 함, «Det regner ikke»=정상. Magnus 조건 3개; 차 안 대기. Magnus: «Jeg jobber i et lag.»

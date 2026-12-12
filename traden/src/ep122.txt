@@ -1,0 +1,185 @@
+#META
+part: 9부 「Kjeden」
+num: 2
+title: 지도 (Kartet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE, 해운·금융 기자) · 욘 에릭(JON ERIK) · 인게르(INGER) · 실리에(SILJE)
+situation: 팀이 회의실 벽에 «돈의 지도»를 붙인다. 트리네가 키프로스·룩셈부르크 회사 구조를 정리하고, 마그누스는 2021년 은행이 받은 과징금 기사를 회상한다. 실리에가 손으로 베낀 노트 12쪽을 가져오고, 거기서 «독립 검토 인력으로 L.P. 투입»이라는 문장이 나온다.
+goal: ① 지분·소유 구조 어휘 ② 지도·도표 설명 ③ 과거 회상 표현 ④ 가능성 표현
+phon: 설명 어조
+culture: 노르웨이 금융감독청(Finanstilsynet)은 자금세탁방지 위반 은행에 **overtredelsesgebyr**(위반 과징금)를 부과한다. 이후 은행은 외부 «독립 검토»를 의뢰하는 것이 관행이다(턴 {T:uavhengig gjennomgang}).
+#TURNS
+## 도입 — 벽
+TRINE|Dere kommer sent.|늦으셨네요.
+MAGNUS|Beklager. Trafikken.|죄송해요. 차가 막혀서요.
+TRINE|Jeg har brukt veggen.|제가 벽을 썼어요.
+SANDER|Det ser ut som et edderkoppnett.|거미줄 같네요.
+TRINE|Det er en kjede. Den ser bare ut som et nett.|사슬이에요. 거미줄처럼 보일 뿐이죠.
+JON ERIK|Kan noen forklare det til meg?|누가 나한테 설명해 줄래요?
+TRINE|Gjerne. Sett deg.|그럼요. 앉으세요.
+JON ERIK|Jeg står.|서 있을게요.
+TRINE|Som du vil.|마음대로요.
+INGER|Begynn.|시작해요.
+## 장면 A — 지도
+TRINE|Her er banken. Nordhavn Bank.|여기가 은행이에요. 노르드하운 은행.
+TRINE|Her er kundene som utløste alarmene. Åtte selskaper.|여기가 경보를 울린 고객들이에요. 여덟 개 회사.
+JON ERIK|Åtte selskaper. Hvem eier dem?|여덟 개 회사요. 누가 소유하죠?
+TRINE|Tre eies av to hundre små aksjonærer. Fem eies av ett selskap.|셋은 작은 주주 이백 명이 가졌고, 다섯은 한 회사가 가졌어요.
+SANDER|Kyros Holding.|키로스 홀딩.
+TRINE|Kyros Holding. Kypros.|키로스 홀딩. 키프로스.
+JON ERIK|Og hvem eier den?|그럼 그건 누가 소유하죠?
+TRINE|Nordre Kapital. Luxembourg.|노르드레 캐피탈. 룩셈부르크.
+JON ERIK|Og den?|그건요?
+TRINE|En stiftelse på Jersey.|저지섬의 재단이에요.
+JON ERIK|Og den?|그건요?
+TRINE|Det er der det stopper.|거기서 끊겨요.
+JON ERIK|Stopper?|끊겨요?
+TRINE|Stiftelsen har ingen eiere. Bare en begunstiget.|재단에는 소유자가 없어요. 수익자만 있고요.
+JON ERIK|Og hvem er det?|그게 누구죠?
+TRINE|Det vet vi ikke.|몰라요.
+JON ERIK|Så vi har et kart over alt unntatt det som betyr noe.|그러니까 중요한 것만 빼고 다 그린 지도네요.
+TRINE|Det er det en kjede er.|그게 사슬이죠.
+SANDER|Kan det være en person?|사람일 수 있어요?
+TRINE|Det kan være en person. Det kan være flere.|한 사람일 수도, 여러 명일 수도 있어요.
+MAGNUS|Det er bare to profesjonelle styremedlemmer og en «K.M.»|전문 이사 두 명 말고 "K.M."도 있죠.
+TRINE|Vi vet ikke hvem K.M. er.|K.M.이 누군지는 몰라요.
+MAGNUS|Det sto i selskapsregisteret i vinter.|겨울에 회사 등록부에 나왔죠.
+TRINE|Og?|그래서요?
+MAGNUS|Og det er den samme K.M.|같은 K.M.이에요.
+TRINE|Det vet du ikke.|그건 모르잖아요.
+MAGNUS|Nei. Men jeg tipper det.|네. 하지만 짐작은 해요.
+JON ERIK|Du tipper.|짐작이라.
+MAGNUS|Jeg skal ikke skrive det.|쓰진 않을 거예요.
+TRINE|Her er pilene.|여기는 화살표예요.
+TRINE|Penger inn. Penger ut. Penger videre.|들어오는 돈. 나가는 돈. 이어지는 돈.
+SANDER|Hvor mye?|얼마나요?
+TRINE|Siden januar. Tohundre og tolv millioner.|1월부터요. 2억 1,200만 크로네.
+SANDER|Det er mye.|많네요.
+TRINE|Det er ikke mye for dem. Det er en rute.|그들에겐 많지 않아요. 하나의 경로일 뿐이에요.
+JON ERIK|Hva er det for penger?|무슨 돈인데요?
+TRINE|Det vet vi heller ikke.|그것도 몰라요.
+JON ERIK|Det er mange «vet ikke».|"모른다"가 참 많네요.
+TRINE|Det er ærlig.|솔직한 거죠.
+INGER|Jeg liker ærlig.|솔직한 게 좋아요.
+## 장면 B — 회상
+MAGNUS|Jeg skrev om denne banken én gang.|이 은행에 대해 한 번 쓴 적 있어요.
+JON ERIK|Når?|언제요?
+MAGNUS|I to tusen og tjueen.|2021년에요.
+INGER|Bøten.|과징금.
+MAGNUS|Trettiåtte millioner. Overtredelsesgebyr.|3,800만. 위반 과징금요.
+SANDER|For hva?|무엇 때문에요?
+MAGNUS|Mangelfull kundekontroll. Mangelfull overvåking.|고객 확인 미비, 감시 미비요.
+SANDER|Det høres likt ut.|지금이랑 비슷하게 들리는데요.
+MAGNUS|Det gjør det.|그러네요.
+INGER|Hva skjedde etterpå?|그 뒤에 어떻게 됐죠?
+MAGNUS|Banken lovet bedring.|은행이 개선을 약속했어요.
+INGER|Som alle gjør.|다들 그러죠.
+MAGNUS|De ansatte et firma til å gjøre en uavhengig gjennomgang.|독립 검토를 하라고 한 회사를 고용했어요.
+JON ERIK|Hvilket firma?|어느 회사요?
+MAGNUS|Det sto ikke i artikkelen.|기사엔 안 나왔어요.
+JON ERIK|Hvorfor ikke?|왜요?
+MAGNUS|Fordi jeg ikke spurte.|제가 안 물어서요.
+JON ERIK|Det er ikke som deg.|당신답지 않네요.
+MAGNUS|Jeg var yngre.|젊었으니까요.
+JON ERIK|Det er tre år siden.|삼 년 전이잖아요.
+MAGNUS|Fire. Og jeg var travel.|사 년이에요. 그리고 바빴어요.
+INGER|Du var mye borte den vinteren.|그 겨울엔 자주 자리를 비웠죠.
+MAGNUS|Ja.|네.
+INGER|Nora sa det til meg.|노라가 나한테 말했어요.
+MAGNUS|Det visste jeg ikke.|그건 몰랐네요.
+INGER|Nå vet du det.|이제 알죠.
+MAGNUS|Skal vi tilbake til kartet?|지도로 돌아갈까요?
+INGER|Ja.|네.
+## 장면 C — 노트
+SILJE|Jeg har dem her.|여기 가져왔어요.
+SANDER|Tolv sider.|열두 쪽이네요.
+SILJE|For hånd. Som lovet.|손글씨예요. 약속대로요.
+MAGNUS|Du har skrevet pent.|글씨가 곱네요.
+SILJE|Jeg var lærerstudent en gang.|한때 교대생이었어요.
+MAGNUS|Les for oss.|읽어 주세요.
+SILJE|Side ett. Dato, klokkeslett, kunde.|1쪽. 날짜, 시각, 고객이에요.
+SILJE|Side fire. Avgjørelse: «Lukket. Falsk positiv.»|4쪽. 결정: "종결. 오탐."
+SILJE|Side seks. Saksbehandler: «S.H.»|6쪽. 담당자: "S.H."
+MAGNUS|Det er initialene.|이니셜이네요.
+SILJE|Ja. Jeg skriver fullt navn neste gang.|네. 다음엔 전체 이름을 쓸게요.
+SANDER|Hvorfor ikke nå?|왜 지금은 안 쓰죠?
+SILJE|Jeg er ikke helt sikker på stavemåten.|철자가 확실하지 않아서요.
+SANDER|Det er en dårlig unnskyldning.|좋지 않은 변명인데요.
+SILJE|Jeg vet. Jeg er redd.|알아요. 무서워서요.
+MAGNUS|Det er greit.|괜찮아요.
+SILJE|Side ti. Her er det.|10쪽. 여기예요.
+MAGNUS|Les.|읽어요.
+SILJE|«Ekstern uavhengig gjennomgang gjennomført av L.P. etter pålegg fra tilsynet.»|"감독 당국의 명령에 따라 L.P.가 외부 독립 검토를 수행."
+SANDER|Der er det.|드디어 나왔네요.
+TRINE|Så L.P. var på innsiden av banken i fire år.|그러니까 L.P.는 사 년 동안 은행 안쪽에 있었던 거네요.
+SILJE|Ja.|네.
+TRINE|Og deretter lukket noen alarmene.|그리고 그 뒤에 누군가 경보를 닫았고요.
+SILJE|Ja.|네.
+JON ERIK|Det er ikke bevis.|증거는 아니죠.
+MAGNUS|Nei. Det er et mønster.|네. 패턴이에요.
+JON ERIK|Mønster er ikke bevis.|패턴은 증거가 아니에요.
+MAGNUS|Det er en retning.|방향이에요.
+JON ERIK|Det er en hypotese.|가설이죠.
+MAGNUS|Det er en god hypotese.|좋은 가설이에요.
+JON ERIK|Det er det.|그렇긴 하죠.
+SILJE|Dere krangler.|두 분 싸우시네요.
+JON ERIK|Vi diskuterer.|토론하는 거예요.
+SILJE|Det ser ut som krangel.|싸움처럼 보이는데요.
+MAGNUS|Det er det også.|그것도 맞아요.
+## 장면 D — 저녁
+JON ERIK|Magnus.|마그누스.
+MAGNUS|Ja?|네?
+JON ERIK|Du sa det ikke høyt i dag.|오늘은 소리 내서 말 안 했네요.
+MAGNUS|Hva?|뭘요?
+JON ERIK|Setningen din. Den om pengene.|당신 문장이요. 돈에 대한 거.
+MAGNUS|«Følg pengene.»|"돈을 따라가라."
+JON ERIK|Ja.|네.
+MAGNUS|Det sa vi alle sammen.|우리 모두 말했죠.
+JON ERIK|Jeg sa det i hodet.|난 속으로 했어요.
+MAGNUS|Det er et fremskritt.|발전이네요.
+JON ERIK|Ikke gjør narr av meg.|놀리지 마요.
+MAGNUS|Det gjør jeg ikke.|안 놀려요.
+JON ERIK|Jo.|놀리잖아요.
+MAGNUS|Litt.|조금요.
+JON ERIK|Mye.|많이요.
+MAGNUS|Godnatt, Jon Erik.|잘 자요, 욘 에릭.
+JON ERIK|Godnatt, Magnus.|잘 자요, 마그누스.
+#WORDS
+eier (en)|소유자|eier
+aksjonær (en)|주주|aksjonærer
+stiftelse (en)|재단|stiftelse
+begunstiget (en)|수익자|begunstiget
+styremedlem (et)|이사|styremedlemmer
+overtredelsesgebyr (et)|위반 과징금|Overtredelsesgebyr
+kundekontroll (en)|고객 확인|kundekontroll
+uavhengig|독립적인|uavhengig
+gjennomgang (en)|검토|gjennomgang
+mønster (et)|패턴|Mønster
+hypotese (en)|가설|hypotese
+pil (en)|화살표|pilene
+kart (et)|지도|kart
+pålegg (et)|명령·지시|pålegg
+#GRAMMAR
+### 1. 소유·수동
+- `Fem eies av ett selskap.` (턴 {T:eies av ett selskap}) — `-s` 수동.
+
+### 2. 추측
+- `Jeg tipper det.` (턴 {T:jeg tipper det}) — 짐작.
+- `Det kan være en person.` (턴 {T:Det kan være en person}) — 가능성.
+
+### 3. 비교
+- `Mønster er ikke bevis.` — 부정문 대조.
+#EXPR
+Det er der det stopper.|거기서 끊겨요.|추적이 막힐 때|der det stopper
+Det er en retning.|방향이에요.|증거 대신 단서일 때|en retning
+Mønster er ikke bevis.|패턴은 증거가 아니에요.|엄격한 동료의 말|ikke bevis
+Jeg var yngre.|젊었으니까요.|옛 실수를 말할 때|Jeg var yngre
+Det er ærlig.|솔직한 거죠.|모른다고 인정할 때|Det er ærlig
+Vi diskuterer.|토론하는 거예요.|논쟁을 완곡히 말할 때|Vi diskuterer
+Ikke gjør narr av meg.|놀리지 마요.|가볍게 항의할 때|Ikke gjør narr av meg
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er der det stopper.`
+2. `Mønster er ikke bevis.`
+3. `Ikke gjør narr av meg.`
+#NEXT
+9부 3화 「주식」 — 의원 마리트 외스트비의 가족이 은행 관련 주식을 거래한 정황이 포착된다.

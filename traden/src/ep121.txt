@@ -1,0 +1,184 @@
+#META
+part: 9부 「Kjeden」
+num: 1
+title: 내부고발 재개 (Varsleren som snakker igjen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 실리에 브레케(SILJE, 은행 준법감시 직원, 38세) · 에밀리(EMILIE)
+situation: 8부가 끝난 직후, 샌더가 룩셈부르크 펀드를 추적하던 중 «Nordhavn Bank»의 준법감시 직원 실리에가 메시지를 보낸다. 3년 전 내부 보고가 묵살된 뒤 침묵했던 그녀가 다시 입을 연다. 첫 만남에서 마그누스는 신중하게 약속의 범위를 정하고, 실리에는 «경보 214건이 닫혔다»는 사실을 꺼낸다.
+goal: ① 은행·금융 어휘 ② 비밀 취재원과의 첫 만남 표현 ③ 약속과 한계 말하기 ④ 과거형·완료형
+phon: 조용한 카페 어조
+culture: 노르웨이 은행은 의심스러운 거래를 **Økokrim**에 신고할 의무가 있다. 준법감시 담당자의 내부 보고가 묵살된 사건은 실제로 여러 나라에서 반복됐다(턴 {T:Kildevernet}).
+#TURNS
+## 도입 — 메시지
+SANDER|Magnus. Jeg har fått en melding.|마그누스. 메시지 받았어요.
+MAGNUS|Fra hvem?|누구한테요?
+SANDER|Fra en som kaller seg «S.»|"S."라고 하는 사람이요.
+MAGNUS|Hva skriver hun?|뭐라고 썼는데요?
+SANDER|«Jeg jobber i en bank. Jeg har ventet i tre år.»|"은행에서 일해요. 삼 년 기다렸어요."
+MAGNUS|Hvilken bank?|어느 은행요?
+SANDER|Nordhavn Bank.|노르드하운 은행이요.
+MAGNUS|Hva mer?|또요?
+SANDER|«Jeg var compliance-ansvarlig. Jeg sendte en rapport. Ingen svarte.»|"저는 준법감시 담당이었어요. 보고서를 보냈어요. 아무도 답하지 않았죠."
+MAGNUS|Vil hun møte?|만나겠대요?
+SANDER|I morgen klokka åtte. En kafé på Grünerløkka.|내일 아침 8시. 그뤼네르뢰카의 카페에서요.
+MAGNUS|Vi går sammen.|같이 가요.
+## 장면 A — 카페
+SILJE|Dere er to.|두 분이시네요.
+MAGNUS|Er det et problem?|문제 되나요?
+SILJE|Nei. Jeg forventet én.|아뇨. 한 분 올 줄 알았어요.
+MAGNUS|Jeg er Magnus. Dette er Sander.|저는 마그누스, 이쪽은 샌더예요.
+SILJE|Silje.|실리에예요.
+MAGNUS|Ikke etternavn?|성은요?
+SILJE|Ikke ennå.|아직은요.
+SILJE|Hva gjør dere hvis jeg ombestemmer meg?|제가 마음을 바꾸면 어떻게 하세요?
+MAGNUS|Da gjør vi ingenting.|그럼 아무것도 안 해요.
+SILJE|Ingenting?|아무것도요?
+MAGNUS|Ingenting. Du bestemmer.|아무것도요. 결정은 당신이 해요.
+SILJE|Det sa den forrige også.|전에 만난 기자도 그랬어요.
+MAGNUS|Den forrige?|전에 만난 기자요?
+SILJE|For tre år siden. En journalist i en annen avis.|삼 년 전에요. 다른 신문사 기자였어요.
+MAGNUS|Hva skjedde?|어떻게 됐어요?
+SILJE|Han sluttet. Ingenting ble publisert.|그만뒀어요. 아무것도 안 나왔고요.
+MAGNUS|Det er ikke jeg.|그건 제가 아니에요.
+SILJE|Det vet jeg ikke ennå.|아직은 모르죠.
+MAGNUS|Nei. Det er riktig.|네. 맞는 말이에요.
+SILJE|Jeg kan ikke love noe.|저도 약속은 못 드려요.
+MAGNUS|Det kan ikke jeg heller.|저도 못 해요.
+SILJE|Hva kan dere love?|그럼 뭘 약속하죠?
+MAGNUS|At vi ikke skriver noe uten at du har sett det du har gitt oss.|당신이 준 자료를 당신이 본 것 아니면 쓰지 않겠다는 거요.
+SILJE|Og at dere ikke bruker navnet mitt.|그리고 제 이름을 쓰지 않는 것도요.
+MAGNUS|Ikke uten din tillatelse.|허락 없이는요.
+SILJE|Og hvis retten krever det?|법원이 요구하면요?
+MAGNUS|Kildevernet gjelder.|취재원 보호가 적용돼요.
+SILJE|Lover står ikke alltid hjemme.|법이 늘 집에 있는 건 아니죠.
+MAGNUS|Nei. Men vi har en advokat.|아니죠. 하지만 우리에겐 변호사가 있어요.
+SILJE|Greit.|좋아요.
+## 장면 B — 이야기
+SILJE|Jeg ble ansatt for ti år siden.|저는 십 년 전에 입사했어요.
+SILJE|Jeg var den som skulle si nei.|"안 돼요"라고 말하는 게 제 역할이었죠.
+MAGNUS|Nei til hva?|무엇에 대해서요?
+SILJE|Nei til kunder. Nei til transaksjoner.|고객에 대해서, 거래에 대해서요.
+SANDER|Som en slags bremse.|브레이크 같은 거네요.
+SILJE|Ja. Og ingen liker bremser.|네. 그리고 아무도 브레이크를 안 좋아하죠.
+MAGNUS|Hva skjedde for tre år siden?|삼 년 전에 무슨 일이 있었어요?
+SILJE|Jeg fant et mønster.|패턴을 발견했어요.
+MAGNUS|Et mønster.|패턴이요.
+SILJE|Mange små innskudd. Aldri over grensen.|작은 입금이 많았어요. 한도를 넘는 건 하나도 없고요.
+SANDER|Strukturering.|쪼개기 입금이군요.
+SILJE|Det gikk til en konto. Så ut til tre. Så ut av landet.|한 계좌로 들어갔다가, 세 계좌로 나가고, 다시 해외로 갔어요.
+MAGNUS|Hvilket land?|어느 나라로요?
+SILJE|Kypros. Luxembourg.|키프로스, 룩셈부르크요.
+SANDER|Kyros. Nordre.|키로스. 노르드레.
+SILJE|Jeg skrev en rapport. Tretti sider.|보고서를 썼어요. 삼십 쪽이요.
+MAGNUS|Hvem fikk den?|누가 받았죠?
+SILJE|Min leder. Og juridisk avdeling.|제 상사와 법무부서요.
+MAGNUS|Hva svarte de?|뭐라고 답했나요?
+SILJE|«Takk. Vi tar det videre.»|"고마워요. 이어서 다룰게요."
+MAGNUS|Og så?|그리고요?
+SILJE|Så hørte jeg ingenting.|그 뒤론 아무 소식이 없었어요.
+SANDER|Hvor lenge?|얼마나요?
+SILJE|Seks måneder. Så ble jeg flyttet.|여섯 달이요. 그러곤 이동 발령을 받았죠.
+MAGNUS|Flyttet hvor?|어디로요?
+SILJE|Til «kvalitetssikring av rutiner».|"절차 품질 관리"로요.
+SILJE|Jeg ble sittende. Jeg har barn.|저는 남았어요. 아이가 있어서요.
+MAGNUS|Hvor mange?|몇 명요?
+SILJE|To. Ni og elleve.|둘이에요. 아홉 살, 열한 살이요.
+MAGNUS|Jeg har en datter på seksten. Jeg forstår valget.|열여섯 딸이 있어요. 그 선택이 이해돼요.
+SILJE|Det er fint å høre.|그렇게 말해 주니 좋네요.
+## 장면 C — 이유
+MAGNUS|Hvorfor nå?|왜 지금이죠?
+SILJE|Fordi det skjedde igjen.|또 일어났으니까요.
+SANDER|Hva skjedde?|무슨 일이요?
+SILJE|Det kom en melding. Overvåkingssystemet slo alarm.|경보가 떴어요. 모니터링 시스템이 울렸죠.
+SILJE|Tohundreogfjorten ganger. Siden januar.|214번이요. 1월부터요.
+MAGNUS|Tohundreogfjorten.|214번요.
+SILJE|Alle er lukket. Alle med samme begrunnelse.|전부 닫혔어요. 전부 같은 사유로요.
+SANDER|Hvilken begrunnelse?|어떤 사유죠?
+SILJE|«Falsk positiv.»|"오탐."
+MAGNUS|Og du tror ikke på det.|그걸 믿지 않는군요.
+SILJE|Ikke når tallet er tohundreogfjorten.|214건이면 안 믿죠.
+MAGNUS|Hvem lukker dem?|누가 닫죠?
+SILJE|En enkelt bruker. En leder.|한 명의 사용자예요. 팀장급이요.
+MAGNUS|Kan du gi oss navnet?|이름 알려 줄 수 있어요?
+SILJE|Ikke i dag.|오늘은 안 돼요.
+SILJE|Jeg tar med meg noe neste gang.|다음엔 뭔가 가져올게요.
+MAGNUS|Hva?|무엇을요?
+SILJE|Utskrifter. Ikke filer.|출력물이요. 파일 말고요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+SILJE|Jeg skriver av. For hånd.|손으로 베껴요.
+MAGNUS|Vi tar det.|그렇게 하죠.
+SILJE|Én ting til.|한 가지 더요.
+MAGNUS|Ja?|네?
+SILJE|Det er ikke bare banken.|은행만의 문제가 아니에요.
+MAGNUS|Hva mener du?|무슨 말이죠?
+SILJE|Det er noen utenfor banken som har bedt om at alarmene lukkes.|은행 밖의 누군가가 경보를 닫으라고 요청했어요.
+SANDER|Hvem?|누가요?
+SILJE|En rådgiver.|자문가요.
+MAGNUS|Hvilken rådgiver?|어느 자문가요?
+SILJE|Jeg har ikke navnet. Men jeg har logoen.|이름은 몰라요. 하지만 로고는 봤어요.
+SANDER|Hva slags logo?|어떤 로고요?
+SILJE|To bokstaver. L og P.|두 글자요. L과 P.
+SILJE|Kjenner dere dem?|아는 곳인가요?
+MAGNUS|Vi har møtt dem.|만난 적 있어요.
+## 장면 D — 밤
+INGER|Hva sier hun?|뭐라고 하던가요?
+MAGNUS|Hun sier alt. Men ikke alt på en gang.|다 말하지만 한꺼번에 말하진 않아요.
+INGER|Det er normalt.|정상이에요.
+MAGNUS|Hun nevnte L.P.|L.P.를 언급했어요.
+INGER|Igjen.|또요.
+MAGNUS|Igjen.|또요.
+INGER|Er du sikker på at hun ikke bare sier det du vil høre?|당신이 듣고 싶은 말을 하는 건 아닐까요?
+MAGNUS|Nei. Hun visste ikke at vi kjente dem.|아뇨. 우리가 그들을 안다는 걸 몰랐어요.
+INGER|Kontroller alt.|전부 확인하세요.
+MAGNUS|Det gjør vi.|그렇게 할게요.
+EMILIE|Pappa, du er sen.|아빠, 늦었네.
+MAGNUS|Jeg vet. Beklager.|알아. 미안해.
+EMILIE|Jeg har laget mat.|내가 밥 했어.
+MAGNUS|Du?|네가?
+EMILIE|Pasta. Du gjør det alltid.|파스타. 아빠가 늘 하잖아.
+MAGNUS|Jeg er stolt.|자랑스러워.
+EMILIE|Det er pasta.|파스타일 뿐이야.
+MAGNUS|Det er første gang.|처음이잖아.
+EMILIE|Nei. Det er tredje.|아냐. 세 번째야.
+MAGNUS|Og jeg har ikke vært her de to andre gangene.|그럼 나머지 두 번은 내가 없었네.
+EMILIE|Ikke tenk på det.|생각하지 마.
+MAGNUS|Det er det jeg gjør.|그게 내가 하는 일이야.
+EMILIE|Spis.|먹어.
+#WORDS
+bank (en)|은행|bank
+kunde (en)|고객|kunder
+innskudd (et)|입금·예금|innskudd
+grense (en)|한도·국경|grensen
+rapport (en)|보고서|rapport
+alarm (en)|경보|alarm
+lukke|닫다·종결하다|lukket
+begrunnelse (en)|사유|begrunnelse
+falsk positiv|오탐|Falsk positiv
+overvåking (en)|감시|Overvåkingssystemet
+utskrift (en)|출력물|Utskrifter
+kildevern (et)|취재원 보호|Kildevernet
+ombestemme seg|마음을 바꾸다|ombestemmer meg
+#GRAMMAR
+### 1. 현재완료 vs 과거
+- `Jeg har ventet i tre år.` (턴 {T:Jeg har ventet i tre år}) — 지금까지 계속.
+- `Jeg ble ansatt for ti år siden.` (턴 {T:Jeg ble ansatt}) — 과거의 한 시점.
+
+### 2. 수·양 표현
+- `Tohundreogfjorten ganger.` (턴 {T:Tohundreogfjorten}) — 숫자는 붙여 쓴다.
+
+### 3. 조건
+- `Hva gjør dere hvis jeg ombestemmer meg?` (턴 {T:hvis jeg ombestemmer meg}) — hvis 절.
+#EXPR
+Du bestemmer.|결정은 당신이 해요.|취재원을 안심시킬 때|Du bestemmer
+Det vet jeg ikke ennå.|아직은 모르죠.|신뢰를 유보할 때|ikke ennå
+Lover står ikke alltid hjemme.|법이 늘 집에 있는 건 아니죠.|제도의 한계를 말할 때|Lover står ikke alltid hjemme
+Jeg skriver av. For hånd.|손으로 베껴요.|추적을 피할 때|For hånd
+Ikke når tallet er tohundreogfjorten.|214건이면 안 믿죠.|통계로 의심할 때|Ikke når tallet er
+Ikke tenk på det.|생각하지 마.|위로할 때|Ikke tenk på det
+Det er det jeg gjør.|그게 내가 하는 일이야.|자조적으로 답할 때|Det er det jeg gjør
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Du bestemmer.`
+2. `Det vet jeg ikke ennå.`
+3. `Ikke tenk på det.`
+#NEXT
+9부 2화 「지도」 — 페이퍼 컴퍼니와 해외 계좌. 샌더가 키로스·노르드레 캐피탈의 지도를 그리고, 마그누스는 은행이 받았던 과징금을 회상한다.
