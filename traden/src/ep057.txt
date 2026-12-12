@@ -1,0 +1,197 @@
+#META
+part: 4부 「Strømmen」
+num: 12
+title: 부분 보도 (Delvis publisering)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 헤다 모(HEDDA) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 에밀리(EMILIE)
+situation: 헤다가 청구한 장관 일정표가 부분 공개된다. 3월 11일 «정치적 조율 회의»에 «F.L.»이라는 약어가 있고 나머지는 검게 칠해져 있다. 인게르는 지금 쓰자고, 토네는 확인된 것만 쓰자고, 마그누스는 "쓰지 않은 부분도 독자에게 말하자"고 한다. 결국 세 문장의 «확인된 것/확인되지 않은 것» 구조로 부분 보도를 결정한다.
+goal: ① 부분 공개 문서 읽기 어휘 ② 확인/비확인 구분 어법 ③ `så langt` 구문 ④ 편집 회의의 합의 표현
+phon: 오후 편집 회의, 짧고 분명한 어조
+culture: 노르웨이 **offentlighetsloven**에 따라 공문서 열람(innsyn)이 가능하지만 일부는 **unntatt offentlighet(공개 제외)**로 검게 처리된다. 기자는 이의 신청(**klage**)을 할 수 있다(턴 {T:klage}).
+#TURNS
+## 도입 — 도착
+HEDDA|Svaret kom fra departementet.|부처에서 답이 왔어요.
+INGER|Vis.|보여 줘요.
+HEDDA|Her. Utdrag fra statsrådens kalender, 11. mars.|여기요. 장관 일정표 발췌, 3월 11일요.
+MAGNUS|Les høyt.|소리 내어 읽어요.
+HEDDA|«Kl. 14.00. Politisk avklaring, konsesjonsbehandling. Deltakere: statsråd, statssekretær, F.L.»|"14시. 정치적 조율, 인허가 심사. 참석: 장관, 정무차관, F.L."
+INGER|F.L.|F.L.이요.
+MAGNUS|Fredrik Lindeberg.|프레드리크 린데베르그죠.
+HEDDA|Det står bare «F.L.».|"F.L."이라고만 되어 있어요.
+INGER|Hvor mange andre F.L. finnes det?|F.L.이 몇 명이나 되겠어요?
+HEDDA|I Norge? Over to hundre.|노르웨이에요? 이백 명이 넘어요.
+INGER|I denne saken?|이 사건에서는요?
+HEDDA|Én.|하나요.
+TONE|Én vi tror. Ikke én vi vet.|우리가 믿는 하나요. 아는 하나가 아니라요.
+INGER|Greit. Hva mer står i dokumentet?|좋아요. 문서에 또 뭐가 있죠?
+HEDDA|Resten er sladdet.|나머지는 검게 칠해져 있어요.
+INGER|Hele resten?|전부요?
+HEDDA|Sakstittelen, referatet, vedleggene. Alt.|안건 제목, 회의록, 첨부까지요. 전부요.
+INGER|Hvilken paragraf?|어느 조항이죠?
+HEDDA|Offentleglova § 14. «Organinternt dokument».|공개법 14조요. "기관 내부 문서".
+HEDDA|Ja. Jeg skriver klage i dag.|네. 오늘 이의 신청을 쓸게요.
+## 장면 A — 논쟁
+INGER|Jeg vil publisere i morgen.|내일 게재하고 싶어요.
+MAGNUS|Hva skal vi si?|뭐라고 쓰죠?
+INGER|At lobbyisten Fredrik Lindeberg var i et lukket møte med statsråden, samme dag som konsesjonen ble flyttet.|로비스트 프레드리크 린데베르그가 인허가가 옮겨진 같은 날 장관과 비공개 회의에 있었다고요.
+TONE|Vi vet ikke at det er ham.|그가 맞는지 우린 몰라요.
+INGER|Vi vet at det er ham.|우린 알아요, 그라는 걸.
+TONE|Vi tror det.|믿는 거죠.
+INGER|Hedda sier det er én.|헤다는 하나라고 하잖아요.
+TONE|Hedda sier det er sannsynlig.|헤다는 가능성이 높다고 해요.
+HEDDA|Jeg sa «én». Men jeg kan ikke bevise det.|"하나"라고는 했죠. 하지만 증명은 못 해요.
+INGER|Jeg vil ikke vente.|기다리고 싶지 않아요.
+MAGNUS|Hvorfor ikke?|왜요?
+INGER|Fordi hvis vi venter, sladder de resten. Og så er det slutt.|기다리면 나머지를 지워 버려요. 그럼 끝이에요.
+TONE|De kan sladde uansett.|어차피 지울 수 있어요.
+INGER|Men vi har ikke publisert enda.|하지만 아직 게재하지 않았잖아요.
+MAGNUS|Jeg har et forslag.|제안이 있어요.
+INGER|Hva?|뭐죠?
+MAGNUS|Vi publiserer. Men vi sier hva vi ikke vet.|게재해요. 하지만 모르는 걸 말해요.
+INGER|Hva mener du?|무슨 뜻이죠?
+MAGNUS|I selve teksten. Tre avsnitt. Det vi vet. Det vi tror. Det vi ikke vet.|본문 안에서요. 세 단락. 아는 것. 믿는 것. 모르는 것.
+TONE|Det er uvanlig.|특이하네요.
+MAGNUS|Det er ærlig.|솔직하죠.
+INGER|Jeg liker det ikke helt.|난 별로 안 내켜요.
+MAGNUS|Hvorfor ikke?|왜요?
+INGER|Fordi det viser svakhet.|약점을 보이니까요.
+MAGNUS|Det viser grenser. Det er ikke det samme.|한계를 보이는 거지 같은 게 아니에요.
+INGER|Leserne forstår ikke forskjellen.|독자는 차이를 모를 거예요.
+MAGNUS|Jo. De gjør det.|알아요. 아니, 알 거예요.
+TONE|Jeg tror Magnus har rett. Det beskytter oss.|마그누스가 맞는 것 같아요. 우리를 지켜 줘요.
+INGER|Mot hva?|뭐로부터요?
+TONE|Mot Wiig. Og mot PFU.|위그 변호사와 PFU로부터요.
+INGER|Greit. Skriv det.|좋아요. 써요.
+MAGNUS|Jeg skriver. Du leser.|제가 쓰고 당신이 읽어요.
+## 장면 B — 편집
+MAGNUS|Åpning: «Så langt vet vi tre ting.»|도입: "지금까지 우리가 아는 것은 세 가지다."
+MAGNUS|Én: Statsråden hadde et møte 11. mars om konsesjonsbehandlingen.|하나. 장관은 3월 11일 인허가 심사에 관한 회의를 했다.
+MAGNUS|To: Møtet var lukket. Referatet er sladdet.|둘. 회의는 비공개였다. 회의록은 검게 칠해져 있다.
+MAGNUS|Tre: Kalenderen oppgir «F.L.» som deltaker.|셋. 일정표는 "F.L."을 참석자로 적고 있다.
+TONE|Bra. Alle tre kan dokumenteres.|좋아요. 셋 다 증명할 수 있어요.
+MAGNUS|Så: «Det vi tror.»|다음: "우리가 믿는 것."
+INGER|Her blir det vanskelig.|여기가 어려워지죠.
+MAGNUS|«Vi tror at F.L. er Fredrik Lindeberg, partner i et rådgivningsfirma, fordi det finnes ingen andre med de initialene i denne saken.»|"우리는 F.L.이 한 자문회사의 파트너 프레드리크 린데베르그라고 믿는다. 이 사건에서 같은 이니셜의 다른 사람이 없기 때문이다."
+TONE|Passer. «Ingen andre vi har funnet.»|괜찮네요. "우리가 찾은 다른 사람은 없다."
+INGER|Og så?|그리고요?
+MAGNUS|«Det vi ikke vet.»|"우리가 모르는 것."
+INGER|Her må vi være modige.|여기서는 용감해야 해요.
+MAGNUS|«Vi vet ikke hva som ble sagt. Vi vet ikke om Lindeberg var klient eller rådgiver for departementet. Vi vet ikke hvem som ba om møtet.»|"무슨 말이 오갔는지 모른다. 린데베르그가 부처의 의뢰인인지 자문인지 모른다. 누가 회의를 요청했는지 모른다."
+INGER|Det er mange «vet ikke».|"모른다"가 많네요.
+MAGNUS|Ja.|네.
+INGER|Er det ikke for svakt?|너무 약하지 않나요?
+MAGNUS|Det er ikke svakt. Det er presist.|약한 게 아니에요. 정밀한 거죠.
+TONE|Og så et siste avsnitt.|그리고 마지막 단락요.
+MAGNUS|«Vi har klaget på sladdingen.»|"우리는 검게 칠한 데 이의를 제기했다."
+INGER|Ja. Og at vi har bedt om svar fra Lindeberg.|네. 그리고 린데베르그에게 답을 요청했다고 쓰죠.
+TONE|Har vi?|했나요?
+INGER|Det gjør jeg nå.|지금 할게요.
+TONE|Ring ham. Ikke skriv.|전화하세요. 쓰지 말고요.
+INGER|Hvorfor?|왜요?
+TONE|Fordi svaret hans er viktigere enn spørsmålet.|그의 답이 질문보다 중요하니까요.
+SANDER|Jeg kan ringe.|제가 전화할 수 있어요.
+INGER|Du skal ikke ringe.|당신은 걸면 안 돼요.
+SANDER|Hvorfor ikke?|왜요?
+INGER|Du er brent.|들켰잖아요.
+INGER|Vi kan ikke ta sjansen.|위험을 감수할 순 없어요.
+## 장면 C — 전화
+INGER|Fredrik Lindeberg?|프레드리크 린데베르그 씨?
+LINDEBERG|Ja. Hvem er det?|네. 누구시죠?
+INGER|Inger Moen, Hovedstadsposten.|인게르 모엔, 수도신문입니다.
+INGER|Vi publiserer i morgen. Om et møte 11. mars.|내일 게재합니다. 3월 11일 회의에 대해서요.
+LINDEBERG|Hvilket møte?|무슨 회의요?
+INGER|Politisk avklaring i departementet. F.L. er oppført som deltaker.|부처의 정치적 조율이요. F.L.이 참석자로 올라 있어요.
+LINDEBERG|Det er mange F.L.|F.L.은 많죠.
+INGER|Er du F.L.?|당신이 F.L.인가요?
+LINDEBERG|Jeg kommenterer ikke enkeltmøter.|개별 회의에 대해선 논평하지 않아요.
+INGER|Du kan bekrefte eller avkrefte.|확인하거나 부인할 수 있어요.
+LINDEBERG|Jeg kan gjøre begge deler. Men jeg gjør ingen av dem.|둘 다 할 수 있죠. 하지만 어느 것도 안 해요.
+INGER|Du var der.|당신 거기 있었죠.
+LINDEBERG|Min advokat tar kontakt.|제 변호사가 연락드릴 겁니다.
+INGER|Takk for tiden.|시간 내줘서 고마워요.
+LINDEBERG|God kveld, Inger.|좋은 저녁 보내요, 인게르.
+INGER|Han sa ikke nei.|그는 부인하지 않았어요.
+TONE|Han sa heller ikke ja.|긍정도 안 했고요.
+INGER|Det er det beste vi får.|우리가 얻을 수 있는 최선이에요.
+MAGNUS|Skriver inn: «Lindeberg ville ikke bekrefte eller avkrefte.»|"린데베르그는 확인도 부인도 거부했다"로 넣을게요.
+TONE|Presist.|정확하네요.
+JON ERIK|Skal jeg høre med statsrådens kontor også?|장관실에도 물어볼까요?
+INGER|Ja. Og med statssekretæren.|네. 그리고 정무차관에게도요.
+JON ERIK|Hvem er statssekretær?|누가 정무차관이죠?
+HEDDA|En som var assistent for Vik for ti år siden.|10년 전 비크의 보좌였던 사람이요.
+JON ERIK|Så alle kjenner alle.|결국 다 아는 사이네요.
+HEDDA|Så er det.|그런 거예요.
+## 장면 D — 밤
+EMILIE|Kommer du hjem?|집에 와?
+MAGNUS|Jeg kommer. Om en time.|올게. 한 시간 뒤에.
+EMILIE|Du sa det for to timer siden.|두 시간 전에도 그랬어.
+MAGNUS|Jeg skal skrive en tekst.|글 하나 써야 해.
+EMILIE|Er det den med «vi vet ikke»?|"모른다"가 많은 그 글?
+MAGNUS|Hvordan vet du det?|어떻게 알아?
+EMILIE|Inger sa det. Hun var litt sint.|인게르가 말했어. 좀 화났더라.
+MAGNUS|Hun er ikke sint. Hun er bekymret.|화난 게 아니라 걱정하는 거야.
+EMILIE|For deg?|아빠 때문에?
+MAGNUS|For teksten.|글 때문에.
+EMILIE|Det er det samme.|그게 그거야.
+EMILIE|Jeg synes det er modig.|난 용감하다고 생각해.
+EMILIE|Å si hva du ikke vet.|모르는 걸 말하는 거.
+MAGNUS|Det er det vanskeligste.|그게 제일 어려워.
+MAGNUS|Fordi alle forventer at en journalist vet.|모두 기자는 안다고 기대하니까.
+EMILIE|Men du vet ikke alt.|하지만 아빠가 다 아는 건 아니잖아.
+EMILIE|Det er greit.|괜찮아.
+MAGNUS|Er det?|그래?
+EMILIE|Ja. Det er menneskelig.|응. 인간적이잖아.
+MAGNUS|Takk, Emilie.|고마워, 에밀리.
+EMILIE|Skriv ferdig. Så går vi tur i morgen.|다 쓰고 와. 내일 산책 가자.
+MAGNUS|Det er en avtale.|약속이야.
+#WORDS
+utdrag (et)|발췌|Utdrag
+sladde|검게 칠하다|sladdet
+referat (et)|회의록|referatet
+vedlegg (et)|첨부|vedleggene
+paragraf (en)|조항|paragraf
+klage (en/å)|이의, 이의를 제기하다|klage
+bekrefte|확인하다|bekrefte
+avkrefte|부인하다|avkrefte
+sannsynlig|가능성이 높은|sannsynlig
+presis|정밀한|presist
+grense (en)|한계, 경계|grenser
+svakhet (en)|약점|svakhet
+oppføre|기재하다|oppført
+deltaker (en)|참석자|deltaker
+modig|용감한|modige
+initial (en)|이니셜|initialene
+menneskelig|인간적인|menneskelig
+#GRAMMAR
+### 1. `Så langt vet vi …`
+- `Så langt vet vi tre ting.` (턴 {T:Så langt vet vi tre ting}) — 지금까지 아는 것은 세 가지.
+- `så langt` = 지금까지. 보도 도입부의 표준 어법.
+
+### 2. 확인/비확인의 3분 구조
+- `Det vi vet / Det vi tror / Det vi ikke vet.` (턴 {T:Det vi tror}) — 관계절 `det vi ...`: ~하는 것.
+
+### 3. `gjøre begge deler / ingen av dem`
+- `Jeg kan gjøre begge deler. Men jeg gjør ingen av dem.` (턴 {T:gjøre begge deler}) — 둘 다 / 아무것도 아니다.
+#EXPR
+Så langt vet vi tre ting.|지금까지 아는 건 세 가지예요.|보도 서두에서|Så langt vet vi
+Det er ikke svakt. Det er presist.|약한 게 아니라 정밀한 거예요.|반박하며 재정의할 때|Det er presist
+Det viser grenser. Det er ikke det samme.|한계를 보이는 거지 같지 않아요.|약점이라는 비판에 맞설 때|viser grenser
+Jeg kommenterer ikke enkeltmøter.|개별 회의는 논평하지 않아요.|논평을 거부할 때|kommenterer ikke
+Jeg kan gjøre begge deler. Men jeg gjør ingen av dem.|둘 다 할 수 있죠. 하지만 어느 쪽도 안 해요.|확인을 거부하며 말할 때|gjøre begge deler
+Min advokat tar kontakt.|제 변호사가 연락드릴 겁니다.|대화를 끝낼 때|Min advokat tar kontakt
+Han sa heller ikke ja.|긍정도 안 했어요.|해석을 정정할 때|heller ikke ja
+Så alle kjenner alle.|결국 다 아는 사이네요.|연결을 깨달을 때|alle kjenner alle
+Så er det.|그런 거예요.|담담히 수긍할 때|Så er det
+Det er menneskelig.|인간적이에요.|위로할 때|menneskelig
+Det er en avtale.|약속이에요.|마무리할 때|en avtale
+Jeg vet ikke.|모릅니다.|한계를 인정할 때|vet ikke
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Så langt vet vi tre ting.`
+2. `Det er ikke svakt. Det er presist.`
+3. `Jeg kan gjøre begge deler. Men jeg gjør ingen av dem.`
+
+**바꿔 말하기**
+- `Det vi vet / tror / ikke vet` 로 3문장.
+- `Jeg kommenterer ikke …` 변형 3개.
+#NEXT
+4부 13화 「압박」 — 게재 직후 지방 정치인과 업계가 움직인다. 위그의 정식 경고장, 틴드빅 시장의 항의, 노르뤼스 크라프트의 소송 위협. 인게르는 흔들리지 않지만 편집국장 위에서 압력이 내려온다.
