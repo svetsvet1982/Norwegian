@@ -109,3 +109,10 @@
 - 48: Ragna Vik (58, tidl. sekretær) gir mappe: oppdragsbrev 14. sept, L.P. v/ F. Lindeberg, honorar 8,4M, hastekjøp uten anbud, e-post «holde terskelen». Topp 23. des 62M, magasin 38 %. Nordre Kapital-styre: to profesjonelle + «K.M.». Tone: ikke ulovlig, men kan være uetisk.
 - 49: Tindvik (fiktiv, nord): Ordfører Sigrun Haugland, Maibritt (ca 60, kart, ikke navngitt), Øyvind Tofte (kraftverksarbeider), Stein Roar Vik (Kraftbransjen) m/ «uavhengig analyse» (15 %). Sigrun fikk 3 anrop fra «L og partnere» i desember.
 - 50: Flashback: for 2 år siden nesten publisert feil (MWh vs kWh, 1000x); Inger stoppet det; brorens navn Kristian nevnt av henne selv; Emilie og kamille.
+
+## Ep 51–55 (4부 6–10화)
+- 51 Fjordvåg (양식·어업): Roald Nesse(어부), Camilla Strand(양식장 매니저), Billy(교사/편집), 광고사 «Samtale AS» → Sentrum Kommunikasjon → Sentrum Holding; budskapsark 메일 주소 «lp…».
+- 52 로비 지도(샌더): 12명, 비크 5선; L.P. 녹색 노드 6 in/0 out. Hedda Mo(연구자, 회전문/냉각기간). 샌더가 컨설턴트로 잠입하겠다고 밝힘.
+- 53 준비: 토네 30쪽 법률 검토(가명 OK, 위조 신분 X; 참여자 녹음 합법 §205; Vær Varsom 3.8; 4조건). 마그누스 반대, 인게르 찬성. 먼저 12명에게 인터뷰 요청(3일). 가명 «Mats Eriksen, Nordvik Strategi»; 신호 «termos»(들어와)/«kaffe»(OK). 마그누스는 차 안 대기.
+- 54 잠입①: Kraftdagene 8번 테이블 — Vik, Hanne Torge(Torget), Rolf Aasheim(Norsk Kraftindustri). 3개월 소통계획, «Fredrik liker konsulenter», 롤프가 이직 제안, 비크 «얼굴 낯익다», 샌더 «Kaffe».
+- 55 몰래 녹취: 녹음 2h14m. 쓸 것: Torge 40:12(소통계획), Vik 58:03(Fredrik liker konsulenter) — 두 문장만. Aasheim 제외. 비크 아들 진단 대화(1:40–1:44) 삭제·로그. 마그누스 2011 «Gjenferd-saken» 녹음 유출→한 남자 자살(비밀 고백). 토네 PFU 4년 경력, 내부 평가서 1쪽. 12명 중 7명 «kan ikke kommentere», 2 무응답, 3 미확인. 에밀리 «ikke tenk deg i hjel».

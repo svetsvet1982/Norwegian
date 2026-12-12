@@ -1,0 +1,200 @@
+#META
+part: 4부 「Strømmen」
+num: 7
+title: 로비 지도 (Lobbykartet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 인게르(INGER) · 토네(TONE) · 연구자 헤다 모(HEDDA)
+situation: 샌더가 일주일간 만든 «로비 지도»가 회의실 벽을 덮는다. 의사록, 위원회 명단, 링크드인 이력, 법인등기로 그린 선 위에서 같은 열두 개 얼굴이 정부 위원회, 업계 단체, 자문사를 오간다. 시민단체 연구자 헤다 모(39)가 "회전문"의 법적 공백을 설명하고, 마그누스는 지도의 한 가운데 이니셜 «L.P.»를 발견한다.
+goal: ① 조직·인맥 어휘 ② 관계절 `som … hos`, `der` ③ 비교 `jo … desto` ④ 설명 어법 `det vil si`, `med andre ord`
+phon: 샌더의 신나는 설명, 헤다의 연구자다운 정확한 어조, 인게르의 짧은 질문
+culture: 노르웨이는 정부 퇴임자가 곧바로 업계로 이동하는 **svingdør(회전문)**에 대해 **karantene(냉각기)**를 정해 두지만 짧고 예외가 많다. 로비 등록부가 없어 **Åpenhetsregister**를 만들자는 요구가 계속 나왔다(턴 {T:svingdør}).
+#TURNS
+## 도입 — 벽
+INGER|Hva er dette?|이게 뭐예요?
+SANDER|Et kart.|지도예요.
+INGER|Over hva?|뭐에 대한 거요?
+SANDER|Over hvem som snakker med hvem. Om strøm.|누가 누구와 이야기하는지요. 전기에 대해서요.
+INGER|Det ser ut som en edderkoppvev.|거미줄처럼 생겼네요.
+SANDER|Det er en edderkoppvev. Men hver tråd er et møte.|거미줄 맞아요. 하지만 실 하나하나가 회의예요.
+INGER|Hvordan har du funnet møtene?|회의를 어떻게 찾았어요?
+SANDER|Referater. Åpne høringer. Deltakerlister. Og LinkedIn.|의사록. 공개 청문. 참석자 명단. 그리고 링크드인이요.
+INGER|LinkedIn?|링크드인이요?
+SANDER|Folk skriver selv hvor de har jobbet. Det er det mest ærlige registeret vi har.|사람들이 자기가 어디서 일했는지 직접 써요. 우리가 가진 가장 솔직한 등록부예요.
+INGER|Hvor lang tid tok det?|얼마나 걸렸어요?
+SANDER|Sju dager. Og fire kvelder.|7일. 그리고 저녁 4번이요.
+INGER|Du er gal.|미쳤군요.
+SANDER|Jeg vet. Men se her.|알아요. 하지만 여기 보세요.
+## 장면 A — 지도 설명
+SANDER|Rød er stat. Blå er næring. Grønn er rådgivere.|빨강은 정부, 파랑은 업계, 초록은 자문역이에요.
+MAGNUS|Og linjene?|그럼 선은요?
+SANDER|En linje er en person som har hatt en rolle i begge ender.|선 하나는 양쪽 끝에서 역할을 가졌던 사람이에요.
+JON ERIK|Det vil si?|무슨 말이죠?
+SANDER|Han jobbet i departementet. Så i en bransjeorganisasjon. Så i et rådgivningsfirma.|그는 부처에서 일했고, 업계 단체에서 일했고, 자문사에서 일했어요.
+JON ERIK|Hvor mange?|몇 명이요?
+SANDER|Tolv i dette kartet.|이 지도에선 열두 명이에요.
+JON ERIK|Tolv er ikke mange.|열둘이면 많지 않네요.
+SANDER|Tolv er mange hvis det er de samme tolv som sitter i alle rommene.|열둘이 모든 방에 앉아 있는 같은 사람들이라면 많은 거예요.
+MAGNUS|Hvilke rom?|어느 방들이요?
+SANDER|Utvalgene. Høringene. Ekspertgruppene.|위원회. 청문. 전문가 그룹이요.
+MAGNUS|Navn.|이름요.
+SANDER|Vik. Han er her, midt i kartet. Fem linjer.|비크요. 지도 한가운데 있어요. 선이 다섯이에요.
+MAGNUS|Fra?|어디서 어디로요?
+SANDER|Statssekretær i 2019. Direktør i Kraftbransjen i 2021. Rådgiver hos lobbyfirmaet Torget i 2022.|2019년 정무차관. 2021년 전력업계 단체 이사. 2022년 로비 회사 토르게의 자문역이에요.
+MAGNUS|Og så?|그리고요?
+SANDER|Så sitter han i et offentlig utvalg som evaluerer strømstøtten. Som «uavhengig ekspert».|그리고 전기 지원금을 평가하는 정부 위원회에 "독립 전문가"로 앉아 있어요.
+MAGNUS|Det er ikke lov.|그건 허용되지 않잖아요.
+SANDER|Det er lov. Det er det som er problemet.|허용돼요. 그게 문제예요.
+JON ERIK|Hvorfor er det lov?|왜 허용돼요?
+SANDER|Fordi karantenereglene gjelder bare for de som går fra stat til næring. Ikke for dem som går tilbake.|냉각기 규칙은 정부에서 업계로 가는 사람에게만 적용돼요. 되돌아오는 사람에게는 아니에요.
+MAGNUS|En enveisregel for en toveisvei.|양방향 도로에 일방통행 규칙이네요.
+SANDER|Pent sagt.|예쁘게 말했네요.
+MAGNUS|Det er ikke mitt. Det er Hedda Mos.|제 말이 아니에요. 헤다 모 씨 말이에요.
+SANDER|Ja. Hun kommer klokka ti.|네. 10시에 와요.
+## 장면 B — 연구자
+HEDDA|Dere har laget et fint kart.|멋진 지도를 만드셨네요.
+SANDER|Takk. Vil du ha kaffe?|고마워요. 커피 드실래요?
+HEDDA|Gjerne.|좋아요.
+MAGNUS|Du forsker på svingdørene.|회전문을 연구하시죠.
+HEDDA|Jeg gjør det i et lite senter. I ti år nå.|작은 연구소에서요. 벌써 10년째예요.
+MAGNUS|Hva er hovedfunnet?|핵심 결과는요?
+HEDDA|At vi ikke vet hvor mye av politikken som skrives av dem som ikke velges.|선출되지 않은 사람들이 정책의 얼마를 쓰는지 우리가 모른다는 거요.
+MAGNUS|Det er ganske stort.|꽤 크네요.
+HEDDA|Det er også ganske stille.|꽤 조용하기도 하죠.
+INGER|Hva er ulovlig her?|여기서 불법은 뭐죠?
+HEDDA|Nesten ingenting. Det er hovedpoenget.|거의 없어요. 그게 핵심이에요.
+INGER|Men uetisk?|하지만 비윤리적이죠?
+HEDDA|Jeg vil si «uklokt». Og i verste fall «skadelig for tilliten».|"현명하지 못하다"고 말하겠어요. 최악의 경우 "신뢰에 해롭다"고요.
+SANDER|Hva er alternativet?|대안은요?
+HEDDA|Åpenhet. Et register. Alle som møter politikere for å påvirke, må oppgi det. Dato. Tema. Hvem.|투명성이요. 등록부 하나. 정책에 영향을 주려고 정치인을 만나는 모든 사람이 날짜, 주제, 상대를 신고하게요.
+SANDER|Som i EU?|EU처럼요?
+HEDDA|Som i EU. Men det finnes ikke her.|EU처럼요. 하지만 여기엔 없어요.
+MAGNUS|Hvorfor ikke?|왜 없어요?
+HEDDA|Fordi de som skal stemme for det, er de som blir observert.|찬성표를 던져야 할 사람들이 관찰당하는 사람들이니까요.
+MAGNUS|Det er et logisk problem.|논리적인 문제네요.
+HEDDA|Det er et klassisk et.|고전적인 문제죠.
+INGER|Hvor lenge har dere krevd det?|얼마나 오래 요구했나요?
+HEDDA|Femten år.|15년이요.
+INGER|Og?|그래서요?
+HEDDA|Jo lenger vi krever, desto lenger blir det utsatt.|오래 요구할수록 더 오래 미뤄져요.
+MAGNUS|Det er en lov i seg selv.|그 자체로 하나의 법칙이네요.
+HEDDA|Jeg har skrevet en artikkel om det. Den heter «Utsettelsens lov».|그것에 관한 글을 썼어요. 제목이 "미룸의 법칙"이에요.
+MAGNUS|Kan jeg få den?|받을 수 있을까요?
+HEDDA|Jeg sender den. Men ikke sitér det jeg sier i dag.|보내 드릴게요. 하지만 오늘 한 말은 인용하지 마세요.
+MAGNUS|Hvorfor ikke?|왜요?
+HEDDA|Fordi jeg søker midler hos departementet i mai.|5월에 부처에 연구비를 신청해서요.
+MAGNUS|Det er også en svingdør.|그것도 회전문이네요.
+HEDDA|Det er livet.|삶이죠.
+## 장면 C — L.P.
+SANDER|Se her. Midt i kartet. Ikke Vik. Noe bak ham.|여기 보세요. 지도 한가운데예요. 비크가 아니라 그 뒤에 있는 것요.
+MAGNUS|Hva er det?|뭐죠?
+SANDER|Et lite grønt punkt. Seks linjer.|작은 초록 점이에요. 선이 여섯이에요.
+MAGNUS|Navn?|이름은요?
+SANDER|«L.P.» Det er ikke en person. Det er et firma.|"L.P." 사람이 아니라 회사예요.
+MAGNUS|Lindeberg & Partnere.|린데베르그 & 파트너.
+SANDER|Seks linjer inn. Ingen ut.|들어오는 선 여섯. 나가는 선은 없어요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+SANDER|At alle spor leder til dem. Men ingen spor leder fra.|모든 흔적이 그들에게 이르지만 그들에게서 나가는 흔적은 없다는 거예요.
+MAGNUS|Det er en blindvei.|막다른 길이네요.
+SANDER|Eller en pumpe. Den tar imot, men sender ikke tilbake.|아니면 펌프예요. 받아들이지만 돌려보내진 않아요.
+INGER|Hva betyr det?|무슨 뜻이죠?
+SANDER|At vi ikke ser hva de gjør. Bare hvem de snakker med.|우린 그들이 뭘 하는지는 못 보고 누구와 이야기하는지만 본다는 거요.
+INGER|Er det nok?|그걸로 충분한가요?
+MAGNUS|Det er nok til å skrive om at kartet finnes. Ikke nok til å skrive hva det betyr.|지도가 있다는 걸 쓰기엔 충분해요. 그게 뭘 뜻하는지 쓰기엔 아니고요.
+TONE|Det er riktig. Vi kan vise kartet. Men vi må ikke tegne en konklusjon.|맞아요. 지도는 보여 줄 수 있어요. 하지만 결론을 그려선 안 돼요.
+SANDER|Så hva gjør vi?|그럼 어떻게 하죠?
+TONE|Vi publiserer kartet som en interaktiv grafikk. Lar leserne klikke på hver person.|지도를 인터랙티브 그래픽으로 게재해요. 독자가 사람마다 클릭하게요.
+SANDER|Det er en god idé.|좋은 생각이에요.
+TONE|Og hver person får et felt: «Har du kommentarer?»|그리고 사람마다 "논평 있으신가요?" 칸을 둬요.
+SANDER|Det blir tolv felt.|열두 칸이네요.
+TONE|Ja. Og tolv e-poster. Til tolv mennesker.|네. 그리고 열두 통의 이메일. 열두 사람에게요.
+SANDER|Tolv søksmål?|열두 건의 소송?
+TONE|Kanskje. Men de vil heller ikke si at kartet er feil.|아마도요. 하지만 그들도 지도가 틀렸다고는 못 할 거예요.
+SANDER|Hvorfor ikke?|왜요?
+TONE|Fordi det er deres eget LinkedIn.|그들 자신의 링크드인이니까요.
+## 장면 D — 저녁
+MAGNUS|Du var god i dag.|오늘 잘했어요.
+SANDER|Takk. Det var kartet.|고마워요. 지도 덕분이에요.
+MAGNUS|Det var deg. Kartet har ikke en stemme.|당신이었어요. 지도엔 목소리가 없어요.
+SANDER|Jeg har lyst til å si noe.|하고 싶은 말이 있어요.
+MAGNUS|Si det.|해요.
+SANDER|Jeg har tenkt på jobben jeg kommer til å gjøre. I neste uke.|제가 하게 될 일을 생각해 왔어요. 다음 주에요.
+MAGNUS|Hvilken?|어떤 일요?
+SANDER|Den som Inger ikke har fortalt deg om ennå.|인게르가 아직 말하지 않은 일이요.
+MAGNUS|Hva er det?|뭔데요?
+SANDER|Jeg skal være konsulent. På en konferanse. Under falskt navn.|컨설턴트가 될 거예요. 컨퍼런스에서요. 가명으로요.
+MAGNUS|Nei.|안 돼요.
+SANDER|Jo.|돼요.
+MAGNUS|Det er ikke lov.|허용되지 않아요.
+SANDER|Det er et lovlig grått felt.|합법의 회색지대예요.
+MAGNUS|Jeg skal snakke med Inger.|인게르와 이야기할게요.
+SANDER|Hun vet det. Hun har sagt ja.|그녀는 알아요. 허락했어요.
+MAGNUS|Og Tone?|토네는요?
+SANDER|Tone har skrevet en tretti siders vurdering.|토네가 30쪽짜리 검토서를 썼어요.
+MAGNUS|Du har tenkt over det.|생각해 봤군요.
+SANDER|Jeg har tenkt i to uker.|2주 동안 생각했어요.
+MAGNUS|Og du vil?|그래서 하고 싶어요?
+SANDER|Jeg vil. Jeg er skremt. Men jeg vil.|하고 싶어요. 겁나요. 하지만 하고 싶어요.
+MAGNUS|Jeg skal være med.|저도 함께할게요.
+SANDER|Det kan du ikke. Du er for kjent.|그럴 순 없어요. 너무 알려졌으니까요.
+MAGNUS|Jeg skal være i nærheten.|가까이 있을게요.
+SANDER|I en bil?|차 안에서요?
+MAGNUS|I en bil. Med en kikkert og en termos.|차 안에서요. 쌍안경과 보온병을 들고요.
+SANDER|Du høres ut som Harry.|해리처럼 말하네요.
+MAGNUS|Harry hadde ikke termos.|해리는 보온병 없었어요.
+SANDER|Hva hadde han?|뭐가 있었죠?
+MAGNUS|Jim Beam.|짐 빔이요.
+SANDER|Da tar vi termosen.|그럼 보온병으로 해요.
+#WORDS
+edderkoppvev (en)|거미줄|edderkoppvev
+referat (et)|의사록|Referater
+høring (en)|청문|høringer
+deltakerliste (en)|참석자 명단|Deltakerlister
+utvalg (et)|위원회|Utvalgene
+svingdør (en)|회전문|svingdørene
+karantene (en)|냉각기|karantenereglene
+åpenhet (en)|투명성|Åpenhet
+register (et)|등록부|register
+påvirke|영향을 주다|påvirke
+utsette|미루다|utsatt
+blindvei (en)|막다른 길|blindvei
+pumpe (en)|펌프|pumpe
+klikke|클릭하다|klikke
+søksmål (et)|소송|søksmål
+kikkert (en)|쌍안경|kikkert
+termos (en)|보온병|termos
+skadelig|해로운|skadelig
+uklokt|현명하지 않은|uklokt
+#GRAMMAR
+### 1. 비례 `jo … desto`
+- `Jo lenger vi krever, desto lenger blir det utsatt.` (턴 {T:Jo lenger vi krever}) — 오래 요구할수록 더 오래 미뤄진다.
+- 형태: `jo + 비교급 + 주어 + 동사, desto + 비교급 + 동사 + 주어`.
+
+### 2. 설명 표현
+- `Det vil si …` — 즉. `Med andre ord …` — 다시 말해.
+- `Det vil si?` (턴 {T:Det vil si?}) — 무슨 뜻이죠?
+
+### 3. 집합 표현
+- `de samme tolv` — 같은 열둘. `alle som …` — ~하는 모든 사람.
+- `Seks linjer inn. Ingen ut.` — 들어오는 것 6, 나가는 것 0.
+#EXPR
+Det ser ut som en edderkoppvev.|거미줄처럼 생겼네요.|복잡한 관계도를 묘사할 때|edderkoppvev
+Det er lov. Det er det som er problemet.|허용돼요. 그게 문제예요.|제도의 허점을 말할 때|det som er problemet
+En enveisregel for en toveisvei.|양방향 도로에 일방통행 규칙.|비대칭 규칙을 말할 때|enveisregel
+Det er livet.|삶이 그렇죠.|체념조로 받아들일 때|Det er livet
+Seks linjer inn. Ingen ut.|들어오는 선 6, 나가는 선 0.|패턴을 요약할 때|Ingen ut
+Det er en blindvei. Eller en pumpe.|막다른 길이에요. 아니면 펌프예요.|은유로 설명할 때|en pumpe
+Vi må ikke tegne en konklusjon.|결론을 그려선 안 돼요.|시각화의 윤리를 말할 때|tegne en konklusjon
+Det er deres eget LinkedIn.|그들 자신의 링크드인이에요.|공개 자료의 정당성을 말할 때|deres eget LinkedIn
+Jeg er skremt. Men jeg vil.|겁나요. 하지만 하고 싶어요.|용기를 말할 때|Men jeg vil
+Jeg skal være i nærheten.|가까이 있을게요.|동료를 지킬 때|i nærheten
+Da tar vi termosen.|그럼 보온병으로 해요.|농담으로 마무리할 때|tar vi termosen
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jo lenger vi krever, desto lenger blir det utsatt.`
+2. `Det er lov. Det er det som er problemet.`
+3. `Vi må ikke tegne en konklusjon.`
+
+**바꿔 말하기**
+- `Jo + 비교급, desto + 비교급` → 3문장.
+- `Det vil si … / Med andre ord …` → 각 2문장.
+#NEXT
+4부 8화 「잠입 준비」 — 샌더가 컨설턴트로 위장한다. 신분 서류, 이름, 말투 연습, 그리고 법적 한계. 인게르와 토네, 마그누스의 격한 논쟁.

@@ -1,0 +1,202 @@
+#META
+part: 4부 「Strømmen」
+num: 10
+title: 몰래 녹취 (Skjult opptak)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK)
+situation: 만찬 다음 날 아침. 녹음은 2시간 14분. 그중 "프레드리크가 짠 3개월 소통 계획"을 말한 부분과 한네의 "대화에는 열려 있다" 부분은 쓸 만하다. 하지만 비크가 복도에서 가족 이야기를 한 부분도 담겼다. 인게르는 게재를 밀어붙이고 마그누스는 녹취 자체의 사용을 반대한다. 토네가 PFU에서 어떤 점이 쟁점이 될지 예측한다.
+goal: ① 윤리 논쟁 어휘 ② `burde / skulle ha + p.p.` ③ `å være enig / uenig` 변주 ④ 자료 선별 어법
+phon: 새벽 편집국의 낮고 날카로운 논쟁. 샌더는 피곤하지만 흥분되어 있다
+culture: **PFU(Pressens Faglige Utvalg)**는 노르웨이 언론윤리위원회로 Vær Varsom-plakaten 위반 여부를 심사한다. 심사는 결정 전 해당 매체의 의견서를 요구하며, 판정은 "brudd(위반)" 또는 "ikke brudd(위반 아님)"이다(턴 {T:PFU}).
+#TURNS
+## 도입 — 아침
+SANDER|Jeg har lagt det inn på serveren. To timer og fjorten minutter.|서버에 올렸어요. 2시간 14분이에요.
+INGER|Har du hørt gjennom alt?|전부 들어 봤어요?
+SANDER|Jeg har hørt gjennom to ganger.|두 번 들었어요.
+INGER|Og?|그래서요?
+SANDER|Noe er veldig bra. Noe er veldig privat.|아주 좋은 부분이 있고 아주 사적인 부분이 있어요.
+INGER|Vis meg det bra.|좋은 부분부터 보여 줘요.
+SANDER|Det er 40:12. Hanne Torge.|40분 12초요. 한네 토르게예요.
+INGER|Spill.|틀어요.
+SANDER|«Vi har en kommunikasjonsplan. Strategisk. Over tre måneder. Hjelp fra en som er veldig god.»|"커뮤니케이션 계획이 있어요. 전략적으로, 석 달간. 아주 훌륭한 사람의 도움으로요."
+INGER|Neste.|다음요.
+SANDER|58:03. Vik. «Fredrik liker konsulenter.»|58분 03초. 비크예요. "프레드리크는 컨설턴트를 좋아해요."
+INGER|Er det Lindeberg?|린데베르그예요?
+SANDER|Ikke sagt. Men det er samme navn.|언급은 없어요. 하지만 같은 이름이에요.
+INGER|Neste.|다음요.
+SANDER|1:22:10. Rolf Aasheim. «Han er ikke dum.»|1시간 22분 10초. 롤프 오스하임이에요. "이 친구 멍청하지 않네요."
+INGER|Det er ubrukelig.|쓸모없네요.
+## 장면 A — 논쟁
+INGER|Jeg vil bruke de to første. Uten dem har vi ingen sak.|앞의 두 개는 쓰고 싶어요. 그게 없으면 사건이 없어요.
+MAGNUS|Jeg vil ikke bruke noe.|전 아무것도 쓰고 싶지 않아요.
+INGER|Du var med på dette.|당신도 함께했잖아요.
+MAGNUS|Jeg var med på å teste. Ikke å publisere.|테스트하는 데 함께했죠. 게재에는 아니에요.
+INGER|Hvorfor ikke?|왜요?
+MAGNUS|Fordi det som ligger i opptaket, er ikke et lovbrudd. Det er menneskers ord.|녹음에 있는 건 범죄가 아니에요. 사람들의 말이에요.
+INGER|De er viktige ord.|중요한 말이에요.
+MAGNUS|De er privatsamtaler ved et bord.|테이블에서의 사적 대화예요.
+INGER|Det var en bransjesamling. Ikke et privat hjem.|업계 모임이었어요. 사가가 아니고요.
+MAGNUS|Det var en lukket samling. De trodde de var alene.|비공개 모임이었어요. 그들은 자기들끼리라고 믿었어요.
+INGER|De er offentlige personer.|그들은 공적 인물이에요.
+MAGNUS|Er de det? Hanne Torge? Hun er en privat næringsdrivende.|그런가요? 한네 토르게요? 그녀는 개인 사업자예요.
+INGER|Hun påvirker politikk.|정치에 영향을 줘요.
+MAGNUS|Det gjør alle som har en mening.|의견이 있는 사람은 다 그래요.
+INGER|Magnus, du vet at dette er annerledes.|마그누스, 이게 다르다는 거 알잖아요.
+MAGNUS|Jeg vet at det føles annerledes. Jeg vet ikke om det er det.|다르게 느껴진다는 건 알아요. 실제로 다른지는 몰라요.
+TONE|La meg komme inn. Jeg er enig med begge.|저도 끼어들게요. 두 분 다 맞아요.
+INGER|Det går ikke.|그건 안 돼요.
+TONE|Det går. Jeg skal forklare.|돼요. 설명할게요.
+TONE|Magnus har rett i at det er etisk problematisk. Inger har rett i at det er av betydning. PFU kommer til å spørre om begge deler.|마그누스가 맞아요, 윤리적으로 문제가 있어요. 인게르가 맞아요, 의미가 있어요. PFU는 둘 다 물을 거예요.
+INGER|Hva er spørsmålene?|질문이 뭐죠?
+TONE|Ett: Var informasjonen av samfunnsmessig betydning? To: Kunne den vært hentet på annen måte? Tre: Er det som publiseres, nødvendig for å dokumentere det?|하나. 정보가 사회적으로 의미가 있었나? 둘. 다른 방식으로 얻을 수 있었나? 셋. 게재하는 것이 그것을 기록하는 데 필요한가?
+MAGNUS|Det tredje er mitt poeng.|세 번째가 제 요점이에요.
+TONE|Ja. Du har rett. Vi trenger ikke to timer. Vi trenger to setninger.|네. 맞아요. 두 시간이 필요 없어요. 두 문장이면 돼요.
+INGER|To setninger.|두 문장이요.
+TONE|Én fra Torge. Én fra Vik. Det er det vi kan forsvare.|토르게에게서 하나, 비크에게서 하나. 우리가 방어할 수 있는 건 그거예요.
+INGER|Og Aasheim?|오스하임은요?
+TONE|Han sa ingenting uetisk. «Han er ikke dum.» Det er ikke nyhet.|비윤리적인 말은 안 했어요. "멍청하지 않네요." 뉴스가 아니에요.
+INGER|Greit. To setninger.|좋아요. 두 문장이요.
+MAGNUS|Jeg er fortsatt ikke komfortabel.|여전히 마음이 편하지 않아요.
+TONE|Det skal du ikke være.|편하지 않아야 해요.
+## 장면 B — 사적인 부분
+SANDER|Det er en ting til.|하나 더 있어요.
+INGER|Hva?|뭐죠?
+SANDER|På 1:41:55. Vik og en annen. De snakker om sønnen hans.|1시간 41분 55초요. 비크와 다른 사람이 아들 이야기를 해요.
+INGER|Hva sier de?|뭐라고 하죠?
+SANDER|At sønnen er syk. At han har fått en diagnose. At Vik har «mer enn nok å tenke på».|아들이 아프다고요. 진단을 받았다고요. 비크가 "생각할 게 너무 많다"고 해요.
+INGER|Det skal vi ikke bruke.|그건 쓰지 않아요.
+SANDER|Nei.|네.
+MAGNUS|Det skal slettes.|지워야 해요.
+SANDER|Skal jeg slette?|제가 지울까요?
+MAGNUS|Ja. Nå. Foran oss.|네. 지금. 우리 앞에서요.
+SANDER|Alt?|전부요?
+MAGNUS|Det stykket. Fra 1:40 til 1:44.|그 부분만요. 1시간 40분에서 44분까지요.
+SANDER|Jeg skal merke det. Og så klippe det.|표시하고 잘라 낼게요.
+MAGNUS|Og logge at du gjorde det.|그리고 그렇게 했다고 기록하세요.
+SANDER|Det gjør jeg.|그럴게요.
+INGER|Hvorfor ville du ha det slettet? Det er ikke relevant.|왜 지우길 원해요? 무관한 건데요.
+MAGNUS|Fordi hvis vi har det på en server, finnes det. Og det som finnes, kan lekke.|서버에 있으면 존재하니까요. 존재하는 건 샐 수 있어요.
+INGER|Du har tenkt på dette.|생각해 봤군요.
+MAGNUS|Jeg har tenkt på det siden jeg skrev om Gjenferd-saken i 2011.|2011년 유령 사건을 쓴 이후로 생각해 왔어요.
+INGER|Hva skjedde da?|그때 무슨 일이 있었죠?
+MAGNUS|Det var et opptak. Det lekket. En mann tok livet sitt.|녹음이 있었어요. 새어 나갔어요. 한 남자가 목숨을 끊었어요.
+INGER|Jeg visste ikke det.|몰랐어요.
+MAGNUS|Det visste ingen. Jeg har ikke fortalt det.|아무도 몰랐죠. 말하지 않았으니까요.
+INGER|Beklager.|미안해요.
+MAGNUS|Det er ikke din feil.|당신 잘못이 아니에요.
+SANDER|Jeg har klippet. Og slettet.|잘랐어요. 그리고 지웠어요.
+MAGNUS|Gi meg en bekreftelse.|확인 메시지를 줘요.
+SANDER|Her. Sendt til deg og Tone.|여기요. 당신과 토네에게 보냈어요.
+MAGNUS|Det er bra.|좋아요.
+## 장면 C — 의견서
+TONE|La oss skrive en intern vurdering. Én side.|내부 평가서를 써요. 한 페이지로요.
+INGER|Hvorfor?|왜요?
+TONE|Fordi hvis vi blir klaget inn til PFU, har vi dokumentert at vi tenkte nøye.|PFU에 제소되면 우리가 신중히 생각했다는 걸 증명할 수 있어요.
+INGER|Hva skal det stå?|뭐라고 쓰죠?
+TONE|«Vurdering av skjult opptak i forbindelse med Kraftdagene. Samfunnsinteresse: høy. Alternative kilder: forsøkt, avvist. Omfang: to setninger. Privat materiale: slettet.»|"크라프트다겐 관련 숨은 녹음에 대한 평가. 공익: 높음. 대체 취재원: 시도했으나 거절. 범위: 두 문장. 사적 자료: 삭제."
+INGER|Det er kort.|짧네요.
+TONE|Kort er best. Jeg skrev det som jeg ville lest det som dommer.|짧은 게 최고예요. 심사위원으로 읽는다 생각하고 썼어요.
+MAGNUS|Du har tenkt som dem.|그들처럼 생각했군요.
+TONE|Jeg satt i PFU i fire år.|PFU에 4년 있었어요.
+MAGNUS|Det visste jeg ikke.|몰랐어요.
+TONE|Det er mange ting dere ikke vet om meg.|두 분이 모르는 게 많아요.
+INGER|Hva mer?|또 뭐가요?
+TONE|At jeg har en pilotlisens.|조종사 자격증이 있다는 거요.
+JON ERIK|Hva?|뭐라고요?
+TONE|Det er en spøk. Jeg har ikke det.|농담이에요. 없어요.
+JON ERIK|Men du sa det så alvorlig.|너무 진지하게 말했잖아요.
+TONE|Det er mitt triks.|제 수법이에요.
+INGER|Vi må sende forespørslene.|요청서를 보내야 해요.
+TONE|De er sendt.|보냈어요.
+INGER|Når?|언제요?
+TONE|I går. Klokka 09. Alle tolv.|어제 9시에요. 열두 명 모두에게요.
+INGER|Svar?|답은요?
+TONE|Syv har svart. Alle «kan ikke kommentere». To har ikke svart. Tre er ukjent.|일곱이 답했어요. 전부 "논평할 수 없다"예요. 둘은 답이 없고, 셋은 미확인이에요.
+INGER|Da er vilkåret oppfylt.|그럼 조건이 충족됐어요.
+TONE|Ja. «Alternative kilder: forsøkt.»|네. "대체 취재원: 시도함".
+MAGNUS|Skal jeg være ærlig?|솔직히 말해도 돼요?
+INGER|Nei. Men gjør det.|아니요. 하지만 말해요.
+MAGNUS|Jeg skulle ha sagt stopp.|멈추라고 말했어야 했어요.
+INGER|Hvorfor sa du det ikke?|왜 안 했어요?
+MAGNUS|Fordi jeg også ville vite.|저도 알고 싶었으니까요.
+INGER|Da er vi like.|그럼 우린 같네요.
+MAGNUS|Det er det som er problemet.|그게 문제예요.
+## 장면 D — 저녁
+EMILIE|Pappa, du kom tidlig.|아빠, 일찍 왔네.
+MAGNUS|Jeg trengte å gå.|가야 했어.
+EMILIE|Hvorfor?|왜?
+MAGNUS|Jeg hadde et opptak. Jeg fikk lyst til å slette alt.|녹음이 있었어. 전부 지우고 싶어졌어.
+EMILIE|Sletter du aldri noe?|아빠는 뭘 지운 적 없어?
+MAGNUS|Sjelden.|드물게.
+EMILIE|Hvorfor ikke?|왜?
+MAGNUS|Fordi det som er slettet, kan ikke forsvares. Og det som er beholdt, kan misbrukes.|지워진 건 변호할 수 없고, 남은 건 악용될 수 있으니까.
+EMILIE|Du må velge.|골라야 하네.
+MAGNUS|Hver dag.|매일.
+EMILIE|Det høres slitsomt ut.|피곤하겠다.
+MAGNUS|Det er det også.|그렇지.
+EMILIE|Skal jeg lage middag?|내가 저녁 만들까?
+MAGNUS|Gjerne.|좋아.
+EMILIE|Pappa?|아빠?
+MAGNUS|Ja?|응?
+EMILIE|Jeg tror det er riktig å tenke så mye som du gjør.|아빠처럼 많이 생각하는 게 맞는 것 같아.
+MAGNUS|Du synes?|그렇게 생각해?
+EMILIE|Ja. Men ikke tenk deg i hjel.|응. 하지만 생각하다 죽진 마.
+MAGNUS|Jeg skal prøve.|노력할게.
+EMILIE|Lover du?|약속해?
+MAGNUS|Jeg lover.|약속해.
+#WORDS
+opptak (et)|녹음|opptak
+privatsamtale (en)|사적 대화|privatsamtaler
+næringsdrivende|개인 사업자|næringsdrivende
+etisk|윤리적인|etisk
+problematisk|문제가 있는|problematisk
+samfunnsinteresse (en)|공익|Samfunnsinteresse
+omfang (et)|범위|Omfang
+slette|삭제하다|slettet
+lekke|새다|lekke
+klippe|자르다|klippe
+bekreftelse (en)|확인|bekreftelse
+vurdering (en)|평가|vurdering
+dommer (en)|심사위원, 판사|dommer
+klage inn|제소하다|klaget inn
+komfortabel|편안한|komfortabel
+diagnose (en)|진단|diagnose
+alternativ|대체의|Alternative
+avvise|거절하다|avvist
+misbruke|악용하다|misbrukes
+#GRAMMAR
+### 1. `skulle ha + p.p.` (~했어야 했다)
+- `Jeg skulle ha sagt stopp.` (턴 {T:Jeg skulle ha sagt stopp}) — 멈추라고 말했어야 했다.
+- `Du burde ha ringt.` — 전화했어야 했다.
+- 과거에 대한 후회·비판.
+
+### 2. 동의 변주
+- `Jeg er enig med begge.` (턴 {T:Jeg er enig med begge}) — 둘 다에게 동의한다.
+- `Du har rett.` — 네가 맞다. `Det er riktig.` — 맞다.
+- `Jeg er ikke komfortabel.` — 편하지 않다.
+
+### 3. 선별 어법
+- `Vi trenger ikke to timer. Vi trenger to setninger.` — 불필요한 것을 줄이는 대구.
+- `Det er ikke nyhet.` — 뉴스가 아니다.
+#EXPR
+Skal jeg slette?|제가 지울까요?|확인을 구할 때|Skal jeg slette
+Det som finnes, kan lekke.|존재하는 건 샐 수 있어요.|자료 보관의 위험을 말할 때|kan lekke
+Jeg skulle ha sagt stopp.|멈추라고 말했어야 했어요.|후회를 고백할 때|skulle ha sagt
+Da er vi like.|그럼 우린 같네요.|서로의 동기를 인정할 때|vi like
+Det er det som er problemet.|그게 문제예요.|씁쓸하게 동의할 때|det som er problemet
+Kort er best.|짧은 게 최고예요.|글의 방침을 말할 때|Kort er best
+Det er mitt triks.|제 수법이에요.|농담으로 설명할 때|mitt triks
+Ikke tenk deg i hjel.|생각하다 죽진 마요.|걱정하며 말할 때|i hjel
+Jeg lover.|약속해요.|결의를 말할 때|Jeg lover
+Hver dag.|매일요.|반복되는 고민을 말할 때|Hver dag
+Det som er slettet, kan ikke forsvares.|지워진 건 변호할 수 없어요.|보존과 삭제의 딜레마를 말할 때|kan ikke forsvares
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg skulle ha sagt stopp.`
+2. `Det som finnes, kan lekke.`
+3. `Vi trenger ikke to timer. Vi trenger to setninger.`
+
+**바꿔 말하기**
+- `skulle/burde ha + p.p.` → 3문장.
+- `Jeg er enig / uenig med …` → 각 2문장.
+#NEXT
+4부 11화 「전 정무차관」 — 스타인 로아르 비크가 먼저 연락한다. 점심이 아닌 산책, 그리고 "당신이 들은 건 허락받지 않은 것"이라는 말. 그는 어디까지 알고 있는가.

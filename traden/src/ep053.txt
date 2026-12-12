@@ -1,0 +1,201 @@
+#META
+part: 4부 「Strømmen」
+num: 8
+title: 잠입 준비 (Forberedelsen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 토네(TONE) · 욘 에릭(JON ERIK)
+situation: 편집국 밀실. 샌더는 업계 만찬 «Kraftdagene»에 컨설턴트 «마츠 에릭센»으로 입장하려 한다. 토네의 30쪽 검토서가 법적 한계를 정리한다: 거짓 신분 서류는 불가, 숨은 녹음은 참가자 본인이 하면 합법, 하지만 편집 윤리상 «Vær Varsom» 3.8항의 "예외적 방법" 요건을 충족해야 한다. 마그누스는 반대, 인게르는 찬성, 토네는 조건부. 샌더는 자기 말투와 가짜 이력을 연습한다.
+goal: ① 법·윤리 어휘 ② 허용·금지 `lov til`, `forbudt`, `tillatt` ③ 조건 `så lenge`, `med mindre` ④ 연기·역할 연습의 대화
+phon: 논쟁은 낮고 단단하게, 연습 장면은 가볍고 우스꽝스럽게
+culture: 노르웨이 언론윤리 **Vær Varsom-plakaten 3.8**은 숨겨진 방법을 "공익이 매우 크고 다른 방법이 없을 때"만 허용한다. 몰래 녹음은 **참여자가 하는 녹음**이면 형법상 허용된다. 이 선이 PFU 심의의 단골 쟁점이다(턴 {T:Vær Varsom}).
+#TURNS
+## 도입 — 문서
+INGER|Sett dere. Dette er en lukket sak. Ingen mobiler på bordet.|앉아요. 비공개 사안이에요. 테이블에 휴대폰 없이요.
+MAGNUS|Jeg la den i skapet.|사물함에 넣어 뒀어요.
+INGER|Jon Erik?|욘 에릭은요?
+JON ERIK|I lommen. Men avslått.|주머니에요. 하지만 꺼 놨어요.
+INGER|Tone, vil du innlede?|토네, 시작할래요?
+TONE|Ja. Jeg har skrevet en vurdering. Tretti sider. Jeg tar hovedpunktene.|네. 검토서를 썼어요. 30쪽이에요. 요점만 말할게요.
+MAGNUS|Er det lov?|허용되나요?
+TONE|Det avhenger av hva «det» er.|"그게" 뭐냐에 따라 달라요.
+MAGNUS|At Sander gir seg ut for å være noen annen.|샌더가 다른 사람인 척하는 거요.
+TONE|Å bruke et annet navn er ikke forbudt. Å lage falske dokumenter er forbudt.|다른 이름을 쓰는 건 금지가 아니에요. 가짜 서류를 만드는 건 금지예요.
+MAGNUS|Så han kan kalle seg Mats.|그러니 마츠라고 불러도 되는군요.
+TONE|Ja. Men han kan ikke vise frem et falskt ID.|네. 하지만 가짜 신분증을 보일 순 없어요.
+SANDER|Jeg har ikke tenkt å gjøre det.|그럴 생각 없어요.
+## 장면 A — 법적 한계
+TONE|Neste punkt. Opptak. Hvis Sander selv deltar i samtalen, er det lovlig å ta opp.|다음 항목. 녹음이요. 샌더 본인이 대화에 참여하면 녹음은 합법이에요.
+MAGNUS|Selv om de andre ikke vet det?|상대가 몰라도요?
+TONE|Ja. Straffeloven §205 forbyr å ta opp samtaler du ikke selv deltar i. Det er forskjellen.|네. 형법 205조는 본인이 참여하지 않은 대화를 녹음하는 걸 금지해요. 그게 차이예요.
+MAGNUS|Det er et hull.|구멍이네요.
+TONE|Det er en balanse. Lovgiver har valgt slik.|균형이죠. 입법자가 그렇게 정했어요.
+MAGNUS|Men presseetikken?|하지만 언론윤리는요?
+TONE|Der er det strengere. Vær Varsom-plakaten punkt 3.8. «Skjult kamera og skjult mikrofon kan bare brukes når det er av særlig stor samfunnsmessig betydning.»|거기선 더 엄격해요. Vær Varsom 3.8항. "숨은 카메라와 마이크는 사회적 의미가 특별히 클 때만 쓸 수 있다."
+INGER|Er dette av særlig stor betydning?|이게 특별히 큰 의미가 있나요?
+TONE|Det er det vi må kunne forklare.|그걸 우리가 설명할 수 있어야 해요.
+MAGNUS|Jeg mener det ikke er.|전 아니라고 봐요.
+INGER|Hvorfor ikke?|왜요?
+MAGNUS|Fordi vi har dokumentene. Vi har kartet. Vi har kildene.|문서가 있으니까요. 지도가 있고요. 취재원이 있고요.
+INGER|Har vi et svar på hva de sier privat?|그들이 사적으로 뭘 말하는지에 대한 답이 있나요?
+MAGNUS|Nei. Men det er ikke vårt mål.|아니요. 하지만 그게 우리 목표는 아니에요.
+INGER|Hva er målet?|목표가 뭐죠?
+MAGNUS|At leserne forstår. Ikke at vi fanger noen.|독자가 이해하는 거요. 누굴 잡는 게 아니고요.
+INGER|Jeg er uenig.|전 동의하지 않아요.
+MAGNUS|Det vet jeg.|알아요.
+INGER|Målet er at vi viser hva som skjer bak lukkede dører. Når de lukkede dørene er ment å skjule noe.|목표는 닫힌 문 뒤에서 벌어지는 일을 보여 주는 거예요. 그 닫힌 문이 뭔가를 숨기려는 것일 때요.
+MAGNUS|Og hvis de ikke skjuler noe?|숨기는 게 없다면요?
+INGER|Da har vi brukt en kveld. Og mistet ingenting.|그럼 하루 저녁을 쓴 거고 잃은 건 없어요.
+MAGNUS|Vi har mistet noe. Troverdighet.|잃은 게 있어요. 신뢰요.
+INGER|Bare hvis vi ikke forklarer.|설명하지 않을 때만요.
+TONE|Jeg vil si noe. Jeg er verken for eller imot.|한마디 할게요. 전 찬성도 반대도 아니에요.
+INGER|Det hjelper ikke.|도움이 안 되네요.
+TONE|Det hjelper. Jeg sier at det er lovlig. Og at det kan forsvares hvis fire vilkår er oppfylt.|도움이 돼요. 합법이고, 네 가지 조건이 충족되면 정당화될 수 있다는 말이에요.
+## 장면 B — 네 가지 조건
+TONE|Én. Saken må være av stor samfunnsmessig betydning.|하나. 사안이 사회적으로 큰 의미를 가져야 해요.
+MAGNUS|Det er den.|맞아요.
+TONE|To. Det må ikke finnes andre veier til informasjonen.|둘. 정보로 가는 다른 길이 없어야 해요.
+MAGNUS|Det er det vi diskuterer.|우리가 논의하는 게 그거예요.
+TONE|Tre. Sander må ikke provosere frem utsagn.|셋. 샌더는 발언을 유도해선 안 돼요.
+SANDER|Jeg skal bare lytte.|듣기만 할 거예요.
+TONE|Fire. Alt skal dokumenteres. Hvem, hva, når, og hvorfor.|넷. 모든 걸 기록해야 해요. 누가, 무엇을, 언제, 왜요.
+SANDER|Jeg skriver logg.|일지를 쓸게요.
+TONE|Og hvis noen sier noe som er privat og irrelevant, skal det ikke brukes.|그리고 누군가 사적이고 무관한 말을 하면 쓰지 않아요.
+SANDER|Selvfølgelig.|물론이죠.
+INGER|Er vi enige?|동의하나요?
+TONE|Jeg er. Hvis ett vilkår, nummer to, kan forklares.|저는요. 한 조건, 2번이 설명된다면요.
+MAGNUS|Det er det jeg ikke kan.|제가 못 하는 게 그거예요.
+INGER|Hvorfor ikke?|왜요?
+MAGNUS|Fordi vi aldri har prøvd å spørre dem direkte.|우리가 그들에게 직접 물어본 적이 없으니까요.
+INGER|Vi spurte Lindeberg.|린데베르그에게 물었잖아요.
+MAGNUS|Vi spurte ham i 3부. Ikke dem i 4부.|3부에서 그에게요. 4부에서 이 사람들에게는 아니고요.
+INGER|Hvem er «dem»?|"이 사람들"이 누구죠?
+MAGNUS|Vik. Lobbyistene. De som sitter rundt middagsbordet.|비크요. 로비스트들. 만찬 테이블에 앉은 사람들요.
+INGER|Du kan be om intervju med dem.|그들에게 인터뷰를 요청할 수 있죠.
+MAGNUS|Jeg kan. Og de sier nei. Eller «jeg kan ikke kommentere».|할 수 있죠. 그럼 거절하거나 "논평할 수 없다"고 하겠죠.
+INGER|Og da har vi forsøkt.|그러면 시도한 거예요.
+MAGNUS|Så vi skal forsøke først?|그럼 먼저 시도하자는 거죠?
+INGER|Ja. Vi sender forespørsler. Til alle tolv. I morgen.|네. 요청서를 보내요. 열두 명 모두에게요. 내일.
+MAGNUS|Og hvis noen sier ja?|누가 승낙하면요?
+INGER|Da avlyser vi Sander.|그럼 샌더를 취소해요.
+SANDER|Hei. Jeg er her.|저기요. 저 여기 있는데요.
+INGER|Beklager, Sander. Du har rett.|미안해요, 샌더. 맞아요.
+SANDER|Jeg vil bare si at jeg er med uansett. Hvis dere bestemmer det.|그냥 말하고 싶은 건 어느 쪽으로 정해도 같이 간다는 거예요.
+MAGNUS|Det er ikke et spørsmål om ham. Det er et spørsmål om oss.|그의 문제가 아니라 우리의 문제예요.
+SANDER|Det er det også.|그것도 맞아요.
+INGER|Jeg sender forespørslene i dag. Vi har en uke.|오늘 요청서를 보낼게요. 일주일 있어요.
+MAGNUS|Det er ikke en uke. Konferansen er om tre dager.|일주일이 아니에요. 컨퍼런스는 사흘 뒤예요.
+INGER|Da har vi tre dager.|그럼 사흘이에요.
+## 장면 C — 연습
+SANDER|Hei. Mats Eriksen. Jeg er partner i Nordvik Strategi.|안녕하세요. 마츠 에릭센입니다. 노르비크 스트라테기 파트너예요.
+JON ERIK|Nordvik Strategi? Det høres påklistret ut.|노르비크 스트라테기요? 억지로 갖다 붙인 것 같은데요.
+SANDER|Det finnes. Det er et lite firma jeg har lånt navnet fra, med tillatelse.|실제로 있어요. 허락받고 이름을 빌린 작은 회사예요.
+JON ERIK|Med tillatelse?|허락받고요?
+SANDER|Eieren er en venn. Han vet hva jeg skal gjøre. Han sier ja.|주인이 친구예요. 제가 뭘 하려는지 알아요. 허락했어요.
+MAGNUS|Er det skriftlig?|서면이에요?
+SANDER|Ja. Tone har kopi.|네. 토네가 사본을 갖고 있어요.
+MAGNUS|Fortsett.|계속해요.
+SANDER|«Vi jobber med energistrategi for mellomstore industribedrifter.»|"우린 중견 산업체를 위한 에너지 전략을 다룹니다."
+JON ERIK|Det er for glatt.|너무 매끄러워요.
+SANDER|Hvordan skal det høres ut?|어떻게 들려야 하는데요?
+JON ERIK|Mer menneskelig. «Vi hjelper fabrikker med å betale mindre for strømmen.»|더 사람답게요. "우린 공장들이 전기 요금을 덜 내도록 도와요."
+SANDER|«Vi hjelper fabrikker med å betale mindre for strømmen.»|"우린 공장들이 전기 요금을 덜 내도록 도와요."
+JON ERIK|Bedre. Smil litt.|훨씬 낫네요. 좀 웃어요.
+SANDER|Jeg smiler ikke så mye.|전 잘 안 웃어요.
+JON ERIK|Mats smiler.|마츠는 웃어요.
+SANDER|Mats er irriterende.|마츠는 짜증 나네요.
+JON ERIK|Mats er en vinner.|마츠는 승자예요.
+SANDER|Jeg liker ikke Mats.|전 마츠가 싫어요.
+MAGNUS|Det er bra. Du skal ikke like ham.|좋아요. 좋아하면 안 돼요.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Fordi hvis du liker ham, glemmer du hvem du er.|좋아하면 자신이 누군지 잊게 되니까요.
+SANDER|Skal jeg ha et sikkerhetsord?|안전 신호어가 필요해요?
+MAGNUS|Ja. Hva vil du bruke?|네. 뭘 쓸래요?
+SANDER|«Termos.»|"보온병."
+MAGNUS|Hvis du sier «termos», kommer jeg inn.|"보온병"이라고 하면 제가 들어가요.
+SANDER|Og hvis jeg sier «kaffe»?|"커피"라고 하면요?
+MAGNUS|Da er alt i orden.|그럼 괜찮다는 뜻이죠.
+## 장면 D — 밤
+INGER|Har du et øyeblikk?|잠깐 시간 있어요?
+MAGNUS|Ja.|네.
+INGER|Du var tøff i dag.|오늘 강하게 나왔어요.
+MAGNUS|Du også.|당신도요.
+INGER|Jeg vil at du skal vite hvorfor jeg vil gjøre dette.|제가 왜 이걸 하고 싶은지 알아 줬으면 해요.
+MAGNUS|Fortell.|말해 봐요.
+INGER|Fordi i tretti år har jeg sett folk som sier «jeg kan ikke kommentere». Og så kommer de ut på gangen og snakker.|30년 동안 "논평할 수 없다"는 사람들을 봤어요. 그러곤 복도에 나와서 말하죠.
+MAGNUS|Det er en kjent type.|흔한 유형이죠.
+INGER|Jeg vil høre hva de sier på gangen.|복도에서 뭐라 하는지 듣고 싶어요.
+MAGNUS|Det er ikke lov å spionere på gangen.|복도에서 엿듣는 건 허용 안 돼요.
+INGER|Jeg spionerer ikke. Jeg lar Sander delta i en middag.|엿듣는 게 아니에요. 샌더가 만찬에 참석하게 하는 거예요.
+MAGNUS|Det er det samme.|같은 거예요.
+INGER|Ikke juridisk.|법적으론 아니에요.
+MAGNUS|Det er det jeg er redd for.|제가 두려운 게 그거예요.
+INGER|Hva?|뭐요?
+MAGNUS|At det er lovlig. Og galt.|합법인데도 잘못일까 봐요.
+INGER|Da stopper vi.|그럼 멈춰요.
+MAGNUS|Du mener det?|진심이에요?
+INGER|Jeg mener det. Hvis du sier stopp, stopper vi.|진심이에요. 당신이 멈추라면 멈춰요.
+MAGNUS|Hvorfor?|왜요?
+INGER|Fordi du er den eneste jeg kjenner som har vært i den gråsonen og kommet ut igjen.|회색지대에 들어갔다가 나온 사람은 당신뿐이니까요.
+MAGNUS|Det er ikke en rosende ting å si.|칭찬은 아니네요.
+INGER|Det er det beste jeg har.|제가 가진 최고의 말이에요.
+MAGNUS|Jeg skal sove på det.|자고 나서 생각해 볼게요.
+INGER|Gjør det.|그래요.
+MAGNUS|Og Inger.|그리고 인게르.
+INGER|Ja?|네?
+MAGNUS|Jeg sier ikke stopp. Men jeg sier: Hvis noe skjer med ham, så skylder jeg på meg selv.|멈추라고는 안 해요. 하지만 그에게 무슨 일이 생기면 제 탓이에요.
+INGER|Da skylder vi på oss selv. Begge to.|그럼 우리 탓이에요. 둘 다요.
+#WORDS
+opptak (et)|녹음|Opptak
+forbudt|금지된|forbudt
+lovlig|합법의|lovlig
+vilkår (et)|조건|vilkår
+provosere|유도하다, 자극하다|provosere
+utsagn (et)|발언|utsagn
+logg (en)|일지|logg
+irrelevant|무관한|irrelevant
+tillatelse (en)|허락|tillatelse
+påklistret|억지로 붙인|påklistret
+glatt|매끄러운|glatt
+sikkerhetsord (et)|안전 신호어|sikkerhetsord
+spionere|엿보다|spionerer
+gråsone (en)|회색지대|gråsonen
+presseetikk (en)|언론윤리|presseetikken
+samfunnsmessig|사회적인|samfunnsmessig
+betydning (en)|의미|betydning
+forsøke|시도하다|forsøkt
+hovedpunkt (et)|요점|hovedpunktene
+#GRAMMAR
+### 1. 허용·금지
+- `Det er forbudt.` — 금지. `Det er lovlig / tillatt.` — 허용. `Det er lov å …` — ~해도 된다.
+- `Å bruke et annet navn er ikke forbudt.` (턴 {T:Å bruke et annet navn er ikke forbudt}) — 부정사구가 주어.
+
+### 2. 조건 `hvis`, `så lenge`, `med mindre`
+- `Hvis ett vilkår kan forklares.` — 조건이 설명된다면.
+- `så lenge …` — ~하는 한. `med mindre …` — ~하지 않는 한.
+- `Hvis du sier stopp, stopper vi.` (턴 {T:Hvis du sier stopp, stopper vi}) — 조건문 뒤 도치 없음(주절이 부문장 뒤에서 도치: `stopper vi`).
+
+### 3. 입장 표명
+- `Jeg er verken for eller imot.` (턴 {T:verken for eller imot}) — 찬성도 반대도 아니다.
+- `Jeg mener det ikke er.` — 아니라고 본다.
+#EXPR
+Dette er en lukket sak.|비공개 사안이에요.|민감한 회의를 시작할 때|lukket sak
+Det avhenger av hva «det» er.|그게 뭐냐에 따라 달라요.|법적 답변을 유보할 때|Det avhenger av
+Det er et hull. – Det er en balanse.|구멍이네요. – 균형이에요.|법의 한계를 말할 때|Det er en balanse
+Jeg er verken for eller imot.|찬성도 반대도 아니에요.|조건부 입장을 밝힐 때|verken for eller imot
+Det hjelper ikke. – Det hjelper.|도움이 안 돼요. – 도움이 돼요.|입장 논쟁 중에|Det hjelper
+Hei. Jeg er her.|저기요. 저 여기 있는데요.|자기 얘기를 하는 걸 끊을 때|Jeg er her
+Mats er irriterende.|마츠는 짜증 나요.|연기하는 인물을 평할 때|Mats er irriterende
+Hvis du liker ham, glemmer du hvem du er.|좋아하면 자신을 잊어요.|역할 몰입을 경계할 때|glemmer du hvem du er
+Hvis du sier «termos», kommer jeg inn.|"보온병"이라 하면 들어갈게요.|신호어를 정할 때|kommer jeg inn
+Lovlig. Og galt.|합법인데도 잘못.|윤리적 딜레마를 말할 때|Og galt
+Da skylder vi på oss selv.|그럼 우리 탓이에요.|책임을 나눌 때|skylder vi på oss selv
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg er verken for eller imot.`
+2. `Det er lovlig. Og galt.`
+3. `Hvis du sier «termos», kommer jeg inn.`
+
+**바꿔 말하기**
+- `Å + 동사 er (ikke) forbudt/lov.` → 3문장.
+- `Hvis …, + 도치` → 3문장.
+#NEXT
+4부 9화 「잠입 ①」 — 업계 행사. 만찬 테이블에서 오가는 말. 샌더는 가명으로 입장하고, 마그누스는 주차장 차 안에서 이어폰으로 숨을 죽이며 듣는다.

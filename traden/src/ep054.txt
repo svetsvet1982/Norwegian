@@ -1,0 +1,201 @@
+#META
+part: 4부 「Strømmen」
+num: 9
+title: 잠입 ① (Under dekke)
+cast: 마그누스(MAGNUS) · 샌더/마츠(SANDER) · 스타인 로아르 비크(VIK) · 업계 회장 롤프 오스하임(ROLF) · 로비스트 한네 토르게(HANNE) · 웨이터(SERVITØR)
+situation: «Kraftdagene» 만찬. 호텔 연회장 8번 테이블. 샌더는 «마츠 에릭센, 노르비크 스트라테기»로 앉아 있다. 마그누스는 주차장 차 안에서 샌더의 단추형 마이크로 소리를 듣고, 샌더의 일지를 기록한다. 대화는 업계의 "전략적 소통 계획"으로 흘러가고 «Fredrik»이라는 이름이 두 번 지나간다. 샌더는 한 번 위험한 순간을 넘긴다.
+goal: ① 사교적 대화(스몰토크) ② 완곡한 로비 어법 ③ 거짓 신분의 말투 ④ 수화기 너머 듣기 어휘
+phon: 만찬장의 웅성거림 위로 낮은 목소리가 오간다. 마그누스의 독백은 낮고 건조하게
+culture: 노르웨이 업계 만찬의 **bordkort(자리 카드)**와 **skål(건배)** 전통. 자리는 서열을 반영하며 첫 건배는 주최 측 연사가 한다. 로비는 **"samtale"**, **"dialog"**, **"kunnskapsdeling"** 같은 중립적 단어로 포장된다(턴 {T:dialog}).
+#TURNS
+## 도입 — 주차장
+MAGNUS|Sander, hører du meg?|샌더, 들려요?
+SANDER|Jeg hører deg. Ikke svar. Jeg har bare lov til å snakke hvis det er viktig.|들려요. 답하지 마요. 중요할 때만 말하기로 했잖아요.
+MAGNUS|Jeg svarer ikke. Jeg ser på klokka.|답 안 해요. 시계를 보는 중이에요.
+SANDER|Klokka er 18:42.|18시 42분이에요.
+MAGNUS|Du er inne?|들어갔어요?
+SANDER|Jeg står i garderoben. Skal ta av meg jakka.|옷 보관소에 있어요. 재킷을 벗는 중이에요.
+MAGNUS|Husk å smile.|웃는 거 잊지 마요.
+SANDER|Jeg smiler allerede. Du kan høre det.|벌써 웃고 있어요. 들릴 거예요.
+MAGNUS|Jeg hører ingenting.|아무것도 안 들려요.
+SANDER|Det er fordi jeg smiler stille.|조용히 웃어서 그래요.
+MAGNUS|Jeg tar en termos. Og et eple.|보온병이랑 사과를 먹을게요.
+SANDER|Du er ikke seriøs.|진지하지 않네요.
+MAGNUS|Jeg er alvorlig. Dette er Harry-stil.|진지해요. 해리 스타일이에요.
+SANDER|Harry drikker.|해리는 술 마시잖아요.
+MAGNUS|Jeg drikker te.|전 차를 마셔요.
+SANDER|Skål.|건배.
+## 장면 A — 자리
+SERVITØR|Bordkortet deres?|자리 카드는요?
+SANDER|Mats Eriksen. Bord åtte.|마츠 에릭센. 8번 테이블이요.
+SERVITØR|Her. Dere sitter mellom herr Vik og fru Torge.|여기요. 비크 씨와 토르게 부인 사이에 앉으세요.
+VIK|Mats, velkommen. Jeg er Stein Roar.|마츠, 환영해요. 스타인 로아르예요.
+SANDER|Hyggelig. Mats Eriksen. Nordvik Strategi.|반갑습니다. 마츠 에릭센. 노르비크 스트라테기예요.
+VIK|Nordvik. Det har jeg ikke hørt.|노르비크. 처음 듣네요.
+SANDER|Vi er små. Vi hjelper industribedrifter med energi.|우린 작아요. 산업체의 에너지를 도와요.
+HANNE|Og jeg er Hanne Torge. Jeg driver Torget. Kommunikasjon og samfunnskontakt.|전 한네 토르게예요. 토르게를 운영하죠. 커뮤니케이션과 사회 접점이에요.
+SANDER|Samfunnskontakt.|사회 접점이요.
+HANNE|Det er et pent ord for lobby.|로비의 예쁜 말이죠.
+HANNE|Du har ikke vært på Kraftdagene før?|크라프트다겐은 처음이죠?
+SANDER|Nei. Første gang.|네. 처음이에요.
+HANNE|Da skal du få en kjapp innføring. Her er det tre typer. De som eier. De som regulerer. Og de som snakker.|그럼 빠른 안내를 해 드릴게요. 세 부류가 있어요. 소유하는 사람, 규제하는 사람, 그리고 말하는 사람이요.
+SANDER|Og du er den siste?|당신이 마지막이군요?
+HANNE|Jeg er alle tre, avhengig av kvelden.|밤에 따라 셋 다예요.
+VIK|Hanne er beskjeden.|한네는 겸손해요.
+HANNE|Stein Roar lyver.|스타인 로아르는 거짓말쟁이예요.
+VIK|Det er en av mine styrker.|제 강점 중 하나죠.
+SANDER|Skål.|건배.
+ROLF|Så dette er den nye gutten.|그러니 이쪽이 새로 온 친구군요.
+VIK|Rolf Aasheim. Han leder Norsk Kraftindustri.|롤프 오스하임. 노르웨이 전력산업 회장이에요.
+SANDER|Det er en ære.|영광이에요.
+ROLF|Sett deg. Ikke vær høytidelig. Vi er alle menn og kvinner av folket.|앉아요. 격식 차리지 마요. 우린 모두 국민의 남녀예요.
+VIK|Spesielt Rolf.|특히 롤프가요.
+ROLF|Spesielt meg.|특히 저죠.
+## 장면 B — 대화
+ROLF|Hva synes dere om stemningen i Oslo?|오슬로 분위기가 어떤 것 같아요?
+HANNE|Den er trøblete. Folk er sinte på strømregningene.|골치 아프죠. 사람들이 전기 요금에 화나 있어요.
+ROLF|Er det nytt?|새로운 거예요?
+HANNE|Det er mer synlig. På grunn av avisen.|더 눈에 띄는 거예요. 그 신문 때문에요.
+ROLF|Hovedstadsposten.|호베드스타스포스텐.
+VIK|Ja. De har en serie.|네. 연재를 하고 있어요.
+ROLF|«Strømmen». Jeg har lest den.|"스트뢰멘". 읽었어요.
+SANDER|Er den god?|좋은가요?
+ROLF|Den er presis. Det gjør det verre.|정확해요. 그게 더 문제죠.
+SANDER|Hva mener du?|무슨 뜻이죠?
+ROLF|At vi ikke kan si at den tar feil.|우리가 틀렸다고 말할 수 없다는 거요.
+VIK|Vi bruker ikke slike ord. Vi sier «ensidig».|우린 그런 말을 쓰지 않아요. "일방적"이라고 하죠.
+SANDER|Er den ensidig?|일방적인가요?
+VIK|Ingen artikkel er helt balansert.|어떤 기사도 완전히 균형 잡히진 않아요.
+HANNE|Vi har en plan for det.|우리에겐 계획이 있어요.
+SANDER|En plan?|계획이요?
+HANNE|En kommunikasjonsplan. Strategisk. Over tre måneder.|커뮤니케이션 계획이에요. 전략적으로, 석 달 동안이요.
+SANDER|Hva går den ut på?|뭘 하는 계획이죠?
+HANNE|Dialog. Kunnskapsdeling. Vi viser at vi er åpne.|대화. 지식 공유. 우리가 열려 있다는 걸 보이는 거요.
+SANDER|Og er dere åpne?|그럼 열려 있나요?
+HANNE|Vi er åpne for dialog.|대화에는 열려 있어요.
+SANDER|Det er ikke det samme.|그건 같지 않은데요.
+HANNE|Nei. Det er smartere.|아니죠. 더 영리해요.
+ROLF|Han er ikke dum, denne.|이 친구 멍청하지 않네요.
+VIK|Jeg sa det.|제가 말했잖아요.
+SANDER|Hvem har laget planen?|누가 계획을 짰죠?
+HANNE|Vi har hjelp. Fra en som er veldig god.|도움을 받았어요. 아주 훌륭한 사람에게요.
+SANDER|Hvem?|누구요?
+HANNE|Det kan jeg ikke si.|말할 수 없어요.
+SANDER|Er det et rådgivningsfirma?|자문사예요?
+HANNE|Du er nysgjerrig.|호기심이 많군요.
+SANDER|Jeg er konsulent.|전 컨설턴트니까요.
+HANNE|Han er konsulent.|컨설턴트래요.
+VIK|Han er heldig. Fredrik liker konsulenter.|운이 좋네요. 프레드리크는 컨설턴트를 좋아해요.
+SANDER|Fredrik?|프레드리크요?
+VIK|En kollega. Du kjenner ham ikke.|동료예요. 모르실 거예요.
+MAGNUS|Han sa «Fredrik».|"프레드리크"라고 했어요.
+## 장면 C — 위험
+ROLF|Hva tjener du i året, Mats?|마츠, 연봉이 얼마예요?
+SANDER|Det er privat.|사적인 거예요.
+ROLF|Alle her er private. Men vi forteller hverandre.|여기 모두 사적이죠. 하지만 서로 말해요.
+SANDER|Rundt åtte hundre tusen.|80만 정도요.
+ROLF|Det er lavt.|낮네요.
+SANDER|Vi er små.|우린 작아서요.
+ROLF|Hvis du kommer til oss, kan jeg doble det.|우리에게 오면 두 배로 줄 수 있어요.
+SANDER|Hva ville jeg gjort?|뭘 하게 되는데요?
+ROLF|Det samme. Men for en større klient.|똑같은 일이죠. 더 큰 고객을 위해서요.
+SANDER|Hvem?|누구요?
+ROLF|Oss.|우리요.
+SANDER|Jeg må tenke på det.|생각해 봐야겠어요.
+ROLF|Selvfølgelig. Men ikke for lenge.|물론이죠. 하지만 너무 오래는 안 돼요.
+SANDER|Hva menes med «ikke for lenge»?|"너무 오래는 안 된다"는 건 뭐예요?
+ROLF|At jeg har tre andre kandidater.|제게 다른 후보가 셋 있다는 거요.
+SANDER|Fair nok.|합당하네요.
+ROLF|Du skal få mitt kort.|제 명함을 줄게요.
+VIK|Mats, jeg må gå på toalettet. Vil du bli med ut?|마츠, 화장실에 가야 해요. 같이 나갈래요?
+SANDER|Jeg blir her.|전 여기 있을게요.
+VIK|Det var ikke et spørsmål.|질문이 아니었어요.
+SANDER|Da blir jeg med.|그럼 같이 갈게요.
+MAGNUS|Nei. Ikke gå.|안 돼요. 가지 마요.
+SANDER|Jeg kommer snart.|곧 올게요.
+MAGNUS|Sander. Termos?|샌더. 보온병?
+SANDER|Kaffe.|커피예요.
+MAGNUS|Greit. Jeg er her.|알았어요. 여기 있어요.
+## 장면 D — 복도
+VIK|Jeg skal være ærlig, Mats.|솔직히 말할게요, 마츠.
+SANDER|Vær så god.|그러세요.
+VIK|Jeg har sett deg før.|전에 당신을 본 적 있어요.
+SANDER|Hvor?|어디서요?
+VIK|Jeg husker ikke. Men jeg husker ansiktet.|기억은 안 나요. 하지만 얼굴은 기억나요.
+SANDER|Det kan hende. Jeg har vært mye på konferanser.|그럴 수 있어요. 컨퍼런스에 자주 갔으니까요.
+VIK|Kanskje.|아마도요.
+SANDER|Er det et problem?|문제가 되나요?
+VIK|Nei. Det er bare en observasjon.|아니요. 관찰일 뿐이에요.
+SANDER|Observasjoner kan bli problemer.|관찰도 문제가 될 수 있어요.
+VIK|Hvem har lært deg det?|누가 그걸 가르쳐 줬죠?
+SANDER|En kollega.|동료요.
+VIK|Hvilken?|어떤 동료요?
+SANDER|Jeg husker ikke.|기억 안 나요.
+VIK|Det er morsomt. Vi husker begge ansikter, men ikke navn.|재밌네요. 둘 다 얼굴은 기억하는데 이름은 아니에요.
+SANDER|Det er menneskelig.|인간적이죠.
+VIK|Du er menneskelig. Det liker jeg.|당신은 인간적이네요. 그게 좋아요.
+VIK|La oss gå tilbake.|돌아가죠.
+SANDER|Etter deg.|먼저 가세요.
+SANDER|Etter deg.|먼저 가세요.
+VIK|Du er høflig.|예의 바르네요.
+SANDER|Jeg er nervøs.|긴장해서 그래요.
+VIK|Det er forståelig. Det er din første gang.|이해해요. 처음이니까요.
+MAGNUS|Det går bra. Han bluffet.|잘 됐어요. 그가 넘겨짚은 거예요.
+SANDER|Kaffe.|커피요.
+MAGNUS|Kaffe.|커피요.
+#WORDS
+bordkort (et)|자리 카드|Bordkortet
+garderobe (en)|옷 보관소|garderoben
+samfunnskontakt (en)|사회 접점|Samfunnskontakt
+kommunikasjonsplan (en)|커뮤니케이션 계획|kommunikasjonsplan
+strategisk|전략적인|Strategisk
+kunnskapsdeling (en)|지식 공유|Kunnskapsdeling
+dialog (en)|대화|Dialog
+ensidig|일방적인|ensidig
+balansert|균형 잡힌|balansert
+nysgjerrig|호기심 많은|nysgjerrig
+kandidat (en)|후보|kandidater
+høytidelig|격식 차린|høytidelig
+trøblete|골치 아픈|trøblete
+beskjeden|겸손한|beskjeden
+styrke (en)|강점|styrker
+stemning (en)|분위기|stemningen
+nervøs|긴장한|nervøs
+observasjon (en)|관찰|observasjon
+bluffe|넘겨짚다|bluffet
+#GRAMMAR
+### 1. 사교적 인사
+- `Hyggelig.` — 반갑습니다. `Det er en ære.` — 영광입니다. `Skål.` — 건배.
+- `Det har jeg skjønt.` — 알고 있어요.
+
+### 2. 완곡한 로비 어법
+- `Vi er åpne for dialog.` (턴 {T:Vi er åpne for dialog}) — "대화에는 열려 있다"는 말은 실제 변화를 약속하지 않는다.
+- `samfunnskontakt`, `kunnskapsdeling`, `kommunikasjonsplan` — 로비의 순화어.
+
+### 3. 조건·제안
+- `Hvis du kommer til oss, kan jeg doble det.` (턴 {T:Hvis du kommer til oss}) — 조건문 + 가능.
+- `Fair nok.` — 합당하다 (영어 차용어).
+#EXPR
+Jeg har bare lov til å snakke hvis det er viktig.|중요할 때만 말하기로 했어요.|작전 중 규칙을 말할 때|bare lov til å snakke
+Det er et pent ord for lobby.|로비의 예쁜 말이에요.|완곡어를 풀이할 때|pent ord for lobby
+Vi er åpne for dialog.|대화에는 열려 있어요.|형식적 개방을 말할 때|åpne for dialog
+Han er ikke dum, denne.|이 친구 멍청하지 않네요.|상대를 평가할 때|ikke dum
+Jeg har tre andre kandidater.|다른 후보가 셋 있어요.|압박하며 제안할 때|tre andre kandidater
+Det var ikke et spørsmål.|질문이 아니었어요.|명령을 질문처럼 말한 뒤|ikke et spørsmål
+Fair nok.|합당하네요.|조건을 받아들일 때|Fair nok
+Det er bare en observasjon.|관찰일 뿐이에요.|의심을 숨길 때|bare en observasjon
+Etter deg.|먼저 가세요.|예의를 차릴 때|Etter deg
+Han bluffet.|그가 넘겨짚었어요.|위기가 지나갔을 때|bluffet
+Kaffe.|커피요.|안전 신호를 보낼 때|Kaffe
+Han sa «Fredrik».|"프레드리크"라고 했어요.|중요한 단서를 알릴 때|sa «Fredrik»
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Vi er åpne for dialog. – Det er ikke det samme.`
+2. `Det er bare en observasjon.`
+3. `Hvis du kommer til oss, kan jeg doble det.`
+
+**바꿔 말하기**
+- `Hvis …, kan …` → 3문장.
+- `Det er et pent ord for …` → 3문장.
+#NEXT
+4부 10화 「몰래 녹취」 — 녹취의 윤리. 인게르는 게재를 원하고 마그누스는 반대한다. 녹음 중 우연히 포착된 사적 대화, 그리고 PFU에 가기 전의 내부 심의.
