@@ -180,3 +180,11 @@
 - ep97: 보안 책임자 Bjarne가 지하에서 장시간 심문(휴대폰 압수, 학교·가족·구인경로), Olav가 거짓 추궁. 샌더: 누나 Olea 간호사.
 - ep98: 학교 명단 허세, 재킷 수색 시도 → Magnus가 «엄마» 전화로 중단. 풀려남(«på prøve»), «ikke engang med mamma». Bjarne: «Hun hadde en dyp stemme.»
 - ep99: 은신처(Trine 마련). 칠판: «NF 4/12, 9/12, 21/12»(12월; Nordhavn Frakt 추정). Inger 새 규칙: 10일 최대, Trine 부두 밖에서 관광객으로, 심리상담 화요일, 언제든 철수. Emilie 소파에서 같이 잠.
+
+## ep100–105 (7부 10–15화) — 7부 완결
+- ep100: 12/4 «Nordhavn Trader»(남미발, 과일) 입항 예정; Roar: 세관 내부에서 목록이 «읽기만 하는 게 아님»(들은 것, 2명); Jon Erik: Havnelogistikk–Nordhavn Frakt 기본계약; Emilie에게 코카인 설명.
+- ep101: Emilie 친구 Mia(16) 과다복용, 노라·Hege Strand, 나록손 스프레이, 아웃리치 Lars. Hole 인용(Frelseren): «Politikernes julefred tålte seks overdosedødsfall i fjor.» (7부 슬롯 사용 완료).
+- ep102: 마약수사팀 Tormod(12년) — 검사 계획 시 «tomt», 두 번 보고 후 전보; 12/4 20시 «화재안전 교육»(사무직 전원). Magnus는 Tormod를 Kripos로 권유.
+- ep103: 12/4 밤 Trine가 공공 보행로에서 촬영; 컨테이너 MSKU 763542 = 96화 서류와 한 자리 다르던 번호. Jon Erik 아버지 «Vær forsiktig» 전화. Sander 병가.
+- ep104: Tormod 내부 조사 위기, Øyvind 3원칙, Roar 동료 «1층의 누군가»; Bjarne가 Sander에게 «Magnus Halvorsen» 언급 → Sander 5일 남음.
+- ep105: 자금흐름 Havnelogistikk→Nordhavn Frakt→Kyros Holding(키프로스)→Nordre Kapital(룩셈부르크, 4부 연결), 연 4~6백만. 아버지 Harald(이름만 이사; 실제 결정자 Bjarne). 감정가 Marianne Bø: 위조 단정 불가, 유사성 비정상. Inger: 일요일 1차 보도 «Papirene er alltid riktige». Sander 철수.

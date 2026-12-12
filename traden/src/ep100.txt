@@ -1,0 +1,190 @@
+#META
+part: 7부 「Smuglerne」
+num: 10
+title: 코카인 (Kokainen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 로아르(ROAR) · 욘 에릭(JON ERIK) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 샌더는 복귀했고 «시험 기간» 중이다. 트리네는 항만 공개 선박 통계에서 12월 4일에 «Nordhavn Frakt»가 운항하는 배가 입항하는 것을 확인한다. 로아르는 «세관 내부에 눈이 있다»고 말한다. 욘 에릭은 아버지의 이사회 자료 한 줄을 가져온다. 마약 이야기가 무기 이야기 옆으로 들어온다. 이번에도 «방법»은 쓰지 않고, 확인되지 않은 건 «아직»으로 표시한다.
+goal: ① 항만·마약 관련 어휘 ② 정보의 신뢰도를 나타내는 표현 ③ 부사 `kanskje/muligens/trolig` ④ 취재 확장
+phon: 서늘하고 무거운 어조
+culture: 노르웨이 항만에서 마약 단속은 **Tolletaten**과 경찰 **Kripos**가 맡는다. 세관 내부 정보 유출은 매우 민감해 보도에는 신중한 표현이 필요하다(턴 {T:Hvis NF betyr det}).
+#TURNS
+## 도입 — 복귀
+SANDER|Jeg er tilbake på kontoret.|사무실로 복귀했어요.
+MAGNUS|Hvordan var det?|어땠어요?
+SANDER|Stille. Alle ser på meg.|조용해요. 다들 저를 봐요.
+MAGNUS|Sier de noe?|뭐라고 해요?
+SANDER|Ingen. Men Roger kom med kaffe.|아무도요. 하지만 로게르가 커피를 가져왔어요.
+MAGNUS|Det er et godt tegn.|좋은 신호네요.
+SANDER|Eller et dårlig.|아니면 나쁜 신호거나요.
+MAGNUS|Du er blitt skeptisk.|회의적이 됐네요.
+SANDER|Jeg er blitt bedre.|나아진 거예요.
+MAGNUS|Er det forskjellen?|그게 차이인가요?
+SANDER|Alltid.|언제나요.
+MAGNUS|Hva har du?|뭐가 있어요?
+SANDER|En dato. Fire desember.|날짜 하나요. 12월 4일.
+MAGNUS|Og hva skjer da?|그날 뭐가 일어나죠?
+SANDER|Trine vet.|트리네가 알아요.
+## 장면 A — 선박
+TRINE|Jeg har sjekket havnas åpne tall.|항만 공개 통계를 확인했어요.
+MAGNUS|Og?|그래서요?
+TRINE|Fire desember kommer det et skip fra Sør-Amerika.|12월 4일에 남미에서 배가 와요.
+MAGNUS|Hvilket?|어떤 배죠?
+TRINE|«Nordhavn Trader». Eid av Nordhavn Frakt.|"노르하운 트레이더". 노르하운 프락트 소유예요.
+MAGNUS|Det samsvarer med NF.|NF와 맞아떨어지네요.
+TRINE|Ja. Hvis NF betyr det.|네. NF가 그 뜻이라면요.
+MAGNUS|Hva frakter det?|뭘 싣고 오죠?
+TRINE|Frukt. Det står i den offentlige lasteoversikten.|과일이요. 공개 적재 목록에 나와 있어요.
+MAGNUS|Hvilken frukt?|어떤 과일요?
+TRINE|Bananer. Ananas.|바나나, 파인애플요.
+MAGNUS|Og det er ikke uvanlig.|그리고 드문 일은 아니죠.
+TRINE|Det er ikke uvanlig. Det er hele poenget.|드물지 않아요. 그게 요점이에요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+TRINE|At det er et sted noe kan skjules i det vanlige.|평범한 것 속에 숨길 수 있는 곳이라는 거요.
+MAGNUS|Du sier ikke at det er det.|그렇다고 하는 건 아니죠.
+TRINE|Jeg sier at det er et sted.|그런 곳일 수 있다고 하는 거예요.
+MAGNUS|Bra formulert.|잘 표현했네요.
+TRINE|Jeg har lært av deg.|당신한테 배웠죠.
+MAGNUS|Si det ikke for ofte.|너무 자주 말하진 말아요.
+TRINE|Hvorfor?|왜요?
+MAGNUS|Fordi det føles som en byrde.|부담처럼 느껴져서요.
+TRINE|Det er en kompliment. Så ta imot den.|칭찬이에요. 그러니 받아들여요.
+MAGNUS|Takk.|고마워요.
+TRINE|Jeg skal være ved kaia den fjerde.|4일에 부두에 있을게요.
+MAGNUS|Som turist.|관광객으로요.
+TRINE|Som turist. Med kamera.|관광객으로요. 카메라 들고요.
+MAGNUS|Du må holde avstand.|거리를 두세요.
+TRINE|Jeg vet.|알아요.
+## 장면 B — 로아르
+ROAR|Sunde.|순데입니다.
+MAGNUS|Hei, Roar. Magnus.|안녕하세요, 로아르. 마그누스입니다.
+ROAR|Vi må møtes.|만나야겠어요.
+MAGNUS|Nå?|지금요?
+ROAR|Ikke på telefon.|전화로는 안 돼요.
+MAGNUS|Biblioteket?|도서관요?
+ROAR|Ja. Klokka ti.|네. 10시에요.
+ROAR|Takk for at du kom.|와 줘서 고마워요.
+MAGNUS|Hva er det?|무슨 일이죠?
+ROAR|Jeg har hørt noe fra gamle kolleger.|옛 동료들한테서 들은 게 있어요.
+MAGNUS|Hva?|뭐죠?
+ROAR|At noen i tollen leser listene.|세관 안에 목록을 읽는 사람이 있다는 거요.
+MAGNUS|Hvilke lister?|무슨 목록요?
+ROAR|De som sier hvilke containere som skal kontrolleres.|어떤 컨테이너를 검사할지 정하는 목록요.
+MAGNUS|Og?|그리고요?
+ROAR|Og at de som leser dem, ikke bare leser.|그리고 읽는 사람들이 읽기만 하는 게 아니라는 거요.
+MAGNUS|De deler dem.|공유한다는 거군요.
+ROAR|Jeg har ikke sagt det.|제가 그렇게 말한 건 아니에요.
+MAGNUS|Du har sagt «ikke bare leser».|"읽기만 하는 게 아니라"고 하셨죠.
+ROAR|Det er ikke det samme.|같은 말이 아니에요.
+MAGNUS|Er det hørt eller sett?|들은 건가요, 본 건가요?
+ROAR|Hørt. Fra to. Men jeg stoler på dem.|들은 거예요. 두 사람한테서요. 하지만 그들은 믿어요.
+MAGNUS|To kilder.|두 취재원이네요.
+ROAR|Ikke publiserbart.|게재할 수 없어요.
+MAGNUS|Ikke ennå.|아직은요.
+ROAR|Og ikke uten bevis.|증거 없이도 안 돼요.
+MAGNUS|Det har jeg forstått.|알겠어요.
+ROAR|Jeg sier det fordi jeg er redd.|무서워서 말하는 거예요.
+MAGNUS|For hva?|뭐가요?
+ROAR|At noen kan miste livet. Ikke bare jobben.|누군가 직업이 아니라 목숨을 잃을 수 있다는 거요.
+MAGNUS|Du mener Sander.|샌더 말씀이죠.
+ROAR|Jeg mener alle.|모두를 말하는 거예요.
+MAGNUS|Hvem er «alle»?|"모두"가 누구죠?
+ROAR|De som står i veien.|길을 막고 있는 사람들요.
+MAGNUS|Det er alvorlig.|심각하네요.
+ROAR|Det er det alvorligste jeg har sagt.|제가 한 말 중 가장 심각해요.
+## 장면 C — 이사회
+JON ERIK|Jeg har noe.|가져온 게 있어요.
+MAGNUS|Fra faren din?|아버지한테서요?
+JON ERIK|Ikke «fra». «Om». Jeg har ikke tatt noe.|"한테서"가 아니라 "관한" 거예요. 가져온 건 없어요.
+MAGNUS|Forklar.|설명해요.
+JON ERIK|Det finnes et styreprotokoll. Offentlig i Brønnøysund.|이사회 의사록이 있어요. 브뢴뇌위순에 공개돼 있어요.
+MAGNUS|Og?|그리고요?
+JON ERIK|Det står at Havnelogistikk har inngått en ny rammeavtale.|하운로지스틱이 새 기본 계약을 맺었다고 적혀 있어요.
+MAGNUS|Med hvem?|누구와요?
+JON ERIK|Nordhavn Frakt.|노르하운 프락트요.
+MAGNUS|Det er koblingen.|연결이네요.
+JON ERIK|Det er én kobling. Ikke en forbrytelse.|연결 하나일 뿐이에요. 범죄는 아니에요.
+MAGNUS|Nei.|아니죠.
+JON ERIK|Det er lovlig.|합법이에요.
+MAGNUS|Ja.|네.
+JON ERIK|Men det er stille.|하지만 조용해요.
+MAGNUS|Som alt annet.|다른 모든 것처럼요.
+JON ERIK|Faren min har vært i styret i åtte år.|아버지는 8년 동안 이사였어요.
+MAGNUS|Er han involvert?|관여했나요?
+JON ERIK|Jeg vet ikke.|모르겠어요.
+MAGNUS|Skal vi snakke med ham?|그분과 얘기할까요?
+JON ERIK|Ikke ennå.|아직은요.
+MAGNUS|Når?|언제요?
+JON ERIK|Når vi vet nok til å stille riktige spørsmål.|올바른 질문을 할 만큼 알게 되면요.
+MAGNUS|Det er klokt.|현명하네요.
+JON ERIK|Det er forsvar.|방어예요.
+MAGNUS|Det også.|그것도요.
+## 장면 D — 밤
+EMILIE|Pappa, hva er kokain?|아빠, 코카인이 뭐야?
+MAGNUS|Hvor har du det fra?|그 말 어디서 났어?
+EMILIE|Du snakket med noen i telefonen.|아빠가 누구랑 통화했잖아.
+MAGNUS|Jeg skulle ikke ha tatt den her.|여기서 받지 말았어야 했네.
+EMILIE|Hva er det?|그게 뭐야?
+MAGNUS|Et stoff. Det er ulovlig. Det er farlig.|약물이야. 불법이고 위험해.
+EMILIE|Hvorfor er det farlig?|왜 위험해?
+MAGNUS|Fordi det gjør deg avhengig. Og fordi det koster liv.|중독되게 하니까. 그리고 목숨을 앗아 가니까.
+EMILIE|Er det mye av det i Oslo?|오슬로에 많아?
+MAGNUS|Mer enn folk tror.|사람들 생각보다 많아.
+EMILIE|Hvem bruker det?|누가 써?
+MAGNUS|Alle slags folk.|온갖 사람이.
+EMILIE|Også ungdom?|청소년도?
+MAGNUS|Også ungdom.|청소년도.
+EMILIE|Jeg kjenner noen som har prøvd.|해 본 애들 알아.
+MAGNUS|Gjør du det?|너는?
+EMILIE|Nei. Det vet du.|아니. 알잖아.
+MAGNUS|Jeg vet. Men jeg må spørre.|알지. 하지만 물어봐야 해.
+EMILIE|Det er greit.|괜찮아.
+MAGNUS|Og du sier det hvis noe skjer.|그리고 무슨 일 있으면 말해 줘.
+EMILIE|Jeg sier det.|말할게.
+MAGNUS|Lov?|약속?
+EMILIE|Lov.|약속.
+EMILIE|God natt, pappa.|잘 자, 아빠.
+#WORDS
+skip (et)|배|skip
+lasteoversikt (en)|적재 목록|lasteoversikten
+rammeavtale (en)|기본 계약|rammeavtale
+styreprotokoll (en)|이사회 의사록|styreprotokoll
+tolletaten|세관|tollen
+kontrollere|검사하다|kontrolleres
+frukt (en)|과일|Frukt
+avhengig|중독된, 의존하는|avhengig
+stoff (et)|약물|stoff
+forbrytelse (en)|범죄|forbrytelse
+publiserbar|게재 가능한|publiserbart
+samsvare|일치하다|samsvarer
+byrde (en)|부담|byrde
+#GRAMMAR
+### 1. 확신 정도 부사
+- `Kanskje / muligens / trolig` — 가능성의 정도.
+- `Hvis NF betyr det.` (턴 {T:Hvis NF betyr det}) — 조건으로 불확실성.
+
+### 2. 부정 구문
+- `Det er ikke uvanlig.` (턴 {T:Det er ikke uvanlig}) — 이중 부정: 흔하다.
+- `Jeg har ikke sagt det.` — 부인.
+
+### 3. 출처 구분
+- `Hørt. Fra to.` (턴 {T:Hørt. Fra to}) — 들은 정보임을 표시.
+#EXPR
+Det er ikke uvanlig. Det er hele poenget.|드물지 않아요. 그게 요점이에요.|위장된 평범함을 말할 때|hele poenget
+Jeg sier at det er et sted.|그런 곳일 수 있다고 하는 거예요.|단정을 피할 때|et sted
+Er det hørt eller sett?|들은 건가요, 본 건가요?|출처를 확인할 때|hørt eller sett
+Ikke ennå.|아직은요.|보도 시점을 늦출 때|Ikke ennå
+Jeg sier det fordi jeg er redd.|무서워서 말하는 거예요.|위험을 경고할 때|fordi jeg er redd
+De som står i veien.|길을 막고 있는 사람들.|위협 대상을 말할 때|står i veien
+Det er én kobling. Ikke en forbrytelse.|연결 하나일 뿐이에요. 범죄는 아니에요.|과대해석을 막을 때|Ikke en forbrytelse
+Det er forsvar.|방어예요.|신중함을 설명할 때|Det er forsvar
+Så ta imot den.|그럼 받아들여요.|칭찬에 답할 때|ta imot den
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Er det hørt eller sett?`
+2. `Det er én kobling. Ikke en forbrytelse.`
+3. `Jeg sier det fordi jeg er redd.`
+
+**바꿔 말하기**
+- `Det er ikke uvanlig.` → ikke ukjent, ikke umulig, ikke utenkelig.
+#NEXT
+7부 11화 「거리」 — 개방 마약 현장과 딸 친구의 과다복용. 에밀리의 친구가 쓰러지고, 마그누스는 취재와 가족 사이에서 결정을 내린다. (Hole 인용 슬롯)

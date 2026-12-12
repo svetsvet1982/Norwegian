@@ -1,0 +1,191 @@
+#META
+part: 7부 「Smuglerne」
+num: 12
+title: 유출 (Lekkasjen)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 샌더(SANDER) · 경찰 마약수사팀 익명 정보원 토르모드(TORMOD) · 트리네(TRINE) · 에밀리(EMILIE)
+situation: 미아 사건 이후 인게르는 마그누스를 취재에서 빼자고 제안하지만 마그누스는 거절한다. 그는 마약수사팀 경찰 토르모드를 만난다. 토르모드는 «검사 대상 목록이 돌고 나면 상황이 바뀐다»며 내부 유출을 확인하지만 이름은 말하지 않는다. 샌더는 12월 4일 밤에 사무실 직원 전원이 «교육»으로 호출되었다고 보고한다. 보도 기준과 안전 문제가 겹친다.
+goal: ① 유출·내부 정보 어휘 ② 출처 보호 표현 ③ 수동태 ④ 위험 평가
+phon: 낮고 조심스러운 어조
+culture: 노르웨이 경찰·세관의 정보 유출은 **taushetsplikt**(비밀유지 의무) 위반이며 형사 책임이 따른다. 언론은 **kildevern**으로 취재원을 보호하지만 정보 자체의 검증 책임은 언론에 있다(턴 {T:uavhengig instans}).
+#TURNS
+## 도입 — 결정
+INGER|Jeg vil at du tar en pause.|잠시 쉬었으면 해요.
+MAGNUS|Nei.|아니요.
+INGER|Datteren din var nær.|딸이 위험할 뻔했잖아요.
+MAGNUS|Hun var ikke i fare.|딸은 위험하지 않았어요.
+INGER|Vennen hennes var.|친구는 그랬죠.
+MAGNUS|Ja. Og derfor kan jeg ikke stoppe.|네. 그래서 멈출 수 없어요.
+INGER|Det er et dårlig argument.|나쁜 논거예요.
+MAGNUS|Det er det eneste jeg har.|제가 가진 유일한 논거예요.
+INGER|Du kan ikke jobbe godt når du er i det.|그 안에 있으면 잘 일할 수 없어요.
+MAGNUS|Jeg jobber best når det er personlig.|개인적일 때 제일 잘 일해요.
+INGER|Du manipulerer meg.|저를 조종하네요.
+MAGNUS|Nei. Jeg stoler på deg.|아니요. 믿는 거예요.
+## 장면 A — 토르모드
+TORMOD|Du kom alene.|혼자 왔네요.
+MAGNUS|Slik vi avtalte.|약속한 대로요.
+TORMOD|Sett deg i bilen.|차에 타요.
+MAGNUS|Her?|여기서요?
+TORMOD|Ikke ute. Mikrofoner.|밖은 안 돼요. 마이크가 있어요.
+MAGNUS|Er det så ille?|그 정도예요?
+TORMOD|Det er mer enn dere vet.|당신들이 아는 것보다 심해요.
+MAGNUS|Fortell.|말해 봐요.
+TORMOD|Jeg har vært i narkotikagruppa i tolv år.|마약수사팀에 12년 있었어요.
+MAGNUS|Og?|그리고요?
+TORMOD|De siste to årene har vi hatt et mønster.|최근 2년간 패턴이 있었어요.
+MAGNUS|Hvilket?|어떤 거요?
+TORMOD|Når vi planlegger en kontroll, blir det tomt.|검사를 계획하면 비어 있어요.
+MAGNUS|Tomt?|비다니요?
+TORMOD|Ingenting. Ingen last. Ingen folk.|아무것도요. 화물도 사람도 없어요.
+MAGNUS|Og det skjer ofte?|자주 있나요?
+TORMOD|Mer enn tilfeldighet kan forklare.|우연으로 설명할 수 있는 것보다 자주요.
+MAGNUS|Hva tror du?|어떻게 생각해요?
+TORMOD|Jeg tror noen vet før vi vet.|우리가 알기 전에 누군가 안다고 생각해요.
+MAGNUS|Hvem?|누가요?
+TORMOD|Det vet jeg ikke. Det er det som er galt.|몰라요. 그게 문제예요.
+MAGNUS|Har du meldt det?|보고했나요?
+TORMOD|Til sjefen min. To ganger.|상관에게요. 두 번요.
+MAGNUS|Og?|그리고요?
+TORMOD|Han sa «takk for opplysningene».|"정보 고맙다"고 했어요.
+MAGNUS|Hva skjedde?|어떻게 됐죠?
+TORMOD|Ingenting.|아무 일도 없었어요.
+MAGNUS|Ingenting?|아무 일도요?
+TORMOD|Og så ble jeg flyttet til en annen gruppe.|그리고 다른 팀으로 옮겨졌어요.
+MAGNUS|Er det en straff?|징계인가요?
+TORMOD|Det er det som «omorganisering» betyr.|"조직 개편"이 그런 뜻이죠.
+MAGNUS|Jeg hørte det ordet av Håkon Berge.|호콘 베르게한테서 그 단어를 들었어요.
+TORMOD|Det er alltid det samme ordet.|항상 같은 단어죠.
+MAGNUS|Hvorfor forteller du meg dette?|왜 이걸 말해 주죠?
+TORMOD|Fordi dere er de eneste som ikke blir flyttet.|당신들은 옮겨지지 않는 유일한 사람들이니까요.
+MAGNUS|Det er ikke helt sant.|꼭 그렇진 않아요.
+TORMOD|Nei. Men nesten.|네. 하지만 거의요.
+## 장면 B — 정보 확인
+MAGNUS|Kan du bekrefte noe konkret?|구체적인 걸 확인해 줄 수 있나요?
+TORMOD|Jeg kan bekrefte at lister sirkuleres bredere enn de skal.|목록이 규정보다 넓게 돌아다닌다는 건 확인할 수 있어요.
+MAGNUS|Hvem leser dem?|누가 읽죠?
+TORMOD|Flere avdelinger. Alle har lov.|여러 부서요. 다들 권한이 있어요.
+MAGNUS|Men en leser for mye.|하지만 한 명이 너무 많이 읽는군요.
+TORMOD|Jeg sa ikke det.|그렇게 말하진 않았어요.
+MAGNUS|Du sa «en leser for mye».|"너무 많이 읽는"이라고 했어요.
+TORMOD|Du sa det.|당신이 말했죠.
+MAGNUS|Ok. Jeg skriver ikke at du sa det.|좋아요. 당신이 그렇게 말했다고 쓰지 않을게요.
+TORMOD|Hva skriver du?|뭐라고 쓸 건데요?
+MAGNUS|At en kilde i politiet sier at lister sirkuleres bredere enn de burde.|경찰 취재원이 목록이 마땅한 것보다 넓게 돌아간다고 말한다고요.
+TORMOD|Det er riktig.|맞아요.
+MAGNUS|Og at kilden har meldt fra to ganger uten at noe skjedde.|그리고 취재원이 두 번 보고했지만 아무 일도 없었다고요.
+TORMOD|Nei. Det kan jeg ikke ha med.|아니요. 그건 넣을 수 없어요.
+MAGNUS|Hvorfor ikke?|왜요?
+TORMOD|Fordi det peker på meg.|나를 가리키니까요.
+MAGNUS|Ja. Det gjør det.|네. 그렇네요.
+TORMOD|Jeg kan miste jobben. Pensjonen. Alt.|일자리를 잃을 수 있어요. 연금도. 전부요.
+MAGNUS|Da tar vi det ut.|그럼 뺄게요.
+TORMOD|Takk.|고맙습니다.
+MAGNUS|Men jeg trenger at du går til Kripos.|하지만 크리포스에 가 줘야 해요.
+TORMOD|Hva?|뭐라고요?
+MAGNUS|Meld det til en uavhengig instans. Ikke til sjefen din.|독립 기관에 신고해요. 상관이 아니라요.
+TORMOD|Jeg har ikke tillit til det.|그걸 믿지 않아요.
+MAGNUS|Jeg vet. Men det er nødvendig.|알아요. 하지만 필요해요.
+TORMOD|Hvorfor?|왜요?
+MAGNUS|Fordi jeg kan skrive det jeg vet. Men ikke gjøre det jeg ikke kan.|제가 아는 건 쓸 수 있지만 할 수 없는 일은 못 하니까요.
+TORMOD|Og hva er det?|그게 뭔데요?
+MAGNUS|Etterforske.|수사요.
+TORMOD|Jeg skal tenke på det.|생각해 볼게요.
+MAGNUS|Ikke vent for lenge.|너무 오래 기다리지 마요.
+TORMOD|Hvorfor?|왜요?
+MAGNUS|Fordi noen kan bli skadet. Og jeg tenker på en jeg kjenner.|누군가 다칠 수 있으니까요. 그리고 제가 아는 사람을 생각해요.
+TORMOD|Din kollega.|동료군요.
+MAGNUS|Jeg har ikke sagt det.|그렇게 말하진 않았어요.
+TORMOD|Nei. Men jeg skjønner.|아니죠. 하지만 알겠어요.
+## 장면 C — 샌더
+SANDER|Husk melk.|우유 사 와.
+MAGNUS|Alt vel?|이상 없어요?
+SANDER|Alt vel. Men jeg har en beskjed.|이상 없어요. 하지만 전달할 게 있어요.
+MAGNUS|Les.|읽어요.
+SANDER|I dag kom en intern mail.|오늘 내부 메일이 왔어요.
+MAGNUS|Hva sto der?|뭐라고요?
+SANDER|«Alle kontoransatte møter opp til obligatorisk kurs 4. desember kl. 20.»|"모든 사무직 직원은 12월 4일 20시 의무 교육에 참석할 것."
+MAGNUS|Kurs?|교육요?
+SANDER|Ja.|네.
+MAGNUS|Om hva?|무슨 교육요?
+SANDER|Brannsikkerhet.|화재 안전요.
+MAGNUS|Det er et fint påskudd.|좋은 핑계네요.
+SANDER|Ja. Alle er opptatt. Ingen kan gå ned til kaia.|네. 다들 바빠요. 아무도 부두에 못 내려가죠.
+MAGNUS|Nettopp den kvelden.|바로 그날 저녁에요.
+MAGNUS|Det er ikke bevist.|입증된 건 아니에요.
+SANDER|Nei. Men det er et mønster.|네. 하지만 패턴이에요.
+MAGNUS|Skal jeg si det til Trine?|트리네에게 말할까요?
+SANDER|Ja. Hun må være ved kaia.|네. 그녀가 부두에 있어야 해요.
+MAGNUS|Det er farlig.|위험해요.
+SANDER|Hun står utenfor gjerdet.|펜스 바깥에 서 있을 거예요.
+MAGNUS|Det er ikke langt nok.|충분히 멀진 않아요.
+SANDER|Det er det vi har.|우리가 가진 건 그거예요.
+MAGNUS|Og du?|그럼 당신은요?
+SANDER|Jeg er på kurs.|교육에 있죠.
+MAGNUS|Skal du være der?|거기 있을 건가요?
+SANDER|Ellers virker det rart.|안 그러면 이상하죠.
+MAGNUS|Du kan si du er syk.|아프다고 해도 돼요.
+SANDER|Jeg har aldri vært syk.|아파 본 적이 없어요.
+MAGNUS|Du kan bli.|아플 수 있어요.
+SANDER|Det er en idé.|좋은 생각이네요.
+## 장면 D — 밤
+EMILIE|Pappa, hvordan går det med Sander?|아빠, 샌더는 어때?
+MAGNUS|Han er bra.|괜찮아.
+EMILIE|Er du redd?|무서워?
+MAGNUS|Litt.|조금.
+EMILIE|For ham?|그 사람이?
+MAGNUS|For ham. For deg. For alle.|그 사람, 너, 모두가.
+MAGNUS|Det er jobben.|그게 일이야.
+EMILIE|Jeg vil at du sover.|아빠가 잤으면 좋겠어.
+MAGNUS|Jeg skal.|잘게.
+EMILIE|I natt?|오늘 밤?
+MAGNUS|I natt.|오늘 밤.
+EMILIE|Lover du?|약속해?
+MAGNUS|Jeg lover.|약속해.
+EMILIE|Jeg kommer og sjekker.|와서 확인할 거야.
+MAGNUS|Det vil jeg gjerne.|그러면 좋겠다.
+#WORDS
+narkotikagruppe (en)|마약수사팀|narkotikagruppa
+kontroll (en)|검사|kontroll
+liste (en)|목록|lister
+opplysning (en)|정보|opplysningene
+omorganisering (en)|조직 개편|omorganisering
+instans (en)|기관|instans
+etterforske|수사하다|Etterforske
+påskudd (et)|핑계|påskudd
+obligatorisk|의무적인|obligatorisk
+brannsikkerhet (en)|화재 안전|Brannsikkerhet
+pensjon (en)|연금|Pensjonen
+mikrofon (en)|마이크|Mikrofoner
+tillit (en)|신뢰|tillit
+#GRAMMAR
+### 1. 수동태 `blir`
+- `Når vi planlegger en kontroll, blir det tomt.` (턴 {T:blir det tomt}) — 결과를 `bli`로.
+- `Jeg ble flyttet til en annen gruppe.` — `bli + p.p.` 수동.
+
+### 2. 조건·가능성
+- `Jeg kan miste jobben.` (턴 {T:Jeg kan miste jobben}) — 가능성.
+- `Du kan bli.` — 언어유희, `bli syk`.
+
+### 3. 부정 대비
+- `Jeg sa ikke det.` / `Du sa det.` (턴 {T:Du sa det}) — 말한 사람을 바꾸는 대화.
+#EXPR
+Mer enn tilfeldighet kan forklare.|우연으로 설명할 수 있는 것보다 많아요.|이상 패턴을 말할 때|tilfeldighet kan forklare
+Jeg sa ikke det. Du sa det.|제가 안 했어요. 당신이 했죠.|출처를 피할 때|Du sa det
+Det peker på meg.|나를 가리켜요.|출처 노출 우려를 말할 때|peker på meg
+Da tar vi det ut.|그럼 뺄게요.|취재원 보호를 약속할 때|tar vi det ut
+Meld det til en uavhengig instans.|독립 기관에 신고해요.|올바른 경로를 안내할 때|uavhengig instans
+Ellers virker det rart.|안 그러면 이상해 보여요.|위장을 말할 때|virker det rart
+Jeg jobber best når det er personlig.|개인적일 때 제일 잘 일해요.|동기를 말할 때|når det er personlig
+Det er det eneste jeg har.|제가 가진 유일한 거예요.|궁지에서|eneste jeg har
+Jeg kommer og sjekker.|와서 확인할 거야.|가족 사이 농담|kommer og sjekker
+Ikke vent for lenge.|너무 오래 기다리지 마요.|재촉할 때|for lenge
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg sa ikke det. Du sa det.`
+2. `Det peker på meg.`
+3. `Ikke vent for lenge.`
+
+**바꿔 말하기**
+- `Når X, blir det Y.` → 3문장.
+#NEXT
+7부 13화 「합류」 — 무기와 마약이 같은 포워딩사의 컨테이너로 움직인다. 12월 4일 밤, 트리네는 부두 밖에서 카메라를 들고, 샌더는 «아픈» 날이 된다. 두 갈래가 한곳에서 만난다.

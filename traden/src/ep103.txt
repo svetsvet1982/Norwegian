@@ -1,0 +1,192 @@
+#META
+part: 7부 「Smuglerne」
+num: 13
+title: 합류 (Sammenfallet)
+cast: 마그누스(MAGNUS) · 트리네(TRINE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 인게르(INGER) · 보안 책임자 비에른(BJARNE) · 에밀리(EMILIE)
+situation: 12월 4일 밤. 샌더는 «아프다»며 화재 안전 교육을 빠지고, 트리네는 부두 바깥 공공 보도에서 카메라를 들고 서 있다. 마그누스와 욘 에릭은 차에서 대기한다. 트리네의 사진에는 «NORDHAVN TRADER»호와 컨테이너 번호가 선명히 찍힌다. 번호는 96화에서 서류와 한 자리 달랐던 번호와 같다. 무기와 마약이 같은 포워딩사의 컨테이너 번호로 이어진다.
+goal: ① 야간 관찰·감시 어휘 ② 실시간 보고 표현 ③ 진행형·현재분사 ④ 합법적 관찰의 선
+phon: 숨죽인 어조, 무전·문자 소리
+culture: 노르웨이에서는 공공 장소에서 합법적으로 촬영할 수 있지만 사유지 침입이나 은닉 촬영은 제한된다. 항만 **ISPS-område**(국제 보안 구역)는 접근 통제가 엄격하다(턴 {T:Utenfor gjerdet}).
+#TURNS
+## 도입 — 저녁
+SANDER|Jeg ringer Bjarne nå.|지금 비에른한테 전화할게요.
+MAGNUS|Hva sier du?|뭐라고 할 거죠?
+SANDER|At jeg har feber.|열이 있다고요.
+MAGNUS|Har du det?|있어요?
+SANDER|Jeg har et termometer og en lighter.|체온계랑 라이터가 있죠.
+MAGNUS|Sander.|샌더.
+SANDER|Jeg tuller. Jeg er litt syk faktisk.|농담이에요. 사실 좀 아파요.
+MAGNUS|Bra. Det gjør det lettere.|잘됐네요. 그럼 쉬워요.
+SANDER|Hallo, Bjarne? Det er Simen.|여보세요, 비에른? 시멘입니다.
+BJARNE|Hei.|안녕.
+SANDER|Jeg har høy feber. Jeg kommer ikke på kurset.|열이 높아요. 교육에 못 가요.
+BJARNE|Det er beklagelig.|유감이네요.
+SANDER|Jeg vet. Beklager.|알아요. 죄송해요.
+BJARNE|Det går bra. Ta det med ro.|괜찮아요. 푹 쉬어요.
+SANDER|Takk.|고맙습니다.
+## 장면 A — 대기
+TRINE|Jeg står ved bryggekanten.|저는 부두 가장자리에 서 있어요.
+MAGNUS|Utenfor gjerdet?|펜스 바깥이죠?
+TRINE|Femti meter fra porten. På en offentlig sti.|정문에서 50미터. 공공 보행로예요.
+MAGNUS|Bra.|좋아요.
+TRINE|Jeg har tatt på tykk jakke. Og lue.|두꺼운 재킷과 모자를 썼어요.
+MAGNUS|Du ser ut som en turist.|관광객처럼 보여요.
+TRINE|Jeg er en turist.|전 관광객이에요.
+MAGNUS|Ha et termokrus.|보온병 들어요.
+TRINE|Det har jeg.|있어요.
+MAGNUS|Og kaffe.|커피도요.
+TRINE|Det er ikke kaffe. Det er varm saft.|커피 아니에요. 따뜻한 주스예요.
+MAGNUS|Det er bedre.|그게 낫네요.
+TRINE|Skipet er ved kaia.|배가 부두에 있어요.
+MAGNUS|Nordhavn Trader?|노르하운 트레이더요?
+TRINE|Ja. Jeg ser navnet på skroget.|네. 선체에 이름이 보여요.
+MAGNUS|Er det mye aktivitet?|활동이 많나요?
+TRINE|Det er ikke mye. Ikke ennå.|많진 않아요. 아직은요.
+MAGNUS|Fortsett.|계속해요.
+TRINE|Jeg sender hvert kvarter.|15분마다 보낼게요.
+MAGNUS|Bra.|좋아요.
+JON ERIK|Jeg har kikkert i bilen.|차에 쌍안경이 있어요.
+## 장면 B — 밤
+TRINE|Klokka er ti. Lyset er av på kontorbygget.|10시예요. 사무동 불이 꺼졌어요.
+MAGNUS|Alle er på kurs.|다들 교육 중이죠.
+TRINE|Ja. Og noen trailere kommer inn.|네. 그리고 트럭 몇 대가 들어와요.
+MAGNUS|Hvor mange?|몇 대요?
+TRINE|Fire. Kanskje fem.|네 대요. 어쩌면 다섯요.
+MAGNUS|Sjåfører?|운전기사는요?
+TRINE|To i hver. Uten uniformer.|두 명씩이요. 제복은 없어요.
+MAGNUS|Hva gjør de?|뭘 하죠?
+TRINE|De venter. Ved en bestemt container.|기다려요. 특정 컨테이너 옆에서요.
+MAGNUS|Kan du se nummeret?|번호가 보여요?
+TRINE|Jeg zoomer.|확대할게요.
+MAGNUS|Forsiktig.|조심해요.
+TRINE|Jeg zoomer. Nå ser jeg det.|확대해요. 이제 보여요.
+MAGNUS|Les.|읽어요.
+TRINE|M, S, K, U. Sju, seks, tre, fem, fire, to.|M, S, K, U. 7, 6, 3, 5, 4, 2.
+MAGNUS|Sju, seks, tre, fem, fire, to.|7, 6, 3, 5, 4, 2.
+MAGNUS|Det er nummeret fra døra.|문에 있던 번호네요.
+TRINE|Hvilket?|어느 거요?
+MAGNUS|Det Sander leste for tre uker siden. Det som ikke stemte med arket.|3주 전 샌더가 읽은 거요. 서류와 맞지 않던 거요.
+TRINE|Det var denne containeren?|이 컨테이너였나요?
+MAGNUS|Ja.|네.
+TRINE|Så den står her nå.|그럼 지금 여기 있는 거군요.
+MAGNUS|Eller en annen med samme nummer.|아니면 같은 번호의 다른 거겠죠.
+TRINE|Det finnes ikke to.|두 개는 없어요.
+MAGNUS|Det skal ikke det.|없어야 하죠.
+TRINE|Det er det som er poenget.|그게 요점이에요.
+MAGNUS|Ta bilde.|사진 찍어요.
+TRINE|Jeg har tatt tolv.|열두 장 찍었어요.
+MAGNUS|Med tid på?|시각 표시 있나요?
+TRINE|Ja. Alle har klokkeslett.|네. 전부 시각이 있어요.
+MAGNUS|Bra.|좋아요.
+TRINE|Nå åpner de døren.|이제 문을 열어요.
+TRINE|Jeg ser ikke hva. Det er for mørkt og for langt.|뭔지는 안 보여요. 너무 어둡고 너무 멀어요.
+MAGNUS|Ikke gå nærmere.|더 가까이 가지 마요.
+TRINE|Jeg går ikke.|안 가요.
+MAGNUS|Lover du?|약속해요?
+TRINE|Jeg lover.|약속해요.
+## 장면 C — 차
+JON ERIK|Magnus.|마그누스.
+MAGNUS|Ja?|네?
+JON ERIK|Jeg fikk en telefon.|전화가 왔어요.
+MAGNUS|Fra hvem?|누구한테서요?
+JON ERIK|Faren min.|아버지요.
+MAGNUS|Nå?|지금요?
+JON ERIK|Han spurte hvor jeg er.|어디 있냐고 물었어요.
+MAGNUS|Hva sa du?|뭐라고 했어요?
+JON ERIK|At jeg er ute og jobber.|밖에서 일하고 있다고요.
+MAGNUS|Det er sant.|사실이네요.
+JON ERIK|Han sa: «Vær forsiktig».|아버지가 "조심해라"라고 했어요.
+MAGNUS|Det var en uvanlig ting å si.|이상한 말이네요.
+JON ERIK|Ja.|네.
+MAGNUS|Vet han noe?|뭔가 아나요?
+JON ERIK|Jeg vet ikke. Men han hørtes redd ut.|몰라요. 하지만 겁먹은 목소리였어요.
+MAGNUS|Han er ikke den som er redd.|그분은 겁내는 분이 아닌데요.
+JON ERIK|Nei. Det er det som er rart.|네. 그게 이상해요.
+MAGNUS|Skal du ringe tilbake?|다시 전화할 거예요?
+JON ERIK|Ikke i kveld.|오늘 밤은 아니에요.
+MAGNUS|Det er klokt.|현명하네요.
+JON ERIK|Eller feigt.|아니면 비겁한 거죠.
+MAGNUS|Eller begge deler.|둘 다일 수도요.
+JON ERIK|Du er blitt snill.|친절해졌네요.
+MAGNUS|Jeg er blitt gammel.|늙어서요.
+JON ERIK|Det er det samme.|같은 거죠.
+MAGNUS|Det sa Inger også.|인게르도 그랬어요.
+TRINE|Magnus, de lukker døren.|마그누스, 문을 닫아요.
+MAGNUS|Er det noen politi?|경찰은 있어요?
+TRINE|Nei.|아뇨.
+MAGNUS|Tollbiler?|세관 차는요?
+TRINE|Én kjører forbi. Sakte. Så kjører den videre.|한 대가 천천히 지나가요. 그리고 계속 가요.
+MAGNUS|Forbi?|그냥 지나가요?
+TRINE|Forbi.|그냥 지나가요.
+## 장면 D — 밤
+INGER|Hva har dere?|뭐 있죠?
+MAGNUS|Tolv bilder. Et nummer. En tid.|사진 열두 장. 번호 하나. 시각요.
+INGER|Er det lovlig tatt?|합법적으로 찍은 거죠?
+MAGNUS|På offentlig sti. Utenfor gjerdet.|공공 보행로에서요. 펜스 바깥에서요.
+INGER|Bra.|좋아요.
+MAGNUS|Og nummeret stemmer med det Sander så.|그리고 번호는 샌더가 본 것과 맞아요.
+INGER|Det er et funn.|발견이네요.
+MAGNUS|Det er en kobling. Ikke et bevis.|연결이에요. 증거는 아니고요.
+INGER|Hva trenger vi?|뭐가 필요하죠?
+MAGNUS|Hva som er i containeren.|컨테이너 안에 뭐가 있는지요.
+INGER|Og hvem som åpnet den.|그리고 누가 열었는지요.
+MAGNUS|Og hvem som visste at den kom.|그리고 누가 그게 올 걸 알았는지요.
+MAGNUS|Ja.|네.
+INGER|Du har fem uker.|5주 있어요.
+INGER|Gå hjem.|집에 가요.
+MAGNUS|Jeg går.|갈게요.
+EMILIE|Pappa, du lovte å sove.|아빠, 잔다고 약속했잖아.
+MAGNUS|Jeg er hjemme.|집이야.
+EMILIE|Det er halv to.|한 시 반이야.
+MAGNUS|Det er sent.|늦었네.
+EMILIE|Du er sent ute.|아빠가 늦은 거야.
+MAGNUS|Jeg skal sove nå.|이제 잘게.
+EMILIE|Jeg sjekker om fem minutter.|5분 뒤에 확인할게.
+MAGNUS|Greit.|알았어.
+#WORDS
+brygge (en)|부두, 선창|bryggekanten
+skrog (et)|선체|skroget
+sjåfør (en)|운전기사|Sjåfører
+trailer (en)|트레일러, 대형 트럭|trailere
+kikkert (en)|쌍안경|kikkert
+feber (en)|열|feber
+zoome|확대하다|zoomer
+sti (en)|보행로|sti
+klokkeslett (et)|시각|klokkeslett
+funn (et)|발견|funn
+kobling (en)|연결|kobling
+termokrus (et)|보온병|termokrus
+uniform (en)|제복|uniformer
+feig|비겁한|feigt
+#GRAMMAR
+### 1. 현재진행의 표현
+- `Jeg står ved bryggekanten.` (턴 {T:Jeg står ved bryggekanten}) — `stå`로 상태 진행.
+- `Nå åpner de døren.` — 현재형으로 실시간 중계.
+
+### 2. 부정 선언
+- `Det finnes ikke to.` (턴 {T:Det finnes ikke to}) — 부정 존재.
+- `Det skal ikke det.` — 의무 부정.
+
+### 3. 관찰의 합법선
+- `På offentlig sti. Utenfor gjerdet.` (턴 {T:Utenfor gjerdet}) — 장소로 합법성을 설명.
+#EXPR
+Jeg sender hvert kvarter.|15분마다 보낼게요.|보고 주기를 정할 때|hvert kvarter
+Det er en kobling. Ikke et bevis.|연결이에요. 증거는 아니에요.|발견을 정리할 때|Ikke et bevis
+På offentlig sti. Utenfor gjerdet.|공공 보행로에서요. 펜스 바깥에서요.|합법성을 말할 때|På offentlig sti
+Jeg går ikke.|안 가요.|약속할 때|Jeg går ikke
+Det finnes ikke to.|두 개는 없어요.|고유성을 말할 때|ikke to
+Han hørtes redd ut.|겁먹은 목소리였어요.|전화 내용을 전할 때|hørtes redd ut
+Eller begge deler.|둘 다일 수도요.|양면을 인정할 때|begge deler
+Du er blitt snill.|친절해졌네요.|농담할 때|blitt snill
+Du er sent ute.|늦은 건 아빠야.|농담으로 되받을 때|sent ute
+Jeg sjekker om fem minutter.|5분 뒤에 확인할게.|가족 사이|om fem minutter
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er en kobling. Ikke et bevis.`
+2. `Jeg sender hvert kvarter.`
+3. `Eller begge deler.`
+
+**바꿔 말하기**
+- `Jeg står / sitter / ligger ved …` → 3문장.
+#NEXT
+7부 14화 「보호」 — 세관 내부 협력자와 취재원 보호의 위기. 토르모드의 정체가 압박받고, 샌더의 복귀 시험에서 비에른이 새 증거를 꺼낸다.

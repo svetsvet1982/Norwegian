@@ -1,0 +1,191 @@
+#META
+part: 7부 「Smuglerne」
+num: 15
+title: 돈 (Pengene)
+cast: 욘 에릭(JON ERIK) · 아버지 하랄드(HARALD, 71) · 마그누스(MAGNUS) · 인게르(INGER) · 감정가 마리안 뵈(MARIANNE) · 샌더(SANDER) · 에밀리(EMILIE)
+situation: 7부의 마무리. 욘 에릭은 공개 등기·연례 보고서에서 하운로지스틱 → 노르하운 프락트 → 키프로스 소재 지주사로 이어지는 «컨설팅 수수료»의 흐름을 정리한다. 그는 아버지에게 직접 질문한다. 아버지는 «모든 게 합법이었다»고 말하지만 마지막에 «나는 이름만 올려 두었다»고 털어놓는다. 감정가 보고서는 «위조를 단정할 수 없으나 서명·도장 유사성이 비정상»이라는 결론을 낸다. 인게르는 1차 보도를 결정하고, 샌더는 위장에서 철수한다.
+goal: ① 자금 흐름 어휘 ② 가족 앞에서 묻는 표현 ③ 사실·의견 구분 ④ 1차 보도 결정
+phon: 무겁고 차분한 어조
+culture: 노르웨이 기업 정보는 **Brønnøysundregistrene**에 공개된다. 최종 **reell rettighetshaver**(실질 소유자) 등록 제도가 있으나, 해외 지주사 뒤의 구조는 추적이 어렵다(턴 {T:Det er meningen}).
+#TURNS
+## 도입 — 표
+JON ERIK|Jeg har laget et ark.|표를 만들었어요.
+MAGNUS|La meg se.|볼게요.
+JON ERIK|Her er pengene.|돈은 여기 있어요.
+JON ERIK|Havnelogistikk betaler Nordhavn Frakt.|하운로지스틱이 노르하운 프락트에 지불해요.
+MAGNUS|Det er lovlig.|합법이죠.
+JON ERIK|Det er lovlig. Det er en frakttjeneste.|합법이에요. 운송 서비스예요.
+MAGNUS|Og så?|그리고요?
+JON ERIK|Nordhavn Frakt betaler en «konsulenthonorar».|노르하운 프락트가 "컨설팅 수수료"를 지불해요.
+MAGNUS|Til hvem?|누구에게요?
+JON ERIK|Til et selskap på Kypros. Med hovedkontor i en postboks.|키프로스 회사요. 본사는 사서함이고요.
+MAGNUS|Navnet?|이름은요?
+JON ERIK|Kyros Holding.|키로스 홀딩이에요.
+MAGNUS|Og eierne?|소유주는요?
+JON ERIK|Det står ikke.|안 나와요.
+JON ERIK|Det er meningen.|그게 의도예요.
+## 장면 A — 계산
+JON ERIK|Summen er interessant.|금액이 흥미로워요.
+MAGNUS|Hvor mye?|얼마죠?
+JON ERIK|Fire millioner siste år. Seks året før.|작년 4백만. 그 전해 6백만요.
+MAGNUS|Det er ikke så mye.|그리 많진 않네요.
+JON ERIK|Nei. Det er akkurat nok.|네. 딱 적당한 금액이죠.
+MAGNUS|Nok til hva?|뭘 하기에요?
+JON ERIK|Til å dekke noe. Men ikke nok til å bli sett.|뭔가를 덮기에요. 눈에 띌 정도는 아니고요.
+JON ERIK|Ja.|네.
+MAGNUS|Da skriver vi det ikke.|그럼 쓰지 않아요.
+JON ERIK|Nei. Men jeg tror det.|네. 하지만 믿어요.
+MAGNUS|Det er greit å tro. Ikke å skrive.|믿는 건 괜찮아요. 쓰는 건 안 되고요.
+JON ERIK|Jeg vet.|알아요.
+JON ERIK|Kyros Holding har en datter.|키로스 홀딩에는 자회사가 있어요.
+JON ERIK|Nordre Kapital.|노르드레 카피탈이에요.
+JON ERIK|Ja. Den vi så i energisaken.|네. 에너지 기사에서 본 거요.
+JON ERIK|Ja.|네.
+MAGNUS|Det kan ikke være tilfeldig.|우연일 수 없네요.
+JON ERIK|Det kan være tilfeldig. Det er et vanlig struktur-navn.|우연일 수도 있어요. 흔한 구조 이름이니까요.
+JON ERIK|Jeg skal snakke med faren min.|아버지와 얘기할게요.
+JON ERIK|I kveld.|오늘 밤에요.
+JON ERIK|Nei. Dette må jeg gjøre alene.|아니요. 혼자 해야 해요.
+## 장면 B — 아버지
+HARALD|Jon Erik. Det er sent.|욘 에릭. 늦었구나.
+JON ERIK|Jeg vet, pappa. Kan jeg komme inn?|알아요, 아빠. 들어가도 돼요?
+JON ERIK|Jeg trenger å spørre deg om noe.|물어볼 게 있어요.
+HARALD|Er det jobben?|일 때문이니?
+JON ERIK|Ja.|네.
+HARALD|Da tror jeg ikke at jeg kan svare.|그럼 대답 못 할 것 같구나.
+JON ERIK|Du sitter i styret i Havnelogistikk.|아빠는 하운로지스틱 이사회에 있죠.
+HARALD|Det gjør jeg.|그래.
+JON ERIK|Har du hørt om Nordhavn Frakt?|노르하운 프락트에 대해 들어 본 적 있어요?
+HARALD|Det er en leverandør.|공급업체야.
+JON ERIK|Og Kyros Holding?|키로스 홀딩은요?
+JON ERIK|Kyros Holding. På Kypros.|키로스 홀딩. 키프로스에 있는.
+HARALD|Nei.|아니.
+JON ERIK|Pappa.|아빠.
+JON ERIK|Det står i styreprotokollen din.|아빠 이사회 의사록에 있어요.
+HARALD|Hva?|뭐가?
+JON ERIK|«Honorarer til konsulenter etter avtale med bestyrer.»|"운영 책임자와의 합의에 따른 컨설턴트 수수료."
+HARALD|Det er standard.|표준이야.
+JON ERIK|Hvem er bestyreren?|운영 책임자가 누구죠?
+HARALD|Bjarne.|비에른이야.
+JON ERIK|Sikkerhetssjefen?|보안 책임자요?
+HARALD|Han er mer enn det.|그 이상이지.
+JON ERIK|Hva mener du?|무슨 뜻이에요?
+HARALD|Han er den som bestemmer. Jeg har bare navnet mitt der.|결정하는 사람이야. 난 이름만 올려 뒀다.
+JON ERIK|Navnet ditt.|아빠 이름.
+HARALD|Jeg trodde det var en formalitet.|형식일 뿐이라고 생각했어.
+JON ERIK|Og nå?|그럼 지금은요?
+HARALD|Nå er jeg ikke så sikker.|이제는 확신이 없구나.
+JON ERIK|Pappa. Har du noen gang sett en leveranse?|아빠. 인도 현장을 본 적 있어요?
+HARALD|Nei.|없다.
+JON ERIK|Har du sett et regnskap?|회계 자료는요?
+HARALD|Bare det som kommer i mappen.|서류철에 오는 것만.
+JON ERIK|Jeg er redd for deg.|아빠가 걱정돼요.
+HARALD|Jeg er gammel. Jeg tåler det.|난 늙었다. 견딜 수 있어.
+JON ERIK|Du tåler ikke en rettssak.|재판은 못 견뎌요.
+HARALD|Hva sier du?|무슨 소리냐?
+JON ERIK|Jeg sier at du bør snakke med en advokat.|변호사와 얘기하라는 거예요.
+HARALD|Det høres alvorlig ut.|심각하게 들리는구나.
+JON ERIK|Det er alvorlig.|심각해요.
+HARALD|Er du her som sønn eller som journalist?|아들로 왔니, 기자로 왔니?
+JON ERIK|Som begge.|둘 다요.
+HARALD|Det går ikke.|그건 안 돼.
+JON ERIK|Nei. Det er derfor jeg sier det rett ut.|안 되죠. 그래서 솔직히 말하는 거예요.
+HARALD|Takk.|고맙다.
+## 장면 C — 결정
+MARIANNE|Jeg har rapporten.|보고서가 있어요.
+MAGNUS|Les konklusjonen.|결론을 읽어 주세요.
+MARIANNE|«Jeg kan ikke konkludere med forfalskning.»|"위조라고 결론지을 수는 없습니다."
+MAGNUS|Ok.|알겠어요.
+MARIANNE|«Men likhetene mellom underskrifter og stempler er utenfor det man kan forvente ved tilfeldighet.»|"하지만 서명과 도장의 유사성은 우연으로 기대할 수 있는 범위를 벗어난다."
+MAGNUS|Det er sterkt nok.|충분히 강하네요.
+MARIANNE|Det er det jeg kan skrive.|제가 쓸 수 있는 건 그거예요.
+MAGNUS|Det er nok.|충분해요.
+INGER|Da publiserer vi.|그럼 게재하죠.
+MAGNUS|Søndag?|일요일에요?
+INGER|Søndag.|일요일요.
+MAGNUS|Hva publiserer vi?|무엇을 게재하죠?
+INGER|Tre ting. Parti-nummeret i retten. Eksportpapirene og ekspertrapporten. Containerens nummer.|세 가지. 법정에서 언급된 로트 번호. 수출 서류와 감정 보고서. 컨테이너 번호.
+MAGNUS|Og Nordhavn?|노르하운은요?
+INGER|Nordhavn Frakt som leverandør. Ikke mer.|공급업체로서의 노르하운 프락트까지요. 그 이상은 안 돼요.
+MAGNUS|Og Kyros?|키로스는요?
+INGER|Ikke ennå. Vi har ikke eierne.|아직은요. 소유주가 없어요.
+MAGNUS|Det er riktig.|맞아요.
+INGER|Og tittelen?|제목은요?
+MAGNUS|«Papirene er alltid riktige».|"서류는 언제나 맞다".
+INGER|Det er Roars.|순데의 말이죠.
+MAGNUS|Jeg har spurt. Han sa ja.|물어봤어요. 허락했어요.
+INGER|Og Sander?|샌더는요?
+MAGNUS|Han kommer ut i morgen.|내일 나와요.
+INGER|Bra.|좋아요.
+MAGNUS|Han vil si farvel som Simen.|시멘으로서 작별 인사를 하고 싶어 해요.
+INGER|Det er lov.|그래도 돼요.
+MAGNUS|Han sa «Ingen fanfare».|"요란한 건 안 돼"라고 했어요.
+INGER|Han er smart.|똑똑하네요.
+## 장면 D — 밤
+SANDER|Det var min siste dag i dag.|오늘이 마지막 날이었어요.
+MAGNUS|Hvordan gikk det?|어땠어요?
+SANDER|Roger ga meg en kaffe.|로게르가 커피를 줬어요.
+MAGNUS|Igjen?|또요?
+SANDER|Igjen. Han sa «Ta vare på deg».|또요. "몸 챙겨"라고 했어요.
+MAGNUS|Han mistenkte ikke noe?|아무것도 의심하지 않았나요?
+SANDER|Nei. Han var bare snill.|아니요. 그냥 친절했어요.
+MAGNUS|Det gjør det vanskeligere.|그게 더 어렵게 하네요.
+SANDER|Ja.|네.
+MAGNUS|Du gjorde det bra.|잘했어요.
+SANDER|Jeg ble nesten tatt.|거의 들킬 뻔했죠.
+MAGNUS|Nesten.|거의요.
+SANDER|Det er forskjellen.|그게 차이죠.
+MAGNUS|Det er det.|맞아요.
+EMILIE|Pappa, sover Sander her i natt?|아빠, 샌더 오늘 밤 여기서 자?
+MAGNUS|Nei. Hos søsteren sin.|아니. 누나 집에서.
+EMILIE|Det er bra.|잘됐네.
+MAGNUS|Hvorfor?|왜?
+EMILIE|Fordi han trenger noen som kjenner ham.|그 사람을 아는 사람이 필요하니까.
+MAGNUS|Det har du rett i.|네 말이 맞아.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+#WORDS
+konsulenthonorar (et)|컨설팅 수수료|konsulenthonorar
+holding (en)|지주회사|Holding
+datterselskap (et)|자회사|datter
+styreprotokoll (en)|이사회 의사록|styreprotokollen
+leverandør (en)|공급업체|leverandør
+regnskap (et)|회계|regnskap
+mappe (en)|서류철|mappen
+sum (en)|금액|Summen
+forfalskning (en)|위조|forfalskning
+konklusjon (en)|결론|konklusjonen
+likhet (en)|유사성|likhetene
+formalitet (en)|형식|formalitet
+rettssak (en)|재판|rettssak
+bestyrer (en)|운영 책임자|bestyreren
+#GRAMMAR
+### 1. 사실과 의견
+- `Det er greit å tro. Ikke å skrive.` (턴 {T:Det er greit å tro}) — `tro`와 `skrive`의 구분.
+- `Det er en kommentar.` — 의견.
+
+### 2. 부정사의 사용
+- `Jeg trenger å spørre deg om noe.` (턴 {T:Jeg trenger å spørre deg}) — `trenge å`: ~할 필요가 있다.
+
+### 3. 선택 질문
+- `Er du her som sønn eller som journalist?` (턴 {T:som sønn eller som journalist}) — `som`: 자격.
+#EXPR
+Det er greit å tro. Ikke å skrive.|믿는 건 괜찮아요. 쓰는 건 안 돼요.|사실·의견 구분|Ikke å skrive
+Det er meningen.|그게 의도예요.|구조의 불투명성을 말할 때|Det er meningen
+Jeg har bare navnet mitt der.|이름만 올려 뒀을 뿐이에요.|형식적 책임을 말할 때|navnet mitt der
+Er du her som sønn eller som journalist?|아들로 왔니, 기자로 왔니?|이중 역할을 물을 때|som sønn eller som journalist
+Det er derfor jeg sier det rett ut.|그래서 솔직히 말하는 거예요.|단도직입적으로 말할 때|sier det rett ut
+Jeg kan ikke konkludere med forfalskning.|위조라고 결론지을 수는 없어요.|전문가의 한계를 말할 때|konkludere med
+Utenfor det man kan forvente ved tilfeldighet.|우연으로 기대할 범위를 벗어나요.|통계적 이상을 말할 때|ved tilfeldighet
+Ingen fanfare.|요란한 건 안 돼요.|조용히 끝내고 싶을 때|Ingen fanfare
+Ta vare på deg.|몸 챙겨.|작별할 때|Ta vare på deg
+Han trenger noen som kjenner ham.|그에겐 그를 아는 사람이 필요해요.|위로 방식을 말할 때|som kjenner ham
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er greit å tro. Ikke å skrive.`
+2. `Det er meningen.`
+3. `Ta vare på deg.`
+
+**바꿔 말하기**
+- `Er du her som X eller som Y?` → 3문장.
+#NEXT
+8부 1화 「북쪽」 — 「Vindmøllene」 시작. 순록 방목지와 풍력 터빈 아래의 아침. 마그누스가 사미 지역으로 출장을 간다.
