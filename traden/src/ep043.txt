@@ -1,0 +1,209 @@
+#META
+part: 3부 「Systemet」
+num: 13
+title: 편집국 (Redaksjonen)
+cast: 인게르(INGER) · 마그누스(MAGNUS) · 소유주 대리인 올레 크리스티안 베르그(BERG) · 광고 책임자 시니 로스(SINI) · 토네(TONE) · 샌더(SANDER)
+situation: 금요일 아침. 인게르는 신문사 소유 그룹의 부사장 올레 크리스티안 베르그(54)와 광고 책임자 시니 로스(43)에게 호출된다. 컨설팅 업계 단체가 "기사 기조가 바뀌지 않으면 공동 광고 캠페인을 재검토한다"고 서한을 보냈다. 인게르는 출고 일정을 지키려 하고, 마그누스는 문 밖에서 기다리다 회의가 끝난 뒤 인게르와 복도에서 이야기한다.
+goal: ① 압력과 독립성 어휘 ② `skulle`/`ville`의 완곡 ③ 협상 어법 `la oss se på det`, `på den ene siden … på den andre siden` ④ 거절 표현
+phon: 임원 회의의 부드럽고 단정한 어조. 인게르는 한 문장마다 간격을 두며 낮춘다
+culture: 노르웨이 신문은 **Redaktørplakaten(편집인 선언)**에 따라 편집 독립이 명문화되어 있다. 소유주와 광고주가 내용에 개입하는 것은 윤리적으로 금지된다(턴 {T:redaktørplakaten}). **«Brann i sjela»** 같은 비유 대신 흔한 말로 **«det er en rød linje»**라 한다.
+#TURNS
+## 도입 — 복도
+MAGNUS|Inger. Hvorfor ringte Berg?|인게르. 베르그가 왜 전화했어요?
+INGER|Han vil ha et møte. Klokka ti. Hos ham.|회의를 원해요. 10시. 그의 사무실에서요.
+MAGNUS|Hvem er med?|누가 와요?
+INGER|Sini Ros fra annonse.|광고부 시니 로스요.
+MAGNUS|Det er ikke bra.|좋지 않네요.
+INGER|Nei.|네.
+MAGNUS|Skal jeg komme?|제가 갈까요?
+INGER|Nei. Du vil ikke like det. Du blir i huset.|아니요. 당신은 싫을 거예요. 건물에 있어요.
+MAGNUS|Jeg venter ved resepsjonen.|리셉션에서 기다릴게요.
+INGER|Du er sta.|고집이 세네요.
+MAGNUS|Jeg er lojal. Det er forskjellen.|충직한 거예요. 차이가 있죠.
+INGER|Det er ikke så stor forskjell.|큰 차이는 아니에요.
+MAGNUS|Det er det jeg liker med den.|그래서 좋아요.
+INGER|Greit. Ha med deg en bok.|좋아요. 책 하나 가져와요.
+MAGNUS|Jeg har alltid en bok.|항상 있어요.
+INGER|Jeg vet.|알아요.
+## 장면 A — 임원실
+BERG|Inger. Kom inn. Sett deg.|인게르. 들어와요. 앉아요.
+INGER|Takk.|감사해요.
+BERG|Dette er Sini. Hun har et brev hun vil dele.|이쪽은 시니예요. 공유하고 싶은 서한이 있어요.
+SINI|Vi har mottatt et brev fra Konsulentforeningen. Underskrevet av formannen og seks medlemmer.|컨설턴트 협회에서 서한을 받았어요. 회장과 회원 여섯 명이 서명했어요.
+INGER|Hva står det?|뭐라고 쓰여 있죠?
+SINI|«Foreningen er bekymret for den ensidige fremstillingen av rådgivningsbransjen i avisens siste dekning.»|"협회는 신문 최근 보도의 자문업계에 대한 일방적 묘사를 우려합니다."
+INGER|Ensidig?|일방적이라고요?
+SINI|Og så: «Foreningen vil revurdere deltakelse i den planlagte fellesannonsekampanjen dersom dekningen ikke endrer tone.»|그리고: "보도가 어조를 바꾸지 않으면 협회는 계획된 공동 광고 캠페인 참여를 재검토할 것입니다."
+INGER|Hvor mye er den verdt?|그 캠페인이 얼마죠?
+SINI|Fire millioner. Over to år.|400만 크로네예요. 2년간이요.
+INGER|Det er ikke ubetydelig.|무시할 수 없는 액수네요.
+BERG|Det er heller ikke avgjørende.|결정적이지도 않아요.
+INGER|Hvorfor har du kalt meg inn da?|그럼 왜 저를 부르셨죠?
+BERG|Fordi jeg vil ha en samtale. Ikke et ultimatum.|대화를 원해서요. 최후통첩이 아니라요.
+INGER|Du tenker at jeg skal tone det ned.|제가 수위를 낮추길 원하시는군요.
+BERG|Jeg tenker at vi bør se på balansen. På den ene siden har dere gjort fantastisk arbeid. På den andre siden er det en grense for hvor mange saker bransjen kan tåle.|균형을 살펴야 한다고 봐요. 한편으로는 훌륭한 작업을 했어요. 다른 한편으로 업계가 감당할 수 있는 기사 수엔 한계가 있죠.
+INGER|Hvem sier det?|누가 말하죠?
+BERG|Det er ikke et krav. Det er en observasjon.|요구가 아니에요. 관찰이에요.
+INGER|Observasjoner kan bli krav.|관찰이 요구가 될 수 있어요.
+BERG|Det er ikke noe jeg ønsker.|제가 바라는 건 아니에요.
+INGER|Redaktørplakaten sier at eier, annonsører og andre ikke kan påvirke innholdet.|편집인 선언은 소유주, 광고주 등이 내용에 영향을 줄 수 없다고 해요.
+BERG|Jeg vet hva redaktørplakaten sier.|편집인 선언이 뭐라고 하는지 알아요.
+INGER|Da vet du hva jeg svarer.|그럼 제가 뭐라고 답할지 아시겠네요.
+BERG|Jeg ønsker at du sier det i dine egne ord.|당신 말로 직접 듣고 싶군요.
+INGER|Jeg stopper ikke serien. Jeg endrer ikke tonen. Og jeg vil ikke vite hvem annonsørene er når jeg tar redaksjonelle beslutninger.|연재를 멈추지 않아요. 어조를 바꾸지 않아요. 그리고 편집상 결정을 할 때 광고주가 누구인지 알고 싶지 않아요.
+SINI|Det er jo ikke helt realistisk.|그건 현실적이지 않죠.
+INGER|Det er et ideal. Men det er et ideal vi har skrevet ned.|이상이죠. 하지만 우리가 글로 적어 둔 이상이에요.
+BERG|Inger. Jeg har ikke kalt deg inn for å krangle.|인게르. 다투려고 부른 게 아니에요.
+INGER|Jeg også. Jeg kom for å lytte.|저도요. 듣기 위해 왔어요.
+BERG|Og?|그래서요?
+INGER|Jeg har hørt. Det er en rød linje, Ole Christian.|들었어요. 이건 빨간 선이에요, 올레 크리스티안.
+BERG|Hvorfor «rød»?|왜 "빨간"이죠?
+INGER|Fordi det er den vi ikke krysser.|우리가 넘지 않는 선이니까요.
+## 장면 B — 논의
+SINI|Kan jeg si noe?|제가 말해도 될까요?
+BERG|Vær så god.|말해요.
+SINI|Jeg er ikke redaktør. Men jeg jobber med at avisen skal overleve. Jeg tror dere undervurderer hvor skjør annonseøkonomien er.|전 편집인이 아니에요. 하지만 신문이 살아남도록 일해요. 광고 경제가 얼마나 취약한지 과소평가하신다고 봐요.
+INGER|Jeg undervurderer den ikke. Jeg ser regnskapet hver måned.|과소평가하지 않아요. 매달 결산을 봐요.
+SINI|Så du vet at vi mistet tre annonsører i fjor.|그럼 작년에 광고주 세 곳을 잃은 건 아시죠.
+INGER|Etter Fjellvik-saken. Ja. Og så fikk vi 14 000 nye abonnenter.|펠비크 사건 뒤요. 맞아요. 그리고 신규 구독자 14,000명을 얻었죠.
+SINI|Det veier ikke opp.|상쇄가 안 돼요.
+INGER|Det gjør det faktisk. Abonnenter betaler året rundt. Annonser kommer og går.|사실은 돼요. 구독자는 1년 내내 내요. 광고는 오고 가요.
+SINI|Det er et lite tall å bygge en framtid på.|미래를 세우기엔 작은 숫자네요.
+INGER|Det er et stort tall å bygge troverdighet på.|신뢰를 세우기엔 큰 숫자예요.
+BERG|Dere to er faktisk enige.|두 분 사실은 같은 말씀이시네요.
+INGER|I hva?|뭐에서요?
+BERG|At tillit er den viktigste valutaen. Dere mener bare ulike ting med det.|신뢰가 가장 중요한 통화라는 것에서요. 다만 서로 다른 걸 뜻할 뿐이죠.
+INGER|Det er en pen formulering.|예쁜 표현이네요.
+BERG|Takk.|감사해요.
+INGER|Du får ikke lov å bruke den mot meg.|그 말을 저를 겨냥해 쓰시면 안 돼요.
+BERG|Jeg skal ikke.|안 쓸게요.
+SINI|Hva er det du ønsker fra oss?|저희에게 원하는 게 뭐죠?
+INGER|At dere svarer foreningen: «Redaksjonen er uavhengig. Vi beklager at de er bekymret. Vi vil gjerne bidra med faktainformasjon.»|협회에 이렇게 답해 주세요: "편집국은 독립적입니다. 우려하시는 점은 유감입니다. 사실 정보를 기꺼이 제공하겠습니다."
+SINI|Det er ikke et svar.|그건 답이 아니에요.
+INGER|Det er det eneste svaret jeg kan gi.|제가 줄 수 있는 유일한 답이에요.
+BERG|Jeg støtter det.|그 안을 지지해요.
+INGER|Hva?|뭐라고요?
+BERG|Jeg støtter det. Jeg ville bare høre deg si det.|지지해요. 당신이 말하는 걸 듣고 싶었을 뿐이에요.
+INGER|Hvorfor?|왜요?
+BERG|Fordi styret vil spørre. Og jeg vil kunne si: «Jeg spurte henne. Hun sa nei. Og hun hadde rett.»|이사회가 물을 거라서요. 그리고 "내가 물었다. 그녀는 아니라고 했다. 맞는 말이었다"라고 말하고 싶어서요.
+INGER|Du kunne ha sagt det uten å kalle meg inn.|저를 부르지 않고도 말할 수 있었잖아요.
+BERG|Nei. Det ville ikke vært sant.|아니요. 그건 사실이 아니게 되죠.
+INGER|Du er en snedig mann.|교활한 분이시네요.
+BERG|Jeg er en mann som skal stå til ansvar for en balanse.|전 재무제표에 책임져야 하는 사람이에요.
+INGER|Det er en forskjell.|차이가 있죠.
+BERG|Ikke så stor som du tror.|당신 생각만큼 크진 않아요.
+INGER|Ikke så liten som du håper.|당신이 바라는 만큼 작지도 않고요.
+## 장면 C — 복도
+MAGNUS|Det gikk bra?|잘 됐어요?
+INGER|Det gikk. Han støtter meg.|됐어요. 그가 저를 지지해요.
+MAGNUS|Er det sant?|정말요?
+INGER|Det er sant for i dag. I morgen vet jeg ikke.|오늘은요. 내일은 몰라요.
+MAGNUS|Hva vil du gjøre?|어떻게 할 거예요?
+INGER|Jeg vil publisere. Torsdag.|게재할 거예요. 목요일에요.
+MAGNUS|Torsdag?|목요일요?
+INGER|Det er om seks dager. Du har tid til å skrive og Tone har tid til å lese.|6일 뒤예요. 당신은 쓸 시간이, 토네는 읽을 시간이 있어요.
+MAGNUS|Hva med Lindeberg?|린데베르그는요?
+INGER|Vi sender spørsmålene i morgen. Han får en uke.|내일 질문을 보내요. 그는 일주일을 받아요.
+MAGNUS|Det er etter publiseringsdatoen.|게재일 이후네요.
+INGER|Da publiserer vi uten svar. Og vi skriver «han ble spurt, men besvarte ikke i tide».|그러면 답 없이 게재해요. "그에게 질문했으나 제때 답하지 않았다"고 써요.
+MAGNUS|Er det hardt?|가혹해요?
+INGER|Det er rettferdig. Jeg gir ham seks dager. Han hadde seks år.|공정해요. 6일을 줘요. 그에겐 6년이 있었어요.
+MAGNUS|Det er en av dine beste setninger.|당신의 최고의 문장 중 하나예요.
+INGER|Bruk den ikke i teksten.|글에 쓰지 마세요.
+MAGNUS|Jeg skal bruke den på et sted som ikke er teksten.|글이 아닌 곳에 쓸게요.
+INGER|Hvor?|어디요?
+MAGNUS|I hodet.|머릿속에요.
+INGER|Greit.|좋아요.
+MAGNUS|Du er sliten.|피곤해 보여요.
+INGER|Jeg er alltid sliten etter slike møter. De tar mer enn de gir.|이런 회의 뒤엔 늘 피곤해요. 주는 것보다 많이 가져가요.
+MAGNUS|Skal jeg hente kaffe?|커피 가져올까요?
+INGER|Hent to. Vi sitter her litt.|두 잔요. 잠깐 여기 앉죠.
+## 장면 D — 저녁
+TONE|Jeg har lest foreningens brev. De har faktisk et poeng.|협회의 서한을 읽었어요. 사실 일리가 있어요.
+MAGNUS|Hvilket?|무슨 점요?
+TONE|At ikke alle konsulenter er slik. Vi må være tydelige på at vi snakker om ett selskap og noen mønstre. Ikke en hel bransje.|모든 컨설턴트가 그런 건 아니라는 점요. 우리가 한 회사와 몇몇 패턴에 대해 말한다는 걸 분명히 해야 해요. 업계 전체가 아니라요.
+MAGNUS|Det har jeg tenkt på.|저도 생각했어요.
+TONE|Skriv det i ingressen.|서두에 쓰세요.
+MAGNUS|Jeg skal. Og i midten. Og i slutten.|그럴게요. 중간에도, 끝에도요.
+TONE|Det trenger du ikke. Én gang tydelig er nok.|그럴 필요 없어요. 분명하게 한 번이면 충분해요.
+MAGNUS|Ikke for dem som leser dårlig.|읽기 서투른 사람들에겐 아니에요.
+TONE|Du kan ikke skrive for dem.|그런 사람들을 위해 쓸 수는 없어요.
+MAGNUS|Men jeg kan skrive slik at de ikke kan misforstå.|하지만 오해할 수 없게 쓸 수는 있죠.
+TONE|Det er en høy ambisjon.|큰 야심이네요.
+MAGNUS|Det er min eneste.|제 유일한 야심이에요.
+SANDER|Jeg har et utkast til grafikken. Vil du se?|그래픽 초안이 있어요. 볼래요?
+MAGNUS|Gjerne.|좋아요.
+SANDER|Se. Fra «Voldene» til «sykehuset» til «NyYtelse». Tre linjer. Én trekant i midten.|보세요. "폴드 가족"에서 "병원"으로 "NyYtelse"로. 선 세 개. 가운데 삼각형 하나요.
+MAGNUS|«L&P».|"L&P".
+SANDER|Ja. Uten navn. Bare to bokstaver.|네. 이름 없이. 두 글자만요.
+MAGNUS|Det er elegant.|우아하네요.
+SANDER|Det er det beste jeg har laget.|제가 만든 최고예요.
+MAGNUS|Men vi trykker det med navnet hans i teksten.|하지만 글에선 그의 이름을 넣어요.
+SANDER|Ja. Når han har fått tid.|네. 그가 시간을 얻은 뒤에요.
+MAGNUS|Når han har fått tid.|그가 시간을 얻은 뒤에요.
+SANDER|Skal jeg lage en versjon uten navn også?|이름 없는 버전도 만들까요?
+MAGNUS|Ja. For sikkerhets skyld. Man vet aldri.|네. 만일을 위해서요. 모르는 일이니까요.
+#WORDS
+redaksjon (en)|편집국|Redaksjonen
+eier (en)|소유주|eier
+annonsør (en)|광고주|annonsørene
+konsulentforening (en)|컨설턴트 협회|Konsulentforeningen
+ensidig|일방적인|ensidige
+revurdere|재검토하다|revurdere
+fellesannonsekampanje (en)|공동 광고 캠페인|fellesannonsekampanjen
+ultimatum (et)|최후통첩|ultimatum
+redaktørplakat (en)|편집인 선언|redaktørplakaten
+undervurdere|과소평가하다|undervurderer
+skjør|취약한|skjør
+abonnent (en)|구독자|abonnenter
+troverdighet (en)|신뢰성|troverdighet
+valuta (en)|통화|valutaen
+snedig|교활한|snedig
+balanse (en)|균형|balansen
+ingress (en)|서두 요약문|ingressen
+ambisjon (en)|야심|ambisjon
+grafikk (en)|그래픽|grafikken
+trekant (en)|삼각형|trekant
+#GRAMMAR
+### 1. 협상 어법
+- `På den ene siden … på den andre siden …` (턴 {T:På den ene siden}) — 한편으로 …, 다른 한편으로 ….
+- `La oss se på det.` — 같이 살펴봅시다.
+- `Jeg vil gjerne ha en samtale. Ikke et ultimatum.` — 대화 vs 최후통첩.
+
+### 2. 완곡·거절
+- `Det er ikke et krav. Det er en observasjon.` — 요구가 아니라 관찰.
+- `Jeg stopper ikke serien.` — 단호한 거절 (현재형 미래).
+- `Det er en rød linje.` (턴 {T:Det er en rød linje}) — 넘지 않는 선.
+
+### 3. 비교 `ikke så … som …`
+- `Ikke så stor som du tror.` (턴 {T:Ikke så stor som du tror}) — 네 생각만큼 크지 않다.
+- `Ikke så liten som du håper.` — 네가 바라는 만큼 작지 않다.
+- 짝을 이루는 대구로 팽팽한 합의를 연출한다.
+
+### 4. 편집·윤리 용어
+- `redaktørplakaten`, `ingress`, `kildekritikk`, `redaksjonell uavhengighet`.
+- `Han ble spurt, men besvarte ikke i tide.` — 기사 속 정형 문장.
+#EXPR
+Du er sta. – Jeg er lojal.|고집이 세네요. – 충직한 거예요.|동료애를 농담으로 말할 때|Jeg er lojal
+Det er ikke et krav. Det er en observasjon.|요구가 아니라 관찰이에요.|압력을 완곡히 표현할 때|en observasjon
+Observasjoner kan bli krav.|관찰이 요구가 될 수 있어요.|암묵적 압력을 지적할 때|bli krav
+Jeg stopper ikke serien.|연재를 멈추지 않아요.|단호한 거절|stopper ikke serien
+Det er en rød linje.|이건 빨간 선이에요.|넘지 않을 선을 말할 때|rød linje
+Det er et ideal vi har skrevet ned.|우리가 글로 적어 둔 이상이에요.|규범을 방어할 때|skrevet ned
+Det veier ikke opp.|상쇄가 안 돼요.|이해득실을 따질 때|veier ikke opp
+Tillit er den viktigste valutaen.|신뢰가 가장 중요한 통화예요.|언론의 가치를 말할 때|viktigste valutaen
+Jeg ville bare høre deg si det.|당신이 말하는 걸 듣고 싶었을 뿐이에요.|상사의 의도를 밝힐 때|høre deg si det
+Han hadde seks år.|그에겐 6년이 있었어요.|공정성을 설명할 때|seks år
+De tar mer enn de gir.|주는 것보다 많이 가져가요.|소모적인 일을 말할 때|tar mer enn de gir
+Én gang tydelig er nok.|분명하게 한 번이면 충분해요.|글쓰기 조언을 줄 때|Én gang tydelig
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er ikke et krav. Det er en observasjon.`
+2. `Jeg gir ham seks dager. Han hadde seks år.`
+3. `Ikke så stor som du tror. Ikke så liten som du håper.`
+
+**바꿔 말하기**
+- `På den ene siden …, på den andre siden …` → 3문장.
+- `Jeg stopper ikke … / Jeg endrer ikke …` → 각 2문장.
+#NEXT
+3부 14화 「보도」 — 목요일. 한 자문사가 복지·병원·아동 시스템에 모두 관여한다는 3부 보도가 나간다. 인쇄소에서 마지막 교정을 보는 마그누스, 그리고 발행 직후의 전화벨. 린데베르그의 첫 반응은 한 줄의 이메일이다.

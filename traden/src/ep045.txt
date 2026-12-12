@@ -1,0 +1,207 @@
+#META
+part: 3부 「Systemet」
+num: 15
+title: 반격 (Motangrepet)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 변호사 비그(WIIG) · 토르 아르네 라스무센(TOR ARNE) · 에밀리에(EMILIE) · 샌더(SANDER)
+situation: 게재 8일 뒤. 린데베르그 측 변호사 비그(48)가 편집국에 정식 서한을 보낸다: 정정, 사과, 손해배상 3,500만 크로네 청구, 14일 안에 응하지 않으면 소송. 토네와 인게르는 침착히 검토하고 마그누스는 서한을 소리 내어 읽으며 문장을 해부한다. 그날 밤 귀가한 마그누스는 자기 집 현관 앞 계단에서 낯선 남자를 만난다. 그는 이름을 말하지 않고 "친구의 안부"를 전한다. 에밀리에는 안에 있다. 3부 마무리.
+goal: ① 법적 서한 어법(krav, svarfrist, søksmål) ② 위협의 완곡 어법 ③ 가정법 `Hvis jeg var deg` ④ 긴장된 현관 대화
+phon: 토네의 평정한 법률 낭독. 현관 대화는 낮고 느리고 정중, 위협은 말이 아니라 말투로 전해진다
+culture: 노르웨이 명예훼손 소송은 드물지만 **injurieloven**과 **tvisteloven**으로 가능하고, 서한의 **«frist for tilsvar»(답변 기한)**은 보통 14일이다(턴 {T:Fjorten dager}). 언론은 **«SLAPP»**(공익 참여 방해 소송) 문제를 자주 논한다.
+#TURNS
+## 도입 — 서한
+INGER|Brevet kom i går. Rekommandert.|서한이 어제 왔어요. 등기로요.
+MAGNUS|Hvor tykt?|얼마나 두꺼워요?
+INGER|Tolv sider. Og vedlegg.|12쪽이에요. 첨부도 있고요.
+MAGNUS|Les høyt.|소리 내어 읽어요.
+TONE|Jeg gjør det. Jeg vil ikke at dere skal lese det selv første gang.|제가 읽을게요. 두 분이 처음부터 혼자 읽는 걸 원치 않아요.
+TONE|Fordi det er skrevet for å skremme. Og det virker mer når man leser alene.|겁을 주려고 쓴 글이라서요. 혼자 읽으면 더 효과가 있어요.
+TONE|«Til Hovedstadsposten AS, v/ redaktør Inger Moen. Vår klient, Fredrik Lindeberg, har gitt oss i oppdrag å rette følgende krav.»|"호베드스타스포스텐 AS 모엔 편집장 앞. 의뢰인 프레드리크 린데베르그가 다음 청구를 전하도록 저희에게 위임했습니다."
+INGER|Navnet på advokaten?|변호사 이름은요?
+TONE|Wiig. Fra Wiig & Strand. Et stort firma.|비그요. 비그 & 스트란 소속이에요. 큰 사무소예요.
+TONE|Jeg har møtt ham. Han er dyktig. Og dyr.|만난 적 있어요. 유능해요. 그리고 비싸고요.
+TONE|«Krav 1: Retting av ti uttalelser, som vi mener er faktisk uriktige.»|"청구 1: 사실과 다르다고 보는 진술 열 건의 정정."
+TONE|Jeg har lest dem. Syv av dem er tolkninger. To er formuleringer som vi gjerne kan presisere. En er en reell feil.|읽어 봤어요. 일곱은 해석이에요. 둘은 우리가 기꺼이 정확히 할 수 있는 표현이고요. 하나는 실제 오류예요.
+INGER|En feil?|오류가 하나요?
+TONE|Vi skrev at han «ledet» designgruppen. Dokumentet sier at han «fasiliterte». Gunhild Aas bruker begge ordene.|우리는 그가 설계 그룹을 "이끌었다"고 썼어요. 문서엔 "진행했다"고 돼 있고요. 군힐 오스는 두 단어를 다 써요.
+MAGNUS|Det kan vi rette.|정정할 수 있어요.
+TONE|Ja. Det skal vi.|네. 해야죠.
+## 장면 A — 청구 목록
+TONE|«Krav 2: Offentlig unnskyldning på forsiden i tre påfølgende dager.»|"청구 2: 1면에 3일 연속 공개 사과."
+INGER|Det kommer vi ikke til å gjøre.|그건 하지 않을 거예요.
+TONE|Nei. «Krav 3: Erstatning for økonomisk tap og tort og svie. 35 millioner kroner.»|네. "청구 3: 경제적 손실과 정신적 고통에 대한 배상. 3,500만 크로네."
+TONE|Det er et tall som skal skremme. Det er ikke et tall som skal vinne.|겁주려는 숫자예요. 이기려는 숫자는 아니에요.
+INGER|Er det sannsynlig at de får det?|받을 가능성이 있나요?
+TONE|Nei. Praksis i Norge er nærmere hundre tusen.|아니요. 노르웨이 판례는 10만 크로네 안팎이에요.
+TONE|Et godt resultat for ham ville være femti.|그에게 좋은 결과는 5만이에요.
+MAGNUS|Så hva er hensikten?|그럼 목적이 뭐죠?
+TONE|At vi skal bruke penger og tid. At vi skal bli redde. At andre aviser skal se det.|우리가 돈과 시간을 쓰게 하려는 거예요. 우리가 겁먹게 하려는 거고요. 다른 신문들이 보게 하려는 거예요.
+TONE|SLAPP. Strategic Lawsuit Against Public Participation.|SLAPP. 공익 참여를 막는 전략 소송이에요.
+INGER|Vi sier ikke det ordet i avisen.|그 단어는 신문에서 쓰지 않아요.
+TONE|Ikke ennå. Men vi kan notere det.|아직은요. 하지만 적어 둘 수는 있죠.
+MAGNUS|Hva er fristen?|기한은요?
+TONE|Fjorten dager til å svare.|답변까지 14일이에요.
+INGER|Hva svarer vi?|뭐라고 답하죠?
+TONE|Tre ting. Vi retter de to formuleringene og den ene feilen. Vi avviser resten. Og vi ber om en detaljert redegjørelse for hver av de syv «tolkningene».|세 가지요. 두 표현과 한 오류는 정정해요. 나머지는 거절하고요. 그리고 일곱 "해석" 각각에 대한 상세한 설명을 요구해요.
+MAGNUS|Det er bra.|좋네요.
+TONE|Det er standard.|표준적이에요.
+INGER|Hva koster det oss?|비용은요?
+TONE|Mellom 800 tusen og 1,5 million hvis det går til retten.|재판까지 가면 80만에서 150만 크로네예요.
+INGER|Eieren betaler?|소유주가 내나요?
+TONE|Jeg har spurt Berg. Han sa «vi ordner det».|베르그에게 물었어요. "우리가 처리한다"고 했어요.
+MAGNUS|Jeg vil si noe.|한 가지 말하고 싶어요.
+MAGNUS|Jeg er ikke redd. Men jeg er sliten.|겁나지 않아요. 하지만 피곤해요.
+INGER|Det er forskjellen mellom dem som holder ut og dem som stopper.|그게 버티는 사람과 멈추는 사람의 차이예요.
+INGER|At de som holder ut, er sliten. De som stopper, er redde.|버티는 사람은 피곤하고, 멈추는 사람은 두려워한다는 뜻이에요.
+## 장면 B — 현관
+MAGNUS|God kveld.|안녕하세요.
+TOR ARNE|God kveld. Magnus Halvorsen?|안녕하세요. 마그누스 할보르센 씨?
+MAGNUS|Ja. Hva kan jeg hjelpe deg med?|네. 무엇을 도와드릴까요?
+TOR ARNE|Ingenting. Jeg skulle bare hilse.|아무것도요. 인사만 하러 왔어요.
+MAGNUS|Hvem er du?|누구시죠?
+MAGNUS|Hvilken venn?|어느 친구요?
+TOR ARNE|En som setter pris på det dere gjør. Og ønsker å være sikker på at dere gjør det forsiktig.|여러분이 하는 일을 높이 평가하는 사람이에요. 그리고 신중하게 하는지 확인하고 싶어 해요.
+TOR ARNE|Ja. Dere har en god familie. Det er viktig å tenke på.|네. 좋은 가족이 있으시죠. 생각해 둘 만한 일이에요.
+MAGNUS|Hva sa du?|뭐라고 하셨죠?
+TOR ARNE|Jeg sa at dere har en god avis. Dere har bra folk.|좋은 신문을 갖고 있다고 했어요. 훌륭한 사람들이 있다고요.
+MAGNUS|Du sa «familie».|"가족"이라고 하셨어요.
+TOR ARNE|Du hørte feil.|잘못 들으셨어요.
+MAGNUS|Jeg hører aldri feil.|저는 잘못 듣지 않아요.
+TOR ARNE|Da må jeg være tydeligere i fremtiden.|그럼 앞으로는 더 분명하게 말해야겠네요.
+MAGNUS|Jeg kommer til å skrive ned dette.|이걸 적어 둘 거예요.
+TOR ARNE|Det er din rett. Det er også din plikt, tror jeg.|당신의 권리죠. 의무이기도 할 거고요.
+MAGNUS|Jeg kommer til å ringe politiet.|경찰에 전화할 거예요.
+TOR ARNE|Hvis jeg var deg, ville jeg gjøre det i morgen. Det er sent.|제가 당신이라면 내일 하겠어요. 늦었잖아요.
+MAGNUS|Du er veldig rolig.|아주 차분하시네요.
+TOR ARNE|Jeg har lang erfaring.|경험이 많아서요.
+TOR ARNE|Med å snakke med folk.|사람들과 이야기하는 거요.
+MAGNUS|Jeg har også lang erfaring.|저도 경험이 많아요.
+TOR ARNE|Det har jeg hørt.|그렇게 들었어요.
+MAGNUS|Ha en fin kveld.|좋은 밤 되세요.
+TOR ARNE|Det samme. Og hils datteren din.|당신도요. 그리고 따님에게 안부 전해 주세요.
+MAGNUS|Hva?|뭐라고요?
+TOR ARNE|Det er en vennlig hilsen. Bare det.|친절한 인사예요. 그뿐이에요.
+## 장면 C — 안에서
+EMILIE|Pappa? Hvem var det?|아빠? 누구였어?
+MAGNUS|Ingen.|아무도 아니야.
+EMILIE|Du ser bleik ut.|얼굴이 창백해.
+MAGNUS|Det er kaldt ute.|밖이 추워서.
+EMILIE|Jeg er seksten. Ikke seks.|난 열여섯이야. 여섯 살이 아니고.
+MAGNUS|Jeg vet.|알아.
+EMILIE|Hvem var det?|누구였어?
+MAGNUS|En mann. Han ville ha meg til å tenke meg om.|어떤 남자. 내가 다시 생각하게 하려고 했어.
+EMILIE|Er det en trussel?|위협이야?
+MAGNUS|Det var ment som en. Og formulert slik at det ikke er det.|위협으로 의도된 거야. 그리고 위협이 아닌 것처럼 표현됐지.
+EMILIE|Skal du ringe politiet?|경찰에 전화할 거야?
+MAGNUS|I morgen. Først vil jeg skrive ned alt jeg husker.|내일. 먼저 기억나는 걸 전부 적고 싶어.
+EMILIE|Jeg hjelper deg.|내가 도울게.
+MAGNUS|Nei. Du er ikke en del av dette.|아니. 넌 이 일의 일부가 아니야.
+EMILIE|Jo. Han nevnte meg, ikke sant?|아니, 맞아. 그가 날 언급했지, 그렇지?
+MAGNUS|Hvordan vet du det?|어떻게 알아?
+EMILIE|Du ser slik ut når du er redd for meg.|아빠가 날 걱정할 때 그런 얼굴이야.
+MAGNUS|Beklager.|미안해.
+EMILIE|Det er ikke noe å beklage. Jeg vil bare at du forteller meg.|사과할 일 아니야. 그냥 말해 주면 좋겠어.
+MAGNUS|Han sa «hils datteren din».|"따님에게 안부 전해 주세요"라고 했어.
+EMILIE|Det var alt?|그게 다야?
+MAGNUS|Det var alt.|그게 다였어.
+EMILIE|Da hilser jeg tilbake. «Hei, fremmede herre.»|그럼 나도 인사할게. "안녕, 낯선 아저씨."
+MAGNUS|Emilie.|에밀리에.
+EMILIE|Jeg tuller. Men jeg vil ikke være redd.|농담이야. 하지만 겁먹고 싶지 않아.
+MAGNUS|Du skal ikke være det.|그럴 필요 없어.
+EMILIE|Så lenge du heller ikke er det.|아빠도 그렇지 않다면.
+EMILIE|Da skriver vi det ned. Sammen.|그럼 함께 적어 두자.
+MAGNUS|Sammen.|함께.
+## 장면 D — 편집국
+SANDER|Magnus. Er du ok?|마그누스. 괜찮아요?
+MAGNUS|Jeg har det fint.|괜찮아요.
+SANDER|Inger fortalte meg. Jeg ble så sint.|인게르가 얘기해 줬어요. 너무 화났어요.
+MAGNUS|Ikke vær det. Det er hva han vil.|화내지 마요. 그게 그가 원하는 거예요.
+SANDER|Hva vil du at jeg skal gjøre?|제가 뭘 하길 원해요?
+MAGNUS|Finn ut hvem han er.|그가 누군지 알아내요.
+SANDER|Har du et bilde?|사진 있어요?
+MAGNUS|Emilie tok et. Fra vinduet. Uten at han så det.|에밀리에가 찍었어요. 창문에서요. 그가 모르게요.
+SANDER|Tok hun et bilde?|그 애가 사진을 찍었다고요?
+MAGNUS|Hun er min datter.|제 딸이니까요.
+SANDER|Du har oppdratt en reporter.|기자를 키우셨네요.
+MAGNUS|Jeg har oppdratt et vitne.|증인을 키웠죠.
+SANDER|Jeg sender bildet til noen jeg kjenner. De har tilgang til registre.|아는 사람에게 사진을 보낼게요. 등록부에 접근할 수 있어요.
+MAGNUS|Ikke ulovlig.|불법은 안 돼요.
+SANDER|Aldri.|절대요.
+MAGNUS|Vi gjør alt riktig. Det er vår eneste fordel.|우린 모든 걸 옳게 해요. 그게 우리의 유일한 이점이에요.
+SANDER|Det er en stor en.|큰 이점이에요.
+INGER|Magnus. Politiet er varslet. Tone har skrevet anmeldelsen.|마그누스. 경찰에 알렸어요. 토네가 고소장을 썼어요.
+MAGNUS|Takk.|고마워요.
+INGER|Ikke takk meg. Gå hjem. Ta Emilie med deg et annet sted noen dager.|제게 고마워하지 마요. 집에 가요. 며칠 에밀리에와 다른 곳에 있어요.
+MAGNUS|Hvor?|어디로요?
+INGER|Hos meg. Jeg har et gjesterom.|제 집이요. 손님방이 있어요.
+MAGNUS|Det er for mye.|너무 과해요.
+INGER|Det er ikke for mye. Det er akkurat nok.|과하지 않아요. 딱 맞아요.
+MAGNUS|Takk.|감사해요.
+INGER|Og så snakker vi om neste serie.|그리고 다음 연재 얘기를 해요.
+MAGNUS|Allerede?|벌써요?
+INGER|Ingen tid å miste. Strøm. Priser. Vinter. Noen sa det er en historie om penger som forsvinner.|낭비할 시간이 없어요. 전기. 가격. 겨울. 누군가 돈이 사라지는 이야기라고 하더군요.
+MAGNUS|Det er alltid det.|언제나 그렇죠.
+INGER|Ja. Men denne gangen kommer du ikke til å jobbe som deg selv.|네. 하지만 이번엔 자기 자신으로 일하지 않을 거예요.
+MAGNUS|Hva mener du?|무슨 뜻이에요?
+INGER|Vi snakker i morgen.|내일 얘기해요.
+#WORDS
+rekommandert|등기의|Rekommandert
+vedlegg (et)|첨부|vedlegg
+oppdrag (et)|위임, 임무|oppdrag
+uttalelse (en)|진술|uttalelser
+uriktig|부정확한|uriktige
+påfølgende|연속하는|påfølgende
+tort og svie|정신적 고통|tort og svie
+hensikt (en)|목적|hensikten
+avvise|거절하다|avviser
+redegjørelse (en)|설명서|redegjørelse
+anmeldelse (en)|고소장, 신고|anmeldelsen
+bleik|창백한|bleik
+fremmed|낯선|fremmede
+vitne (et)|증인|vitne
+register (et)|등록부|registre
+gjesterom (et)|손님방|gjesterom
+oppdra|키우다|oppdratt
+formulere|표현하다|formulert
+trussel (en)|위협|trussel
+#GRAMMAR
+### 1. 법적 서한 어법
+- `Retting av ti uttalelser` — 열 건 진술의 정정.
+- `Offentlig unnskyldning` — 공개 사과.
+- `Fjorten dager til å svare.` (턴 {T:Fjorten dager til å svare}) — 답변 기한 14일.
+- `Vi avviser resten.` — 나머지는 거절한다.
+
+### 2. 가정법 `Hvis jeg var deg`
+- `Hvis jeg var deg, ville jeg gjøre det i morgen.` (턴 {T:Hvis jeg var deg}) — 제가 당신이라면.
+- 현실과 다른 현재 가정: `var`, `ville`.
+
+### 3. 위협의 완곡 어법
+- `Dere har en god familie. Det er viktig å tenke på.` — 문장 자체엔 협박이 없지만 맥락이 만든다.
+- 반박: `Du sa «familie».` — 말한 그대로를 인용한다.
+- `Jeg hører aldri feil.` — 내 청력은 틀리지 않는다.
+
+### 4. `ikke X, men Y`
+- `Jeg er ikke redd. Men jeg er sliten.` (턴 {T:Jeg er ikke redd. Men jeg er sliten}) — X가 아니라 Y.
+- `Jeg er seksten. Ikke seks.` — 대조.
+#EXPR
+Det er skrevet for å skremme.|겁주려고 쓴 거예요.|서한의 의도를 말할 때|skrevet for å skremme
+Dyktig. Og dyr.|유능해요. 그리고 비싸요.|변호사를 평할 때|Og dyr
+Et tall som skal skremme. Ikke vinne.|겁주려는 숫자지 이기려는 숫자가 아니에요.|청구액을 평할 때|skal skremme
+Vi avviser resten.|나머지는 거절해요.|답변 방침을 말할 때|avviser resten
+De som holder ut, er sliten.|버티는 사람은 피곤해요.|끈기를 말할 때|holder ut
+Du sa «familie».|"가족"이라고 하셨어요.|말을 따져 물을 때|Du sa
+Du hørte feil.|잘못 들으셨어요.|부인할 때|hørte feil
+Hvis jeg var deg, ville jeg gjøre det i morgen.|제가 당신이라면 내일 하겠어요.|조언으로 위장한 압박|Hvis jeg var deg
+Jeg er seksten. Ikke seks.|난 열여섯이야. 여섯이 아니고.|어른 취급을 요구할 때|Ikke seks
+Vi gjør alt riktig. Det er vår eneste fordel.|우린 모든 걸 옳게 해요. 그게 우리의 유일한 이점이에요.|원칙을 지킬 때|eneste fordel
+Ingen tid å miste.|낭비할 시간이 없어요.|다음 일로 넘어갈 때|tid å miste
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Hvis jeg var deg, ville jeg gjøre det i morgen.`
+2. `Det er et tall som skal skremme. Ikke et tall som skal vinne.`
+3. `Vi gjør alt riktig. Det er vår eneste fordel.`
+
+**바꿔 말하기**
+- `Hvis jeg var deg, ville jeg …` → 3문장.
+- `Jeg er ikke X, men Y.` → 3문장.
+#NEXT
+4부 「Strømmen」 1화 — 전기·양식업·로비. 오슬로의 겨울, 가계의 전기요금 고지서가 폭증하고, 마그누스는 신변 보호 속에서 새 연재를 준비한다. 4부는 잠입 취재를 포함한다. (3부 끝)
