@@ -245,3 +245,7 @@
 - 146: 12/9 시청: Olav가 출입증 철회, Lucía(이사벨 딸 24세)·Camila 초대(«가족의 손님»); Tunje 정직; Bjarne가 «외부 보안» 조끼로 등장, Magnus 목소리 «mamma» 기억.
 - 147: 12/10: Emilie 선택해 동행(Nora 함께), Bjarne가 Emilie 이름 언급→Magnus 경고; 경찰 확인; 위원장: Isabel 불참, Lucía 대리 수상.
 - 148: 막간: Fredrik 거래 제안(소송 취하+Harald 면책↔마지막 기사 보류) → 시상식 끝까지만 연기, 자정 발행; Melbye «ingen kommentar»; Thea 합류.
+
+## ep149–150 (시리즈 완결)
+- 149: Lucía가 Isabel의 편지 낭독(«lærer»), 1분 침묵, Magnus 눈물; Lucía 부탁: «lærer»로 쓸 것; Bjarne 협박 건으로 경찰 연행; 자정 발행.
+- 150: 1면 «Prisen ble solgt før den ble gitt» / «Hun er lærer»; Økokrim 수사 개시, Wiig&Strand 소송 철회, Melbye 사임, L.P. 계약 2건 상실; Sander 불기소(henlagt); Magnus 데스크장 제안 거절 → 상설 탐사팀 «Tråden»; Emilie과 캐모마일, «Jeg har det fra deg.»

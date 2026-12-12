@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 14
+title: 침묵 (Stillheten)
+cast: 루시아(LUCÍA) · 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 카밀라(CAMILA) · 인게르(INGER) · 샌더(SANDER)
+situation: 루시아가 어머니의 편지를 읽고 1분간의 침묵을 청한다. 홀 전체가 조용해진다. 마그누스는 «우리가 쓰는 이유»를 다시 생각한다. 시상식 후 루시아가 «그녀를 교사라고 써 달라»고 부탁하고, 자정 직전 편집국에서 기사를 확정한다.
+goal: ① 연설·낭독 어휘 ② 침묵과 존엄 표현 ③ 부탁과 약속 ④ 마무리 확인 표현
+phon: 낮고 천천히, 의식의 격식
+culture: 노르웨이 의식에서는 **ett minutts stillhet**(1분 묵념)이 흔하다. 말없이 함께 서 있는 것이 가장 큰 존중의 표현으로 여겨진다(턴 {T:Ett minutts stillhet}).
+#TURNS
+## 도입 — 연단
+EMILIE|Pappa, hva sier hun?|아빠, 저분이 뭐라고 해?
+MAGNUS|Hun skal lese et brev.|편지를 읽을 거야.
+EMILIE|Fra moren?|어머니 편지?
+MAGNUS|Ja.|응.
+EMILIE|Er hun nervøs?|떨고 있어?
+MAGNUS|Du ser hendene hennes.|손을 봐.
+EMILIE|Ja.|응.
+MAGNUS|Hun holder dem stille.|손을 가만히 두고 있어.
+EMILIE|Det er det som er modig.|그게 용기야.
+## 장면 A — 연설
+LUCÍA|Mine damer og herrer.|신사 숙녀 여러분.
+LUCÍA|Jeg står her på vegne av min mor.|저는 어머니를 대신해 이 자리에 섰습니다.
+LUCÍA|Hun kan ikke være her. Jeg skal lese det hun skrev.|어머니는 오실 수 없습니다. 어머니가 쓴 글을 읽겠습니다.
+LUCÍA|«Kjære venner.»|"사랑하는 벗들에게."
+LUCÍA|«Jeg var lærer. Jeg er fortsatt lærer.»|"저는 교사였습니다. 지금도 교사입니다."
+LUCÍA|«Jeg underviste barn i å lese.»|"아이들에게 읽기를 가르쳤습니다."
+LUCÍA|«Jeg underviste dem i å si navnet sitt.»|"자기 이름을 말하는 법도 가르쳤습니다."
+LUCÍA|«Det var ikke farlig. Før.»|"그건 위험한 일이 아니었습니다. 예전에는."
+LUCÍA|«Så ble det farlig å si noens navn.»|"그러다 누군가의 이름을 말하는 것이 위험해졌습니다."
+LUCÍA|«Jeg sa dem likevel.»|"그래도 저는 말했습니다."
+LUCÍA|«Jeg satt i fengsel i fire år.»|"저는 사 년간 감옥에 있었습니다."
+LUCÍA|«Jeg savnet datteren min mer enn friheten.»|"자유보다 딸이 더 그리웠습니다."
+LUCÍA|«Jeg tenkte at hun ikke skulle vokse opp uten navn.»|"그 아이가 이름 없이 자라지 않길 바랐습니다."
+LUCÍA|«Hun vokste opp i et fremmed land. Hun lærte et nytt språk.»|"그 아이는 낯선 나라에서 자라 새 언어를 배웠습니다."
+LUCÍA|«Jeg vet ikke hvordan jeg kan takke dere.»|"어떻게 감사해야 할지 모르겠습니다."
+LUCÍA|«Prisen er ikke min.»|"이 상은 제 것이 아닙니다."
+LUCÍA|«Den tilhører dem som ikke fikk si navnet sitt.»|"자기 이름을 말하지 못한 사람들의 것입니다."
+LUCÍA|«Den tilhører lærerne. Den tilhører bøndene.»|"교사들의 것이고, 농민들의 것입니다."
+LUCÍA|«Den tilhører dem som sitter i cellene i natt.»|"오늘 밤 감방에 앉아 있는 이들의 것입니다."
+LUCÍA|«Jeg ber om én ting.»|"한 가지만 부탁드립니다."
+LUCÍA|«Ett minutts stillhet.»|"1분간의 침묵을."
+LUCÍA|«Ikke for meg. For dem.»|"저를 위해서가 아니라 그들을 위해서."
+LUCÍA|Jeg ber dere reise dere.|여러분, 일어나 주십시오.
+## 장면 B — 침묵
+(HALLEN)|(Hele salen reiser seg.)|(홀 전체가 일어선다.)
+EMILIE|(hvisker) Skal vi?|(속삭이며) 우리도?
+MAGNUS|(hvisker) Ja.|(속삭이며) 응.
+NORA|(hvisker) Kom.|(속삭이며) 일어나.
+(HALLEN)|(Stillhet.)|(침묵.)
+(HALLEN)|(Ingen beveger seg.)|(아무도 움직이지 않는다.)
+(HALLEN)|(Et barn hoster i bakre rad.)|(뒷줄에서 아이가 기침한다.)
+(HALLEN)|(Ingen snur seg.)|(아무도 돌아보지 않는다.)
+(HALLEN)|(Stillhet.)|(침묵.)
+MAGNUS|(tenker) Hvor mange navn har jeg skrevet?|(속으로) 내가 몇 개의 이름을 썼을까?
+MAGNUS|(tenker) Hvor mange har jeg latt være å skrive?|(속으로) 몇 개를 쓰지 않았을까?
+MAGNUS|(tenker) Gunborg ville ha navnet Odd.|(속으로) 군보르는 오드의 이름을 원했지.
+MAGNUS|(tenker) Lucía vil at moren skal være lærer.|(속으로) 루시아는 어머니가 교사로 적히길 원하지.
+MAGNUS|(tenker) Det er det vi gjør.|(속으로) 그게 우리가 하는 일이야.
+MAGNUS|(tenker) Vi skriver navnene som noen ville si.|(속으로) 누군가 말하고 싶어 한 이름을 쓰는 거야.
+(HALLEN)|(Stillhet.)|(침묵.)
+(HALLEN)|(Stillhet.)|(침묵.)
+EMILIE|(hvisker) Pappa.|(속삭이며) 아빠.
+MAGNUS|(hvisker) Ja?|(속삭이며) 응?
+EMILIE|(hvisker) Du gråter.|(속삭이며) 울고 있어.
+MAGNUS|(hvisker) Nei.|(속삭이며) 아니야.
+EMILIE|(hvisker) Jo.|(속삭이며) 맞아.
+MAGNUS|(hvisker) Litt.|(속삭이며) 조금.
+EMILIE|(hvisker) Det er greit.|(속삭이며) 괜찮아.
+(HALLEN)|(Stillhet.)|(침묵.)
+FORMANN|Takk. Vær så god å sette dere.|감사합니다. 앉으십시오.
+## 장면 C — 로비
+LUCÍA|Magnus.|마그누스.
+MAGNUS|Lucía.|루시아.
+LUCÍA|Takk for at du var her.|와 줘서 고마워요.
+MAGNUS|Det var en tale jeg aldri glemmer.|결코 잊지 못할 연설이었어요.
+LUCÍA|Mamma skrev den på tre netter.|어머니가 사흘 밤에 걸쳐 쓰셨어요.
+MAGNUS|Det merket jeg.|느껴졌어요.
+LUCÍA|Jeg vil be om noe.|부탁이 있어요.
+MAGNUS|Si.|말해요.
+LUCÍA|Når du skriver om henne.|그녀에 대해 쓸 때요.
+MAGNUS|Ja?|네?
+LUCÍA|Ikke skriv «opposisjonsleder».|"야권 지도자"라고 쓰지 말아 주세요.
+MAGNUS|Hva skal jeg skrive?|뭐라고 쓸까요?
+LUCÍA|Skriv «lærer».|"교사"라고 써 주세요.
+MAGNUS|Det skal jeg.|그렇게 할게요.
+LUCÍA|Det er det hun er.|그게 그녀의 본모습이에요.
+MAGNUS|Det er det hun er.|그게 그녀의 본모습이죠.
+CAMILA|Og Magnus.|그리고 마그누스.
+MAGNUS|Ja?|네?
+CAMILA|Hva er det du skal publisere i natt?|오늘 밤 뭘 낼 거예요?
+MAGNUS|Det som har skjedd rundt prisen. Ikke prisen selv.|상 주변에서 벌어진 일이에요. 상 자체가 아니라.
+CAMILA|Vil det skade henne?|그녀에게 해가 되나요?
+MAGNUS|Jeg tror ikke det.|그렇지 않을 거라 생각해요.
+CAMILA|Tror du?|생각이요?
+MAGNUS|Jeg skal gjøre alt jeg kan for at det ikke gjør det.|해가 되지 않게 모든 걸 하겠어요.
+CAMILA|Det er nok.|충분해요.
+LUCÍA|Takk.|고마워요.
+## 장면 D — 자정
+SANDER|Hvordan var det?|어땠어요?
+MAGNUS|Stille.|조용했어요.
+SANDER|Det høres fint ut.|좋았겠네요.
+MAGNUS|Det var det.|좋았어요.
+INGER|Er du klar?|준비됐어요?
+MAGNUS|Nesten.|거의요.
+INGER|Teksten?|기사는요?
+MAGNUS|Jeg har skrevet «lærer».|"교사"라고 썼어요.
+INGER|Bra.|좋아요.
+INGER|Bjarne er hentet inn til politiet.|비야르네는 경찰에 연행됐어요.
+MAGNUS|For hva?|무슨 이유로요?
+INGER|Trusler. Mot en mindreårig.|미성년자에 대한 협박이요.
+MAGNUS|Emilie.|에밀리.
+INGER|De har det på opptak.|녹음이 있어요.
+MAGNUS|Politiet?|경찰요?
+INGER|Jeg ba dem om å ta vare på det.|제가 보관하라고 부탁했어요.
+MAGNUS|Takk.|고마워요.
+INGER|Det var det minste.|최소한의 일이에요.
+MAGNUS|Det er ikke det minste.|최소한이 아니에요.
+INGER|Nei.|그렇죠.
+INGER|Publiserer vi?|발행할까요?
+MAGNUS|Det gjør vi.|해요.
+INGER|Klokka er tre minutter på tolv.|12시 3분 전이에요.
+MAGNUS|Da gjør vi det på slaget.|정각에 하죠.
+INGER|På slaget.|정각에요.
+JON ERIK|Jeg har lest ferdig teksten.|기사 다 읽었어요.
+MAGNUS|Og?|그래서요?
+JON ERIK|Den er riktig. Den er ikke pen. Men den er riktig.|정확해요. 예쁘진 않지만 정확해요.
+MAGNUS|Det er nok.|충분해요.
+TRINE|Alle kilder er sjekket.|모든 출처 확인했어요.
+HENNING|Alle lommebøker er sjekket.|모든 지갑 확인했어요.
+TOR ARNE|Alle sitater er sjekket.|모든 인용 확인했어요.
+SANDER|Og jeg har sjekket alt en gang til.|저는 한 번 더 확인했고요.
+MAGNUS|Du er pedant.|샌더는 꼼꼼쟁이네.
+SANDER|Jeg har lært av deg.|당신에게 배웠어요.
+INGER|Dere er alle pedanter.|다들 꼼꼼쟁이예요.
+INGER|Det er grunnen til at jeg ansatte dere.|그래서 여러분을 뽑았죠.
+MAGNUS|Skal du trykke?|누를래요?
+INGER|Nei. Det er ditt navn på saken.|아뇨. 기사에 당신 이름이 있잖아요.
+MAGNUS|Det er vårt.|우리 이름이에요.
+INGER|Da gjør vi det sammen.|그럼 같이 해요.
+MAGNUS|Hånd på musa.|마우스에 손 올려요.
+INGER|Hånd på musa.|마우스에 손 올렸어요.
+SANDER|Tre. To. Én.|셋, 둘, 하나.
+MAGNUS|Nå.|지금.
+INGER|Publisert.|게재됐어요.
+#WORDS
+tale (en)|연설|tale
+lærer (en)|교사|lærer
+fengsel (et)|감옥|fengsel
+celle (en)|감방|cellene
+stillhet (en)|침묵|stillhet
+hoste|기침하다|hoster
+reise seg|일어서다|reiser seg
+brev (et)|편지|brev
+navn (et)|이름|navnet
+tilhøre|~의 것이다|tilhører
+trussel (en)|협박|Trusler
+mindreårig|미성년의|mindreårig
+opptak (et)|녹음|opptak
+slag (et)|정각|slaget
+#GRAMMAR
+### 1. 소유 `tilhøre`
+- `Den tilhører dem som …` (턴 {T:Den tilhører}) — 소유.
+
+### 2. 정중한 요청
+- `Vær så god å sette dere.` (턴 {T:Vær så god å sette dere}) — 격식 요청.
+
+### 3. 과거와 현재의 대비
+- `Jeg var lærer. Jeg er fortsatt lærer.` (턴 {T:Jeg er fortsatt lærer}) — 대조.
+#EXPR
+Jeg ber om én ting.|한 가지만 부탁합니다.|연설에서 청할 때|Jeg ber om én ting
+Ett minutts stillhet.|1분간의 침묵.|추모에서|stillhet
+Det er det hun er.|그게 그녀의 본모습이에요.|존엄을 지킬 때|det hun er
+Jeg skal gjøre alt jeg kan.|할 수 있는 건 다 하겠어요.|약속할 때|alt jeg kan
+Det var det minste.|최소한의 일이에요.|겸손히 받을 때|det minste
+Da gjør vi det på slaget.|정각에 하죠.|시각을 확정할 때|på slaget
+Det er greit.|괜찮아.|우는 사람을 달랠 때|Det er greit
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg ber om én ting.`
+2. `Det er det hun er.`
+3. `Jeg skal gjøre alt jeg kan.`
+#NEXT
+10부 15화 「다음 날 아침」 — 조사 결과, 마그누스의 선택, 신문 1면. 이 시리즈의 마지막 화.
