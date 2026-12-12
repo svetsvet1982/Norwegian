@@ -1,0 +1,190 @@
+#META
+part: 5부 「Spionen」
+num: 8
+title: 체포 재구성 (Rekonstruksjonen)
+cast: 샌더(SANDER) · 마그누스(MAGNUS) · 토르 아르네(TOR ARNE) · 헬레(HELLE) · 인게르(INGER) · 토네(TONE)
+situation: 헬레의 허락을 받아 샌더가 크밤의 카메라 메모리카드와 4,312장 사진을 날짜별로 재구성한다. 영상통화로 헬레가 장소를 알려 준다. 체포 전날 사진 세 장이 지워져 있었고 샌더가 복구한다. 마지막 사진에는 헬레비크가 크밤에게 "과자 상자"를 건네는 장면과, 배경에 안테나를 단 차량이 찍혀 있다. 정보기관이 알고도 놔뒀는가?
+goal: ① 시간·날짜 재구성 어휘 ② 증거 처리의 조심스러운 어법 ③ `å gjenopprette` ④ 가설을 세우고 부수는 대화
+phon: 화면 앞에서의 낮은 속삭임, 날짜와 시간의 나열
+culture: 사진의 **EXIF 메타데이터**는 촬영 시각·장소를 담고 있어 보도 검증에 쓰이지만, 제보자의 동의 없이 사용하면 **personvern** 문제가 생긴다. 삭제된 파일의 복구는 소유자 동의가 있을 때만 합법적이다(턴 {T:samtykke}).
+#TURNS
+## 도입 — 영상통화
+SANDER|Er du på?|연결됐어요?
+HELLE|Jeg ser dere. Lyden er litt dårlig.|보여요. 소리가 좀 안 좋아요.
+MAGNUS|Helle, takk for at du ville dette.|헬레, 이렇게 해 줘서 고마워요.
+HELLE|Jeg ville ikke. Men jeg har ikke noe valg.|원하지 않았어요. 하지만 선택의 여지가 없어요.
+MAGNUS|Vi gjør det bare med ditt samtykke.|당신의 동의가 있을 때만 해요.
+HELLE|Jeg har skrevet under på papiret.|서류에 서명했어요.
+HELLE|Hva skal jeg gjøre?|제가 뭘 하면 되죠?
+SANDER|Fortell meg hva du ser. Jeg viser deg bilde for bilde.|뭐가 보이는지 말해 주세요. 한 장씩 보여 드릴게요.
+SANDER|Dette er 14. februar 2022.|2022년 2월 14일이에요.
+HELLE|Det er Odd Reidars bursdag. Han fotograferte en ørn.|오드 레이다르의 생일이에요. 독수리를 찍었어요.
+SANDER|Er det han?|이 사람이 그인가요?
+HELLE|Nei. Det er naboen. Han lånte kameraet.|아니요. 이웃이에요. 카메라를 빌렸어요.
+HELLE|Det er Anton.|안톤이에요.
+SANDER|Kjenner du ham?|아는 사람이에요?
+HELLE|Han kom noen ganger. På bærplukking. På fuglekurs.|가끔 왔어요. 열매 따기 때나, 새 관찰 모임에요.
+SANDER|Ofte?|자주요?
+HELLE|Hver sommer. Siden 2015.|매년 여름. 2015년부터요.
+MAGNUS|Du sa ikke det i Kirkenes.|키르케네스에선 그 말 안 했어요.
+HELLE|Du spurte ikke.|물으시지 않았잖아요.
+## 장면 A — 날짜
+SANDER|La oss lage en tidslinje.|타임라인을 만들어요.
+SANDER|2015: tre bilder med Anton.|2015년. 안톤이 나온 사진 세 장.
+SANDER|2016: seks.|2016년. 여섯 장.
+SANDER|2017: ti.|2017년. 열 장.
+SANDER|2023: ingen. Til februar i år.|2023년. 없어요. 올해 2월까지요.
+TOR ARNE|Hva skjedde i februar?|2월에 무슨 일이 있었죠?
+SANDER|Han dukker opp i sju bilder på ti dager.|열흘 동안 일곱 장에 나와요.
+SANDER|Nei.|아니요.
+MAGNUS|Helle, hva gjorde Odd Reidar i februar?|헬레, 2월에 오드 레이다르는 뭘 했어요?
+HELLE|Han var rastløs. Han sa at han hadde noe å gjøre.|안절부절못했어요. 할 일이 있다고 했어요.
+HELLE|Han sa det ikke. Han hadde en kasse.|말 안 했어요. 상자가 있었어요.
+MAGNUS|Hva slags kasse?|어떤 상자요?
+HELLE|En kjeksboks. Han bakte hver jul. Men dette var februar.|과자 상자요. 매년 크리스마스에 구웠잖아요. 그런데 2월이었어요.
+SANDER|Jeg har noe.|찾았어요.
+MAGNUS|Hva?|뭐요?
+SANDER|Tre bilder er slettet fra minnekortet.|메모리카드에서 사진 세 장이 지워졌어요.
+HELLE|Slettet?|지워졌다고요?
+SANDER|Fra 21. februar. Dagen før han ble tatt.|2월 21일이요. 체포되기 전날요.
+HELLE|Det kan ikke ha vært han.|그 사람이 한 게 아닐 거예요.
+SANDER|Hvorfor ikke?|왜요?
+HELLE|Han kunne ikke slette bilder. Han var elendig på teknologi.|사진 지울 줄 몰라요. 기술엔 젬병이었어요.
+SANDER|Så noen andre har slettet dem.|그럼 다른 누군가가 지웠네요.
+## 장면 B — 복구
+TONE|Før du gjør noe, jeg vil ha samtykket skriftlig.|뭘 하기 전에 서면 동의서가 필요해요.
+SANDER|Det har jeg.|있어요.
+TONE|Og at hun forstår at vi kan gjenopprette det.|그리고 복구할 수 있다는 걸 그녀가 이해하는 것도요.
+SANDER|Helle, vet du at jeg kan få tilbake de tre bildene?|헬레, 지워진 사진 세 장을 되살릴 수 있다는 걸 아세요?
+HELLE|Kan du det?|그럴 수 있나요?
+SANDER|Kanskje. Og da kan de være ting du ikke vil se.|아마도요. 그럼 보고 싶지 않은 것일 수도 있어요.
+HELLE|Jeg vil se.|보고 싶어요.
+SANDER|Du må ikke. Du kan si nei.|꼭 그럴 필요는 없어요. 아니라고 해도 돼요.
+HELLE|Han er min mann. Jeg skal se.|제 남편이에요. 볼게요.
+SANDER|Ok. Gi meg to minutter.|알겠어요. 2분만 주세요.
+SANDER|Jeg har det.|됐어요.
+SANDER|Tre bilder. Jeg viser dem nå.|세 장이에요. 지금 보여 드릴게요.
+SANDER|Det første: En parkeringsplass. Kveld.|첫 번째. 주차장. 저녁.
+MAGNUS|Hvor?|어디요?
+HELLE|Det er bak Kirkenes Hotell. Jeg kjenner igjen skiltet.|키르케네스 호텔 뒤예요. 간판을 알아보겠어요.
+SANDER|Det andre: To menn. Ved en bil.|두 번째. 남자 둘. 차 옆에요.
+HELLE|Det er Odd Reidar. Og Anton.|오드 레이다르예요. 그리고 안톤이고요.
+SANDER|Det tredje.|세 번째예요.
+SANDER|Anton gir Odd Reidar kassen.|안톤이 오드 레이다르에게 상자를 건네요.
+HELLE|Det er kjeksboksen hans.|그의 과자 상자예요.
+MAGNUS|Er du sikker?|확실해요?
+HELLE|Det er den med snødekte graner på lokket. Jeg ga ham den til jul i 2019.|뚜껑에 눈 덮인 전나무가 그려진 거요. 2019년 크리스마스에 제가 선물했어요.
+MAGNUS|Så Hellevik tok den.|그럼 헬레비크가 가져갔군요.
+HELLE|Eller Odd Reidar ga den til ham. Og så ga han den tilbake.|아니면 오드 레이다르가 줬고 다시 돌려줬거나요.
+TOR ARNE|Hva er det i bakgrunnen?|배경에 있는 건 뭐죠?
+SANDER|Hvor?|어디요?
+TOR ARNE|Bak bilen. Til høyre.|차 뒤요. 오른쪽에요.
+SANDER|Det er en annen bil. Mørk. Med noe på taket.|다른 차예요. 어두운 색. 지붕에 뭔가 있어요.
+TOR ARNE|En antenne.|안테나예요.
+TOR ARNE|Det er ikke en sivil bil.|민간 차량이 아니에요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+TOR ARNE|Jeg har sett den typen. Utenfor PSTs hovedkvarter.|이런 종류를 본 적 있어요. PST 본부 밖에서요.
+HELLE|Hva betyr det?|그게 무슨 뜻이죠?
+MAGNUS|Det betyr kanskje at noen så på.|누군가 지켜봤을 수 있다는 뜻이에요.
+HELLE|Så de visste?|그럼 그들이 알았다는 건가요?
+MAGNUS|Vi vet ikke.|모르겠어요.
+HELLE|De visste. Og de lot ham gå.|알았을 거예요. 그리고 그를 가게 놔뒀고요.
+MAGNUS|Det kan være noe annet.|다른 이유일 수도 있어요.
+HELLE|Hva?|뭐요?
+MAGNUS|Det vet jeg ikke ennå.|아직은 몰라요.
+## 장면 C — 가설
+INGER|Hva har dere?|뭘 가지고 있죠?
+MAGNUS|Tre gjenopprettede bilder. Dagen før.|복구한 사진 세 장요. 전날 거예요.
+INGER|Og hva viser de?|뭘 보여 주죠?
+MAGNUS|Hellevik gir kassen til Kvam. En mørk bil i bakgrunnen. Med en antenne.|헬레비크가 크밤에게 상자를 줘요. 배경에 안테나 달린 어두운 차요.
+INGER|Hvem har satt den teorien?|누가 그 가설을 세웠죠?
+MAGNUS|Tor Arne.|토르 아르네요.
+INGER|Er han sikker?|그는 확신하나요?
+TOR ARNE|Nei. Jeg er ikke sikker. Jeg sier at jeg har sett den typen.|아니요. 확신 못 해요. 이런 종류를 본 적이 있다고 말하는 거예요.
+INGER|Det er nok til å spørre. Ikke nok til å skrive.|묻기엔 충분해요. 쓰기엔 충분하지 않고요.
+TONE|Enig.|동의해요.
+INGER|Så hva er hypotesen?|그럼 가설이 뭐죠?
+MAGNUS|At Hellevik brukte Kvam som mellommann. Uten at Kvam visste.|헬레비크가 크밤을 중개인으로 이용했다는 거요. 크밤은 모르고요.
+INGER|Og PST visste.|그리고 PST는 알았고요.
+MAGNUS|Det er den andre delen.|그게 두 번째 부분이에요.
+INGER|Er det sannsynlig?|그럴듯해요?
+MAGNUS|Det er mulig. Det er ikke sannsynlig.|가능해요. 그럴듯하진 않아요.
+INGER|Hvorfor ikke?|왜요?
+MAGNUS|Fordi PST ikke har lov til å la en norsk statsborger gå i fellen.|PST는 노르웨이 국민이 함정에 걸리게 놔둘 수 없으니까요.
+TOR ARNE|Det har de gjort før.|전에 한 적이 있어요.
+INGER|Har de?|그래요?
+TOR ARNE|Det er derfor Ragnhild sluttet.|그래서 라그닐이 그만뒀어요.
+MAGNUS|Hun sa ikke det.|그녀는 그렇게 말 안 했어요.
+TOR ARNE|Hun sa «spør om bildene».|"사진에 대해 물어봐요"라고 했죠.
+INGER|Det var en hentydning.|암시였네요.
+TOR ARNE|Det var en gave.|선물이었어요.
+INGER|Hva gjør vi med dette?|이걸로 뭘 하죠?
+MAGNUS|Vi publiserer ikke. Vi spør.|게재하지 않아요. 물어요.
+INGER|Hvem?|누구에게요?
+MAGNUS|PST. Offisielt. Skriftlig.|PST에요. 공식적으로. 서면으로.
+INGER|De kommer til å si ingenting.|그들은 아무 말도 안 할 거예요.
+MAGNUS|Ja. Og den måten de sier ingenting på, forteller oss mye.|네. 그리고 아무 말도 안 하는 방식이 우리에게 많은 걸 알려 줄 거예요.
+## 장면 D — 밤
+HELLE|Takk for at dere viste meg det.|보여 줘서 고마워요.
+MAGNUS|Hvordan har du det?|괜찮아요?
+HELLE|Jeg vet ikke. Jeg er lei meg. Og sint.|모르겠어요. 슬프고, 화가 나요.
+MAGNUS|Det er forståelig.|이해할 만해요.
+HELLE|Hvem skal jeg være sint på?|누구에게 화내야 하죠?
+MAGNUS|Det vet jeg ikke.|저도 몰라요.
+HELLE|Det er det verste.|그게 제일 괴로워요.
+MAGNUS|Jeg skal finne ut.|알아낼게요.
+HELLE|Kan du love det?|약속할 수 있어요?
+MAGNUS|Jeg kan love at jeg skal prøve.|노력하겠다는 약속은 할 수 있어요.
+HELLE|Det er nok. Den siste fortalte meg at alt ordnet seg.|그거면 충분해요. 마지막 사람은 다 잘될 거라고 했어요.
+MAGNUS|Hvem var det?|누구였어요?
+HELLE|Advokaten fra Oslo.|오슬로 변호사요.
+MAGNUS|Han kan ta feil.|그는 틀릴 수 있어요.
+HELLE|Det kan alle.|누구나 그렇죠.
+MAGNUS|Ja.|네.
+HELLE|God natt, Magnus.|잘 자요, 마그누스.
+MAGNUS|God natt, Helle.|잘 자요, 헬레.
+#WORDS
+minnekort (et)|메모리카드|minnekortet
+gjenopprette|복구하다|gjenopprette
+slette|삭제하다|slettet
+mellommann (en)|중개인|mellommann
+antenne (en)|안테나|antenne
+sivil|민간의|sivil
+hentydning (en)|암시|hentydning
+kjeksboks (en)|과자 상자|kjeksboks
+bærplukking (en)|열매 따기|bærplukking
+rastløs|안절부절못하는|rastløs
+skilt (et)|간판|skiltet
+hovedkvarter (et)|본부|hovedkvarter
+#GRAMMAR
+### 1. 날짜·빈도 서술
+- `Han dukker opp i sju bilder på ti dager.` (턴 {T:dukker opp}) — `dukke opp`: 나타나다. 빈도·기간 `på + 기간`.
+- `Hver sommer. Siden 2015.` — 반복과 시작점.
+
+### 2. 동의 확인
+- `Vi gjør det bare med ditt samtykke.` (턴 {T:bare med ditt samtykke}) — `bare med`: ~할 때만.
+
+### 3. 가설 말하기
+- `Det er mulig. Det er ikke sannsynlig.` (턴 {T:Det er mulig}) — 가능성과 개연성의 구분.
+#EXPR
+Du spurte ikke.|물으시지 않았잖아요.|말하지 않은 이유를 댈 때|Du spurte ikke
+Du kan si nei.|아니라고 해도 돼요.|상대의 선택권을 확인할 때|si nei
+Jeg skal se.|볼게요.|결의를 말할 때|Jeg skal se
+Det er ikke en sivil bil.|민간 차량이 아니에요.|관찰을 말할 때|sivil bil
+Det er nok til å spørre. Ikke nok til å skrive.|묻기엔 충분, 쓰기엔 불충분해요.|증거의 단계를 구분할 때|nok til å spørre
+Det er mulig. Det er ikke sannsynlig.|가능하지만 그럴듯하진 않아요.|가설을 평가할 때|ikke sannsynlig
+Vi publiserer ikke. Vi spør.|게재하지 않아요. 물어요.|다음 단계를 정할 때|Vi spør
+Det var en gave.|선물이었어요.|단서를 평가할 때|en gave
+Hvem skal jeg være sint på?|누구에게 화내야 하죠?|분노의 방향을 물을 때|sint på
+Det kan alle.|누구나 그래요.|위로할 때|kan alle
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er mulig. Det er ikke sannsynlig.`
+2. `Vi publiserer ikke. Vi spør.`
+3. `Det er nok til å spørre. Ikke nok til å skrive.`
+
+**바꿔 말하기**
+- `dukke opp` → 3문장.
+- `bare med + 명사` → 3문장.
+#NEXT
+5부 9화 「해킹」 — 국회 이메일 유출의 흔적. 샌더가 슬랙·이메일 로그에서 이상한 접속 기록을 보고, 토르 아르네의 옛 이메일에서도 같은 패턴이 나온다. 팀 안에 새는 곳이 있는가.

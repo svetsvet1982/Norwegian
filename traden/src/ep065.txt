@@ -1,0 +1,193 @@
+#META
+part: 5부 「Spionen」
+num: 5
+title: 단서 (Sporet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 토르 아르네(TOR ARNE) · 욘 에릭(JON ERIK) · 접수 직원 카트리네(KATRINE) · 연구원 안톤 헬레비크(ANTON) · 토네(TONE)
+situation: 샌더가 크밤의 사진 폴더(헬레가 준 인화본의 디지털 원본)를 분석하다 흥미로운 점을 발견한다. 북극 기술 연구소(NIP)의 연구원 안톤 헬레비크가 크밤의 조류 관찰 모임 사진에 자주 나온다. 그런데 헬레비크의 이력서와 공개 기록이 맞지 않는다. 마그누스와 토르 아르네는 연구소 공개 강연에 참석한다.
+goal: ① 서류 불일치 어휘 ② 현장 관찰의 조용한 어법 ③ `å stemme / å ikke stemme` ④ 가짜 신분을 의심하는 표현
+phon: 낮고 빠른 편집국 → 대학 강당의 조용한 어조
+culture: 노르웨이 박사 논문은 **NORA**, **Brage** 같은 공개 저장소에 올라가고, 기관·논문 기록은 공개 조회가 가능하다. 연구기관 보안 심사는 **adgangskontroll**과 **sikkerhetsklarering**으로 구분된다(턴 {T:adgangskontroll}).
+#TURNS
+## 도입 — 편집국
+SANDER|Jeg har sett gjennom alle bildene.|사진을 전부 훑어봤어요.
+MAGNUS|Hvor mange?|몇 장요?
+SANDER|Fire tusen tre hundre og tolv.|4,312장이요.
+MAGNUS|Han tok mange.|많이 찍었네요.
+SANDER|Han tok hver dag. Fra 2014.|2014년부터 매일 찍었어요.
+MAGNUS|Og?|그래서요?
+SANDER|Det er én mann som dukker opp i førtito av dem.|그중 마흔두 장에 같은 남자가 나와요.
+MAGNUS|Hvem?|누구요?
+SANDER|Jeg vet ikke. Men han har en felles ting: en blå jakke med logo.|모르겠어요. 하지만 공통점이 있어요. 로고가 박힌 파란 재킷요.
+MAGNUS|Hvilken logo?|무슨 로고요?
+SANDER|NIP. Nordisk Institutt for Polarteknologi.|NIP요. 북극기술연구소.
+MAGNUS|I Oslo?|오슬로에 있나요?
+SANDER|Hovedkontor i Oslo. Feltstasjon i Kirkenes.|본부는 오슬로, 현장 기지는 키르케네스예요.
+MAGNUS|Navn på ham?|그의 이름은요?
+SANDER|Jeg har funnet en. «Anton Hellevik», seniorforsker.|하나 찾았어요. "안톤 헬레비크", 선임 연구원이요.
+MAGNUS|Hvordan?|어떻게요?
+SANDER|Han er tagget i et bilde fra en konferanse.|학회 사진에 태그돼 있어요.
+SANDER|Men det er noe rart.|하지만 이상한 게 있어요.
+MAGNUS|Hva?|뭐요?
+SANDER|Det han sier på CV-en stemmer ikke.|이력서에 쓴 내용이 맞지 않아요.
+## 장면 A — 서류
+SANDER|Her står det: «Doktorgrad, NTNU, 2012».|여기 이렇게 쓰여 있어요. "박사 학위, NTNU, 2012".
+MAGNUS|Og?|그리고요?
+SANDER|Jeg har søkt i Brage og NORA. Ingen avhandling med hans navn.|브라게와 노라에서 검색했어요. 그 이름의 논문이 없어요.
+MAGNUS|Kanskje under et annet navn.|다른 이름으로 있을 수도요.
+SANDER|Jeg har søkt på varianter. «Hellevik, A.», «Anton Helle».|변형도 검색했어요. "Hellevik, A.", "Anton Helle".
+MAGNUS|Ingenting?|아무것도요?
+SANDER|Ingenting.|없어요.
+MAGNUS|Det kan være en feil i systemet.|시스템 오류일 수도 있죠.
+SANDER|Det kan være. Men jeg har et bedre eksempel.|그럴 수 있죠. 하지만 더 나은 예가 있어요.
+MAGNUS|Vis.|보여 줘요.
+SANDER|Hans første publikasjon er fra 2013. Medforfatter: en professor som døde i 2011.|그의 첫 논문은 2013년이에요. 공저자는 2011년에 죽은 교수고요.
+MAGNUS|Det er umulig.|그럴 수 없죠.
+SANDER|Eller en trykkfeil.|아니면 오타죠.
+MAGNUS|Hvor mange feil kan et menneske ha?|사람이 얼마나 많은 오류를 가질 수 있죠?
+SANDER|Jeg har talt syv.|일곱 개를 셌어요.
+SANDER|Syv kan ikke være tilfeldig.|일곱은 우연일 수 없어요.
+TOR ARNE|Hvor lenge har han jobbet der?|거기서 얼마나 일했죠?
+SANDER|Siden 2014.|2014년부터요.
+TOR ARNE|Og har han hatt tilgang til noe sensitivt?|그리고 민감한 시설에 접근 권한이 있었나요?
+SANDER|Jeg vet ikke. Men instituttet har et samarbeid med Forsvaret.|모르겠어요. 하지만 연구소는 군과 협력 관계가 있어요.
+TOR ARNE|Hva slags samarbeid?|어떤 협력이요?
+SANDER|Kald klima. Utstyr. Sensorer.|혹한 환경. 장비. 센서요.
+JON ERIK|Det er ikke bevis.|증거는 아니에요.
+TOR ARNE|Nei. Det er et spor.|네. 단서죠.
+JON ERIK|Det er et spor som kan lede til en fiktiv spion.|가공의 스파이로 이끌 수 있는 단서죠.
+TOR ARNE|Det er derfor vi ikke bruker ordet.|그래서 그 단어를 안 쓰는 거예요.
+## 장면 B — 강연
+TONE|Det holdes en åpen forelesning i dag. Klokka 17.|오늘 공개 강연이 열려요. 5시에요.
+MAGNUS|Hvem holder den?|누가 하죠?
+TONE|Hellevik. «Sensorer i arktiske omgivelser».|헬레비크요. "북극 환경에서의 센서".
+MAGNUS|Perfekt.|완벽하네요.
+TONE|Dere skal bare se. Ikke snakke med ham.|보기만 하세요. 그와 말하지 말고요.
+MAGNUS|Hvorfor ikke?|왜요?
+TONE|Fordi vi ikke har noe konkret. Hvis han skjønner det, forsvinner han.|구체적인 게 없으니까요. 알아채면 사라질 거예요.
+TOR ARNE|Skjønner.|알겠어요.
+KATRINE|Velkommen til NIP. Har dere meldt dere?|NIP에 오신 걸 환영합니다. 등록하셨나요?
+MAGNUS|Ja. Halvorsen og Rasmussen.|네. 할보르센과 라스무센요.
+KATRINE|Her. Navnelapper.|여기요. 이름표입니다.
+MAGNUS|Takk.|고마워요.
+KATRINE|Salen er til høyre. Foredraget starter om ti minutter.|강당은 오른쪽이에요. 강연은 10분 후 시작해요.
+TOR ARNE|Er det adgangskontroll her?|여긴 출입 통제가 있나요?
+KATRINE|Bare for laboratoriene. Ikke for forelesningene.|실험실에만 있어요. 강연에는 없고요.
+KATRINE|Vil dere ha kaffe?|커피 드릴까요?
+MAGNUS|Gjerne.|네.
+MAGNUS|Er det mange i dag?|오늘 많이 와요?
+KATRINE|Femti. Det er mer enn vanlig.|쉰 명이에요. 보통보다 많아요.
+TOR ARNE|Hvorfor?|왜요?
+KATRINE|Fordi folk er nysgjerrige etter nyhetene.|뉴스 때문에 궁금해해서요.
+MAGNUS|Hvilke nyheter?|무슨 뉴스요?
+KATRINE|Om mannen som ble pågrepet. Folk lurer på om det angår oss.|체포된 남자 말이에요. 우리와 관련 있는지 궁금해하는 거죠.
+MAGNUS|Gjør det?|관련 있나요?
+KATRINE|Nei. Vi er en forskningsinstitusjon.|아니요. 우린 연구 기관이에요.
+TOR ARNE|Det er jo klart.|그렇겠죠.
+ANTON|God ettermiddag. Mitt navn er Anton Hellevik.|좋은 오후입니다. 안톤 헬레비크입니다.
+ANTON|Jeg skal snakke om sensorer i ekstremt kalde miljøer.|극한 추위 환경의 센서에 대해 말씀드리겠습니다.
+ANTON|Det er en teknologi som blir stadig viktigere.|점점 중요해지는 기술입니다.
+ANTON|Fordi klimaet endrer seg. Og fordi grensene endrer seg.|기후가 변하고 국경이 변하기 때문입니다.
+MAGNUS|Han sa «grensene».|"국경"이라고 했어요.
+TOR ARNE|Han sa også «klimaet».|"기후"도 말했죠.
+## 장면 C — 질문
+ANTON|Er det noen spørsmål?|질문 있으신가요?
+MAGNUS|Ja. Magnus Halvorsen, journalist.|네. 마그누스 할보르센, 기자입니다.
+TOR ARNE|Hva gjør du?|뭐 하는 거예요?
+MAGNUS|Jeg stiller et uskyldig spørsmål.|순진한 질문을 하는 거예요.
+TONE|Jeg sa ikke å snakke.|말하지 말라고 했는데요.
+MAGNUS|Du sa ikke å stille spørsmål.|질문하지 말라고는 안 했어요.
+ANTON|Ja, vær så god.|네, 말씀하세요.
+MAGNUS|Hva er det største problemet med sensorer i kulde?|추위에서 센서의 가장 큰 문제가 뭡니까?
+ANTON|Batteriene. De dør i minus tretti.|배터리요. 영하 30도에서 죽어요.
+MAGNUS|Og hvordan løser dere det?|어떻게 해결하나요?
+ANTON|Vi bruker en type litiumcelle. Den er utviklet her.|리튬 전지를 씁니다. 여기서 개발했어요.
+MAGNUS|Er det noe dere deler med andre?|다른 곳과 공유하나요?
+ANTON|Hva mener du?|무슨 뜻이죠?
+MAGNUS|Med andre land. For eksempel i nord.|다른 나라와요. 예컨대 북쪽에서요.
+ANTON|Det er et åpent prosjekt. Dataene er offentlige.|공개 프로젝트예요. 데이터는 공개돼 있어요.
+MAGNUS|Takk.|고마워요.
+ANTON|Hvilken avis sa du?|어느 신문이라고 하셨죠?
+MAGNUS|Hovedstadsposten.|수도신문이요.
+ANTON|Jeg liker den.|좋아하는 신문이에요.
+MAGNUS|Det er hyggelig å høre.|듣기 좋네요.
+ANTON|Hils redaktøren.|편집장님께 안부 전해 주세요.
+MAGNUS|Det skal jeg gjøre.|전할게요.
+TOR ARNE|Han var rolig.|그는 침착했어요.
+MAGNUS|For rolig.|지나치게요.
+TOR ARNE|Det er ikke et bevis.|증거는 아니죠.
+MAGNUS|Nei. Men det er et mønster.|네. 하지만 패턴이죠.
+TOR ARNE|Alle har et mønster.|모두 패턴이 있죠.
+MAGNUS|Du siterer Snømannen.|《스노우맨》을 인용하네요.
+TOR ARNE|Det gjør alle som leser den.|읽은 사람은 다들 그래요.
+## 장면 D — 밤
+SANDER|Jeg har noe til.|하나 더 있어요.
+MAGNUS|Hva?|뭐죠?
+SANDER|Dagen før arrestasjonen krysset Hellevik grensen på Storskog. Til Russland.|체포 전날 헬레비크가 스토르스코그에서 국경을 넘었어요. 러시아로요.
+MAGNUS|Hvordan vet du det?|어떻게 알아요?
+SANDER|Det står i en åpen database for grensepassering.|공개된 국경 통과 데이터베이스에 있어요.
+MAGNUS|Er den virkelig åpen?|정말 공개돼 있나요?
+SANDER|Delvis. Du kan se antall kryssinger per dag. Ikke navn.|부분적으로요. 하루 통과 횟수는 볼 수 있어요. 이름은 아니고요.
+MAGNUS|Så hvordan vet du at det var ham?|그럼 그라는 건 어떻게 알죠?
+SANDER|Det er det jeg ikke vet. Men det var én kryssing fra Norge dagen før. Med en bil som er registrert på instituttet.|그게 제가 모르는 거예요. 하지만 전날 노르웨이에서 나간 통과가 한 건 있었어요. 연구소에 등록된 차량으로요.
+MAGNUS|Det er ikke nok.|충분하지 않네요.
+SANDER|Nei. Men det er noe.|네. 하지만 뭔가는 있어요.
+MAGNUS|Vi vil ikke publisere dette.|이건 게재하지 않아요.
+SANDER|Nei.|네.
+MAGNUS|Vi vil spørre.|우린 물어볼 거예요.
+SANDER|Hvem?|누구에게요?
+MAGNUS|Den eneste som kan svare. En som kjenner PST innenfra.|답할 수 있는 유일한 사람에게요. PST를 안에서 아는 사람요.
+TOR ARNE|Ragnhild Stran.|라그닐 스트란이죠.
+MAGNUS|Du kjenner henne?|아는 사람이에요?
+TOR ARNE|Det er hun jeg fortalte om. Hun lever.|제가 말한 그녀예요. 살아 있죠.
+MAGNUS|Hun var din kilde.|당신의 취재원이었군요.
+TOR ARNE|Ja.|네.
+MAGNUS|Vil hun snakke?|말할까요?
+TOR ARNE|Det er det jeg skal finne ut.|그걸 알아볼 거예요.
+#WORDS
+spor (et)|단서, 흔적|spor
+seniorforsker (en)|선임 연구원|seniorforsker
+doktorgrad (en)|박사 학위|Doktorgrad
+avhandling (en)|논문|avhandling
+medforfatter (en)|공저자|Medforfatter
+trykkfeil (en)|오타|trykkfeil
+tilfeldig|우연한|tilfeldig
+sensitiv|민감한|sensitivt
+foredrag (et)|강연|Foredraget
+navnelapp (en)|이름표|Navnelapper
+adgangskontroll (en)|출입 통제|adgangskontroll
+grensepassering (en)|국경 통과|grensepassering
+arrestasjon (en)|체포|arrestasjonen
+#GRAMMAR
+### 1. 서류 불일치 어법
+- `Det han sier på CV-en stemmer ikke.` (턴 {T:stemmer ikke}) — `å stemme`: 맞다/일치하다.
+- `Syv kan ikke være tilfeldig.` — 양상 조동사 + 부정.
+
+### 2. 소극적 발언 요령
+- `Dere skal bare se. Ikke snakke med ham.` (턴 {T:Dere skal bare se}) — `skal`의 지시적 용법.
+- `Jeg sa ikke å snakke.` / `Du sa ikke å stille spørsmål.` — 지시의 해석 다툼.
+
+### 3. `Det er derfor …`
+- `Det er derfor vi ikke bruker ordet.` (턴 {T:Det er derfor}) — 그래서 ~하는 것이다.
+#EXPR
+Det stemmer ikke.|맞지 않아요.|서류가 어긋날 때|stemmer ikke
+Syv kan ikke være tilfeldig.|일곱은 우연일 수 없어요.|패턴을 의심할 때|ikke være tilfeldig
+Det er ikke bevis. Det er et spor.|증거가 아니라 단서예요.|신중하게 구분할 때|et spor
+Det er derfor vi ikke bruker ordet.|그래서 그 단어를 안 쓰는 거예요.|원칙을 환기할 때|Det er derfor
+Dere skal bare se.|보기만 하세요.|역할을 제한할 때|bare se
+Jeg stiller et uskyldig spørsmål.|순진한 질문을 하는 거예요.|의도를 가릴 때|uskyldig spørsmål
+Jeg sa ikke å snakke.|말하지 말라고 안 했어요.|지시를 재해석할 때|sa ikke å snakke
+Det er det jeg ikke vet.|그게 제가 모르는 거예요.|한계를 짚을 때|jeg ikke vet
+Det er jo klart.|그야 당연하죠.|가볍게 수긍할 때|jo klart
+Det gjør alle som leser den.|읽은 사람은 다들 그래요.|공통점을 인정할 때|alle som leser
+Det er det jeg skal finne ut.|그걸 알아볼 거예요.|계획을 말할 때|skal finne ut
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det stemmer ikke.`
+2. `Det er ikke bevis. Det er et spor.`
+3. `Det er derfor vi ikke bruker ordet.`
+
+**바꿔 말하기**
+- `X stemmer (ikke) med Y.` → 3문장.
+- `Det er derfor …` → 3문장.
+#NEXT
+5부 6화 「대학」 — 신분 서류와 추천서의 허점. 샌더와 욘 에릭이 학위·추천서를 추적하고, 토르 아르네는 옛 취재원 스트란에게 첫 메시지를 보낸다.

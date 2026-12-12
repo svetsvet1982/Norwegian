@@ -1,0 +1,193 @@
+#META
+part: 5부 「Spionen」
+num: 9
+title: 해킹 (Innbruddet)
+cast: 샌더(SANDER) · 마그누스(MAGNUS) · 인게르(INGER) · 토르 아르네(TOR ARNE) · IT 담당 오이빈(ØYVIND) · 에밀리(EMILIE)
+situation: 텔레그램 채널에 위원회 비서실의 이메일 일부가 올라온다. 샌더가 로그를 비교하다 같은 피싱 서버가 편집국 이메일 계정 세 개에 접속을 시도한 흔적을 찾는다. 인게르의 계정은 이중 인증이 막아 줬지만, 스트란의 경고처럼 «Hellevik»가 포함된 메일은 열람됐을 가능성이 있다. 팀은 통신 방식을 바꾼다.
+goal: ① 보안 사고 어휘 ② 로그·접속 기록 설명 ③ `å bli utsatt for` 수동 구문 ④ 불안 속에서 침착한 지시 표현
+phon: 낮고 빠른 편집국, 기계음 사이로 이어지는 짧은 대화
+culture: 노르웨이 언론사는 **Kildevernet(취재원 보호)**를 법적으로 보장받지만 디지털 보안 사고에서는 무력해질 수 있다. 사고 시 **Datatilsynet**에 72시간 내 신고해야 하는 경우가 있다(턴 {T:Datatilsynet}).
+#TURNS
+## 도입 — 새벽
+SANDER|Inger, kan du komme?|인게르, 와 줄 수 있어요?
+INGER|Hva er det?|뭐죠?
+SANDER|Noe er lekket. Og noe prøvde å komme inn hos oss.|뭔가 유출됐어요. 그리고 뭔가 우리 쪽에 들어오려고 했어요.
+INGER|Hvor?|어디서요?
+SANDER|Det ene er en Telegram-kanal. Den har lagt ut e-poster fra sekretariatet til en komité.|하나는 텔레그램 채널이에요. 위원회 비서실 이메일을 올렸어요.
+INGER|Hvilken komité?|어느 위원회죠?
+SANDER|Utenriks- og forsvarskomiteen.|외교·국방 위원회요.
+INGER|Er det ekte?|진짜예요?
+SANDER|Jeg tror det. Overskriftene stemmer med offentlige saker.|그런 것 같아요. 제목들이 공개된 안건과 일치해요.
+INGER|Og det andre?|다른 건요?
+SANDER|Tre av våre kontoer har hatt innloggingsforsøk fra samme IP-adresse.|우리 계정 세 개에 같은 IP 주소에서 로그인 시도가 있었어요.
+INGER|Hvem?|누구 거죠?
+SANDER|Din. Magnus sin. Og Tor Arne sin.|당신 거요. 마그누스 거. 그리고 토르 아르네 거요.
+INGER|Når?|언제요?
+SANDER|Natt til i går. Mellom 02.14 og 02.31.|어젯밤 새벽요. 2시 14분에서 2시 31분 사이에요.
+INGER|Kom de inn?|들어왔나요?
+SANDER|Ikke hos deg. Du har tofaktor.|당신 건 아니에요. 이중 인증이 있죠.
+INGER|Og de andre?|다른 사람들은요?
+SANDER|Magnus har også. Tor Arne har ikke.|마그누스도 있어요. 토르 아르네는 없어요.
+INGER|Kom de inn hos Tor Arne?|토르 아르네 쪽엔 들어왔나요?
+SANDER|Jeg vet ikke ennå. Jeg tror det.|아직 몰라요. 들어왔을 것 같아요.
+## 장면 A — 로그
+SANDER|La meg vise deg.|보여 드릴게요.
+INGER|Vis.|보여 줘요.
+SANDER|Her er innloggingen. Den kommer fra et nettverk i Kaliningrad.|여기 로그인이에요. 칼리닌그라드 네트워크에서 와요.
+INGER|Det kan være en VPN.|VPN일 수도 있죠.
+SANDER|Det kan være. Men den samme IP-adressen står i loggen til komiteens sekretariat.|그럴 수 있죠. 하지만 위원회 비서실의 로그에도 같은 IP가 있어요.
+INGER|Samme?|같다고요?
+SANDER|Samme.|같아요.
+INGER|Da er det samme aktør.|그럼 같은 행위자네요.
+SANDER|Det er det jeg tror.|제 생각도 그래요.
+INGER|Er det statlig?|국가 소속이에요?
+SANDER|Jeg kan ikke vite det.|알 수 없어요.
+INGER|Hva er ditt beste anslag?|가장 나은 추정은요?
+SANDER|At det er kriminelle som selger tjenesten til noen.|범죄자들이 누군가에게 서비스를 파는 거라고요.
+INGER|Eller at det er staten selv.|아니면 국가 자체이거나요.
+SANDER|Eller det.|아니면 그거고요.
+ØYVIND|Hei. Jeg er Øyvind fra IT.|안녕하세요. IT의 오이빈입니다.
+INGER|Takk for at du kom.|와 줘서 고마워요.
+ØYVIND|Jeg har sett loggene. Det er alvorlig.|로그 봤어요. 심각합니다.
+INGER|Hva må vi gjøre?|어떻게 해야 하죠?
+ØYVIND|Bytte passord. Aktivere tofaktor på alle kontoer. Kutte tilgang for alle som ikke har det.|비밀번호 변경. 모든 계정에 이중 인증 적용. 없는 사람은 접속 차단.
+INGER|Alle?|전부요?
+ØYVIND|Alle. I dag.|전부요. 오늘요.
+INGER|Greit. Gjør det.|좋아요. 하세요.
+ØYVIND|Og jeg må melde til Datatilsynet innen 72 timer.|그리고 72시간 안에 정보보호감독청에 신고해야 해요.
+INGER|Er det plikt?|의무인가요?
+ØYVIND|Hvis personopplysninger er berørt. Det er de.|개인정보가 영향을 받았다면요. 받았어요.
+INGER|Gjør det også.|그것도 하세요.
+## 장면 B — 토르 아르네
+TOR ARNE|Jeg har hørt. Er det min konto?|들었어요. 제 계정이에요?
+SANDER|Ja. Du hadde ikke tofaktor.|네. 이중 인증이 없었어요.
+TOR ARNE|Jeg hadde det på den gamle. Ikke her.|옛 계정엔 있었어요. 여기엔 없었고요.
+SANDER|Ikke din feil. Vi skulle ha satt det opp.|당신 잘못이 아니에요. 우리가 설정해 줬어야 했어요.
+TOR ARNE|Jeg skulle ha spurt.|제가 물어봤어야 했어요.
+SANDER|La oss ikke bruke tid på skyld.|누구 탓인지 따지는 데 시간 쓰지 맙시다.
+TOR ARNE|Greit. Hva har de sett?|좋아요. 뭘 봤죠?
+SANDER|Det vet jeg ikke. Men du sendte én e-post med «Hellevik».|모르겠어요. 하지만 "헬레비크"가 들어간 이메일을 한 통 보내셨죠.
+TOR ARNE|Til Magnus.|마그누스에게요.
+SANDER|Ja.|네.
+TOR ARNE|Ragnhild sa det.|라그닐이 말했죠.
+SANDER|Hva?|뭐라고요?
+TOR ARNE|At vi hadde brukt «Hellevik» i en åpen e-post.|우리가 공개 이메일에 "헬레비크"를 썼다고요.
+SANDER|Hun visste.|그녀가 알았군요.
+TOR ARNE|Hun gjettet. Eller hun sa det som en advarsel.|추측했을 수도, 경고였을 수도요.
+SANDER|Eller de snakker sammen.|아니면 그들이 이야기하고 있거나요.
+TOR ARNE|Hvem?|누가요?
+SANDER|PST og hackerne.|PST와 해커들요.
+TOR ARNE|Det er ikke umulig.|불가능하진 않죠.
+SANDER|Hva mener du?|무슨 뜻이죠?
+TOR ARNE|At PST noen ganger lar en lekkasje skje. For å se hvem som lytter.|PST가 때로는 유출을 그냥 두기도 한다는 거요. 누가 듣는지 보려고요.
+SANDER|Det høres paranoid ut.|편집증처럼 들려요.
+TOR ARNE|Det er fag. Ikke paranoia.|전문이에요. 편집증이 아니고요.
+SANDER|Jeg tror deg. Men jeg liker det ikke.|믿어요. 하지만 마음에 안 들어요.
+TOR ARNE|Jeg også ikke.|저도요.
+MAGNUS|Hva skjer?|무슨 일이에요?
+SANDER|Magnus, vi har vært utsatt for et innbruddsforsøk.|마그누스, 우리가 침입 시도를 당했어요.
+MAGNUS|Ragnhild hadde rett.|라그닐이 옳았군요.
+SANDER|Ja. Vi flytter til Signal i dag.|네. 오늘 시그널로 옮겨요.
+MAGNUS|Og papir.|그리고 종이도요.
+SANDER|Og papir.|종이도요.
+## 장면 C — 새 규칙
+INGER|La oss sette nye regler.|새 규칙을 정해요.
+INGER|Én: Ingen navn i e-post. Aldri.|하나. 이메일에 이름 금지. 절대로.
+INGER|To: Signal for alt som haster. Papir for alt som er farlig.|둘. 급한 건 시그널. 위험한 건 종이.
+INGER|Tre: Alle har tofaktor. Alle.|셋. 모두 이중 인증. 모두.
+INGER|Fire: Ingen jobber med sensitiv informasjon på offentlig nettverk.|넷. 민감 정보는 공용 네트워크에서 다루지 않아요.
+INGER|Fem: Møte i kjelleren klokka ti hver morgen. Uten telefon.|다섯. 매일 아침 10시에 지하실에서 회의. 휴대폰 없이.
+MAGNUS|Uten telefon?|휴대폰 없이요?
+INGER|Telefonene ligger i en boks utenfor rommet.|휴대폰은 방 밖 상자에 둬요.
+MAGNUS|Det høres ut som en film.|영화 같네요.
+INGER|Det er ikke en film. Det er min avis.|영화 아니에요. 제 신문이에요.
+MAGNUS|Skjønner.|알겠어요.
+MAGNUS|Hva med kildene våre?|우리 취재원들은요?
+INGER|Vi varsler dem. En og en. Ved personlig oppmøte.|하나씩 알려요. 직접 만나서요.
+MAGNUS|Det blir mange møter.|만남이 많아지겠네요.
+INGER|Ja. Men det er jobben.|네. 하지만 그게 일이에요.
+TOR ARNE|Og Helle?|헬레는요?
+INGER|Magnus tar henne. Han reiser til Kirkenes igjen.|마그누스가 맡아요. 다시 키르케네스에 가요.
+MAGNUS|Jeg tar første fly i morgen.|내일 첫 비행기로 갈게요.
+INGER|Ta med deg papir. Ikke bare telefon.|종이도 챙겨요. 휴대폰만 말고요.
+MAGNUS|Jeg tar med notatbok.|수첩을 가져갈게요.
+INGER|Og vi forteller ingen om dette.|그리고 아무에게도 이 얘기를 하지 않아요.
+MAGNUS|Ikke engang Emilie?|에밀리에게도요?
+INGER|Hun vet allerede mye. Si at vi har skiftet passord.|이미 많이 알아요. 비밀번호를 바꿨다고만 말해요.
+MAGNUS|Det er sant.|사실이죠.
+INGER|Det er ikke hele sannheten.|전부는 아니지만요.
+MAGNUS|Jeg skal være ærlig med henne.|그 애에겐 솔직할 거예요.
+INGER|Selvfølgelig.|물론이죠.
+MAGNUS|Bare ikke i detalj.|세부까지는 아니고요.
+INGER|Nettopp.|그렇죠.
+TOR ARNE|Jeg tar skylden for e-posten.|이메일은 제가 책임질게요.
+INGER|Du tar ikke skylden. Vi har et system.|책임지지 마요. 시스템이 있어요.
+TOR ARNE|Takk.|고마워요.
+INGER|Men neste gang spør du.|하지만 다음엔 물어요.
+TOR ARNE|Det skal jeg.|그럴게요.
+## 장면 D — 밤
+EMILIE|Pappa, hvorfor har du en notatbok?|아빠, 왜 수첩이야?
+MAGNUS|Jeg skal skrive for hånd.|손으로 쓸 거야.
+EMILIE|Er det mobilen din?|폰 때문이야?
+MAGNUS|Det er sikkerhet.|보안 때문이야.
+EMILIE|Er det farlig?|위험해?
+MAGNUS|Ikke for deg.|너한텐 아니야.
+EMILIE|Du sier alltid det.|맨날 그렇게 말해.
+MAGNUS|Fordi det er sant.|사실이니까.
+EMILIE|Jeg vil heller at du sier «jeg vet ikke».|난 차라리 "모르겠어"라고 해 주면 좋겠어.
+MAGNUS|Da sier jeg det. Jeg vet ikke.|그럼 그렇게 할게. 모르겠어.
+EMILIE|Takk.|고마워.
+MAGNUS|Du er ganske bra.|넌 꽤 괜찮은 애야.
+EMILIE|Jeg har lært av den beste.|최고한테 배웠잖아.
+MAGNUS|Av Inger?|인게르한테?
+EMILIE|Nei, pappa. Av deg.|아니, 아빠. 아빠한테.
+MAGNUS|Du er snill.|착하구나.
+EMILIE|Jeg er nøyaktig.|정확한 거야.
+#WORDS
+lekke|유출되다|lekket
+innloggingsforsøk (et)|로그인 시도|innloggingsforsøk
+tofaktor|이중 인증|tofaktor
+aktør (en)|행위자|aktør
+anslag (et)|추정|anslag
+lekkasje (en)|유출|lekkasje
+kriminell|범죄자|kriminelle
+paranoid|편집증적인|paranoid
+passord (et)|비밀번호|passord
+kjeller (en)|지하실|kjelleren
+personopplysninger|개인정보|personopplysninger
+advarsel (en)|경고|advarsel
+#GRAMMAR
+### 1. 수동 `bli utsatt for`
+- `Vi har vært utsatt for et innbruddsforsøk.` (턴 {T:utsatt for}) — ~를 당하다.
+- `Noe er lekket.` — 상태 수동.
+
+### 2. 후회·책임의 조동사
+- `Vi skulle ha satt det opp.` (턴 {T:skulle ha satt}) — 우리가 해 줬어야 했다.
+- `Jeg skulle ha spurt.` — 제가 물었어야 했다.
+
+### 3. 규칙의 열거
+- `Én: … To: …` — 지시를 번호로 정리하는 어법.
+#EXPR
+Vi har vært utsatt for et innbruddsforsøk.|우리가 침입 시도를 당했어요.|보안 사고를 알릴 때|utsatt for
+Det er det jeg tror.|제 생각도 그래요.|동의할 때|det jeg tror
+La oss ikke bruke tid på skyld.|누구 탓인지 따지는 데 시간 쓰지 맙시다.|사고 대응을 정리할 때|tid på skyld
+Det er fag. Ikke paranoia.|전문이지 편집증이 아니에요.|의심을 변호할 때|Ikke paranoia
+Jeg tar skylden.|제가 책임질게요.|책임을 질 때|tar skylden
+Vi har et system.|시스템이 있어요.|개인 탓을 막을 때|et system
+Papir for alt som er farlig.|위험한 건 종이로요.|규칙을 정할 때|Papir for alt
+Det høres ut som en film.|영화 같네요.|비현실감을 표현할 때|som en film
+Det er ikke hele sannheten.|전부는 아니에요.|부분적 진실을 말할 때|hele sannheten
+Bare ikke i detalj.|세부까지는 아니고요.|선을 그을 때|ikke i detalj
+Jeg er nøyaktig.|정확한 거야.|농담으로 받을 때|nøyaktig
+Jeg vet ikke.|모르겠어요.|솔직하게 말할 때|Jeg vet ikke
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Vi har vært utsatt for et innbruddsforsøk.`
+2. `La oss ikke bruke tid på skyld.`
+3. `Det er ikke hele sannheten.`
+
+**바꿔 말하기**
+- `skulle ha + p.p.` → 3문장.
+- `bli/være utsatt for` → 3문장.
+#NEXT
+5부 10화 「내부인가 외부인가」 — 유출 경로를 추적하다가 의심이 동료에게 향한다. 누가 «Hellevik» 메일을 외부에 보여 줬는가. 욘 에릭과 토르 아르네가 처음으로 충돌한다.

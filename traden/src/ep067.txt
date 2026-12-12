@@ -1,0 +1,191 @@
+#META
+part: 5부 「Spionen」
+num: 7
+title: 소식통 (Kilden)
+cast: 토르 아르네(TOR ARNE) · 라그닐 스트란(RAGNHILD) · 마그누스(MAGNUS) · 웨이터(SERVITØR) · 인게르(INGER)
+situation: 라그닐 스트란이 "내일 11시, 프로그네르의 작은 카페"라는 한 줄을 답한다. 그녀는 PST를 떠난 지 4년이 되었고, 지금은 "자문"으로 일하지만 옛 동료들과 여전히 대화한다. 그녀는 아무것도 확인해 주지 않으면서, 묻는 질문의 방향이 맞는지 틀린지만 알려 준다. 토르 아르네는 사과를 받지 못하지만 한 가지를 얻는다.
+goal: ① 말하지 않으면서 말하는 어법 ② `å være på riktig spor` ③ 과거의 상처를 다루는 대화 ④ 정보 윤리 표현
+phon: 낮은 조명의 카페, 느리고 조심스러운 속삭임
+culture: 노르웨이 **PST(Politiets sikkerhetstjeneste)**는 국내 방첩·대테러 기관이며 **E-tjenesten**과 **Etterretningstjenesten**은 해외 정보 담당이다. 퇴직 직원에게도 **taushetsplikt**가 평생 적용된다(턴 {T:taushetsplikt}).
+#TURNS
+## 도입 — 카페
+SERVITØR|Velkommen. Hvor mange er dere?|어서 오세요. 몇 분이세요?
+TOR ARNE|Vi er to. Og én til som kommer.|둘이에요. 한 명이 더 올 거고요.
+SERVITØR|Hvor vil dere sitte?|어디 앉으시겠어요?
+TOR ARNE|Bakerst. Ved vinduet.|맨 뒤요. 창가요.
+MAGNUS|Er du nervøs?|긴장돼요?
+TOR ARNE|Ja.|네.
+RAGNHILD|God morgen, Tor Arne.|좋은 아침, 토르 아르네.
+TOR ARNE|Ragnhild.|라그닐.
+RAGNHILD|Og du er Halvorsen.|그리고 당신이 할보르센이군요.
+MAGNUS|Ja.|네.
+RAGNHILD|Jeg har sett deg på TV. Du er lavere enn jeg trodde.|TV에서 봤어요. 생각보다 키가 작네요.
+MAGNUS|Det hører jeg ofte.|자주 듣는 말이에요.
+RAGNHILD|Jeg har tjue minutter. Så går jeg.|20분 있어요. 그다음엔 가요.
+TOR ARNE|Takk for at du kom.|와 줘서 고마워요.
+RAGNHILD|Ikke takk meg. Jeg har ikke bestemt meg.|고마워하지 마요. 결정한 게 아니에요.
+## 장면 A — 규칙
+RAGNHILD|Jeg skal fortelle deg hvordan dette fungerer.|이게 어떻게 돌아가는지 알려 줄게요.
+MAGNUS|Gjerne.|네.
+RAGNHILD|Jeg har taushetsplikt. Hele livet.|전 평생 비밀 유지 의무가 있어요.
+MAGNUS|Jeg vet.|알아요.
+RAGNHILD|Jeg kan ikke bekrefte noe. Jeg kan ikke avkrefte noe.|아무것도 확인할 수 없어요. 아무것도 부인할 수 없고요.
+MAGNUS|Hva kan du gjøre?|그럼 뭘 할 수 있죠?
+RAGNHILD|Jeg kan høre. Og jeg kan si om dere er på riktig spor.|들을 수 있어요. 그리고 당신들이 맞는 길에 있는지 말할 수 있어요.
+MAGNUS|Det er nok.|그걸로 충분해요.
+RAGNHILD|Det er mer enn jeg har lov til.|제가 허용된 것보다 많아요.
+TOR ARNE|Ragnhild—|라그닐—
+RAGNHILD|Ikke nå.|지금은 아니에요.
+TOR ARNE|Greit.|알겠어요.
+RAGNHILD|Fortell meg hva dere tror.|무엇을 믿는지 말해 봐요.
+MAGNUS|Vi tror at en mann ved navn Hellevik har jobbet ved et institutt i Oslo under falsk CV.|헬레비크라는 사람이 오슬로의 연구소에서 가짜 이력서로 일해 왔다고 믿어요.
+RAGNHILD|Hvor lenge?|얼마나요?
+MAGNUS|Siden 2014.|2014년부터요.
+RAGNHILD|Det var lenge.|오래네요.
+MAGNUS|Og at han krysset grensen dagen før en norsk pensjonist ble pågrepet.|그리고 그가 노르웨이 연금 생활자가 체포되기 전날 국경을 넘었다고요.
+RAGNHILD|Hva mer?|또요?
+MAGNUS|At pensjonisten ble brukt som en kontaktflate. Uten å vite det.|연금 생활자가 접점으로 이용됐다고요. 본인도 모른 채로요.
+RAGNHILD|Det er en sterk påstand.|강한 주장이네요.
+MAGNUS|Det er en hypotese.|가설이에요.
+RAGNHILD|Hva baserer du den på?|무엇에 근거하죠?
+MAGNUS|Bilder. 4312. Hellevik er i 42 av dem.|사진이요. 4,312장. 헬레비크가 그중 42장에 있어요.
+RAGNHILD|Det er mye.|많네요.
+MAGNUS|Ja.|네.
+RAGNHILD|Og hva sier du at det betyr?|그게 뭘 뜻한다고 하죠?
+MAGNUS|At det ikke var tilfeldig.|우연이 아니라는 거요.
+## 장면 B — 방향
+RAGNHILD|Jeg skal si tre ting. Du skal ikke notere.|세 가지를 말할게요. 적지 마요.
+MAGNUS|Jeg noterer ikke.|안 적어요.
+RAGNHILD|Én: Du er på riktig spor.|하나. 맞는 길에 있어요.
+MAGNUS|På hvilket?|어느 쪽요?
+RAGNHILD|Det er den første.|그게 첫 번째예요.
+RAGNHILD|To: Du er ikke den første som har sett det.|둘. 당신이 처음 본 게 아니에요.
+MAGNUS|Hvem har sett det?|누가 봤죠?
+RAGNHILD|Det kan jeg ikke si.|말할 수 없어요.
+MAGNUS|Er det noen i systemet?|체계 안의 누군가요?
+RAGNHILD|Det kan jeg heller ikke si.|그것도 말할 수 없어요.
+MAGNUS|Tre?|셋은요?
+RAGNHILD|Tre: Vær forsiktig med navn.|셋. 이름을 조심해요.
+MAGNUS|Hvilke navn?|어떤 이름요?
+RAGNHILD|Alle. Du har ikke vært forsiktig nok.|전부요. 충분히 조심하지 않았어요.
+MAGNUS|Det har vi.|그랬어요.
+RAGNHILD|Dere har brukt «Hellevik» i en e-post fra en åpen konto.|당신들은 공개 계정의 이메일에 "헬레비크"를 썼어요.
+MAGNUS|Det kan ikke være mulig.|그럴 리 없어요.
+RAGNHILD|Det er det.|그럴 수 있어요.
+MAGNUS|Hvordan vet du?|어떻게 알아요?
+RAGNHILD|Jeg vet ikke. Jeg gjetter.|몰라요. 추측해요.
+RAGNHILD|Slutt å bruke den e-posten.|그 메일 쓰는 걸 멈춰요.
+MAGNUS|Det skal jeg.|그럴게요.
+RAGNHILD|Og flytt dere fra Slack.|그리고 슬랙에서 옮겨요.
+MAGNUS|Til hva?|뭐로요?
+RAGNHILD|Signal. Eller noe verre.|시그널로요. 아니면 더 안 좋은 걸로요.
+MAGNUS|Hva er verre?|뭐가 더 안 좋은데요?
+RAGNHILD|Papir.|종이요.
+MAGNUS|Papir.|종이.
+RAGNHILD|Papir virker. Det har virket i tusen år.|종이는 통해요. 천 년 동안 통했어요.
+TOR ARNE|Du har ikke endret deg.|당신은 변하지 않았네요.
+RAGNHILD|Nei.|네.
+## 장면 C — 사과
+TOR ARNE|Ragnhild, jeg vil si noe.|라그닐, 할 말이 있어요.
+RAGNHILD|Jeg vet. Jeg fikk meldingen.|알아요. 메시지 받았어요.
+TOR ARNE|Jeg mente det.|진심이었어요.
+RAGNHILD|Jeg vet det også.|그것도 알아요.
+TOR ARNE|Jeg har ikke bedt om tilgivelse.|용서를 청하지 않았어요.
+RAGNHILD|Nei. Det er grunnen til at jeg satt meg i bilen i går kveld.|네. 그래서 어제 저녁 차에 앉았어요.
+TOR ARNE|Hva mener du?|무슨 뜻이죠?
+RAGNHILD|Jeg skrev ni utkast. Ingen av dem ble sendt.|초안을 아홉 개 썼어요. 하나도 안 보냈어요.
+TOR ARNE|Hva sto det i dem?|뭐라고 썼어요?
+RAGNHILD|Forskjellige ting. Noen var sinte.|여러 가지요. 화난 것도 있었고요.
+TOR ARNE|Det forstår jeg.|이해해요.
+RAGNHILD|Den siste var bare «OK».|마지막 건 그냥 "좋아요"였어요.
+TOR ARNE|Ok.|좋아요.
+RAGNHILD|Det betyr ikke tilgivelse.|그게 용서란 뜻은 아니에요.
+TOR ARNE|Det forstår jeg også.|그것도 이해해요.
+RAGNHILD|Det betyr at jeg kom.|내가 왔다는 뜻이에요.
+TOR ARNE|Det er nok.|그걸로 충분해요.
+RAGNHILD|Jeg hadde aldri trodd at jeg skulle si det.|이런 말을 할 줄은 몰랐어요.
+MAGNUS|Skal jeg gå?|제가 자리를 비울까요?
+RAGNHILD|Nei. Bli.|아니요. 있어요.
+MAGNUS|Skjønner.|알겠어요.
+RAGNHILD|Tor Arne, jeg har ett spørsmål.|토르 아르네, 질문이 하나 있어요.
+TOR ARNE|Spør.|물어요.
+RAGNHILD|Er du her for sakens skyld, eller for min?|사건 때문에 온 거예요, 아니면 나 때문에요?
+TOR ARNE|For begge.|둘 다요.
+RAGNHILD|Det er ikke et svar.|그건 답이 아니에요.
+TOR ARNE|Det er det eneste ærlige svaret jeg har.|제가 가진 유일한 정직한 답이에요.
+RAGNHILD|Det kan jeg leve med.|그건 받아들일 수 있어요.
+TOR ARNE|Takk.|고마워요.
+## 장면 D — 뒤
+RAGNHILD|Jeg må gå.|가야 해요.
+MAGNUS|Takk for tiden.|시간 내줘서 고마워요.
+RAGNHILD|Ikke skriv noe om dette møtet.|이 만남에 대해선 아무것도 쓰지 마요.
+MAGNUS|Det er ingen ting å skrive.|쓸 게 없어요.
+RAGNHILD|Det er bra.|좋아요.
+RAGNHILD|Ett til.|하나 더요.
+MAGNUS|Ja?|네?
+RAGNHILD|Pensjonisten. Kvam. Har dere snakket med kona?|연금 생활자요. 크밤. 아내와 이야기했어요?
+MAGNUS|Jeg var i Kirkenes.|키르케네스에 갔었어요.
+RAGNHILD|Vær snill mot henne.|잘해 주세요.
+MAGNUS|Det er det jeg prøver.|노력 중이에요.
+RAGNHILD|Hun vet mer enn hun tror.|그녀는 자기가 아는 것보다 더 많이 알아요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+RAGNHILD|Spør henne om bildene.|사진에 대해 물어봐요.
+MAGNUS|Hvilke?|어떤 거요?
+RAGNHILD|Alle sammen.|전부요.
+MAGNUS|Det er 4312.|4,312장이에요.
+RAGNHILD|Da har du en jobb.|그럼 할 일이 생겼네요.
+MAGNUS|Det har jeg.|그렇네요.
+RAGNHILD|Ha en god dag.|좋은 하루 보내요.
+INGER|Hvordan gikk det?|어땠어요?
+MAGNUS|Hun sa ikke noe. Og samtidig alt.|아무 말도 안 했어요. 그리고 동시에 전부요.
+INGER|Det er det som er kildearbeid.|그게 취재원 작업이죠.
+MAGNUS|Hun sa at vi må bytte kommunikasjon.|통신을 바꾸라고 했어요.
+INGER|Papir?|종이요?
+MAGNUS|Hvordan visste du det?|어떻게 알았어요?
+INGER|Det sier de alle.|다들 그렇게 말해요.
+#WORDS
+kontaktflate (en)|접점|kontaktflate
+hypotese (en)|가설|hypotese
+tilgivelse (en)|용서|tilgivelse
+utkast (et)|초안|utkast
+taushetsplikt (en)|비밀 유지 의무|taushetsplikt
+nervøs|긴장한|nervøs
+gjette|추측하다|gjetter
+spor (et)|길, 단서|spor
+påstand (en)|주장|påstand
+baserer|근거하다|baserer
+kildearbeid (et)|취재원 작업|kildearbeid
+#GRAMMAR
+### 1. 말하지 않고 말하기
+- `Jeg kan ikke bekrefte noe. Jeg kan ikke avkrefte noe.` (턴 {T:Jeg kan ikke bekrefte noe}) — 이중 부정으로 경계선 설정.
+- `Du er på riktig spor.` (턴 {T:riktig spor}) — 맞는 길에 있다.
+
+### 2. 가능성의 층위
+- `Det er mer sannsynlig.` — 더 가능성 있다.
+- `Det kan ikke være mulig.` / `Det er det.` — 불가능/가능의 응수.
+
+### 3. `for … sakens skyld / min`
+- `for sakens skyld, eller for min?` (턴 {T:for sakens skyld}) — ~를 위해(skyld의 소유 구문).
+#EXPR
+Jeg har ikke bestemt meg.|결정한 게 아니에요.|입장 보류할 때|ikke bestemt meg
+Du er på riktig spor.|맞는 길에 있어요.|방향을 확인해 줄 때|riktig spor
+Du er ikke den første som har sett det.|당신이 처음 본 게 아니에요.|경고할 때|ikke den første
+Vær forsiktig med navn.|이름을 조심해요.|정보 보안을 조언할 때|Vær forsiktig
+Papir virker.|종이는 통해요.|아날로그의 가치를 말할 때|Papir virker
+Det betyr ikke tilgivelse. Det betyr at jeg kom.|용서란 뜻이 아니에요. 내가 왔다는 뜻이에요.|화해의 한계를 말할 때|at jeg kom
+Det kan jeg leve med.|그건 받아들일 수 있어요.|타협할 때|leve med
+Er du her for sakens skyld, eller for min?|사건 때문에 왔어요, 나 때문에 왔어요?|동기를 물을 때|for sakens skyld
+Hun vet mer enn hun tror.|그녀는 자기가 아는 것보다 더 알아요.|단서를 줄 때|mer enn hun tror
+Det er det som er kildearbeid.|그게 취재원 작업이에요.|직업을 설명할 때|kildearbeid
+Jeg gjetter.|추측해요.|확신 없이 말할 때|gjetter
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Du er på riktig spor.`
+2. `Det kan jeg leve med.`
+3. `Hun vet mer enn hun tror.`
+
+**바꿔 말하기**
+- `mer enn + 주어 + tror` → 3문장.
+- `for … skyld` → 3문장.
+#NEXT
+5부 8화 「체포 재구성」 — 정보기관이 알고도 놔뒀는가? 크밤의 4,312장 사진을 헬레와 함께 보며 날짜별로 재구성하고, 토르 아르네와 샌더가 "사라진 하루"를 찾아낸다.
