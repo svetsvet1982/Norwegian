@@ -210,7 +210,7 @@ Jeg er nysgjerrig.|궁금해서요.|사적인 질문의 이유를 말할 때|Jeg
 Takk for samtalen.|통화 감사합니다.|전화를 마칠 때|Takk for samtalen
 Du ser ut som du har vært i krig.|전쟁이라도 치른 사람 같네요.|지친 사람에게 농담할 때|vært i krig
 Erfaring viser at …|경험상 ~인 법이에요.|일반 법칙을 말할 때 (네스뵈 『Kakerlakkene』 인용)|Erfaring viser at
-Det er bedre enn å sitere feil.|틀리게 인용하는 것보다 나아요.|신중함을 말할 때|bedre enn å sitere feil
+Jeg har slått det opp.|찾아봤어요.|확인했음을 말할 때|slått det opp
 Det er en nyhet i seg selv.|그 자체로 뉴스예요.|발언의 중요성을 짚을 때|Det er en nyhet i seg selv
 Ikke mer, ikke mindre.|더도 덜도 아니고.|정확성을 강조할 때|Ikke mer, ikke mindre
 Det er nettopp poenget.|바로 그게 요점이에요.|핵심을 확인할 때|nettopp poenget
