@@ -1,0 +1,215 @@
+#META
+part: 2부 「Barna」
+num: 10
+title: 법정 방청 (I salen)
+cast: 마그누스(MAGNUS) · 위원장 에바 스콜(SKOG) · 아우네(AUNE) · 시 변호사(KOMMUNENS ADVOKAT) · 힐데 방(HILDE, 증인) · 아동심리 전문가(SAKKYNDIG, 50대) · 리세(LISE) · 루네(RUNE) · 서기(SEKRETÆR)
+situation: 월요일. 아동복지위원회 본심리 첫날. 이례적으로 부모의 동의와 위원장의 허가로 마그누스가 익명 관찰자로 방청한다(보도는 일반 제도만 가능). 시 변호사와 아우네가 힐데 방과 아동심리 전문가를 신문하고, 아우네는 서식에 "원인" 칸이 없었다는 점을 짚는다. 리세는 증언석에서 질문 앞에 오래 침묵하고, 마침내 한 문장을 말한다. 결정은 다음 주로 미뤄지고 마리우스에게서 문자가 온다.
+goal: ① 존칭 `De`와 법정 어법(`Kan De bekrefte at …?`) ② `ikke … noe / noen / noe sted` 부정 대명사 ③ `hvorvidt / om` 간접 의문 ④ `skal`의 의무·소문 용법(`Det skal ha skjedd`)
+phon: 법정은 격식 있고 건조한 어조, 신문은 짧고 날카롭게, 침묵 구간은 쉼표로 길게. 증인석의 리세는 낮고 떨리는 목소리
+culture: 노르웨이 아동복지위원회 심리(**forhandlingsmøte**)는 원칙적으로 **비공개**이며, 부모·변호사·전문가·시 대리인만 참석한다. 여기서는 부모의 동의와 위원장의 허가로 예외적 관찰이 설정된 허구적 장면이다(턴 {T:tillatelse}). **sakkyndig(전문가 증인)**는 위원회에 의견을 제출하며, 증인은 **Kan De …?** 같은 존칭 질문을 받는다.
+#TURNS
+## 도입 — 법정에 들어가기 전
+SKOG|Før vi begynner, vil jeg gjøre oppmerksom på en særlig ordning.|시작하기 전에 특별한 조치를 알려 드리겠습니다.
+SKOG|Det er med partenes samtykke gitt tillatelse til en observatør. Han er journalist, og han har taushetsplikt om alt som kan identifisere barna.|당사자의 동의로 관찰자 한 명이 허가됐습니다. 기자이며, 아이들을 식별할 수 있는 모든 것에 비밀유지 의무가 있습니다.
+KOMMUNENS ADVOKAT|Kommunen har ikke gjort innsigelse. Men jeg vil at det protokolleres at vi gjør oppmerksom på sårbarheten.|시는 이의를 제기하지 않았습니다. 다만 취약성에 대한 주의를 기록해 달라고 요청합니다.
+SKOG|Det er protokollert. Hr. Halvorsen, kan du bekrefte vilkårene?|기록했습니다. 할보르센 씨, 조건을 확인해 주시겠습니까?
+MAGNUS|Ja. Jeg skal ikke gjengi navn, steder eller detaljer som kan identifisere barna. Jeg skal bare skrive om systemet.|네. 이름, 장소, 아이들을 식별할 세부 사항은 옮기지 않겠습니다. 제도에 대해서만 쓰겠습니다.
+SKOG|Takk. Da setter vi saken.|감사합니다. 그럼 사건을 개시합니다.
+SKOG|Saken gjelder to barn, åtte og seks år gamle. Kommunen har bedt om midlertidig plassering i seks uker, og foreldrene ønsker hjemsendelse.|사건은 8세와 6세, 두 아이에 관한 것입니다. 시는 6주 임시 배치를, 부모는 귀가를 원합니다.
+AUNE|Foreldrene har gitt meg i oppdrag å føre saken. Vi tar utgangspunkt i at vedtaket skal oppheves.|부모가 사건 진행을 제게 맡겼습니다. 저희는 결정이 파기되어야 한다는 전제에서 출발합니다.
+KOMMUNENS ADVOKAT|Kommunen mener det er grunnlag for fortsatt plassering.|시는 계속 배치할 근거가 있다고 봅니다.
+SKOG|Da hører vi først kommunens vitne. Fru Vang, vær så god.|그럼 먼저 시의 증인을 듣겠습니다. 방 씨, 앞으로 나와 주세요.
+HILDE|Takk.|감사합니다.
+SKOG|Vil De forklare Dem om arbeidet deres?|하시는 일에 대해 설명해 주시겠습니까?
+HILDE|Jeg er teamleder i barneverntjenesten. Jeg har ti saksbehandlere under meg.|저는 아동보호서비스 팀장입니다. 담당자 열 명을 이끕니다.
+SKOG|Hvor lenge har De vært ansatt?|근무하신 지 얼마나 됩니까?
+HILDE|Tjuetre år.|23년입니다.
+SKOG|Takk. Kommunens advokat.|감사합니다. 시 변호사님.
+## 장면 A — 힐데 방 신문
+KOMMUNENS ADVOKAT|Fru Vang, kan De fortelle hvordan akuttvedtaket i denne saken kom i stand?|방 씨, 이 사건의 긴급 결정이 어떻게 이루어졌는지 말씀해 주시겠습니까?
+HILDE|Det kom en bekymringsmelding. Vi åpnet en undersøkelse. Saksbehandlerne gjorde et hjemmebesøk.|우려 신고가 왔습니다. 조사를 열었고 담당자들이 가정 방문을 했습니다.
+KOMMUNENS ADVOKAT|Og hvilken vurdering ble gjort?|그리고 어떤 평가가 내려졌습니까?
+HILDE|Vi brukte vårt vurderingsverktøy. Det ga en rød score.|평가 도구를 썼습니다. 빨간 점수가 나왔습니다.
+KOMMUNENS ADVOKAT|Hva betyr rød score?|빨간 점수는 무슨 뜻입니까?
+HILDE|At det er høy risiko. At umiddelbare tiltak bør vurderes.|위험이 높다는 뜻입니다. 즉각 조치를 고려해야 한다는 거죠.
+KOMMUNENS ADVOKAT|Takk. Ingen flere spørsmål.|감사합니다. 질문 없습니다.
+SKOG|Advokat Aune.|아우네 변호사님.
+AUNE|Fru Vang, kan De bekrefte at skjemaet har trettito spørsmål?|방 씨, 서식에 서른두 개 질문이 있다는 것을 확인해 주시겠습니까?
+HILDE|Det stemmer.|맞습니다.
+AUNE|Og at ett av dem lyder «Har familien stabil inntekt?»|그리고 그중 하나가 "가족에게 안정적인 소득이 있는가?"라는 것도요?
+HILDE|Ja.|네.
+AUNE|Hva ble svaret i denne saken?|이 사건에서는 답이 무엇이었습니까?
+HILDE|Nei.|아니요였습니다.
+AUNE|Og kan De fortelle retten hvorfor inntekten var ustabil?|그리고 왜 소득이 불안정했는지 법정에 말씀해 주시겠습니까?
+HILDE|Etter det jeg har sett i saksdokumentene, skyldes det en tilbakekreving fra Trygdedirektoratet.|사건 서류에서 제가 본 바로는, 트뤼그데 청의 환수 때문입니다.
+AUNE|Står det i vurderingen?|그것이 평가서에 쓰여 있습니까?
+HILDE|Ikke i selve vurderingen. Det står i en bilagsliste.|평가서 자체에는 없습니다. 증빙 목록에 있습니다.
+AUNE|Finnes det et felt i skjemaet for årsaken til at inntekten er ustabil?|서식에 소득이 불안정한 원인을 적는 칸이 있습니까?
+HILDE|Nei.|아니요.
+HILDE|Skjemaet registrerer tilstand, ikke årsak.|서식은 상태를 기록하고 원인은 기록하지 않습니다.
+HILDE|Det er mye det ikke fanger opp. Det er derfor vi har skjønn.|많은 것을 포착하지 못합니다. 그래서 재량이 있는 거죠.
+AUNE|Hvem utøvde skjønnet i denne saken?|이 사건에서 재량은 누가 행사했습니까?
+HILDE|Saksbehandleren. Og jeg godkjente.|담당자가, 그리고 제가 승인했습니다.
+AUNE|Og Deres skjønn: Kan De si at De vurderte tilbakekrevingen som en faktor?|그리고 팀장님의 재량으로, 환수를 하나의 요인으로 평가하셨다고 말할 수 있습니까?
+HILDE|Det kan jeg ikke si med sikkerhet.|확실하게 말씀드릴 수는 없습니다.
+AUNE|Hvorfor ikke?|왜 안 됩니까?
+HILDE|Fordi jeg ikke husker det. Og fordi det ikke står noe sted.|기억나지 않기 때문입니다. 그리고 어디에도 기록돼 있지 않기 때문이죠.
+AUNE|Takk, fru Vang. Det var ærlig.|감사합니다, 방 씨. 솔직하셨습니다.
+HILDE|Jeg er under ed. Jeg kan ikke svare annerledes.|저는 선서했습니다. 달리 답할 수 없습니다.
+AUNE|Ingen flere spørsmål.|질문을 마칩니다.
+## 장면 B — 전문가와 리세
+SKOG|Kommunens neste vitne er sakkyndig. Vær så god.|시의 다음 증인은 전문가입니다. 앞으로 나오세요.
+SAKKYNDIG|Jeg er barnepsykolog og har vurdert Mia og Jonas to ganger.|저는 아동심리학자이고 미아와 요나스를 두 번 평가했습니다.
+KOMMUNENS ADVOKAT|Hva er Deres konklusjon?|결론이 무엇입니까?
+SAKKYNDIG|At barna er trygt knyttet til foreldrene sine. At de er preget av adskillelsen. Og at hjemsendelse trolig er til barnets beste, under forutsetning av støtte.|아이들이 부모와 안정적으로 애착되어 있고, 분리의 영향이 있으며, 지원이 있다면 귀가가 아이에게 최선일 가능성이 높다는 것입니다.
+KOMMUNENS ADVOKAT|Jeg beklager. Mener De at hjemsendelse er forsvarlig?|죄송합니다. 귀가가 타당하다고 보십니까?
+SAKKYNDIG|Ja. Med tett oppfølging.|네. 긴밀한 지원이 있다면요.
+KOMMUNENS ADVOKAT|Takk. Ingen flere spørsmål.|감사합니다. 질문 없습니다.
+SKOG|Da hører vi moren. Fru Vold.|그럼 어머니를 듣겠습니다. 볼 씨.
+LISE|Ja.|네.
+SKOG|De er ikke pliktig til å forklare Dem. Men hvis De ønsker, kan De gjøre det nå.|진술하실 의무는 없습니다. 원하시면 지금 하실 수 있습니다.
+LISE|Jeg vil.|하겠습니다.
+KOMMUNENS ADVOKAT|Fru Vold, kan De fortelle om økonomien i hjemmet før desember?|볼 씨, 12월 이전 가계 상황을 말씀해 주시겠습니까?
+LISE|Den var stram. Men vi klarte oss.|빠듯했어요. 하지만 버텼습니다.
+KOMMUNENS ADVOKAT|Og etter desember?|12월 이후는요?
+LISE|Vi hadde ingenting. Ikke noe til mat. Ikke noe til regninger.|아무것도 없었어요. 먹을 것도, 청구서 낼 돈도 없었습니다.
+KOMMUNENS ADVOKAT|Husker De at barna var sultne?|아이들이 배고팠던 것이 기억나십니까?
+LISE|...|…
+KOMMUNENS ADVOKAT|Fru Vold?|볼 씨?
+LISE|...|…
+SKOG|Vil De ha en pause?|쉬시겠어요?
+LISE|Nei. Jeg vil svare.|아니요. 답하겠습니다.
+LISE|Ja. De var sultne. Mia sluttet å spise fordi hun ikke ville «ta» maten fra Jonas.|네. 배고팠어요. 미아는 요나스에게서 음식을 "뺏는" 것 같아 먹지 않게 됐습니다.
+KOMMUNENS ADVOKAT|Det er alvorlig. Vil De si at De ikke klarte å gi barna mat?|심각한 일입니다. 아이들에게 음식을 줄 수 없었다고 하시겠습니까?
+LISE|Jeg vil si at staten tok pengene våre.|국가가 우리 돈을 가져갔다고 말하겠습니다.
+SKOG|Fru Vold, vær så snill å svare på spørsmålet.|볼 씨, 질문에 답해 주세요.
+LISE|Ja. Jeg klarte det ikke. Det var verst i mitt liv.|네. 해내지 못했어요. 제 인생 최악이었습니다.
+KOMMUNENS ADVOKAT|Takk. Det var det jeg ville vite.|감사합니다. 알고 싶었던 것입니다.
+AUNE|Fru Vold, én ting til. Hva vil De at retten skal vite?|볼 씨, 하나만 더. 법원이 무엇을 알았으면 합니까?
+LISE|...|…
+AUNE|Ta den tiden De trenger.|필요한 만큼 시간을 쓰세요.
+LISE|At vi ikke ville det. At det ikke handler om at vi ikke elsker dem.|우리가 그러려던 게 아니라는 것. 사랑하지 않아서가 아니라는 것입니다.
+AUNE|Takk.|감사합니다.
+SKOG|Vi tar en pause på femten minutter.|15분간 휴정합니다.
+## 장면 C — 휴정
+MAGNUS|Hvordan føles det?|어때요?
+RUNE|Som å sitte i en bil som sklir.|미끄러지는 차에 앉아 있는 기분이에요.
+MAGNUS|Lise var sterk.|리세 씨가 강했어요.
+RUNE|Hun sa ikke det hun skulle. Jeg tror det gikk bra.|해야 할 말을 안 했어요. 그래도 잘된 것 같아요.
+MAGNUS|Hva mener du?|무슨 뜻이에요?
+RUNE|Hun fortalte sannheten. Det er ikke alltid det man skal.|진실을 말했어요. 늘 해야 하는 일은 아니죠.
+MAGNUS|Ikke i en rettssal?|법정에서도요?
+RUNE|Særlig ikke der.|특히 그곳에서는요.
+AUNE|Magnus. Et ord.|마그누스. 한마디 하죠.
+MAGNUS|Ja?|네?
+AUNE|Du har hørt Hilde Vang. Hun sa at skjemaet registrerer tilstand, ikke årsak. Det er under ed.|힐데 방의 말을 들으셨죠. 서식은 상태를 기록하고 원인은 기록하지 않는다고 했어요. 선서하에서요.
+MAGNUS|Det er den setningen vi trenger.|우리가 필요한 문장이에요.
+AUNE|Men du kan ikke bruke den ennå. Det er en lukket forhandling.|하지만 아직 쓸 수 없어요. 비공개 심리니까요.
+MAGNUS|Jeg skal vente på vedtaket. Og så spørre Eva Skog om jeg kan gjengi det generelt.|결정을 기다릴게요. 그리고 에바 스콜에게 일반적으로 옮겨도 되는지 물을게요.
+AUNE|Hun kommer til å si ja. Hvis du holder deg unna navnene.|이름만 피하면 허락할 거예요.
+MAGNUS|Det gjør jeg.|그렇게 하겠습니다.
+AUNE|Jeg tror vi får saken. Men det blir spennende.|사건을 이길 것 같아요. 하지만 아슬아슬해요.
+MAGNUS|Hva trenger du?|뭐가 필요하세요?
+AUNE|Jeg trenger noen som kan forklare hvordan skjemaet virker i praksis. En fagperson.|서식이 실제로 어떻게 작동하는지 설명할 사람이요. 전문가가 필요해요.
+MAGNUS|Marius.|마리우스요.
+AUNE|Hvem er Marius?|마리우스가 누구죠?
+MAGNUS|Du har ikke hørt om ham. Og jeg har ikke fortalt om ham.|들어 보신 적 없을 거예요. 제가 말한 적도 없고요.
+AUNE|Forstått.|알겠어요.
+MAGNUS|Men jeg skal spørre ham. Han er redd, men han kan være modig.|하지만 그에게 물어볼게요. 겁을 내지만 용기를 낼 수도 있어요.
+AUNE|Det er den beste typen.|가장 좋은 유형이에요.
+SKOG|Retten er satt. Vi fortsetter.|재개합니다. 계속하겠습니다.
+## 장면 D — 결정 연기
+SKOG|Retten har hørt alle vitner. Nemnda trenger tid til å vurdere.|위원회가 모든 증인을 들었습니다. 평가할 시간이 필요합니다.
+SKOG|Vedtaket varsles skriftlig innen en uke. Frem til da gjelder gjeldende ordning.|결정은 일주일 안에 서면으로 통지됩니다. 그때까지는 현행 조치가 유지됩니다.
+AUNE|Takk, nemndsleder.|감사합니다, 위원장님.
+LISE|Jeg har aldri vært så sliten.|이렇게 지쳐 본 적이 없어요.
+AUNE|Det er normalt. Dere gjorde det bra.|정상이에요. 잘하셨어요.
+AUNE|Du var ærlig. Det er alltid bra.|정직하셨어요. 그건 언제나 좋은 겁니다.
+AUNE|Gjør det. Og sov i natt.|그러세요. 그리고 오늘 밤엔 주무세요.
+LISE|Takk. Jeg vil hjem og se på bildene av dem.|감사합니다. 집에 가서 아이들 사진을 보고 싶어요.
+RUNE|Jeg tar deg med hjem.|집에 데려다줄게.
+LISE|Takk.|고마워.
+MAGNUS|Jeg ringer dere i morgen.|내일 연락드릴게요.
+RUNE|Magnus. Takk for at du var der.|마그누스 씨. 와 주셔서 고마워요.
+SKOG|Hr. Halvorsen. Et øyeblikk.|할보르센 씨. 잠시만요.
+MAGNUS|Ja, nemndsleder.|네, 위원장님.
+SKOG|Du fikk høre noe i dag. Jeg tror at du forstår hva du kan skrive og ikke skrive.|오늘 들은 게 있죠. 쓸 수 있는 것과 없는 것을 이해하시리라 믿어요.
+MAGNUS|Jeg skriver bare om systemet.|제도에 대해서만 쓰겠습니다.
+SKOG|Bra. Og jeg vil si én ting. Jeg har sittet i denne stolen i tolv år. I dag var første gang jeg hørte et kommunalt vitne si at skjemaet ikke registrerer årsak.|좋아요. 하나만 말하죠. 12년 이 자리에 앉았는데 시 증인이 서식이 원인을 기록하지 않는다고 말하는 건 오늘이 처음이었어요.
+MAGNUS|Det er ikke et godt tegn.|좋은 신호는 아니네요.
+SKOG|Nei. Men det er et ærlig tegn. Det er sjeldnere.|아니에요. 하지만 정직한 신호예요. 그쪽이 더 드물죠.
+MAGNUS|Takk.|감사합니다.
+SKOG|Ha en fin dag.|좋은 하루 보내세요.
+MAGNUS|Telefonen min lyser. En ny melding.|전화가 켜졌네요. 새 메시지가 왔어요.
+MARIUS|Jeg har tenkt på det du sa. Jeg vil møte deg. Fredag, samme sted.|말씀하신 걸 생각해 봤어요. 만나고 싶어요. 금요일, 같은 장소예요.
+MAGNUS|Fredag. Samme sted. Jeg kommer.|금요일. 같은 장소. 갈게요.
+#WORDS
+observatør (en)|관찰자|observatør
+innsigelse (en)|이의|innsigelse
+protokollere|기록하다|protokolleres
+sårbarhet (en)|취약성|sårbarheten
+oppdrag (et)|위임, 임무|oppdrag
+utgangspunkt (et)|출발점, 전제|utgangspunkt
+oppheve|파기하다|oppheves
+vitne (et)|증인|vitne
+score (en)|점수|score
+bilagsliste (en)|증빙 목록|bilagsliste
+registrere|기록하다|registrerer
+utøve|행사하다|utøvde
+under ed|선서하에|under ed
+barnepsykolog (en)|아동심리학자|barnepsykolog
+knyttet|애착된, 연결된|knyttet
+adskillelse (en)|분리|adskillelsen
+forutsetning (en)|전제 조건|forutsetning
+forsvarlig|타당한, 책임 있는|forsvarlig
+pliktig|의무가 있는|pliktig
+pause (en)|휴정|pause
+fagperson (en)|전문가|fagperson
+gjengi|옮기다, 전하다|gjengi
+#GRAMMAR
+### 1. 존칭 `De`와 법정 어법
+- 일상에서는 `du`를 쓰지만 법정·공문서·매우 격식 있는 자리에서는 `De`(대문자)를 쓴다.
+- `Kan **De** fortelle hvordan …?` (턴 {T:kan De fortelle hvordan}) — 말씀해 주시겠습니까?
+- `Fru Vold, kan **De** fortelle om økonomien?` — 존칭은 소유격 `Deres`, 재귀 `Dem`과 함께 쓴다.
+- 법정 표현: `Vil De forklare Dem?`, `Kan De bekrefte at …?`, `Ingen flere spørsmål.`
+
+### 2. 부정 대명사 `ikke … noe / noen / noe sted`
+| 표현 | 뜻 | 예 |
+|---|---|---|
+| **ikke noe** | 아무것도 ~않다 | `Vi hadde ikke noe til mat.` (턴 {T:Ikke noe til mat}) |
+| **ikke noen** | 아무도 ~않다 | `Det er ikke noen skyld.` |
+| **ikke noe sted** | 어디에도 ~않다 | `Det står ikke noe sted.` (턴 {T:ikke står noe sted}) |
+- `ingenting / ingen / ingensteds`와 같은 뜻이지만 구어에서는 `ikke noe` 형태가 자연스럽다.
+
+### 3. 간접 의문 `om`과 `hvorvidt`
+- `Kan De si **om** De vurderte tilbakekrevingen?` — ~했는지.
+- `hvorvidt`는 문어체·법률 문서의 `om`이다: `Retten må avgjøre hvorvidt vedtaket er lovlig.`
+- 두 단어 모두 `~인지 아닌지`를 이끌며, `hvis`(만약)와 혼동하지 않는다.
+
+### 4. `skal`의 의무와 소문
+- `Saken **skal** føres i deres navn.` — 의무·예정.
+- `Det **skal** ha skjedd i fjor.` — "~했다고들 한다"(소문, 출처 불확실).
+- `Vedtaket **skal** varsles skriftlig innen en uke.` (턴 {T:Vedtaket varsles skriftlig}) 와 비교: 법률 문장에서는 `skal`이 의무를 나타낸다.
+#EXPR
+Retten er satt.|법정이 열렸습니다.|재개/개정 선언|Retten er satt
+Ingen flere spørsmål.|질문을 마칩니다.|신문 종료할 때|Ingen flere spørsmål
+Jeg er under ed.|저는 선서했습니다.|증언의 무게를 말할 때|under ed
+Det var ærlig.|솔직하셨습니다.|증언을 평가할 때|Det var ærlig
+Ta den tiden De trenger.|필요한 만큼 시간을 쓰세요.|증인을 기다려 줄 때|Ta den tiden De trenger
+Det er ikke alltid det man skal.|항상 해야 하는 일은 아니죠.|진실의 대가를 말할 때|ikke alltid det man skal
+Som å sitte i en bil som sklir.|미끄러지는 차에 앉아 있는 기분이에요.|불안을 비유할 때|bil som sklir
+Det er et ærlig tegn.|정직한 신호예요.|예상 밖의 솔직함을 평가할 때|ærlig tegn
+Samme sted.|같은 장소요.|약속 장소를 정할 때|Samme sted
+Jeg tror vi får saken.|사건을 이길 것 같아요.|조심스럽게 낙관할 때|vi får saken
+Jeg ringer dere i morgen.|내일 연락드릴게요.|후속 연락을 약속할 때|Jeg ringer dere i morgen
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Kan De fortelle hvordan akuttvedtaket kom i stand?`
+2. `Skjemaet registrerer tilstand, ikke årsak.`
+3. `Vi hadde ikke noe til mat. Det står ikke noe sted.`
+
+**바꿔 말하기**
+- `Kan De + 동사?` → 3문장.
+- `ikke noe / ikke noen / ikke noe sted` → 각각 1문장.
+#NEXT
+2부 11화 「압박」 — 화요일. 마리우스가 팀장에게 불려가 "이탈이 반복된다"는 경고를 받는다. 그는 마그누스와 만나기 전에 마지막 결정을 내리고, 센터 안에서 조용한 압박이 어떻게 작동하는지가 드러난다.

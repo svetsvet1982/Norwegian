@@ -1,0 +1,221 @@
+#META
+part: 2부 「Barna」
+num: 8
+title: 통계 (Tallene)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 시 조달과 직원 비아르네(BJARNE, 50대) · 욘 에릭(JON ERIK) · 마르테(MARTE) · 리세(LISE)
+situation: 금요일. 샌더가 구별 조사율을 지도와 산점도로 보여 주고, 편차가 인구·소득으로는 설명되지 않는 구 네 곳이 같은 교육 프로그램을 쓴다는 점을 확인한다. 마그누스는 시 조달과에서 기본계약서 열람을 요청해 일부 가려진 문서를 받는다. 연 14백만 크로네 규모, 월간 "품질 검토"를 맡는 "senior rådgiver F.L."이 서명란에 등장한다. 저녁에 리세에게서 두 번째 면회 소식이 온다.
+goal: ① 서법 불변화사 `jo / nok / vel / altså` ② 비교 표현 `i forhold til / sammenlignet med / ved siden av` ③ 동사 → 명사 `-ing`(`opplæring, vurdering, tilbakekreving`) ④ 부가의문 `ikke sant? / ikke sant? / eller hva?`
+phon: 샌더는 신나서 약간 빠르게, 마그누스는 되묻는 느린 어조. 조달과는 건조하고 관료적인 말투, 문서를 낭독하는 구간은 또박또박
+culture: 노르웨이 지자체의 계약은 **offentleglova(공개법)**에 따라 원칙적으로 공개되지만, **영업 비밀(forretningshemmelighet)** 부분은 가려질 수 있다. **Doffin**은 공공 조달 공시 사이트다. 통계에서 **utliggere(이상치)**를 찾는 것은 데이터 저널리즘의 기본이다(턴 {T:utligger}).
+#TURNS
+## 도입 — 금요일 아침
+SANDER|Kom og se. Jeg har laget kartet.|와서 봐요. 지도를 만들었어요.
+MAGNUS|Hvilket kart?|무슨 지도요?
+SANDER|Av alle bydelene i hovedstaden. Hver er farget etter antall undersøkelser per tusen barn.|수도의 모든 구요. 구별로 아이 천 명당 조사 건수에 따라 색을 칠했어요.
+MAGNUS|Det er mye rødt.|빨간 곳이 많네요.
+SANDER|Det er fire bydeler som er mørkerøde. Resten er gule eller grønne.|네 개 구가 진한 빨강이에요. 나머지는 노랑이나 초록이고요.
+MAGNUS|Hvorfor skulle de være rødere?|왜 그 구들이 더 빨개야 하죠?
+SANDER|Det er det spørsmålet. Jeg har sjekket inntekt, utdanning, innvandring og arbeidsledighet. Ingenting forklarer det.|바로 그 질문이에요. 소득, 학력, 이민, 실업률을 확인했어요. 어떤 것도 설명하지 못해요.
+MAGNUS|Er du sikker på at tallene er riktige?|숫자가 맞는 건 확실해요?
+SANDER|Jeg har sjekket to ganger. Jeg har også ringt kommunen og fått bekreftet.|두 번 확인했고 시에 전화해서 확인도 받았어요.
+MAGNUS|Hva kaller man dette i statistikken?|통계에서는 이걸 뭐라고 하죠?
+SANDER|En utligger. Noe som ligger langt utenfor normalen.|이상치예요. 정상 범위에서 멀리 벗어난 것이죠.
+MAGNUS|Og fire utliggere samtidig?|네 곳이 동시에요?
+SANDER|Det er ikke et tilfelle. Det er et mønster.|우연이 아니라 패턴이에요.
+MAGNUS|Og alle fire har TryggVurdering.|그리고 넷 다 TryggVurdering을 써요.
+SANDER|Alle fire. Og to av de gule har det også, men først fra i fjor.|넷 다요. 노란 곳 중 둘도 있지만 작년부터예요.
+MAGNUS|Så det er en tidskurve. Jo lengre de har brukt det, desto rødere.|그럼 시간 곡선이 있네요. 오래 쓸수록 더 빨개져요.
+## 장면 A — 지도를 읽다
+INGER|Hva er det jeg ser?|제가 보는 게 뭐죠?
+SANDER|Et kart som viser at noen bydeler tar barn fra foreldrene to ganger så ofte som andre.|일부 구가 다른 구보다 두 배나 자주 부모에게서 아이를 데려간다는 걸 보여 주는 지도예요.
+INGER|Er det noe vi kan skrive?|이걸 쓸 수 있나요?
+SANDER|Ikke før vi har forklart hvorfor.|이유를 설명하기 전엔 안 돼요.
+INGER|Hvorfor ikke? Det er jo et faktum.|왜 안 되죠? 사실이잖아요.
+SANDER|Fordi uten forklaring kan folk tro at det er rasisme, eller klasseforskjell, eller at barnevernet er ondt.|설명 없이는 사람들이 인종차별이나 계층 차이, 아니면 아동보호가 악하다고 믿을 수 있으니까요.
+MAGNUS|Og vi vet ikke at det er noen av delene.|그리고 우리는 그중 어느 것도 아니라는 걸 알고 있어요.
+INGER|Vi vet at det er systematisk.|체계적이라는 것은 알아요.
+MAGNUS|Det er det vi vet. Resten må vi bevise.|그게 우리가 아는 거예요. 나머지는 입증해야 해요.
+SANDER|Jeg har en ting til. Jeg har sammenlignet med bydeler i andre byer.|하나 더 있어요. 다른 도시의 구들과도 비교했어요.
+MAGNUS|Og?|그래서요?
+SANDER|De har ikke den samme kurven. Jeg tror at det ikke handler om Oslo. Det handler om verktøyet.|같은 곡선이 없어요. 오슬로 문제가 아니라 도구 문제인 것 같아요.
+MAGNUS|Eller om en kommune som har begynt å bruke det tidlig.|아니면 일찍 쓰기 시작한 지자체 문제일 수도 있고요.
+SANDER|Det kan også stemme.|그것도 맞을 수 있어요.
+INGER|Hvor lang tid trenger dere?|시간이 얼마나 필요하죠?
+MAGNUS|To uker, kanskje tre.|2주, 어쩌면 3주요.
+INGER|Dere har ti dager.|열흘 드릴게요.
+MAGNUS|Ti dager er for lite.|열흘은 너무 짧아요.
+INGER|Da får dere ti dager og en tillitserklæring.|그럼 열흘과 신뢰를 드릴게요.
+SANDER|Jeg tar det.|받아들일게요.
+MAGNUS|Det gjør jeg også, om jeg må.|저도 그래야 한다면 받아들이죠.
+INGER|Det måtte du. Nå, Magnus, du skal på kommunen i dag.|그래야죠. 마그누스, 오늘 시청에 가시죠.
+MAGNUS|Ja. Jeg skal be om rammeavtalen.|네. 기본계약서를 요청할 거예요.
+INGER|Du får den vel?|받을 수 있겠죠?
+MAGNUS|Den er offentlig. Det er det jo ingen grunn til å skjule.|공개 문서예요. 숨길 이유가 없잖아요.
+SANDER|Ingen grunn, nei.|이유는 없죠.
+INGER|Men?|하지만?
+SANDER|Men det betyr ikke at de ikke prøver.|숨기려 하지 않는다는 뜻은 아니에요.
+## 장면 B — 시 조달과
+BJARNE|Innkjøp og anskaffelser. Bjarne.|조달과입니다. 비아르네예요.
+MAGNUS|God dag. Magnus Halvorsen. Jeg har bedt om innsyn i en rammeavtale.|안녕하세요. 마그누스 할보르센입니다. 기본계약서 열람을 요청했어요.
+BJARNE|Ja, jeg har den her. Dere har bedt om «avtale om opplæring og kvalitetssikring innen barnevern».|네, 여기 있습니다. "아동보호 분야 교육 및 품질 관리 계약"을 요청하셨죠.
+MAGNUS|Stemmer.|맞아요.
+BJARNE|Den er på tjuetre sider. Jeg har fått beskjed om å sladde noe.|23쪽이에요. 일부를 가리라는 지시를 받았어요.
+MAGNUS|Hva sladdes?|뭘 가렸어요?
+BJARNE|Priser, delvis. Navn på ansatte. Og leverandørens organisasjonsnummer.|가격 일부, 직원 이름, 그리고 업체 조직번호요.
+MAGNUS|Leverandørens organisasjonsnummer? Det er offentlig.|업체 조직번호요? 그건 공개 정보잖아요.
+BJARNE|Det vet jeg. Men jeg har fått beskjed.|알아요. 하지만 지시를 받았어요.
+MAGNUS|Fra hvem?|누구한테서요?
+BJARNE|Fra juridisk avdeling.|법무과요.
+MAGNUS|Kan jeg se hva som er sladdet?|가린 부분을 볼 수 있나요?
+BJARNE|Jeg kan vise deg arket. Det er svart i alle ruter.|서류를 보여 드릴 수 있어요. 해당 칸은 전부 검게 칠했어요.
+MAGNUS|Vennligst gjør det.|부탁드립니다.
+BJARNE|Her. Side tolv er verst.|여기요. 12쪽이 제일 심해요.
+MAGNUS|Hvor mye betaler kommunen i året?|시는 연간 얼마를 내나요?
+BJARNE|Fjorten millioner. Men beløpet står i et vedlegg, ikke i selve avtalen.|1,400만 크로네요. 하지만 금액은 계약 본문이 아니라 첨부에 있어요.
+MAGNUS|Fjorten millioner i året. Til tre år.|연 1,400만. 3년이면요?
+BJARNE|Det blir fortytolv.|4,200만이죠.
+MAGNUS|Det er mye penger for et skjema.|서식 하나치고는 큰돈이네요.
+BJARNE|Det er mer enn et skjema. Det er også programvare, kurs og kvalitetsgjennomgang.|서식만이 아니에요. 소프트웨어, 교육, 품질 검토도 포함돼요.
+MAGNUS|Hvem leder kvalitetsgjennomgangen?|품질 검토는 누가 이끌죠?
+BJARNE|Det står at en «senior rådgiver» har ansvaret. Navnet er sladdet.|"선임 자문"이 맡는다고 되어 있어요. 이름은 가렸고요.
+MAGNUS|Står det noe på signaturlinjen?|서명란에 뭐가 있나요?
+BJARNE|Jeg tror ikke jeg kan lese det. Det er håndskrevet.|제가 읽을 수는 없을 것 같아요. 손글씨라서요.
+MAGNUS|Kan jeg se?|봐도 될까요?
+BJARNE|Vær så god. Men du får ikke ta bilde.|그러세요. 하지만 사진은 안 돼요.
+MAGNUS|Jeg tar ikke bilde. Her: «F.L.»|사진 안 찍어요. 여기: "F.L."
+BJARNE|Ja. Det er kanskje initialer.|네. 이니셜일 수도 있겠네요.
+MAGNUS|Og over: «Senior rådgiver».|그리고 위에는 "선임 자문".
+BJARNE|Det stemmer.|맞아요.
+MAGNUS|Vet du hvem F.L. er?|F.L.이 누군지 아세요?
+BJARNE|Nei. Jeg har bare behandlet papirene.|아니요. 저는 서류만 처리했어요.
+MAGNUS|Har dere hatt møter med firmaet?|그 회사와 회의한 적이 있나요?
+BJARNE|Ikke jeg. Det er en annen avdeling.|저는 아니에요. 다른 부서예요.
+BJARNE|Helse og sosial. Jeg kan gi deg en kontaktperson, men hun er ofte på reise.|보건복지부서예요. 담당자를 알려 드릴 수 있지만 출장이 잦아요.
+BJARNE|Du har ikke fått det fra meg.|저한테서 받은 게 아닙니다.
+## 장면 C — 욘 에릭과 전화
+MAGNUS|Jon Erik, kan du gjøre noe for meg i Doffin?|욘 에릭, 도피(Doffin)에서 뭐 하나 해 주실 수 있어요?
+JON ERIK|Sikkert. Hva leter vi etter?|물론이죠. 뭘 찾죠?
+MAGNUS|En kommunal rammeavtale for opplæring i barnevern. Fjorten millioner i året.|아동보호 교육 지자체 기본계약이요. 연 1,400만 크로네.
+JON ERIK|Det er ikke bare én kommune, vel?|한 지자체만은 아니겠죠?
+MAGNUS|Det vet jeg ikke. Det er derfor jeg spør.|모르겠어요. 그래서 묻는 거예요.
+JON ERIK|La meg se. Jeg søker på «TryggVurdering».|볼게요. "TryggVurdering"으로 검색해요.
+JON ERIK|Her. Seks kommuner har kjøpt det. Fire i Oslo-området, to på Vestlandet.|여기요. 여섯 지자체가 샀어요. 오슬로 지역 넷, 서부 둘이요.
+MAGNUS|Hvem står som leverandør?|납품업체는 누구로 되어 있어요?
+JON ERIK|Ikke det samme firma hver gang. Tre forskjellige navn.|매번 같은 회사가 아니에요. 이름이 세 개예요.
+MAGNUS|Tre?|세 개요?
+JON ERIK|Men jeg kan se at de deler adresse.|하지만 주소를 공유하는 게 보여요.
+MAGNUS|Hvilken adresse?|어느 주소예요?
+JON ERIK|En kontorbygning på Skøyen. Tredje etasje.|스쾨위엔의 사무실 건물 3층이에요.
+MAGNUS|Skøyen.|스쾨위엔이요.
+JON ERIK|Jeg sjekker eierskapet. Det kan ta noen timer.|소유 구조를 확인할게요. 몇 시간 걸릴 수 있어요.
+MAGNUS|Anita sa noe om «oslo vest, lav husleie og høy status».|아니타가 "오슬로 서쪽, 낮은 임대료에 높은 지위"라고 했어요.
+JON ERIK|Skøyen passer. Husleien er ikke lav, men statusen er høy.|스쾨위엔이면 맞아요. 임대료는 낮지 않지만 지위는 높죠.
+MAGNUS|Det er det samme firmaet.|같은 회사예요.
+JON ERIK|Det vet vi ikke ennå. Det er en hypotese.|아직 몰라요. 가설이죠.
+MAGNUS|Hypoteser er greit.|가설은 괜찮아요.
+JON ERIK|Ja. Det er når de blir til konklusjoner uten bevis at det blir farlig.|그래요. 증거 없이 결론이 되면 위험해지죠.
+MAGNUS|Jeg skriver ingenting før du har ringt tilbake.|전화 주실 때까지 아무것도 안 쓰겠어요.
+JON ERIK|Det er klokt.|현명하네요.
+MAGNUS|Takk, Jon Erik.|고마워요, 욘 에릭.
+JON ERIK|Ikke noe å takke for. Jeg liker en god kjede.|별말씀을요. 좋은 사슬 추적을 좋아해요.
+## 장면 D — 저녁, 리세의 소식
+MARTE|Magnus, jeg har en melding til deg fra Lise. Hun vil du skal vite det.|마그누스, 리세가 전하는 말이 있어요. 알려 달라고 했어요.
+MAGNUS|Hvordan gikk det i dag?|오늘 어땠어요?
+MARTE|Andre samvær gikk bedre. Jonas lekte med togene.|두 번째 면회는 더 잘됐대요. 요나스가 기차 장난감을 가지고 놀았어요.
+MAGNUS|Det er godt.|잘됐네요.
+MARTE|Mia ville ikke snakke først, men så spurte hun om hjemmet. Hun spurte om det røde huset.|미아는 처음엔 말하지 않았지만 곧 집에 대해 물었어요. 빨간 집에 대해서요.
+MAGNUS|Hva svarte Lise?|리세는 뭐라고 답했죠?
+MARTE|At det står der. At det venter.|거기 그대로 있다고요. 기다리고 있다고요.
+MAGNUS|Det var klokt.|현명한 대답이네요.
+MARTE|Hun sa noe annet også. At hun har begynt å skrive ned alt, som fru Eide.|다른 말도 했어요. 에이데 부인처럼 모든 걸 적기 시작했대요.
+MAGNUS|Solveig?|솔베이요?
+MARTE|Ja. Lise leste artikkelen din. Hun ringte Solveig. De snakket i en time.|네. 리세가 기사를 읽고 솔베이에게 전화했어요. 한 시간 통화했대요.
+MAGNUS|Det var ikke planlagt.|계획한 게 아니었는데요.
+MARTE|Nei. Det beste skjer sånn.|네. 좋은 일은 그렇게 생겨요.
+MAGNUS|Marte, kan jeg spørre om noe?|마르테, 하나 물어봐도 될까요?
+MARTE|Gjerne.|그러세요.
+MAGNUS|Hva gjør dere hvis det viser seg at vedtakene i barnevernet bygger på et verktøy som er skeivt?|아동보호 결정이 왜곡된 도구에 기반했다고 밝혀지면 어떻게 하죠?
+MARTE|Da går vi for en gruppesøksmål. Og vi krever innsyn i algoritmen.|집단소송으로 갈 거예요. 그리고 알고리듬 공개를 요구하고요.
+MAGNUS|Er det mulig?|가능한가요?
+MARTE|Det vet vi ikke. Det har ikke vært gjort i Norge.|모르겠어요. 노르웨이에서 해 본 적이 없어요.
+MAGNUS|Det kan bli første gang.|처음이 될 수도 있겠네요.
+MARTE|Henrik ler alltid når jeg sier det. Så blir han stille.|제가 그 말을 하면 헨릭은 늘 웃어요. 그러다 조용해지죠.
+MAGNUS|Det forstår jeg.|이해해요.
+MARTE|God helg, Magnus. Hils Emilie.|좋은 주말 보내요, 마그누스. 에밀리에게 안부 전해 줘요.
+MAGNUS|Jeg skal. God helg.|전할게요. 좋은 주말 보내세요.
+#WORDS
+utligger (en)|이상치|utligger
+farge|색칠하다|farget
+arbeidsledighet (en)|실업|arbeidsledighet
+tidskurve (en)|시간 곡선|tidskurve
+tillitserklæring (en)|신뢰 표명|tillitserklæring
+rammeavtale (en)|기본계약|rammeavtalen
+sladde|가리다|sladdet
+organisasjonsnummer (et)|조직(법인) 번호|organisasjonsnummer
+vedlegg (et)|첨부|vedlegg
+signaturlinje (en)|서명란|signaturlinjen
+initial (en)|이니셜|initialer
+kontaktperson (en)|담당자|kontaktperson
+kjede (en)|사슬, 연쇄|kjede
+eierskap (et)|소유 구조|eierskapet
+hypotese (en)|가설|hypotese
+skeiv|왜곡된, 삐뚤어진|skeivt
+gruppesøksmål (et)|집단소송|gruppesøksmål
+systematisk|체계적인|systematisk
+klasseforskjell (en)|계층 차이|klasseforskjell
+innvandring (en)|이민|innvandring
+utdanning (en)|학력, 교육|utdanning
+kvalitetssikring (en)|품질 관리|kvalitetssikring
+konklusjon (en)|결론|konklusjoner
+tog (et)|기차(장난감)|togene
+#GRAMMAR
+### 1. 서법 불변화사 `jo / nok / vel / altså`
+| 단어 | 뉘앙스 | 예 |
+|---|---|---|
+| **jo** | "~잖아요"(공유된 사실) | `Det er jo et faktum.` (턴 {T:Det er jo et faktum}) |
+| **nok** | "아마, ~일 거예요" | `Det er nok en annen avdeling.` |
+| **vel** | "~겠죠?"(확인) | `Du får den vel?` (턴 {T:Du får den vel}) |
+| **altså** | "그러니까" | `Det er altså ikke tilfeldig.` |
+- 이 불변화사들은 번역하기 어렵지만 노르웨이어 대화의 말투를 결정한다. 위치는 대개 동사 바로 뒤다.
+
+### 2. 비교 표현
+- `i forhold til` = ~에 비해, `sammenlignet med` = ~와 비교하면, `ved siden av` = ~ 옆에/~와 나란히.
+- `Jeg har **sammenlignet med** bydeler i andre byer.` (턴 {T:sammenlignet med bydeler}) — 다른 도시 구와 비교했다.
+- `to ganger så ofte som` = 두 배 자주(17화의 `dobbelt så mange`와 짝).
+
+### 3. 동사 → 명사 `-ing`
+- `opplære → opplæring`, `vurdere → vurdering`, `kreve tilbake → tilbakekreving`, `sladde → sladding`.
+- `Avtale om **opplæring og kvalitetssikring**` (턴 {T:opplæring og kvalitetssikring})
+- `-ing` 명사는 모두 en-명사: `en opplæring`, `en vurdering`. 공문서에서 매우 흔하다.
+
+### 4. 부가의문 `ikke sant? / ikke sant? / eller hva?`
+- `Er det noe vi kan skrive, ikke sant?` — 확인을 구할 때 `ikke sant?`
+- `Jonas, du går i første klasse, ikke sant?` (21화) — 가장 흔한 형태.
+- `Det er jo enkelt, eller hva?` — 반신반의하며 따질 때. `vel?`은 더 부드러운 확인.
+#EXPR
+Kom og se.|와서 봐요.|발견을 공유할 때|Kom og se
+Det er et mønster.|패턴이에요.|우연이 아님을 말할 때|Det er et mønster
+Jo lengre … desto …|~할수록 더 ~해요.|비례 관계를 말할 때|desto rødere
+Ikke før vi har forklart hvorfor.|이유를 설명하기 전에는 안 돼요.|보도 기준을 말할 때|forklart hvorfor
+Du får den vel?|받을 수 있겠죠?|확인을 구할 때|Du får den vel
+Det betyr ikke at de ikke prøver.|숨기려 하지 않는다는 뜻은 아니에요.|낙관을 경계할 때|ikke at de ikke prøver
+Jeg har fått beskjed.|지시를 받았어요.|공무원이 선을 그을 때|Jeg har fått beskjed
+Du har ikke fått det fra meg.|저한테서 받은 게 아닙니다.|비공식으로 정보를 줄 때|ikke fått det fra meg
+Det er en hypotese.|가설이에요.|추측을 신중히 말할 때|Det er en hypotese
+Hypoteser er greit.|가설은 괜찮아요.|취재 단계를 구분할 때|Hypoteser er greit
+Jeg liker en god kjede.|좋은 사슬 추적을 좋아해요.|추적의 즐거움을 말할 때|en god kjede
+Det beste skjer sånn.|좋은 일은 그렇게 생겨요.|우연한 연대를 말할 때|Det beste skjer sånn
+Det kan bli første gang.|처음이 될 수도 있어요.|새 시도의 가능성을 말할 때|første gang
+Hils Emilie.|에밀리에게 안부 전해 줘요.|작별 인사 때|Hils Emilie
+God helg.|좋은 주말 보내세요.|금요일 작별 인사|God helg
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er jo et faktum. — Du får den vel?`
+2. `Det er fire bydeler som er mørkerøde. Ingenting forklarer det.`
+3. `Hypoteser er greit. Det er når de blir til konklusjoner uten bevis at det blir farlig.`
+
+**바꿔 말하기**
+- `jo / nok / vel`을 각각 넣어 3문장.
+- `-ing` 명사 → 3문장.
+#NEXT
+2부 9화 「연결」 — 일요일. 아우네가 모은 세 가정의 사연을 한 자리에서 듣는다. 환수가 소득을 끊고, 소득이 끊기면 서식이 빨간색을 내고, 빨강이 아이를 옮기는 고리가 눈에 보이기 시작한다.

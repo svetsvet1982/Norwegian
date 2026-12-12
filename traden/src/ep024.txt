@@ -1,0 +1,212 @@
+#META
+part: 2부 「Barna」
+num: 9
+title: 연결 (Kjeden)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 에밀리(EMILIE) · 아우네(AUNE) · 마르테(MARTE) · 리세(LISE) · 페르 올라브(PER OLAV) · 잉그리드(INGRID, 38세, 페르 올라브의 딸) · 카밀라(CAMILLA, 34세, 어머니) · 솔베이(SOLVEIG) · 욘 에릭(JON ERIK)
+situation: 토요일. 마그누스는 에밀리를 데리고 편집국에 와서 샌더와 화이트보드에 "고리"를 그린다. 오후에는 아우네의 사무실에서 세 가정이 처음 한 자리에 모인다. 페르 올라브의 딸 잉그리드는 아버지의 환수 때문에 빌려준 돈을 돌려받지 못해 집을 잃고 아들 오스카르를 보호가정에 보냈다. 카밀라의 가정은 AAP 환수로 두 아이가 조사 대상이 됐다. 마그누스가 환수→소득 상실→빨간 점수→분리의 고리를 그리고, 저녁에 욘 에릭이 스쾨위엔 소유 구조를 알려 온다.
+goal: ① 시간 접속사 `når / da / mens`의 구별 ② 상호 대명사 `hverandre` ③ `sammen med / felles` ④ `gjøre vondt / gjøre noe med`
+phon: 토요일의 편집국은 느슨하고 가벼운 톤, 아우네 사무실은 낮고 조용하게. 솔베이는 천천히 또박또박 위로하는 말투
+culture: 노르웨이에서는 **dugnad(공동 작업)**, **støttegruppe(지지 모임)** 같은 연대 문화가 강하다. 가족 간 금전 대여는 흔하지만, 공공 환수가 개인 대출·보증으로 이어질 때 **연쇄 피해**가 생기기도 한다. **whiteboard(화이트보드)**에 사건의 연결을 그리는 건 편집국의 흔한 작업 방식이다.
+#TURNS
+## 도입 — 토요일 아침 편집국
+EMILIE|Pappa, hvorfor må jeg være med deg på jobb en lørdag?|아빠, 왜 토요일에 아빠 직장에 같이 와야 해?
+MAGNUS|Fordi det er min uke, og jeg ikke har noen å la deg være hos.|이번 주는 내가 맡는 주인데 널 맡길 사람이 없어서야.
+EMILIE|Jeg er seksten. Jeg kan være hjemme alene.|난 열여섯이야. 집에 혼자 있어도 돼.
+MAGNUS|Det kan du. Men jeg vil at du skal se hva jeg holder på med.|할 수 있지. 하지만 아빠가 뭘 하는지 네가 봤으면 해.
+EMILIE|Det er litt rart å se deg på jobb.|아빠가 일하는 모습을 보는 건 좀 이상해.
+SANDER|God morgen, Emilie. Du har pappas øyne.|좋은 아침, 에밀리. 아빠 눈을 닮았네.
+EMILIE|Det sier alle. Men jeg har mammas humor.|다들 그래요. 하지만 유머는 엄마를 닮았어요.
+MAGNUS|Sander, kan du hente tuschene til tavla?|샌더, 화이트보드 마커 좀 가져다줄래요?
+SANDER|Ja. Hva skal vi tegne?|네. 뭘 그릴 거예요?
+MAGNUS|En kjede. Fra et brev til et barn.|사슬이요. 서신 한 통에서 아이 하나까지.
+EMILIE|Kan jeg se?|봐도 돼요?
+MAGNUS|Ja. Men du får ikke ta bilde, og du må ikke si til noen.|그래. 하지만 사진은 안 되고, 누구한테도 말하면 안 돼.
+## 장면 A — 화이트보드
+SANDER|Vi starter med et brev fra direktoratet. Tilbakekreving.|직업 사무소 서신부터 시작해요. 환수.
+MAGNUS|Under det en pil. «Ytelsen stoppes.»|그 아래 화살표. "급여 중단."
+MAGNUS|Pengene man får fra staten hvis man ikke kan jobbe. Eller er gammel. Eller syk.|일할 수 없거나 늙었거나 아플 때 국가에서 받는 돈이야.
+EMILIE|Og hvis de stopper?|그걸 끊으면?
+MAGNUS|Da kan man ikke betale husleie. Eller mat. Eller regninger.|월세도, 먹을 것도, 청구서도 못 내.
+MAGNUS|Neste pil. «Familien mister inntekt».|다음 화살표. "가정이 소득을 잃는다."
+SANDER|Og så: «Barnevernsmelding.»|그다음엔 "아동보호 신고."
+SANDER|Naboer, skole, noen ganger legen. Noen som ser at ting går galt.|이웃, 학교, 가끔 의사. 상황이 나빠지는 걸 본 사람들이야.
+EMILIE|De gjør jo det rette.|옳은 일을 하는 거잖아.
+MAGNUS|Det gjør de. Det er derfor det er så vanskelig.|그렇지. 그래서 이렇게 어려운 거야.
+SANDER|Og så kommer skjemaet. «Stabil inntekt? Nei. To røde poeng.»|그다음 서식이 와요. "안정적 소득? 아니요. 빨간 점수 두 점."
+EMILIE|Men inntekten er borte på grunn av staten.|하지만 소득이 사라진 건 국가 때문이잖아.
+MAGNUS|Det er det skjemaet ikke spør om.|서식이 묻지 않는 게 그거야.
+EMILIE|Det er som om to ting snakker, men ikke hører hverandre.|두 가지가 말은 하는데 서로 듣지 못하는 것 같아.
+MAGNUS|Nettopp. De har ikke hørt hverandre i det hele tatt.|바로 그거야. 서로 전혀 듣지 못했어.
+SANDER|Og tilslutt: «Akuttvedtak.»|그리고 마지막: "긴급 결정."
+EMILIE|Så barna blir flyttet fordi foreldrene ikke har penger, og foreldrene har ikke penger fordi staten tok dem?|그러니까 부모가 돈이 없어서 아이가 옮겨지고, 부모가 돈이 없는 건 국가가 가져가서란 거야?
+MAGNUS|Ikke alltid. Men i noen tilfeller. Ja.|항상은 아니야. 하지만 어떤 경우엔 그래. 응.
+EMILIE|Det er ... da må noen ha gjort en feil.|그건… 누군가 실수한 게 틀림없어.
+SANDER|Det er det vi må finne ut.|우리가 알아내야 할 게 그거야.
+EMILIE|Når du finner ut av det, hva skjer da?|알아내면 어떻게 돼?
+MAGNUS|Da skriver vi det. Og så får noen forklare det til barna.|그러면 쓰지. 그리고 누군가 그걸 아이들에게 설명해야 해.
+EMILIE|Hvem?|누가?
+MAGNUS|Det vet jeg ikke ennå.|아직 몰라.
+SANDER|Skal vi dra til Aune?|아우네 사무실로 갈까요?
+MAGNUS|Ja. Emilie, vil du være med?|응. 에밀리, 같이 갈래?
+EMILIE|Skal jeg?|내가 가도 돼?
+MAGNUS|Du kan sitte i bilen. Eller i kafeen på hjørnet.|차에 앉아 있어도 되고 모퉁이 카페에 있어도 돼.
+EMILIE|Jeg tar kafeen. Jeg kan lese.|카페에 있을게. 책 읽을 수 있어.
+MAGNUS|Det er en god idé.|좋은 생각이야.
+## 장면 B — 세 가정
+AUNE|Takk for at dere alle kom. Dette er første gang vi er samlet.|모두 와 주셔서 감사합니다. 이렇게 다 같이 모인 건 처음이에요.
+PER OLAV|Jeg har med meg datteren min. Ingrid, si hei.|딸을 데려왔어요. 잉그리드, 인사해.
+INGRID|Hei. Jeg vet ikke hva jeg skal si.|안녕하세요. 뭘 말해야 할지 모르겠어요.
+AUNE|Du trenger ikke si noe. Du kan lytte.|말하지 않아도 돼요. 듣기만 해도 돼요.
+CAMILLA|Hei. Jeg er Camilla. Mannen min, Stian, er på jobb.|안녕하세요. 카밀라예요. 남편 스티안은 일하러 갔어요.
+LISE|Jeg er Lise. Jeg kjenner dere ikke, men jeg kjenner dere.|리세예요. 두 분을 모르지만 알아요.
+SOLVEIG|Jeg er Solveig. Jeg er bare en gammel dame med en notatbok.|저는 솔베이예요. 그냥 공책을 든 노부인이에요.
+LISE|Solveig. Jeg ringte deg.|솔베이 씨. 제가 전화드렸죠.
+SOLVEIG|Ja. Jeg husker. Jeg har med meg kake.|네. 기억해요. 케이크를 가져왔어요.
+AUNE|La oss begynne. Ingrid, vil du fortelle?|시작하죠. 잉그리드, 말씀해 주시겠어요?
+INGRID|Jeg lånte penger av pappa til en leilighet. Han hadde spart i mange år.|저는 아빠에게 돈을 빌려 아파트를 샀어요. 아빠는 오랫동안 모으셨죠.
+PER OLAV|Femti tusen. Det var alt jeg hadde ved siden av pensjonen.|5만 크로네였어요. 연금 외에 제가 가진 전부였죠.
+INGRID|Så fikk pappa tilbakekreving. Han måtte hente pengene tilbake.|그러다 아빠가 환수를 받았어요. 돈을 돌려받아야 했죠.
+PER OLAV|Jeg ba henne om det. Jeg hadde ikke noe annet valg.|제가 부탁했어요. 다른 방법이 없었어요.
+INGRID|Jeg hadde ikke pengene. Jeg måtte selge.|저는 돈이 없었어요. 팔아야 했죠.
+AUNE|Og så?|그래서요?
+INGRID|Jeg fant en korttidsleie. Det var kaldt og fuktig. Oskar ble syk.|단기 임대를 구했어요. 춥고 습했어요. 오스카르가 아팠어요.
+MAGNUS|Hvor gammel er Oskar?|오스카르는 몇 살이죠?
+INGRID|Åtte. Han hadde lungebetennelse. Skolen meldte bekymring.|여덟 살이에요. 폐렴을 앓았어요. 학교가 우려를 신고했죠.
+CAMILLA|Det samme skjedde med oss. Tilbakekreving. Alt stoppet.|우리도 같았어요. 환수. 전부 멈췄어요.
+CAMILLA|Barnehagen sa at Emma kom uten matpakke tre dager på rad.|유치원에서 에마가 도시락 없이 사흘 연속 왔다고 했어요.
+CAMILLA|En melding. En undersøkelse. De skal avgjøre om det er «grunnlag for tiltak».|신고, 조사. 그리고 "조치 근거가 있는지" 결정할 거예요.
+MAGNUS|Er barna hjemme?|아이들은 집에 있나요?
+CAMILLA|Ja. Men jeg våkner hver natt og tror de er borte.|네. 하지만 매일 밤 깨서 아이들이 없어졌을 거라 생각해요.
+LISE|Jeg også.|저도요.
+CAMILLA|Jeg tror at hvis vi sov ordentlig, hadde vi aldri havnet her.|제대로 잤다면 여기까지 오지 않았을 것 같아요.
+SOLVEIG|Det er ikke søvnen som er feilen, lille venn. Det er brevene.|잘못은 잠이 아니에요, 아가씨. 서신이에요.
+SOLVEIG|Jeg har lest alle brev jeg har fått de siste tretti årene. Aldri har jeg fått ett som sa «unnskyld».|지난 30년간 받은 서신을 다 읽었어요. "미안합니다"라고 쓴 건 하나도 없었어요.
+AUNE|La oss sette det på vår liste. «Ønske: en unnskyldning.»|우리 목록에 올리죠. "바람: 사과."
+SOLVEIG|Ja. Men legg «penger» først.|네. 하지만 "돈"을 먼저 쓰세요.
+SOLVEIG|Fordi alle sier «det er ikke pengene». Men det er alltid pengene.|다들 "돈이 문제가 아니다"라고 하지만 언제나 돈이 문제니까요.
+## 장면 C — 고리를 그리다
+MAGNUS|Jeg vil tegne noe på tavla. Er det greit?|화이트보드에 그리고 싶어요. 괜찮을까요?
+AUNE|Gjør det.|그러세요.
+MAGNUS|Her er en kjede. Brev. Ytelsen stoppes. Inntekt forsvinner.|여기 사슬이 있어요. 서신. 급여 중단. 소득 소멸.
+INGRID|Og så mister man leiligheten.|그리고 집을 잃고요.
+MAGNUS|Ja. Så blir barnet sykt. Så kommer melding. Så kommer skjema.|네. 그러면 아이가 아파요. 신고가 와요. 서식이 와요.
+CAMILLA|Og så en rød farge.|그다음에 빨간 색.
+MAGNUS|Og så flytter man barnet.|그리고 아이를 옮기죠.
+PER OLAV|Jeg har aldri sett det slik.|그렇게 본 적은 없어요.
+MAGNUS|Vi ser ikke alt selv. Vi ser det som er rett foran oss.|우리는 모든 걸 직접 보지 못해요. 바로 눈앞의 것만 보죠.
+LISE|Det er jo derfor man har naboer og venner. For å se det man ikke selv ser.|그래서 이웃과 친구가 있는 거죠. 내가 못 보는 걸 봐 주도록요.
+SOLVEIG|Jeg vil si noe. Dere kommer til å hjelpe hverandre mer enn noen kommune kan.|한마디 할게요. 여러분은 어떤 지자체보다 서로를 더 잘 도울 거예요.
+AUNE|Jeg vil gjerne sette sammen en gruppe. En støttegruppe, og en juridisk gruppe.|모임을 만들고 싶어요. 지지 모임과 법률 모임을요.
+AUNE|Hver annen uke. Her. Jeg skal skaffe kaffe.|2주에 한 번이요. 여기서요. 커피는 제가 준비할게요.
+SOLVEIG|Kake har vi ordnet.|케이크는 제가 맡았어요.
+MAGNUS|Må jeg snakke med dere hver for seg? Jeg trenger litt mer.|한 분씩 따로 이야기해도 될까요? 조금 더 필요해서요.
+LISE|Jeg synes vi skal si ja.|우리가 승낙해야 한다고 생각해요.
+INGRID|Hvis det hjelper, ja.|도움이 된다면요, 네.
+CAMILLA|Jeg også.|저도요.
+PER OLAV|Du har fortjent det. Men skriv ordentlig, ikke som i 2016.|그럴 자격이 있어요. 하지만 2016년처럼 쓰지는 마세요.
+MAGNUS|Hva?|뭐라고요?
+PER OLAV|Jeg googlet deg. Jeg fant en gammel kommentar.|검색해 봤어요. 옛 논평을 찾았어요.
+PER OLAV|Den var ikke bra.|좋지 않았죠.
+MAGNUS|Nei. Det er derfor jeg er her.|아니요. 그래서 제가 여기 있는 거예요.
+## 장면 D — 저녁
+EMILIE|Pappa, du var borte i fire timer.|아빠, 네 시간이나 안 계셨어.
+MAGNUS|Beklager. Det tok lengre tid enn jeg trodde.|미안해. 생각보다 오래 걸렸어.
+EMILIE|Jeg tenkte på noe. Du sa at ingen har hørt hverandre. Hvem skulle ha snakket sammen?|생각해 봤어. 아빠가 서로 듣지 못했다고 했잖아. 누가 서로 이야기했어야 해?
+MAGNUS|Direktoratet og barnevernet.|직업 사무소와 아동보호서비스.
+EMILIE|Hvorfor gjorde de ikke det?|왜 안 했어?
+MAGNUS|Fordi ingen hadde fått i oppgave å gjøre det.|아무도 그 일을 맡지 않았기 때문이야.
+EMILIE|Jeg skal være lege. Eller jurist. Så kan jeg ordne slikt.|나는 의사나 변호사가 될래. 그러면 이런 걸 고칠 수 있어.
+MAGNUS|Det tror jeg på. Du må huske å sove selv også.|그렇게 될 거라 믿어. 너도 잘 자는 걸 잊으면 안 돼.
+EMILIE|Du ser trett ut, pappa. Du sa at du skulle sove i natt.|아빠 피곤해 보여. 오늘 밤엔 자겠다고 했잖아.
+MAGNUS|Jeg skal.|잘게.
+EMILIE|Da sover du først. Så leser jeg for deg.|그럼 아빠가 먼저 자. 그다음에 내가 읽어 줄게.
+MAGNUS|Avtalt.|그러자.
+EMILIE|Og du lover å ikke sjekke telefonen.|그리고 전화 확인 안 하기로 약속해.
+MAGNUS|Jeg lover. Nesten.|약속해. 거의.
+MAGNUS|Telefonen min vibrerer. Det er Jon Erik.|전화가 울리네. 욘 에릭이야.
+JON ERIK|Jeg har eierskapet. De tre firmaene ligger under ett holdingselskap.|소유 구조를 찾았어요. 세 회사는 하나의 지주회사 아래 있어요.
+MAGNUS|Hvem eier holdingselskapet?|지주회사는 누가 소유하죠?
+JON ERIK|Det er det jeg ikke finner. Det er eid av en stiftelse. Stiftelsen er registrert i Luxembourg.|그게 못 찾겠어요. 재단이 소유해요. 재단은 룩셈부르크에 등록됐고요.
+MAGNUS|Luxembourg.|룩셈부르크요.
+JON ERIK|Jeg har bedt om et utdrag. Det tar en uke.|등기부 발췌를 요청했어요. 일주일 걸려요.
+MAGNUS|Hva betyr det at en norsk rådgiver har en luxembourgsk stiftelse?|노르웨이 자문사가 룩셈부르크 재단을 가졌다는 건 무슨 뜻일까요?
+JON ERIK|Det kan bety skatteplanlegging. Det kan bety anonymitet. Eller begge deler.|세금 계획일 수도, 익명성일 수도, 둘 다일 수도 있어요.
+MAGNUS|Eller ingenting.|아니면 아무것도 아니거나요.
+JON ERIK|Ja. Det er det som er så vanskelig. Man vet ikke før man har sjekket.|네. 그게 어렵죠. 확인하기 전엔 몰라요.
+MAGNUS|Takk, Jon Erik. God helg.|고마워요, 욘 에릭. 좋은 주말 보내요.
+JON ERIK|God helg. Og Magnus? Kjenner du Panama-papirene?|좋은 주말이에요. 그리고 마그누스? 파나마 페이퍼스 아세요?
+MAGNUS|Selvsagt.|물론이죠.
+JON ERIK|Ikke tenk på dem ennå. Men hold dem i bakhodet.|아직 생각하진 마요. 하지만 기억해 둬요.
+MAGNUS|Det skal jeg.|그럴게요.
+MAGNUS|Bare en kollega som minner meg på å være forsiktig.|조심하라고 일깨워 주는 동료야.
+EMILIE|Skal vi gå?|갈까?
+MAGNUS|Ja. Vi tar trikken. Du kan lese høyt for meg.|응. 전차 타고 가자. 네가 소리 내어 읽어 줘.
+EMILIE|Fra den boka?|그 책에서?
+MAGNUS|Fra den boka. Jeg har bare lest politi i lang tid.|그 책에서. 나는 오랫동안 경찰 이야기만 읽었으니까.
+#WORDS
+tuss (en)|마커 펜|tuschene
+tavle (en)|칠판, 보드|tavla
+kjede (en)|사슬|kjede
+regning (en)|청구서|regninger
+matpakke (en)|도시락|matpakke
+barnehage (en)|유치원|Barnehagen
+notatbok (en)|공책|notatbok
+korttidsleie (en)|단기 임대|korttidsleie
+fuktig|습한|fuktig
+lungebetennelse (en)|폐렴|lungebetennelse
+unnskyldning (en)|사과|unnskyldning
+støttegruppe (en)|지지 모임|støttegruppe
+holdingselskap (et)|지주회사|holdingselskap
+stiftelse (en)|재단|stiftelse
+utdrag (et)|발췌|utdrag
+skatteplanlegging (en)|세금 계획|skatteplanlegging
+anonymitet (en)|익명성|anonymitet
+bakhode (et)|(비유) 마음 한구석|bakhodet
+fortjene|~할 자격이 있다|fortjent
+panamapapirene|파나마 페이퍼스|Panama-papirene
+ordentlig|제대로|ordentlig
+#GRAMMAR
+### 1. 시간 접속사 `når / da / mens`
+| 접속사 | 쓰임 | 예 |
+|---|---|---|
+| **når** | 미래·반복·현재의 때 | `Når du finner ut av det, hva skjer da?` (턴 {T:Når du finner ut av det}) |
+| **da** | 과거의 한 번 | `Da var jeg ung.` / `Da kom skjemaet.` |
+| **mens** | ~하는 동안 | `Mens du var borte, leste jeg boka.` |
+- 의문사 `når?`와 접속사 `når`은 철자가 같다. 과거 한 번의 일에는 `da`, 반복에는 `når`.
+
+### 2. 상호 대명사 `hverandre`
+- `De har ikke hørt **hverandre**.` (턴 {T:hørt hverandre i det hele tatt}) — 서로 듣지 못했다.
+- `Dere kommer til å hjelpe **hverandre**.` (턴 {T:hjelpe hverandre mer enn}) — 서로를 도울 것이다.
+- `hverandre`는 `to / flere`가 서로에게 하는 행동을 가리킨다. 어형은 변하지 않는다.
+
+### 3. `sammen med / felles / sammen`
+- `sammen med` = ~와 함께: `sammen med mannen min`, `felles` = 공통의: `et felles problem`.
+- `Vi har et felles mål.` (우리는 공동의 목표가 있다.)
+- `Hvem skulle ha snakket **sammen**?` (턴 {T:snakket sammen}) — 부사로 쓴 `sammen`.
+
+### 4. `gjøre vondt / gjøre noe med`
+- `Det **gjør vondt** å lese.` (8화) — 읽기 괴롭다. `gjøre vondt` = 아프게 하다.
+- `Skammen **gjorde** noe **med** ham.` (9화) — 수치심이 그에게 무언가를 했다.
+- `Hva gjør det med barna?` — 그게 아이들에게 어떤 영향을 줄까?
+#EXPR
+Du har pappas øyne.|아빠 눈을 닮았네.|가족을 칭찬할 때|pappas øyne
+Det er derfor det er så vanskelig.|그래서 그렇게 어려운 거예요.|양면성을 설명할 때|derfor det er så vanskelig
+Det er det skjemaet ikke spør om.|서식이 묻지 않는 게 그거예요.|제도의 맹점을 짚을 때|skjemaet ikke spør om
+Nettopp.|바로 그거예요.|동의를 강조할 때|Nettopp
+Det er ikke søvnen som er feilen.|잘못은 잠이 아니에요.|죄책감을 덜어 줄 때|ikke søvnen som er feilen
+Det er alltid pengene.|언제나 돈이 문제예요.|솔직한 현실 인식|alltid pengene
+Jeg googlet deg.|검색해 봤어요.|상대를 조사했다고 말할 때|Jeg googlet deg
+Hold dem i bakhodet.|기억해 둬요.|보류 정보를 당부할 때|i bakhodet
+Man vet ikke før man har sjekket.|확인하기 전엔 몰라요.|추측을 경계할 때|før man har sjekket
+Du kan lese høyt for meg.|소리 내서 읽어 줘요.|가족 시간을 제안할 때|lese høyt
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er som om to ting snakker, men ikke hører hverandre.`
+2. `Fordi alle sier «det er ikke pengene». Men det er alltid pengene.`
+3. `Man vet ikke før man har sjekket.`
+
+**바꿔 말하기**
+- `når / da / mens` → 각각 1문장.
+- `hverandre` → 3문장.
+#NEXT
+2부 10화 「법정 방청」 — 월요일. 아동복지위원회의 본심리 첫날. 마그누스는 방청석이 아니라 복도에서 기다리고, 오후에 증언을 마친 리세와 루네를 만난다. 부모의 침묵과, 법정에서 숫자가 어떻게 말하는지를 본다.
