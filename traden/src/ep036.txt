@@ -1,0 +1,207 @@
+#META
+part: 3부 「Systemet」
+num: 6
+title: 환자 안전 사고 (Pasientskaden)
+cast: 마그누스(MAGNUS) · 한네(HANNE) · 토네(TONE) · 병원 홍보실(KOMMUNIKASJON) · 인게르(INGER) · 샌더(SANDER)
+situation: 샌더가 만든 암호화 수신함에 한네(41)가 사연을 보낸다. 아버지(78)가 항응고제 용량이 잘못 이관돼 뇌출혈을 겪고 9일간 중환자실에 있었다. 지금은 회복 중이지만 말이 느리다. 한네는 이름을 쓰지 않는다는 조건으로 이야기하고, 병원은 "개별 사례는 논평하지 않는다"고 답한다. 토네와 마그누스는 신원을 숨기고 어떻게 쓸지 논의한다.
+goal: ① 가정법 과거 `Hvis jeg hadde visst …` ② `ville`/`skulle` ③ 의료·법률 어휘 ④ 감정이 담긴 담담한 서술
+phon: 한네는 낮고 또렷하게, 가끔 목소리가 흔들린다. 마그누스는 천천히
+culture: 노르웨이에서 환자 피해는 **Norsk pasientskadeerstatning (NPE)**에 청구할 수 있고, 병원은 중대 사건을 **Helsetilsynet(보건감독청)**에 보고해야 한다(턴 {T:pasientskadeerstatningen}). 병원의 흔한 입장문 **«Vi kommenterer ikke enkeltsaker»**는 환자 비밀을 이유로 한다.
+#TURNS
+## 도입 — 수신함
+SANDER|Magnus, noen har skrevet i den krypterte innboksen.|마그누스, 암호화 수신함에 누가 썼어요.
+MAGNUS|Hva står det?|뭐라고 썼죠?
+SANDER|«Jeg heter ikke det jeg skriver at jeg heter. Men faren min var nesten død på sykehuset. Jeg vil fortelle.»|"저는 제가 쓴 이름이 아니에요. 하지만 아버지가 병원에서 거의 돌아가실 뻔했어요. 이야기하고 싶어요."
+MAGNUS|Det er et bra første avsnitt.|좋은 첫 문단이네요.
+SANDER|Skal jeg svare?|제가 답할까요?
+MAGNUS|Nei. Jeg svarer selv. Gi meg tilgangen.|아니요. 제가 직접 답할게요. 접근 권한 줘요.
+SANDER|Her.|여기요.
+MAGNUS|Takk. Jeg skriver: «Takk for at du tok kontakt. Vi kan snakke på telefon eller møtes. Du bestemmer.»|고마워요. 이렇게 쓸게요: "연락해 주셔서 감사합니다. 전화든 만남이든 하시는 대로 하겠습니다. 정하시는 대로요."
+SANDER|Den er god.|좋아요.
+MAGNUS|Den må være det. Hun har ikke tatt kontakt med noen før.|그래야죠. 그녀는 지금껏 아무에게도 연락하지 않았어요.
+SANDER|Hvordan vet du det?|어떻게 알아요?
+MAGNUS|Folk skriver slik når de har øvd lenge.|오래 연습한 사람들이 그렇게 쓰거든요.
+## 장면 A — 만남
+HANNE|Jeg tok toget fra Drammen. Jeg ville ikke at noen kjente igjen meg.|드람멘에서 기차를 타고 왔어요. 누가 알아볼까 싶었어요.
+MAGNUS|Det er forståelig. Takk for at du kom.|이해해요. 와 줘서 고마워요.
+HANNE|Jeg vet ikke hvor jeg skal begynne.|어디서부터 시작해야 할지 모르겠어요.
+MAGNUS|Begynn der du vil. Jeg spør hvis jeg trenger noe.|원하는 곳에서 시작하세요. 필요하면 제가 물을게요.
+HANNE|Faren min er 78. Han har hatt atrieflimmer i ti år. Han bruker blodfortynnende.|아버지는 78세예요. 10년간 심방세동이 있어요. 항응고제를 드세요.
+MAGNUS|Marevan?|와파린이요?
+HANNE|Ja. Dosen er justert fire ganger i året, basert på blodprøver.|네. 용량은 혈액 검사를 바탕으로 1년에 네 번 조정돼요.
+MAGNUS|Hva skjedde?|무슨 일이 있었나요?
+HANNE|I mars ble han innlagt etter et fall. Han hadde brukket håndleddet. Han lå to dager på ortopedisk, så ble han flyttet til traume.|3월에 낙상으로 입원했어요. 손목이 부러졌어요. 정형외과에 이틀 있다가 외상 병동으로 옮겨졌죠.
+MAGNUS|Og så?|그리고요?
+HANNE|På ortopedisk hadde de redusert dosen. Fordi blodprøven viste for høy verdi.|정형외과에서 용량을 줄였어요. 혈액 검사 수치가 높았거든요.
+MAGNUS|Det var riktig.|맞는 판단이었네요.
+HANNE|Ja. Men da han kom til traume, sto den gamle dosen i systemet.|네. 하지만 외상 병동으로 가자 시스템에는 옛 용량이 있었어요.
+MAGNUS|Den nye dosen ble ikke med.|새 용량이 따라가지 않았군요.
+HANNE|Nei. Han fikk gammel dose i seks dager.|네. 6일 동안 옛 용량을 받았어요.
+MAGNUS|Hva skjedde da?|그 후엔요?
+HANNE|Han fikk hodepine. Så ble han forvirret. Så falt han igjen. Hjerneblødning.|두통이 왔어요. 그다음 혼란스러워졌고, 또 넘어졌어요. 뇌출혈이요.
+MAGNUS|Det er forferdelig.|끔찍하네요.
+HANNE|Han lå ni dager på intensiv. Han er hjemme nå. Men han snakker langsomt. Han mister ord.|9일간 중환자실에 있었어요. 지금은 집에 있고요. 하지만 말이 느려요. 단어를 잃어요.
+MAGNUS|Beklager.|안타까워요.
+HANNE|Han var lærer. Han underviste i norsk. Nå sitter han og leter etter ordet «kaffe».|아버지는 교사셨어요. 노르웨이어를 가르쳤죠. 지금은 "커피"라는 단어를 찾으며 앉아 계세요.
+MAGNUS|Det er en vond setning.|아픈 문장이에요.
+HANNE|Det er den som er sann.|사실인 문장이죠.
+MAGNUS|Har dere fått en forklaring fra sykehuset?|병원에서 설명은 받았나요?
+HANNE|Vi fikk et brev. «Hendelsen er registrert i avvikssystemet og er til gjennomgang.»|편지를 받았어요. "해당 사건은 이상 사례 시스템에 등록되었고 검토 중입니다."
+MAGNUS|Hva mer?|또요?
+HANNE|En samtale med avdelingssjefen. Hun sa at de «tar dette på alvor» og at det «ikke er noen grunn til å tro at det er et systemproblem».|부서장과 면담이 있었어요. 그분은 "심각하게 받아들인다"고, "시스템 문제라고 믿을 이유는 없다"고 했어요.
+MAGNUS|Det er en setning de har laget i forkant.|미리 만들어 둔 문장이네요.
+HANNE|Hvordan vet du det?|어떻게 아세요?
+MAGNUS|Fordi den ikke svarer på noe.|아무것에도 답하지 않으니까요.
+## 장면 B — 법적 논의
+HANNE|Hva skal jeg gjøre?|제가 뭘 해야 하죠?
+MAGNUS|Du kan kreve erstatning hos pasientskadeerstatningen. Har dere gjort det?|환자피해보상청에 보상을 청구할 수 있어요. 하셨나요?
+HANNE|Vi har ikke orket. Vi har prøvd å få pappa til å kunne gå.|엄두를 못 냈어요. 아버지가 걷게 하는 데 매달렸어요.
+MAGNUS|Jeg forstår. Men det er en frist. Tre år. Du bør snakke med en advokat.|이해해요. 하지만 기한이 있어요. 3년이요. 변호사와 상담하세요.
+HANNE|Har du en å anbefale?|추천할 분 있어요?
+MAGNUS|Jeg kan gi deg tre navn. Ikke fra vår avis. Fra en forening.|세 명 알려 드릴 수 있어요. 저희 신문 쪽은 아니고, 협회 쪽이에요.
+HANNE|Takk.|감사해요.
+MAGNUS|Og to ting til. Du må ikke gi meg noe som er pasientjournal. Og du må vite at jeg ikke kan bruke navn.|그리고 두 가지 더요. 환자 진료기록은 주시면 안 돼요. 그리고 제가 이름을 쓸 수 없다는 것도 알아 두세요.
+HANNE|Jeg vil ikke at han skal bli kjent.|아버지가 알려지는 걸 원치 않아요.
+MAGNUS|Han blir ikke kjent. Han blir «en 78 år gammel mann». Og kanskje ikke engang det.|알려지지 않을 거예요. "78세 남성"이 될 거고요. 어쩌면 그것도 아니고요.
+HANNE|Må du ha alderen med?|나이를 꼭 넣어야 해요?
+MAGNUS|Nei. «En eldre mann» holder.|아니요. "한 고령 남성"이면 돼요.
+HANNE|Og hvis noen i Drammen leser det?|그리고 드람멘의 누군가가 읽으면요?
+MAGNUS|Da leser de om en eldre mann med hjerneblødning på sykehus. Det er mange.|그러면 병원에서 뇌출혈이 온 고령 남성에 대해 읽겠죠. 많으니까요.
+HANNE|Det er sant. Det er mange.|맞아요. 많죠.
+MAGNUS|Du kan lese teksten før den trykkes. Ikke endre innholdet. Men du kan si hvis noe er for gjenkjennelig.|인쇄 전에 글을 읽어 보셔도 돼요. 내용을 바꾸진 못하지만 너무 알아볼 수 있는 부분은 말씀하실 수 있어요.
+HANNE|Det er mer enn jeg hadde trodd.|생각보다 많이 해 주시네요.
+MAGNUS|Det er det minste jeg skylder dere.|제가 드릴 수 있는 최소한이에요.
+HANNE|Hvis jeg hadde visst dette i mars, hadde jeg spurt om dosen hver dag.|3월에 이걸 알았다면 매일 용량을 물었을 거예요.
+MAGNUS|Det kunne ingen ha forutsett.|아무도 예측할 수 없었어요.
+HANNE|Det er det jeg sier til meg selv.|저도 그렇게 스스로에게 말해요.
+MAGNUS|Og det er riktig.|맞는 말이에요.
+HANNE|Det hjelper ikke så mye.|그래도 큰 도움은 안 돼요.
+MAGNUS|Nei. Det gjør det ikke.|네. 안 되죠.
+## 장면 C — 병원의 답변
+KOMMUNIKASJON|Hei Magnus. Vi har mottatt henvendelsen din.|안녕하세요, 마그누스. 문의를 받았습니다.
+MAGNUS|Takk. Har dere svar?|감사합니다. 답변 있나요?
+KOMMUNIKASJON|Vi kommenterer ikke enkeltsaker. Det følger av taushetsplikten.|저희는 개별 사례는 논평하지 않습니다. 비밀유지 의무에 따른 거예요.
+MAGNUS|Jeg spurte ikke om en enkeltsak. Jeg spurte om dere har rutiner for overføring av medisindoser mellom avdelinger.|개별 사례를 물은 게 아니에요. 부서 간 약 용량 이관 절차가 있는지 물었어요.
+KOMMUNIKASJON|Det har vi.|있습니다.
+MAGNUS|Og hvor ofte skjer det at doser ikke blir overført?|그럼 용량이 이관되지 않는 일이 얼마나 자주 일어나나요?
+KOMMUNIKASJON|Vi har ikke et samlet tall.|종합 수치는 없습니다.
+MAGNUS|Dere har ikke et tall på dette?|이에 대한 숫자가 없다고요?
+KOMMUNIKASJON|Ikke på akkurat den kategorien.|정확히 그 범주로는 없어요.
+MAGNUS|Hvilken kategori har dere?|어떤 범주는 있죠?
+KOMMUNIKASJON|«Informasjonsrelaterte avvik».|"정보 관련 이상 사례"요.
+MAGNUS|Og i fjor var det?|작년엔 몇 건이었죠?
+KOMMUNIKASJON|214.|214건이에요.
+MAGNUS|Det er tre og en halv gang så mange som året før.|그 전해의 3.5배예요.
+KOMMUNIKASJON|Det er riktig.|맞습니다.
+MAGNUS|Hva er forklaringen?|설명은 뭔가요?
+KOMMUNIKASJON|Økt rapportering. Vi har oppfordret ansatte til å melde flere avvik.|보고 증가입니다. 직원들에게 더 많은 이상을 보고하도록 장려했어요.
+MAGNUS|Det kan være en del av forklaringen. Hva er resten?|일부 설명은 될 수 있겠네요. 나머지는요?
+KOMMUNIKASJON|Det har jeg ikke noe svar på.|그에 대한 답은 없습니다.
+MAGNUS|Skal jeg skrive at dere ikke har svar?|답이 없다고 쓸까요?
+KOMMUNIKASJON|Du kan skrive at vi vurderer saken grundig.|우리가 사안을 면밀히 검토하고 있다고 쓰셔도 돼요.
+MAGNUS|Det er et svar på et annet spørsmål.|다른 질문에 대한 답이네요.
+KOMMUNIKASJON|Det er det jeg har.|제가 가진 건 그거예요.
+MAGNUS|Takk for ærligheten.|솔직함에 감사드립니다.
+KOMMUNIKASJON|Magnus. Det er ikke ment som en motstand.|마그누스. 저항하려는 게 아니에요.
+MAGNUS|Det vet jeg.|알아요.
+KOMMUNIKASJON|Vi har bare ikke lov til å si mer.|더 말씀드릴 권한이 없어요.
+MAGNUS|Jeg forstår.|이해해요.
+KOMMUNIKASJON|Lykke til.|행운을 빌어요.
+MAGNUS|Takk.|감사합니다.
+## 장면 D — 편집국
+MAGNUS|Her er hvordan vi gjør det. Én sak om systemet. Én sidebar om en eldre mann. Ikke mer enn tolv linjer.|이렇게 해요. 시스템에 대한 기사 하나. 고령 남성에 대한 사이드바 하나. 12줄 넘지 않게요.
+TONE|Hva står det i sidebaren?|사이드바엔 뭘 쓰죠?
+MAGNUS|«En eldre mann ble innlagt etter et fall. Ved overføring mellom avdelinger ble en doseendring ikke med. Han fikk feil dose i seks dager. Han fikk hjerneblødning.»|"한 고령 남성이 낙상으로 입원했다. 병동 간 이관 시 용량 변경이 따라가지 않았다. 그는 6일간 잘못된 용량을 받았다. 그는 뇌출혈을 겪었다."
+TONE|Det er nok. Ikke legg til noe.|충분해요. 더 붙이지 마세요.
+MAGNUS|Skal jeg skrive «hjerneblødning»?|"뇌출혈"이라고 쓸까요?
+TONE|Ja. Det er et faktum. Det er ikke identifiserende.|네. 사실이고 신원을 알 수 있는 정보도 아니에요.
+MAGNUS|Hanne vil lese teksten.|한네가 글을 읽고 싶어 해요.
+TONE|Det er greit. Men ikke send den på e-post. Les den for henne på telefon.|좋아요. 하지만 이메일로 보내지 말고 전화로 읽어 주세요.
+MAGNUS|Det skal jeg.|그럴게요.
+SANDER|Skal grafen med avvikene være med?|이상 사례 그래프도 넣을까요?
+MAGNUS|Ja. Tre søyler. 59, 62, 214.|네. 막대 세 개. 59, 62, 214요.
+SANDER|Farge?|색은요?
+MAGNUS|Grå.|회색이요.
+INGER|Dette blir en tung dag på lørdag.|토요일은 무거운 날이 되겠네요.
+MAGNUS|Det er en tung sak.|무거운 사건이니까요.
+INGER|Er du sikker på at du vil ha navnet «PasientLinje» i overskriften?|제목에 "PasientLinje"라는 이름을 넣는 게 확실해요?
+MAGNUS|Hva sier Tone?|토네는 뭐래요?
+TONE|Navnet er offentlig. Det er et produkt. Vi kan bruke det.|이름은 공개돼 있어요. 제품이에요. 쓸 수 있어요.
+INGER|Greit.|좋아요.
+MAGNUS|Overskrift: «Systemet som glemmer».|제목: "잊는 시스템".
+INGER|Det er bra.|좋네요.
+SANDER|Det er skummelt.|무섭네요.
+MAGNUS|Det er sant.|사실이에요.
+INGER|Når kan vi publisere?|언제 게재할 수 있죠?
+MAGNUS|Lørdag. Hvis Hanne sier ja.|토요일요. 한네가 동의하면요.
+INGER|Og hvis hun sier nei?|동의하지 않으면요?
+MAGNUS|Da publiserer vi uten sidebaren. Og med en tom boks som sier «Vi har fått flere henvendelser. Vi har ikke fått lov til å gjengi dem.»|그러면 사이드바 없이 게재해요. 그리고 "여러 문의를 받았으나 전할 허락을 받지 못했다"는 빈 박스를 넣고요.
+INGER|Det er en idé.|좋은 아이디어네요.
+MAGNUS|Den er ikke min. Den er Hannes. Hun sa «hvis jeg ikke vil, kan dere ikke skrive noe».|제 게 아니에요. 한네의 거예요. "내가 원치 않으면 쓰지 못하는 거잖아요"라고 했어요.
+INGER|Hun har rett.|맞는 말이에요.
+MAGNUS|Det er en av de få gangene jeg er glad for at noen har rett.|누군가 맞는 말을 해서 기쁜 몇 안 되는 순간이에요.
+INGER|Ring henne i kveld. Ikke i morgen.|오늘 밤 그녀에게 전화해요. 내일 말고요.
+MAGNUS|Jeg ringer klokka åtte, når hun har lagt faren.|8시에 전화할게요, 아버지를 재우고 나면요.
+INGER|Si at vi tenker på ham.|우리가 그분을 생각한다고 전해요.
+#WORDS
+innboks (en)|수신함|innboksen
+blodfortynnende|항응고제|blodfortynnende
+dose (en)|용량|dose
+justere|조정하다|justert
+håndledd (et)|손목|håndleddet
+brekke|부러뜨리다|brukket
+redusere|줄이다|redusert
+hjerneblødning (en)|뇌출혈|hjerneblødning
+intensiv|중환자실|intensiv
+forvirret|혼란스러운|forvirret
+erstatning (en)|보상|erstatning
+avdelingssjef (en)|부서장|avdelingssjefen
+henvendelse (en)|문의|henvendelsen
+oppfordre|장려하다, 촉구하다|oppfordret
+identifiserende|신원을 알 수 있는|identifiserende
+sidebar (en)|사이드바 박스|sidebar
+overskrift (en)|제목|overskriften
+gjenkjennelig|알아볼 수 있는|gjenkjennelig
+skylde|빚지다|skylder
+#GRAMMAR
+### 1. 가정법 과거완료
+- `Hvis jeg hadde visst dette i mars, hadde jeg spurt om dosen hver dag.` (턴 {T:Hvis jeg hadde visst dette i mars}) — 과거에 대한 비현실 가정.
+- 구조: `Hvis + hadde + p.p., hadde/ville + p.p.`
+- 현재 비현실: `Hvis jeg visste det, ville jeg si det.`
+
+### 2. `ville` / `skulle`
+- `Jeg ville ikke at noen kjente igjen meg.` (턴 {T:Jeg ville ikke at noen kjente igjen meg}) — 원하지 않았다.
+- `skulle` — 예정·의무: `Skal jeg svare?`, `Jeg skulle gjerne …`.
+- `ville` 는 의지·가정, `skulle` 는 계획·의무.
+
+### 3. 완곡한 진술
+- `Det er en setning de har laget i forkant.` — 미리 준비된 문장.
+- `Det er et svar på et annet spørsmål.` — 질문을 비켜 가는 답.
+- 공공 대변인의 어휘: `vi tar dette på alvor`, `vi vurderer saken grundig`, `vi kommenterer ikke enkeltsaker`.
+
+### 4. 사실 서술의 절제
+- `Han fikk feil dose i seks dager. Han fikk hjerneblødning.` — 짧은 주절만 이어진다.
+- 형용사·감탄사를 줄이고 사실만 쓴다.
+#EXPR
+Jeg heter ikke det jeg skriver at jeg heter.|제 이름은 쓴 이름이 아니에요.|익명으로 접촉할 때|heter ikke det
+Du bestemmer.|하시는 대로 해요.|취재원에게 주도권을 줄 때|Du bestemmer
+Folk skriver slik når de har øvd lenge.|오래 연습한 사람들이 그렇게 써요.|메시지 톤을 분석할 때|øvd lenge
+Det er den som er sann.|사실인 건 그 문장이에요.|아픈 진실을 말할 때|som er sann
+Det er en setning de har laget i forkant.|미리 만들어 둔 문장이에요.|입장문을 비판할 때|laget i forkant
+Det er det minste jeg skylder dere.|제가 드릴 수 있는 최소한이에요.|취재원에게 예의를 다할 때|det minste jeg skylder
+Det kunne ingen ha forutsett.|아무도 예측하지 못했어요.|위로의 말을 할 때|ha forutsett
+Vi kommenterer ikke enkeltsaker.|개별 사례는 논평하지 않습니다.|기관의 입장문을 인용할 때|enkeltsaker
+Det er et svar på et annet spørsmål.|다른 질문에 대한 답이에요.|회피 답변을 지적할 때|på et annet spørsmål
+Ikke legg til noe.|더 붙이지 마세요.|글을 절제하게 할 때|Ikke legg til noe
+Systemet som glemmer.|잊는 시스템.|기사 제목으로|Systemet som glemmer
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Hvis jeg hadde visst dette i mars, hadde jeg spurt om dosen hver dag.`
+2. `Det er et svar på et annet spørsmål.`
+3. `Det er det minste jeg skylder dere.`
+
+**바꿔 말하기**
+- `Hvis + hadde + p.p., hadde …` → 3문장.
+- `Vi kommenterer ikke …` → 3문장.
+#NEXT
+3부 7화 「조달 담당자」 — 입찰을 관리한 병원 조달 담당 에이리크가 침묵하고, 그의 서류엔 "정보 비공개" 조항이 걸려 있다. 마그누스는 정보 비공개 조항의 법적 한계를 아우네·토네와 따져 보고, 에이리크의 아내가 먼저 연락해 온다.

@@ -1,0 +1,208 @@
+#META
+part: 3부 「Systemet」
+num: 5
+title: 병동 (Sengeposten)
+cast: 홍보실(KOMMUNIKASJON) · 마그누스(MAGNUS) · 크리스티네(KRISTINE) · 간호사 레이디 한센(LEIDI) · 간호사 욘(JON) · 환자 가족(PÅRØRENDE) · 인게르(INGER)
+situation: 병원 홍보실의 허락을 받아 마그누스는 하루 동안 외상 병동을 관찰한다(환자 정보는 보지 않는 조건). 간호사 레이디 한센(34)은 새 시스템이 알레르기 정보를 놓치는 걸 막으려 모든 환자 손목밴드 옆에 종이 메모를 추가로 붙여 왔다. 하루 동안 시스템과 싸우는 장면들이 이어지고, 저녁 교대에서 한 간호사가 조용히 한마디 한다.
+goal: ① 일상 업무 어휘(교대, 회진, 투약) ② 명령·요청 `Kan du … ?`, `Husk å …` ③ 현재분사·형용사 `stressende`, `utmattet` ④ 시간 순서 `først`, `deretter`, `til slutt`
+phon: 바쁜 병동의 빠르고 짧은 말. 간호사들은 속삭이듯 말하다 갑자기 단호해진다
+culture: 노르웨이 병원에서 **vaktskifte(교대)**는 아침 7시, 오후 3시, 밤 11시경이며 **rapport(인계)**가 핵심이다. 병동 관찰은 **pressekontor(홍보실)**의 승인이 필요하고, 취재 동의서에 **taushetserklæring(비밀유지 서약)**을 쓰게 되는 경우가 많다(턴 {T:taushetserklæring}).
+#TURNS
+## 도입 — 홍보실
+MAGNUS|God morgen. Jeg er Magnus Halvorsen fra Hovedstadsposten. Jeg skal ha en dag på traumeavdelingen.|좋은 아침입니다. 호베드스타스포스텐의 마그누스 할보르센입니다. 외상 병동에서 하루를 보내기로 했어요.
+KOMMUNIKASJON|Ja, du er varslet. Her er taushetserklæringen.|네, 통보받았어요. 비밀유지 서약서예요.
+MAGNUS|Jeg signerer den gjerne.|기꺼이 서명할게요.
+KOMMUNIKASJON|Vi vil ikke at du ser journaler. Heller ingen pasientnavn.|진료기록은 보지 않으셔야 해요. 환자 이름도 안 되고요.
+MAGNUS|Det er helt greit. Jeg er her for arbeidsprosessen, ikke for pasientene.|전혀 문제없어요. 환자가 아니라 업무 과정을 보러 왔어요.
+KOMMUNIKASJON|Overlegen er varslet. Du får en sykepleier som følger deg.|과장님께 알렸어요. 간호사 한 분이 동행할 거예요.
+MAGNUS|Hvem?|누구죠?
+KOMMUNIKASJON|Leidi Hansen. Hun har jobbet her i åtte år.|레이디 한센이에요. 여기서 8년 일했어요.
+KOMMUNIKASJON|Vær så god. Og du kan spørre om alt. Men jeg regner med at du ikke publiserer noe uten at vi får lese det først.|괜찮아요. 뭐든 물어도 돼요. 다만 게재 전에 저희가 먼저 읽는다는 전제예요.
+MAGNUS|Jeg lover å sende dere spørsmål. Ikke manus.|질문은 보내겠지만 원고는 안 보냅니다.
+KOMMUNIKASJON|Det er ikke helt det vi hadde i tankene.|우리가 생각한 건 그게 아닌데요.
+MAGNUS|Det er det jeg kan love.|제가 약속할 수 있는 건 그거예요.
+## 장면 A — 아침 인계
+LEIDI|Du må være Magnus. Jeg er Leidi.|마그누스시죠. 전 레이디예요.
+MAGNUS|Hei. Takk for at du tar meg med.|안녕하세요. 안내해 주셔서 감사해요.
+LEIDI|Hold deg ved siden av meg. Ikke i veien. Og ikke rør noe.|제 옆에 계세요. 길을 막지 마시고 아무것도 만지지 마세요.
+MAGNUS|Forstått.|알겠습니다.
+LEIDI|Vaktskifte. Vi tar rapporten først.|교대예요. 먼저 인계부터 해요.
+JON|God morgen. Natta var rolig. Seks pasienter. To nye.|좋은 아침. 밤은 조용했어. 환자 여섯. 신규 둘.
+LEIDI|Allergier?|알레르기는?
+JON|Begge har det. Jeg har skrevet det på papir også.|둘 다 있어. 종이에도 적어 놨어.
+LEIDI|Bra. Takk, Jon.|좋아. 고마워, 욘.
+MAGNUS|Papir?|종이요?
+LEIDI|Ja. Vi har en hvit lapp. Én lapp per pasient. Vi skriver allergier, intoleranser, og siste medikament.|네. 흰 메모지요. 환자당 한 장. 알레르기, 불내성, 마지막 투약을 적어요.
+MAGNUS|Og det er i tillegg til systemet?|시스템과 별개로요?
+LEIDI|Det er i stedet for systemet. Vi stoler ikke på det.|시스템 대신이에요. 믿지 못해서요.
+MAGNUS|Er det offisielt?|공식인가요?
+LEIDI|Nei. Det er en vane vi har laget selv. Overlegen vet om det. Ledelsen vet det ikke.|아니요. 우리가 만든 습관이에요. 과장님은 아세요. 관리진은 몰라요.
+MAGNUS|Hvem startet det?|누가 시작했어요?
+LEIDI|Meg. For fjorten måneder siden. Etter en nesten-hendelse.|저요. 14개월 전에요. 아슬아슬한 사고 뒤에요.
+MAGNUS|Hva skjedde?|무슨 일이었죠?
+LEIDI|En pasient fikk ikke en medisin han skulle ha. Fordi systemet viste at han hadde fått den allerede. Men det var en annen pasient med samme etternavn.|환자가 받아야 할 약을 못 받았어요. 시스템이 이미 받았다고 표시해서요. 하지만 성이 같은 다른 환자였어요.
+MAGNUS|Navnelikhet.|이름이 같아서요.
+LEIDI|Og det vi fant da, var at systemet kombinerer pasienter med samme etternavn og fødselsår hvis fødselsnummeret mangler siffer.|그때 알아낸 건, 주민번호에 자릿수가 빠지면 시스템이 성과 출생연도가 같은 환자들을 합친다는 거였어요.
+MAGNUS|Kan det skje ofte?|자주 일어날 수 있어요?
+LEIDI|Det har skjedd tre ganger til. Vi vet om tre.|세 번 더 일어났어요. 우리가 아는 건 세 번이에요.
+MAGNUS|Er det meldt?|보고됐나요?
+LEIDI|Ja. Alle fire. Det sto ingenting i svaret.|네. 네 건 다요. 답변엔 아무것도 없었어요.
+MAGNUS|Ingenting?|아무것도요?
+LEIDI|«Vi har mottatt din melding. Den vil bli behandlet.»|"메시지를 받았습니다. 처리될 것입니다."
+MAGNUS|Det er alt?|그게 전부예요?
+LEIDI|Det er alt. Det samme svaret hver gang. Jeg tror det er en mal.|전부예요. 매번 같은 답이에요. 템플릿인 것 같아요.
+## 장면 B — 회진
+KRISTINE|Leidi, kan du ta rom fire? Jeg har en akutt på vei.|레이디, 4번 방 맡아 줄래요? 응급이 오고 있어요.
+LEIDI|Jeg går nå.|지금 가요.
+KRISTINE|Magnus, du kan bli med. Men bak meg.|마그누스, 같이 가도 돼요. 제 뒤에 계세요.
+MAGNUS|Det skal jeg.|그럴게요.
+KRISTINE|Her er pasienten. Kvinne, 54. Falt fra stige. Smertefull rygg.|환자예요. 54세 여성. 사다리에서 떨어졌어요. 허리 통증.
+LEIDI|Allergier?|알레르기?
+PÅRØRENDE|Hun er allergisk mot jod.|요오드 알레르기가 있어요.
+LEIDI|Takk. Jeg skriver det på lappen.|감사해요. 메모지에 적을게요.
+PÅRØRENDE|Hvorfor skriver du det på papir? Står det ikke i systemet?|왜 종이에 쓰세요? 시스템에 있지 않나요?
+LEIDI|Det står i systemet også. Jeg skriver på papir for sikkerhets skyld.|시스템에도 있어요. 안전을 위해 종이에도 적는 거예요.
+PÅRØRENDE|Det høres tungvint ut.|번거롭게 들려요.
+LEIDI|Det er tungvint. Men det er trygt.|번거롭죠. 하지만 안전해요.
+KRISTINE|Vi gjør røntgen først. Deretter smertestillende. Til slutt vurderer vi om hun må opereres.|엑스레이를 먼저 찍고, 그다음 진통제, 마지막에 수술이 필요한지 판단해요.
+PÅRØRENDE|Hvor lang tid tar det?|얼마나 걸려요?
+KRISTINE|Et par timer. Du kan sitte her. Jeg kommer tilbake.|두어 시간요. 여기 앉아 계세요. 다시 올게요.
+PÅRØRENDE|Takk.|감사합니다.
+KRISTINE|Magnus, kom.|마그누스, 가요.
+MAGNUS|Hva gjorde Leidi nå?|레이디는 방금 뭘 한 건가요?
+KRISTINE|Hun sjekket at lappen og systemet stemte. De stemte ikke helt.|메모지와 시스템이 일치하는지 확인했어요. 완전히 일치하진 않았죠.
+MAGNUS|Hva manglet?|뭐가 빠졌죠?
+KRISTINE|Jod sto ikke i systemet. Bare på lappen.|요오드가 시스템엔 없고 메모지에만 있었어요.
+MAGNUS|Så hvis Leidi ikke hadde gjort det...|그럼 레이디가 안 했다면요...
+KRISTINE|Hadde pasienten fått kontrastvæske med jod i morgen tidlig.|내일 아침 요오드 조영제를 맞았겠죠.
+MAGNUS|Er det farlig?|위험한가요?
+KRISTINE|For henne, ja. Kan gi alvorlig reaksjon.|그분에겐요, 네. 심각한 반응이 올 수 있어요.
+MAGNUS|Det var i dag.|오늘 일이에요.
+KRISTINE|Ja. Det var i dag. Og det var halv ni.|네. 오늘이었죠. 아침 8시 반이었어요.
+MAGNUS|Skal jeg kunne bruke det?|이걸 쓸 수 있나요?
+KRISTINE|Uten pasientens kjønn og alder? Kanskje. Spør meg senere.|환자의 성별과 나이 없이요? 아마도요. 나중에 물어보세요.
+MAGNUS|Det skal jeg.|그럴게요.
+## 장면 C — 점심시간
+LEIDI|Du kan ta pause. Jeg skal spise.|쉬어도 돼요. 전 밥 먹을게요.
+MAGNUS|Jeg blir med deg, hvis det er greit.|괜찮다면 같이 있을게요.
+LEIDI|Vi har en kantine. Den er ikke fin. Men den har wi-fi.|구내식당이 있어요. 근사하진 않지만 와이파이는 있죠.
+MAGNUS|Det er alt jeg trenger.|그거면 충분해요.
+LEIDI|Hva vil du ha?|뭐 드실래요?
+MAGNUS|Suppe.|수프요.
+LEIDI|Fiskesuppe er god. Den er laget av en dame som har jobbet her i tretti år.|생선 수프가 맛있어요. 여기서 30년 일한 분이 만들어요.
+MAGNUS|Da tar jeg den.|그걸로 할게요.
+LEIDI|Hva er du egentlig ute etter?|원래 뭘 찾으시는 거예요?
+MAGNUS|Å forstå hva som skjer i et system som ikke fungerer helt.|완전히 작동하지 않는 시스템 안에서 무슨 일이 일어나는지 이해하는 거요.
+LEIDI|Det kan jeg fortelle deg. Folk finner løsninger.|제가 말해 줄 수 있어요. 사람들이 해법을 찾아요.
+MAGNUS|Som lappen.|그 메모지처럼요.
+LEIDI|Ja. Og problemet med løsninger er at de skjuler problemet.|네. 해법의 문제는 문제를 가린다는 거죠.
+MAGNUS|Forklar.|설명해 줘요.
+LEIDI|Når vi lager våre egne løsninger, ser ledelsen ingen feil. Og da skjer det ingenting.|우리가 자체 해법을 만들면 관리진은 오류를 못 봐요. 그러면 아무 일도 안 일어나요.
+MAGNUS|Du hjelper systemet med å skjule seg selv.|시스템이 스스로를 숨기도록 돕는 거네요.
+LEIDI|Det er en vond setning.|아픈 문장이네요.
+MAGNUS|Beklager.|죄송해요.
+LEIDI|Ikke vær det. Den er riktig.|그러지 마세요. 맞는 말이에요.
+MAGNUS|Hva er alternativet?|대안은요?
+LEIDI|Å slutte å bruke lappen og la feilene vise seg.|메모지를 쓰지 않고 오류가 드러나게 하는 거죠.
+MAGNUS|Og risikere pasientene.|그러면 환자가 위험해지고요.
+LEIDI|Ja. Så jeg bruker lappen.|네. 그래서 전 메모지를 써요.
+MAGNUS|Du sitter i en felle.|함정에 갇혔네요.
+LEIDI|Vi sitter alle i den. Jeg har sagt til legene at vi burde ta en uke uten papir.|우리 모두요. 의사들에게 일주일간 종이 없이 해 보자고 말했어요.
+MAGNUS|Hva sa de?|뭐라던가요?
+LEIDI|De lo. Så sluttet de å le.|웃었어요. 그러다가 웃음을 멈췄죠.
+MAGNUS|Det er en fin scene.|좋은 장면이네요.
+LEIDI|Det er en vanlig tirsdag.|평범한 화요일이에요.
+## 장면 D — 저녁 교대
+JON|Jeg er ferdig for i dag. Natt-teamet har tatt over.|오늘은 끝났어. 야간팀이 인수했어.
+LEIDI|Jeg også. Magnus, vil du ha noe til slutt?|저도요. 마그누스, 마지막으로 필요한 거 있으세요?
+MAGNUS|Bare en ting. Hva vil du at jeg skriver?|한 가지만요. 제가 뭘 쓰길 원하세요?
+LEIDI|Sannheten. Men ikke om meg.|진실요. 하지만 저에 관해선 말고요.
+MAGNUS|Hva da?|그럼 뭘요?
+LEIDI|Skriv om lappen. Ikke om hvem som skriver den.|메모지에 대해 쓰세요. 누가 쓰는지는 말고요.
+MAGNUS|Jeg skal skrive «en sykepleier ved en akuttavdeling».|"응급 병동의 한 간호사"라고 쓸게요.
+LEIDI|Det er bedre.|그게 낫네요.
+JON|Og Magnus. Hils Inger. Eller hvem som styrer der.|그리고 마그누스. 인게르에게 안부 전해 줘요. 거기서 주도하는 사람이 누구든요.
+MAGNUS|Hvordan vet du om Inger?|인게르는 어떻게 아세요?
+JON|Min kone leser Hovedstadsposten. Hun sier at redaktøren er den eneste som tør.|아내가 호베드스타스포스텐을 읽어요. 편집장이 유일하게 용기 있다고 하더군요.
+MAGNUS|Det skal jeg fortelle henne.|전해 줄게요.
+JON|Vi vil gjerne ha noen på vår side.|우리 편이 되어 줄 사람이 필요하거든요.
+MAGNUS|Det er ikke et spørsmål om sider.|편이 아니라 사실의 문제예요.
+JON|Det er alltid et spørsmål om sider.|언제나 편의 문제죠.
+MAGNUS|Kanskje. Men jeg skal skrive som om det ikke er det.|그럴지도요. 하지만 아닌 것처럼 쓸게요.
+JON|Det er det beste vi kan be om.|우리가 청할 수 있는 최선이에요.
+LEIDI|Magnus. Én ting.|마그누스. 한 가지만요.
+MAGNUS|Ja?|네?
+LEIDI|Når du er ferdig med dette, kommer du innom og forteller oss hva som skjer.|이 일이 끝나면 들러서 어떻게 됐는지 알려 주세요.
+MAGNUS|Jeg lover.|약속할게요.
+LEIDI|Det er viktig for oss å vite at noen hører.|누군가 듣고 있다는 걸 아는 게 우리한텐 중요해요.
+MAGNUS|Jeg hører.|듣고 있어요.
+LEIDI|Takk.|감사해요.
+INGER|Magnus, hvordan gikk det?|마그누스, 어땠어요?
+MAGNUS|Jeg har en scene. En lapp. En tirsdag.|장면 하나를 얻었어요. 메모지 하나. 한 화요일이요.
+INGER|Gode scener er sjeldne.|좋은 장면은 드물어요.
+MAGNUS|Jeg vet. Dette er en.|알아요. 이건 그중 하나예요.
+INGER|Da lager vi en reportasje. Ikke en sak.|그럼 르포를 만들죠. 기사 말고요.
+MAGNUS|En scene i begynnelsen. Så tallene.|처음에 장면. 그다음 숫자들이요.
+#WORDS
+vaktskifte (et)|교대|Vaktskifte
+rapport (en)|인계|rapporten
+taushetserklæring (en)|비밀유지 서약서|taushetserklæringen
+lapp (en)|메모지, 쪽지|lappen
+intoleranse (en)|불내성|intoleranser
+medikament (et)|약|medikament
+nesten-hendelse (en)|아슬아슬한 사고|nesten-hendelse
+fødselsnummer (et)|주민번호|fødselsnummeret
+siffer (et)|숫자 자리|siffer
+mal (en)|템플릿|mal
+røntgen (en)|엑스레이|røntgen
+smertestillende|진통제|smertestillende
+kontrastvæske (en)|조영제|kontrastvæske
+tungvint|번거로운|tungvint
+trygg|안전한|trygt
+kantine (en)|구내식당|kantine
+felle (en)|함정|felle
+reportasje (en)|르포|reportasje
+#GRAMMAR
+### 1. 시간 순서 `først / deretter / til slutt`
+- `Vi gjør røntgen først. Deretter smertestillende. Til slutt vurderer vi …` (턴 {T:Vi gjør røntgen først}) — 절차 설명 3단계.
+- 추가: `så`, `etterpå`, `til sist`.
+- `først` 와 `til slutt` 는 문장 앞에 두면 도치가 일어난다: `Først gjør vi røntgen.`
+
+### 2. 명령·요청
+- `Hold deg ved siden av meg.` (턴 {T:Hold deg ved siden av meg}) — 명령형.
+- `Kan du ta rom fire?` — 요청.
+- `Husk å …` — ~하는 것을 기억해. `Ikke rør noe.` — 부정 명령.
+- 완화: `Vær så snill å …`, `Kan du være så snill å …`.
+
+### 3. 형용사·현재분사
+- `tungvint` (번거로운), `trygg` (안전한), `utmattet` (지친), `stressende` (스트레스를 주는).
+- `Det høres tungvint ut.` — `høres + 형용사 + ut`: ~하게 들린다.
+
+### 4. `i stedet for` / `i tillegg til`
+- `Det er i stedet for systemet.` (턴 {T:Det er i stedet for systemet}) — ~대신.
+- `Det er i tillegg til systemet.` — ~에 더해.
+- 정보 전달에서 둘의 차이가 책임을 바꾼다.
+#EXPR
+Hold deg ved siden av meg. Ikke i veien.|제 옆에 계세요. 길을 막지 마세요.|현장 취재 규칙을 들을 때|Ikke i veien
+Natta var rolig.|밤은 조용했어요.|인계 보고 때|Natta var rolig
+Vi stoler ikke på det.|우린 믿지 않아요.|시스템 불신을 말할 때|Vi stoler ikke på det
+Problemet med løsninger er at de skjuler problemet.|해법의 문제는 문제를 가린다는 거죠.|임시방편을 비판할 때|skjuler problemet
+Du hjelper systemet med å skjule seg selv.|시스템이 스스로를 숨기도록 돕네요.|역설을 말할 때|skjule seg selv
+Det er tungvint. Men det er trygt.|번거롭지만 안전해요.|안전 절차를 설명할 때|Men det er trygt
+Jeg sitter i en felle.|함정에 갇혔어요.|딜레마를 말할 때|sitter i en felle
+De lo. Så sluttet de å le.|웃었어요. 그러다 멈췄죠.|동료의 반응을 묘사할 때|sluttet de å le
+Det er en vanlig tirsdag.|평범한 화요일이에요.|비정상이 일상일 때|vanlig tirsdag
+Skriv om lappen. Ikke om hvem som skriver den.|메모지에 대해 쓰세요. 누가 쓰는지는 말고요.|취재원 보호를 요청할 때|Ikke om hvem
+Det er alltid et spørsmål om sider.|언제나 편의 문제죠.|중립을 의심할 때|spørsmål om sider
+Noen hører.|누군가 듣고 있어요.|존재를 인정해 줄 때|noen hører
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Problemet med løsninger er at de skjuler problemet.`
+2. `Vi gjør røntgen først. Deretter smertestillende. Til slutt vurderer vi.`
+3. `Skriv om lappen. Ikke om hvem som skriver den.`
+
+**바꿔 말하기**
+- `først / deretter / til slutt` → 하루 일과 3단계.
+- `i stedet for / i tillegg til` → 각 2문장.
+#NEXT
+3부 6화 「환자 안전 사고」 — 약 처방 오류 사례가 문서로 드러난다. 마그누스는 해당 가정이 연락해 온다는 연락을 받고, 병원은 "개별 사례는 논평하지 않는다"는 입장. 환자 이름 없이 어떻게 쓸 것인가.

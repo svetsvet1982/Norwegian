@@ -1,0 +1,208 @@
+#META
+part: 3부 「Systemet」
+num: 4
+title: 회상 (Tilbakeblikk)
+cast: 마그누스(MAGNUS) · 올라브(OLAV) · 인게르(INGER) · 샌더(SANDER)
+situation: 5년 전 PasientLinje 입찰 심사위원이던 올라브 스타인(58, 전직 병원 구매 책임자)을 마그누스가 찾아간다. 올라브는 은퇴해 뫼세 호숫가 오두막 근처에서 산다. 평가 기준표 가중치가 마감 3주 전에 바뀌어 "가격" 비중이 50%에서 25%로 줄고 "아키텍처 이해" 비중이 늘었다. 그 변경을 "도와준" 자문역이 있었다. 마그누스는 2018년 같은 호수에 아버지와 낚시 간 회상을 떠올린다.
+goal: ① 과거완료 `hadde + p.p.` ② 회상 표현 `den gang`, `på den tiden` ③ 수동·무인칭 `man` ④ 간접 질문 `om`, `hvem`, `hvorfor`
+phon: 은퇴한 사람의 느리고 따뜻한 말투. 이야기가 무거워질수록 짧아진다
+culture: 노르웨이의 **hytte(오두막)** 문화에서 은퇴자는 호숫가에서 보내는 시간이 길고, 방문객에게 **kaffe og vafler(커피와 와플)**를 내는 것이 환대의 기본이다. 공공 입찰의 **tildelingskriterier(낙찰 기준)**와 **vekting(가중치)**은 공고 전에 정하고 공개해야 한다(턴 {T:Vektingen}).
+#TURNS
+## 도입 — 길
+INGER|Du kjører helt til Mjøsa for dette?|이거 때문에 미외사까지 간다고요?
+MAGNUS|Han vil ikke møte i Oslo. Han sier at han ikke tåler byen lenger.|오슬로에선 안 만나겠대요. 도시를 더는 못 견디겠대요.
+INGER|Pensjonist?|연금 생활자요?
+MAGNUS|Ja. Olav Stein. Femti-åtte. Han var innkjøpssjef på sykehuset til han sa opp for fem år siden.|네. 올라브 스테인. 쉰여덟이요. 병원 구매 책임자였다가 5년 전에 퇴사했어요.
+INGER|Hvorfor sa han opp?|왜 퇴사했대요?
+MAGNUS|Det skal jeg spørre om.|그걸 물어볼 거예요.
+INGER|Ta med noe til ham. En gave.|뭐 좀 가져가요. 선물요.
+MAGNUS|Gode gjester kommer aldri tomhendt.|좋은 손님은 빈손으로 가지 않죠.
+MAGNUS|Jeg tar med kaffe. Og en bok.|커피를 가져가요. 그리고 책도요.
+MAGNUS|Marekors. Jeg har to eksemplarer.|『마레코르스』요. 두 권 있어요.
+INGER|Du og dine bøker.|당신과 당신의 책들이란.
+MAGNUS|Du kan ikke gå galt med en bok.|책으로는 실패할 수 없어요.
+INGER|Kjør forsiktig.|조심히 운전해요.
+## 장면 A — 오두막
+OLAV|Du fant frem.|찾아오셨네요.
+MAGNUS|Navigasjonen tok meg til et jorde, men en traktor viste meg veien.|내비가 밭으로 데려갔지만 트랙터가 길을 알려 줬어요.
+OLAV|Det er slik her. Kom inn.|여기선 그래요. 들어오세요.
+MAGNUS|Jeg har med kaffe. Og en bok.|커피를 가져왔어요. 그리고 책도요.
+OLAV|Nesbø. Jeg har lest den. Men jeg tar den gjerne.|네스뵈네요. 읽었어요. 하지만 기꺼이 받을게요.
+OLAV|Sett deg. Jeg lager vafler.|앉으세요. 와플을 구울게요.
+MAGNUS|Du trenger ikke.|그러지 않으셔도 돼요.
+OLAV|Jeg gjør det alltid. Gjester skal ha vafler.|항상 그래요. 손님은 와플을 먹어야죠.
+MAGNUS|Da sier jeg takk.|그럼 감사히 받을게요.
+OLAV|Du vil snakke om PasientLinje.|PasientLinje 얘기를 하고 싶으시죠.
+OLAV|Jeg har ventet på at noen skulle spørre. I fem år.|누가 물어 주길 5년 기다렸어요.
+MAGNUS|Hvorfor har ingen spurt?|왜 아무도 안 물었을까요?
+OLAV|Fordi systemet fungerer litt. Så lenge det fungerer litt, spør ingen.|시스템이 조금은 작동하니까요. 조금이라도 작동하는 동안엔 아무도 안 물어요.
+MAGNUS|Det er en klok observasjon.|현명한 관찰이네요.
+OLAV|Den kommer med alderen. Og fra å ha holdt kjeft.|나이와 함께 오죠. 입을 다물고 있던 데서도 오고요.
+MAGNUS|Du var med i evalueringskomiteen.|평가위원회에 계셨죠.
+OLAV|Jeg ledet den.|제가 이끌었어요.
+MAGNUS|Hva skjedde?|무슨 일이 있었나요?
+OLAV|Vi hadde en kriterietabell. Pris 50 prosent, funksjonalitet 30, kvalitet 20. Det hadde vi godkjent i fellesskap.|기준표가 있었어요. 가격 50%, 기능 30, 품질 20. 함께 승인한 거였죠.
+MAGNUS|Og så?|그런데요?
+OLAV|Tre uker før fristen kom det en ny tabell.|마감 3주 전에 새 표가 왔어요.
+MAGNUS|Fra hvem?|누구에게서요?
+OLAV|Fra prosjektledelsen. På e-post. Vektingen var endret. Pris 25. Funksjonalitet 25. «Forståelse av arkitektur og sammenheng» 40. Kvalitet 10.|프로젝트 관리팀에서요. 이메일로요. 가중치가 바뀌었어요. 가격 25. 기능 25. "아키텍처와 맥락에 대한 이해" 40. 품질 10.
+MAGNUS|Arkitektur og sammenheng.|아키텍처와 맥락.
+OLAV|En subjektiv kategori. Som kunne gi hvem som helst nesten hvilken som helst poengsum.|주관적인 범주예요. 누구에게든 거의 어떤 점수든 줄 수 있죠.
+MAGNUS|Hvem hadde bedt om endringen?|누가 변경을 요청했죠?
+OLAV|«Et behov for å sikre helhetlig løsning.» Det sto i e-posten.|"종합적 해결책을 보장할 필요."라고 메일에 적혀 있었어요.
+MAGNUS|Navn?|이름은요?
+OLAV|Avsenderen var en ekstern rådgiver. Han hadde vært på alle våre møter. Han var hyggelig.|발신자는 외부 자문역이었어요. 우리 회의에 전부 참석했고 친절했죠.
+MAGNUS|Husker du navnet?|이름 기억나세요?
+OLAV|Han presenterte seg som «Fredrik». Resten har jeg glemt. Eller jeg ville glemme det.|"프레드리크"라고 소개했어요. 나머지는 잊었어요. 아니면 잊고 싶었던 거죠.
+MAGNUS|Fredrik.|프레드리크.
+MAGNUS|Navnet har dukket opp før. I en annen sak.|이름이 이전에 나온 적 있어요. 다른 사건에서요.
+OLAV|Er det den samme?|같은 사람인가요?
+MAGNUS|Det vet jeg ikke ennå.|아직 몰라요.
+## 장면 B — 호숫가
+OLAV|Vi går ned til vannet. Jeg tenker bedre når jeg går.|호수로 내려가요. 걸으면 더 잘 생각나요.
+OLAV|Det er stille her. Man hører seg selv tenke.|여긴 조용해요. 자기 생각이 들려요.
+MAGNUS|Det er nok derfor jeg ikke liker det.|그래서 제가 싫어하나 봐요.
+OLAV|Du høres ut som en mann som har noe å høre på.|들을 게 있는 사람처럼 말씀하시네요.
+MAGNUS|Min far fisket her. På Mjøsa. Da jeg var ti.|아버지가 여기서 낚시했어요. 미외사에서요. 제가 열 살 때요.
+OLAV|Fikk dere noe?|뭐 잡았어요?
+MAGNUS|En abbor. Jeg gråt fordi den døde.|농어 한 마리요. 죽어서 울었어요.
+OLAV|Så du ble ikke fisker.|그래서 낚시꾼은 안 되셨군요.
+MAGNUS|Jeg ble journalist. Som fisker, men med spørsmål.|기자가 됐죠. 낚시꾼 같지만 질문으로 하는.
+OLAV|Det er et godt bilde.|좋은 비유네요.
+MAGNUS|Hva skjedde med tabellen?|표는 어떻게 됐어요?
+OLAV|Jeg protesterte. Skriftlig. Til prosjektleder og til direktør Haugen.|항의했어요. 서면으로요. 프로젝트 책임자와 하우겐 이사에게요.
+MAGNUS|Og?|그래서요?
+OLAV|Jeg fikk en telefon fra Haugen. Han sa at «dette har kommet fra høyere hold».|하우겐에게서 전화가 왔어요. "이건 더 높은 곳에서 온 것"이라고 하더군요.
+MAGNUS|Høyere hold?|더 높은 곳이요?
+OLAV|Det var uttrykket. Jeg spurte hvem. Han svarte ikke.|그 표현이었어요. 누구냐고 물었지만 답이 없었어요.
+MAGNUS|Og så?|그리고요?
+OLAV|Så fikk jeg en annen telefon, en uke senere. En fra konsulenten.|일주일 뒤 다른 전화가 왔어요. 컨설턴트에게서요.
+MAGNUS|Hva sa han?|뭐라고 하던가요?
+OLAV|Han var veldig vennlig. Han sa at han forsto at jeg var bekymret. Han sa at han «ville sørge for at jeg ble ivaretatt».|아주 상냥했어요. 제가 걱정한다는 걸 이해한다고요. "당신이 보호받도록 하겠다"고 했어요.
+MAGNUS|«Ivaretatt».|"보호받도록".
+OLAV|Jeg skjønte ikke hva han mente. Før jeg fikk et tilbud tre måneder senere.|무슨 뜻인지 몰랐어요. 석 달 뒤 제안을 받기 전까진요.
+MAGNUS|Hvilket tilbud?|어떤 제안요?
+OLAV|En stilling. Hos leverandøren. Dobbel lønn.|자리요. 공급업체에서요. 두 배 연봉.
+MAGNUS|Tok du den?|받으셨나요?
+OLAV|Nei. Jeg sa opp i stedet. Det var enkelt.|아니요. 대신 퇴사했어요. 간단했어요.
+MAGNUS|Hvorfor har du ikke sagt dette til noen?|왜 이걸 누구에게도 말하지 않았나요?
+OLAV|Jeg hadde ikke bevis. Og jeg var redd for å bli «den gamle sure».|증거가 없었어요. 그리고 "나이 든 투덜이"가 될까 봐 두려웠고요.
+MAGNUS|Du er ikke det.|그렇지 않아요.
+OLAV|Jeg er det litt. Det er greit.|조금은 그래요. 괜찮아요.
+MAGNUS|Har du noe skriftlig?|서면 자료 있나요?
+OLAV|E-posten med den nye tabellen. Jeg har den. På en minnepinne.|새 표가 담긴 이메일이요. 갖고 있어요. USB 메모리에요.
+MAGNUS|Kan jeg få en kopi?|사본을 받을 수 있을까요?
+OLAV|Du kan få originalen. Jeg har ikke behov for den lenger.|원본을 드릴게요. 더는 필요 없어요.
+MAGNUS|Det er en stor gave.|큰 선물이네요.
+OLAV|Det er min Marekors.|제 『마레코르스』예요.
+## 장면 C — 이름
+MAGNUS|Husker du noe ved den konsulenten? Noe om utseendet?|그 컨설턴트에 대해 기억나는 게 있나요? 외모라든가요?
+OLAV|Høy. Grånende. Alltid en kritthvit skjorte.|키가 크고 머리가 세어 가고, 늘 새하얀 셔츠를 입었어요.
+MAGNUS|Klokke?|시계는요?
+OLAV|En gammel Omega. Det husker jeg fordi jeg hadde en lik.|오래된 오메가요. 저도 같은 걸 가졌어서 기억해요.
+MAGNUS|Stemme?|목소리는요?
+OLAV|Rolig. Varm. Han fikk deg til å føle at du var den eneste i rommet.|차분하고 따뜻했어요. 방에서 당신만 중요한 사람처럼 느끼게 만들었죠.
+MAGNUS|Har du et bilde?|사진 있어요?
+OLAV|Nei. Men det er et bilde på sykehusets nettsted. Fra en konferanse. Han står nederst til høyre.|아니요. 하지만 병원 웹사이트에 컨퍼런스 사진이 있어요. 오른쪽 아래에 서 있어요.
+MAGNUS|Hvilken konferanse?|어느 컨퍼런스요?
+OLAV|«Digital helse 2019». Se etter en mann som ikke ser på kameraet.|"디지털 헬스 2019"요. 카메라를 보지 않는 남자를 찾으세요.
+MAGNUS|Jeg skal se.|볼게요.
+OLAV|Han heter noe med L. Det husker jeg nå.|이름이 L로 시작해요. 이제 기억나요.
+MAGNUS|L?|L이요?
+OLAV|Ikke etternavnet. Fornavnet er Fredrik. Men det var en eller annen med L som snakket om ham. «Han fra L-firmaet.»|성은 아니에요. 이름은 프레드리크죠. 하지만 누군가 그를 "L 회사 사람"이라고 불렀어요.
+MAGNUS|«L-firmaet».|"L 회사".
+OLAV|Ja. Jeg tenkte at det var en bokstav-greie. Man bruker mange bokstaver i den bransjen.|네. 글자 놀이인 줄 알았어요. 그 업계에선 글자를 많이 쓰잖아요.
+MAGNUS|Jeg skal huske det.|기억해 둘게요.
+OLAV|Magnus. Jeg har en ting til.|마그누스. 한 가지 더 있어요.
+MAGNUS|Ja?|네?
+OLAV|Jeg vil ikke bli sitert med navn. Men jeg skal gjerne bekrefte det jeg har sagt, hvis dere presenterer det som en av flere kilder.|실명으론 인용되고 싶지 않아요. 하지만 여러 취재원 중 하나로 제시한다면 말씀드린 걸 확인해 드릴게요.
+MAGNUS|Det er helt greit.|전혀 문제없어요.
+OLAV|Og hvis dere får en dom eller noe, skal jeg møte opp.|그리고 재판 같은 게 열리면 나갈게요.
+MAGNUS|Jeg tror ikke det blir nødvendig. Men takk.|그럴 필요는 없을 거예요. 하지만 고맙습니다.
+OLAV|Jeg har ventet på dette i fem år.|5년을 기다렸어요.
+OLAV|Det er en vanlig tid i denne bransjen.|이 업계에선 흔한 시간이에요.
+## 장면 D — 귀갓길
+MAGNUS|Inger. Jeg har noe.|인게르. 건졌어요.
+INGER|Fortell.|말해 봐요.
+MAGNUS|Evalueringskriteriene ble endret tre uker før fristen. Prisvekt fra 50 til 25. Ny kategori på 40 prosent: «forståelse av arkitektur».|평가 기준이 마감 3주 전에 바뀌었어요. 가격 비중이 50에서 25로. 새 범주 40%: "아키텍처 이해."
+INGER|Av hvem?|누가요?
+MAGNUS|Av en ekstern konsulent, «Fredrik». Han «presenterte seg som Fredrik».|외부 컨설턴트 "프레드리크"요. 그렇게 "소개"했대요.
+INGER|Fredrik fra den første saken?|첫 사건의 프레드리크요?
+MAGNUS|Jeg vet ikke. Men jeg har en kilde som vil bekrefte at det skjedde.|몰라요. 하지만 그런 일이 있었다고 확인해 줄 취재원이 있어요.
+INGER|Dokumenter?|문서는요?
+MAGNUS|E-posten. På en minnepinne. Jeg har den i lommen.|이메일이에요. USB에요. 주머니에 있어요.
+INGER|Hold den der.|거기 두세요.
+MAGNUS|Jeg skal ikke åpne den før jeg er på kontoret.|사무실 가기 전엔 열지 않을 거예요.
+INGER|God ide. Og Magnus?|좋은 생각이에요. 그리고 마그누스?
+MAGNUS|Ja?|네?
+INGER|Kjør forsiktig. Jeg mener det.|조심히 운전해요. 진심이에요.
+MAGNUS|Det skal jeg.|그럴게요.
+INGER|Du er den eneste jeg har som ser slik ut på mandager.|월요일에 그렇게 보이는 건 당신뿐이에요.
+MAGNUS|Slik?|어떻게요?
+INGER|Som om du faktisk liker det.|정말로 즐기는 사람처럼요.
+MAGNUS|Det er hemmeligheten.|그게 비결이에요.
+INGER|Jeg vet.|알아요.
+MAGNUS|Vi ses.|곧 봐요.
+#WORDS
+innkjøpssjef (en)|구매 책임자|innkjøpssjef
+pensjonist (en)|연금 생활자|Pensjonist
+vaffel (en)|와플|vafler
+evalueringskomité (en)|평가위원회|evalueringskomiteen
+kriterietabell (en)|기준표|kriterietabell
+vekting (en)|가중치|Vektingen
+subjektiv|주관적인|subjektiv
+poengsum (en)|점수|poengsum
+helhetlig|종합적인|helhetlig
+ivareta|보호하다, 챙기다|ivaretatt
+protestere|항의하다|protesterte
+minnepinne (en)|USB 메모리|minnepinne
+grånende|머리가 세어 가는|Grånende
+kritthvit|새하얀|kritthvit
+bransje (en)|업계|bransjen
+bekrefte|확인하다|bekrefte
+tilbud (et)|제안|tilbud
+fiske|낚시하다|fisket
+abbor (en)|농어|abbor
+#GRAMMAR
+### 1. 과거완료 `hadde + p.p.`
+- `Han hadde vært på alle våre møter.` (턴 {T:Han hadde vært på alle våre møter}) — 이미 완료된 과거.
+- `Jeg hadde ikke bevis.` — 과거의 상태 설명.
+- 과거 사건의 순서를 만들 때 쓴다: `Vi hadde godkjent tabellen før den ble endret.`
+
+### 2. 회상 부사
+- `den gang` (그때), `på den tiden` (그 시절에), `for fem år siden` (5년 전에).
+- `Jeg har ventet på dette i fem år.` — 현재완료+기간.
+
+### 3. 무인칭 `man`
+- `Man hører seg selv tenke.` (턴 {T:Man hører seg selv tenke}) — 일반적인 사람.
+- `Man bruker mange bokstaver i den bransjen.` — 업계의 관행.
+- `man`은 주어로만 쓰이고 목적어가 되면 `en`.
+
+### 4. 간접 질문
+- `Jeg spurte hvem.` (턴 {T:Jeg spurte hvem}) — 간접 의문.
+- `om`은 예/아니오 질문: `Jeg lurte på om han kom.`
+- 의문사는 그대로: `hvem, hvorfor, hvor, når`.
+#EXPR
+Du fant frem.|찾아오셨네요.|손님을 맞을 때|fant frem
+Gjester skal ha vafler.|손님은 와플을 먹어야죠.|환대의 말로|Gjester skal ha vafler
+Så lenge det fungerer litt, spør ingen.|조금이라도 작동하는 동안엔 아무도 묻지 않아요.|제도 방치를 설명할 때|fungerer litt
+Fra å ha holdt kjeft.|입을 다물고 있던 데서도요.|침묵한 세월을 인정할 때|holdt kjeft
+Som fisker, men med spørsmål.|낚시꾼 같지만 질문으로 하는.|직업을 비유할 때|med spørsmål
+Dette har kommet fra høyere hold.|이건 더 높은 곳에서 온 겁니다.|출처를 흐리는 말투로|høyere hold
+Han ville sørge for at jeg ble ivaretatt.|제가 보호받도록 하겠다고 했어요.|회유하는 말을 인용할 때|ivaretatt
+Jeg sa opp i stedet.|대신 퇴사했어요.|결단을 말할 때|i stedet
+Den gamle sure.|나이 든 투덜이.|자기 자신을 비하할 때|den gamle sure
+Han fikk deg til å føle at du var den eneste i rommet.|그는 당신이 방에서 유일한 사람처럼 느끼게 했어요.|매력적인 인물을 묘사할 때|den eneste i rommet
+Det er min Marekors.|그게 제 『마레코르스』예요.|선물을 교환할 때|min Marekors
+Som om du faktisk liker det.|정말로 즐기는 사람처럼요.|일을 즐기는 사람에게|faktisk liker det
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Så lenge det fungerer litt, spør ingen.`
+2. `Han hadde vært på alle våre møter.`
+3. `Jeg har ventet på dette i fem år.`
+
+**바꿔 말하기**
+- `hadde + p.p.` → 3문장.
+- `Man …` → 3문장.
+#NEXT
+3부 5화 「병동」 — 간호사와 의사들이 시스템과 싸우는 하루. 마그누스는 승인을 받아 병동에서 하루를 관찰하고, 간호사 하나가 "모든 환자에게 종이 메모를 하나 더 붙인다"는 임시방편을 보여 준다.
