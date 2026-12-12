@@ -173,3 +173,10 @@
 - ep92: 열람 412쪽. 증명서 9장·3개국·같은 주·같은 서명/도장 → «bemerkelsesverdige likheter», «forfalsket» 금지. 외무부 Katrine Holm «Prosessen er fulgt». Roar: «Papirene er alltid riktige. Til noen ser på dem lenge nok.» 감정가(베르겐) 15,000 의뢰.
 - ep93: Håkon Berge(52, 전 품질관리 엔지니어, 15년·2년 전 퇴사) — «kassert» 상태 로트를 봤다, 서류 없음, «peker, ikke bevis». Øyvind 규칙 5개.
 - ep94: Sander 위장 «Simen Lunde»(27세로 설정), Havnelogistikk 지원. 신호 «Husk melk»=노랑, «Mamma ringte»=빨강; 15분 후 구출. 누나 Olea에 통화.
+
+## ep95–99 (7부 5–9화)
+- ep95: 샌더 «Simen Lunde» 입사 Havnelogistikk(직원 60, 사무실 20). 인사 Wenche, 동료 Roger(«Jeg ser bare papirene»; 2층 사람들은 «for seg selv»), 야간 책임자 Einar(저녁 교육). 비밀유지 5년. 암호 «Husk melk».
+- ep96: 야간 부두: Kåre(노동자): 컨테이너 번호가 서류와 한 자리 다름→«skrivefeil», 밤엔 세관 검사 없음, «god bøy/dårlig bøy», «dem oppe»(2층) 서류를 가져감. Olav(2층). 샌더 기록: 본 것 vs 들은 것 구분.
+- ep97: 보안 책임자 Bjarne가 지하에서 장시간 심문(휴대폰 압수, 학교·가족·구인경로), Olav가 거짓 추궁. 샌더: 누나 Olea 간호사.
+- ep98: 학교 명단 허세, 재킷 수색 시도 → Magnus가 «엄마» 전화로 중단. 풀려남(«på prøve»), «ikke engang med mamma». Bjarne: «Hun hadde en dyp stemme.»
+- ep99: 은신처(Trine 마련). 칠판: «NF 4/12, 9/12, 21/12»(12월; Nordhavn Frakt 추정). Inger 새 규칙: 10일 최대, Trine 부두 밖에서 관광객으로, 심리상담 화요일, 언제든 철수. Emilie 소파에서 같이 잠.

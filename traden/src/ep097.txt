@@ -1,0 +1,190 @@
+#META
+part: 7부 「Smuglerne」
+num: 7
+title: 심문 ① (Avhør I)
+cast: 샌더 «시멘»(SANDER) · 보안 책임자 비에른 에이크(BJARNE) · 2층 직원 올라브(OLAV) · 마그누스(MAGNUS) · 에밀리(EMILIE)
+situation: 입사 1주 뒤, 샌더는 «이력 확인»이라는 이름으로 지하 사무실에 불려간다. 보안 책임자 비에른과 올라브가 번갈아 묻는다. 학력·가족·이전 직장·지원 이유에 대한 길고 느린 질문이 이어지고, 중간에 함정 질문이 섞인다. 샌더는 거짓을 최소화하며 «사실 일부»로 버틴다. 휴대폰은 맡겨졌고, 마그누스는 신호를 기다린다.
+goal: ① 심문·검증 어휘 ② 방어적 답변 표현 ③ 과거형과 현재완료 ④ 거짓을 최소화하는 화법
+phon: 느리고 긴 침묵이 섞인 어조
+culture: 노르웨이 직장의 **bakgrunnssjekk**(신원 확인)은 보통 형식적이지만, 보안 민감 업종에서는 면접식 점검이 길어질 수 있다. 개인정보 보호법상 근거가 있어야 한다(턴 {T:Bakgrunnssjekk}).
+#TURNS
+## 도입 — 호출
+ROGER|Simen, du skal ned i kjelleren.|시멘, 지하로 내려가 봐요.
+SANDER|Kjelleren?|지하요?
+ROGER|Bjarne vil snakke med deg.|비에른이 얘기하자고 해요.
+SANDER|Hvem er Bjarne?|비에른이 누구죠?
+ROGER|Sikkerhetssjef.|보안 책임자요.
+SANDER|Hva vil han?|뭘 원하죠?
+ROGER|Bakgrunnssjekk. Alle nye får det.|신원 확인요. 신입은 다 받아요.
+SANDER|Ok.|알겠어요.
+ROGER|Ta med telefonen din.|휴대폰 가져가요.
+ROGER|Han vil ha den.|그가 달래요.
+## 장면 A — 기본 질문
+BJARNE|Sett deg.|앉아요.
+SANDER|Takk.|고맙습니다.
+BJARNE|Leg telefonen på bordet.|휴대폰은 탁자에 올려 놔요.
+SANDER|Her.|여기요.
+BJARNE|Du er Simen Lunde.|당신은 시멘 룬데죠.
+SANDER|Ja.|네.
+BJARNE|Født?|생일은요?
+SANDER|Tolvte mai, nittiåtte.|98년 5월 12일요.
+BJARNE|Hvor?|어디서요?
+SANDER|Oslo.|오슬로요.
+BJARNE|Og bosted?|거주지는요?
+SANDER|Grünerløkka. Jeg leier.|그뤼네르뢰카요. 세 들어 살아요.
+BJARNE|Familie?|가족은요?
+SANDER|Mamma. Og en søster.|엄마와 누나요.
+BJARNE|Pappa?|아버지는요?
+SANDER|Han døde.|돌아가셨어요.
+BJARNE|Utdanning?|학력은요?
+SANDER|Handelshøyskolen. Jeg fullførte ikke.|경영대요. 마치지 못했어요.
+BJARNE|Hvorfor ikke?|왜요?
+SANDER|Jeg ville ikke bli konsulent.|컨설턴트가 되기 싫었어요.
+BJARNE|Hva ville du bli?|뭐가 되고 싶었는데요?
+SANDER|Jeg visste ikke. Det var problemet.|몰랐어요. 그게 문제였죠.
+BJARNE|Og så?|그리고요?
+SANDER|Jeg jobbet litt med dette og hint.|이것저것 일했어요.
+BJARNE|Hva?|뭘요?
+SANDER|Butikk. Lager. En liten tid i et kontor.|가게, 창고, 잠깐 사무실요.
+BJARNE|Hvilket kontor?|어느 사무실요?
+SANDER|Et regnskapskontor. Det var kjedelig.|회계 사무소요. 지루했어요.
+BJARNE|Navnet?|이름은요?
+SANDER|Jeg husker ikke helt. Det var et lite et.|정확히 기억 안 나요. 작은 곳이었어요.
+BJARNE|Du husker ikke?|기억이 안 나요?
+SANDER|Jeg var der to måneder.|두 달 있었어요.
+BJARNE|Hm.|흠.
+## 장면 B — 함정
+OLAV|Hvorfor søkte du her?|왜 여기 지원했죠?
+SANDER|Jeg ville ha noe praktisk. Noe der ting faktisk skjer.|실용적인 걸 원했어요. 일이 실제로 일어나는 곳요.
+OLAV|Hvem kjenner du her?|여기서 아는 사람이 누구죠?
+SANDER|Ingen.|없어요.
+OLAV|Ingen?|아무도요?
+SANDER|Jeg fant jobben på nettet.|구인 공고를 인터넷에서 찾았어요.
+SANDER|Jeg er ikke sikker. Linkedin?|잘 모르겠어요. 링크드인이었나요?
+OLAV|Der var den heller ikke.|거기도 아니었어요.
+SANDER|Da var det kanskje via bemanningsbyrået.|그럼 인력 회사 통해서였을지도요.
+OLAV|Hvilket?|어디요?
+SANDER|Jeg husker ikke navnet. Det var en dame som ringte.|이름이 기억 안 나요. 어떤 여성이 전화했어요.
+OLAV|Hvilken dame?|어떤 여성이요?
+SANDER|Jeg husker bare stemmen.|목소리만 기억나요.
+OLAV|Du husker ikke mye.|기억나는 게 많지 않네요.
+SANDER|Jeg husker det som betyr noe.|중요한 건 기억해요.
+BJARNE|Hva betyr noe?|뭐가 중요한데요?
+SANDER|At jeg fikk jobben.|제가 일자리를 얻었다는 거요.
+BJARNE|Det var kjapt svart.|빨리 답했네요.
+SANDER|Det er sant.|사실이에요.
+BJARNE|Hva ville du gjort hvis du så noe galt her?|여기서 잘못된 걸 보면 어떻게 하겠어요?
+SANDER|Jeg ville sagt fra.|말하겠어요.
+BJARNE|Til hvem?|누구한테요?
+SANDER|Til deg. Eller nærmeste leder.|당신이나 직속 상사한테요.
+BJARNE|Ikke til noen andre?|다른 누구한테도 말고요?
+SANDER|Hvem skulle det være?|누구겠어요?
+BJARNE|Politiet. Avisen.|경찰, 신문이요.
+SANDER|Det er ikke min måte.|그건 제 방식이 아니에요.
+BJARNE|Hvorfor ikke?|왜요?
+SANDER|Jeg tror på å løse ting innenfor huset.|집 안에서 해결하는 게 낫다고 믿어요.
+BJARNE|Det var en god setning.|좋은 문장이네요.
+SANDER|Jeg mener den.|진심이에요.
+## 장면 C — 압박
+BJARNE|Din søster.|누나분요.
+SANDER|Ja?|네?
+BJARNE|Hva heter hun?|이름이 뭐죠?
+SANDER|Olea.|올레아요.
+BJARNE|Hva jobber hun med?|무슨 일을 하죠?
+SANDER|Hun er sykepleier.|간호사예요.
+BJARNE|Hvor?|어디서요?
+SANDER|På et sykehus.|병원에서요.
+BJARNE|Hvilket?|어느 병원요?
+SANDER|Jeg vil helst ikke si det.|말하고 싶지 않아요.
+BJARNE|Hvorfor ikke?|왜요?
+SANDER|Fordi det er hennes jobb. Ikke min.|그건 누나 일이지 제 일이 아니니까요.
+BJARNE|Det er en rimelig grense.|합리적인 선이군요.
+SANDER|Takk.|고맙습니다.
+BJARNE|Men jeg hadde likt å vite.|하지만 알고 싶군요.
+SANDER|Jeg skjønner.|이해해요.
+BJARNE|Du kunne ringt henne nå.|지금 전화해 볼 수도 있죠.
+BJARNE|Vi kan gjøre det sammen.|같이 해 봐요.
+SANDER|Hvorfor?|왜요?
+BJARNE|Så jeg kan høre stemmen hennes.|목소리를 들어 보려고요.
+SANDER|Jeg vil ikke dra henne inn i dette.|누나를 끌어들이고 싶지 않아요.
+BJARNE|Dette? Hva er «dette»?|"이 일"이요? "이 일"이 뭐죠?
+SANDER|Dette her. Det at jeg er her og blir spurt.|이거요. 제가 여기서 질문받는 거요.
+BJARNE|Det er bare en prat.|그냥 대화예요.
+SANDER|Det føles ikke slik.|그렇게 느껴지진 않네요.
+SANDER|Som at dere ikke stoler på meg.|저를 믿지 않는 것 같아요.
+BJARNE|Vi kjenner deg ikke.|우린 당신을 몰라요.
+SANDER|Det er riktig.|맞아요.
+SANDER|Så lenge som dere trenger.|필요한 만큼요.
+BJARNE|Det var riktig svar.|맞는 대답이네요.
+OLAV|Jeg henter kaffe.|커피 가져올게요.
+BJARNE|Ta med tre.|세 잔 가져와요.
+## 장면 D — 대기
+MAGNUS|Det er over to timer.|두 시간이 넘었어.
+EMILIE|Hvem venter du på?|누구를 기다려?
+MAGNUS|Sander.|샌더.
+EMILIE|Har han ikke sendt noe?|아무것도 안 보냈어?
+MAGNUS|Ingenting.|아무것도.
+EMILIE|Er det farlig?|위험해?
+MAGNUS|Det er... ikke ukjent.|낯선 일은... 아니야.
+EMILIE|Hva gjør du?|뭐 하는 거야?
+MAGNUS|Jeg venter.|기다려.
+EMILIE|Hvor lenge?|얼마나?
+MAGNUS|Femten minutter.|15분.
+EMILIE|Og så?|그러고 나면?
+MAGNUS|Så går jeg.|그땐 내가 가.
+EMILIE|Pappa.|아빠.
+MAGNUS|Ja?|응?
+EMILIE|Sander er smart.|샌더는 똑똑해.
+MAGNUS|Det vet jeg.|알아.
+MAGNUS|Det håper jeg.|그러길 바라.
+EMILIE|Hva sa han hvis han trenger deg?|도움이 필요하면 뭐라고 하기로 했어?
+MAGNUS|«Mamma ringte».|"엄마가 전화했어".
+EMILIE|Det høres så dumt ut.|너무 바보 같네.
+MAGNUS|Det er poenget.|그게 요점이야.
+EMILIE|Hvorfor?|왜?
+MAGNUS|Fordi ingen mistenker noe dumt.|아무도 바보 같은 걸 의심하지 않으니까.
+#WORDS
+bakgrunnssjekk (en)|신원 확인|Bakgrunnssjekk
+sikkerhetssjef (en)|보안 책임자|Sikkerhetssjef
+kjeller (en)|지하실|kjelleren
+bosted (et)|거주지|bosted
+bemanningsbyrå (et)|인력 회사|bemanningsbyrået
+sykepleier (en)|간호사|sykepleier
+grense (en)|선, 경계|grense
+rimelig|합리적인|rimelig
+mistenke|의심하다|mistenker
+kjapp|빠른|kjapt
+fullføre|마치다|fullførte
+leier|세입자|leier
+#GRAMMAR
+### 1. 과거형
+- `Jeg fullførte ikke.` (턴 {T:Jeg fullførte ikke}) — 과거형 부정.
+- `Han døde.` — 과거 사건.
+
+### 2. 조건 가정 `ville gjort`
+- `Hva ville du gjort hvis du så noe galt her?` (턴 {T:Hva ville du gjort}) — 가정 질문.
+- `Jeg ville sagt fra.` — 가정 답변.
+
+### 3. 방어적 답변
+- `Jeg vil helst ikke si det.` (턴 {T:Jeg vil helst ikke si det}) — `helst ikke`: 가능하면 ~하지 않겠다.
+#EXPR
+Jeg vil helst ikke si det.|가능하면 말하고 싶지 않아요.|사생활을 지킬 때|helst ikke si det
+Det er hennes jobb. Ikke min.|그건 누나 일이지 제 일이 아니에요.|경계를 그을 때|Ikke min
+Jeg husker det som betyr noe.|중요한 건 기억해요.|기억 공백을 변명할 때|som betyr noe
+Det var kjapt svart.|빨리 답했네요.|상대를 압박할 때|kjapt svart
+Så lenge som dere trenger.|필요한 만큼요.|협조를 보일 때|Så lenge som dere trenger
+Vi kjenner deg ikke.|우린 당신을 몰라요.|불신을 말할 때|Vi kjenner deg ikke
+Det er riktig.|맞아요.|인정할 때|Det er riktig
+Jeg mener den.|진심이에요.|강조할 때|Jeg mener den
+Det er ikke ukjent.|낯선 일은 아니에요.|위험을 에둘러 말할 때|ikke ukjent
+Ingen mistenker noe dumt.|아무도 바보 같은 걸 의심하지 않아요.|암호의 원리를 말할 때|mistenker noe dumt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg vil helst ikke si det.`
+2. `Så lenge som dere trenger.`
+3. `Ingen mistenker noe dumt.`
+
+**바꿔 말하기**
+- `Hva ville du gjort hvis …?` → 3문장.
+#NEXT
+7부 8화 「심문 ②」 — 역전과 위기, 녹음기 발각 직전. 샌더의 기억 공백이 시험받고, 마그누스는 개입을 결정해야 한다.

@@ -1,0 +1,192 @@
+#META
+part: 7부 「Smuglerne」
+num: 5
+title: 입사 (Første uke)
+cast: 샌더 «시멘 룬데»(SANDER) · 인사 담당 벤케 하겐(WENCHE) · 동료 로게르(ROGER) · 야간 현장 감독 아이나르(EINAR) · 마그누스(MAGNUS) · 에밀리(EMILIE)
+situation: 샌더는 «시멘 룬데»라는 이름으로 포워딩사 Havnelogistikk의 «물류 사무직»으로 첫 출근한다. 인사 담당자, 동료 로게르, 현장 감독 아이나르를 만나고, 항만 업무 용어를 배운다. 샌더는 서류와 현장에서 오가는 정보의 작은 어긋남을 처음 눈에 담지만, 아직은 «기록만» 한다. 저녁에 마그누스와 암호 메시지를 교환한다.
+goal: ① 항만·물류 어휘 ② 자기소개와 직장 첫날 표현 ③ 현재형 일상 서술 ④ 관찰과 판단의 구분
+phon: 생활 소음이 섞인 가벼운 어조
+culture: 노르웨이 항만 업무는 **kontrakt**(계약서)와 **taushetserklæring**(비밀유지서약)을 첫날 서명하는 것이 흔하다. 직장 문화는 평평하고 «du»로 부르며 이름으로 호칭한다(턴 {T:Her sier vi du}).
+#TURNS
+## 도입 — 문 앞
+WENCHE|Du må være Simen.|시멘이군요.
+SANDER|Ja. Hei. Simen Lunde.|네. 안녕하세요. 시멘 룬데입니다.
+WENCHE|Wenche. Jeg er personalansvarlig.|벤케예요. 인사 담당입니다.
+SANDER|Hyggelig.|반갑습니다.
+WENCHE|Velkommen til Havnelogistikk.|하운로지스틱에 온 걸 환영해요.
+SANDER|Takk. Jeg er spent.|감사합니다. 설레네요.
+WENCHE|Det er bra. Her sier vi du.|좋아요. 여기선 서로 "너"라고 불러요.
+SANDER|Det passer meg.|저한테 맞아요.
+WENCHE|Kom. Jeg viser deg rundt.|이리 와요. 안내해 줄게요.
+SANDER|Er det mange her?|여기 사람 많아요?
+WENCHE|Seksti ansatte. Tjue på kontoret.|직원 60명. 사무실에 20명요.
+SANDER|Og resten?|나머지는요?
+WENCHE|Havna. Skiftarbeid.|항만이요. 교대 근무예요.
+WENCHE|Her er kontoret ditt.|여기가 당신 자리예요.
+## 장면 A — 서류
+WENCHE|Her er kontrakten.|계약서예요.
+SANDER|Tre sider.|세 쪽이네요.
+WENCHE|Og en taushetserklæring.|그리고 비밀유지서약서요.
+SANDER|Har dere mange av dem?|그런 게 많은가요?
+WENCHE|Alle skriver under. Det er rutine.|다들 서명해요. 절차죠.
+SANDER|Greit.|알겠습니다.
+WENCHE|Les gjerne først.|먼저 읽어 보세요.
+SANDER|Jeg leser alltid.|항상 읽어요.
+WENCHE|Det er uvanlig.|드문 일이에요.
+SANDER|Er det?|그런가요?
+WENCHE|De fleste skriver bare under.|대부분은 그냥 서명하죠.
+SANDER|Jeg skriver aldri under noe jeg ikke har lest.|읽지 않은 건 서명하지 않아요.
+WENCHE|Bra regel.|좋은 규칙이네요.
+SANDER|Spørsmål om punkt syv.|7항에 질문이 있어요.
+WENCHE|Ja?|네?
+SANDER|«Taushet gjelder også etter ansettelsen.»|"비밀유지는 고용 종료 후에도 유효하다."
+WENCHE|Ja. Det er standard.|네. 표준 조항이에요.
+SANDER|Hvor lenge?|얼마 동안이죠?
+WENCHE|Fem år.|5년이에요.
+SANDER|Det er lenge.|길네요.
+WENCHE|Mange har det.|많은 곳이 그래요.
+SANDER|Skriver jeg under?|서명할까요?
+WENCHE|Hvis du er ok med det.|괜찮다면요.
+SANDER|Jeg er det.|괜찮아요.
+SANDER|Her?|여기요?
+WENCHE|Og her.|그리고 여기도요.
+SANDER|Ferdig.|됐어요.
+WENCHE|Og nå får du nøkkelkortet.|이제 출입카드를 받아요.
+SANDER|Takk.|감사합니다.
+WENCHE|Mister du det, må du melde fra med en gang.|잃어버리면 바로 알려야 해요.
+SANDER|Skal gjøres.|그럴게요.
+WENCHE|Logg inn her. Passordet er midlertidig.|여기서 로그인해요. 비밀번호는 임시예요.
+## 장면 B — 동료
+ROGER|Er du den nye?|새로 온 사람이죠?
+SANDER|Simen.|시멘이에요.
+ROGER|Roger. Jeg sitter her.|로게르예요. 여기 앉아 있어요.
+SANDER|Hei.|안녕하세요.
+ROGER|Vi sier «booking» når det gjelder plass på båt.|배에 자리를 잡는 걸 "부킹"이라고 해요.
+SANDER|Booking.|부킹.
+ROGER|Og «B/L» er konnossement.|그리고 "B/L"은 선하증권이에요.
+SANDER|B/L.|B/L.
+ROGER|Du lærer fort.|빨리 배우네요.
+SANDER|Jeg skriver det ned.|적을게요.
+ROGER|Det er lurt. Det er mye å huske.|현명하네요. 외울 게 많아요.
+SANDER|Hva gjør dere hver dag?|매일 뭘 하시죠?
+ROGER|Vi tar imot bestillinger. Lager papirene. Følger lasten.|주문을 받고, 서류를 만들고, 화물을 따라가요.
+SANDER|Og tolldeklarasjon?|통관 신고는요?
+ROGER|Den gjør vi også. Eller, det gjør en annen avdeling.|그것도 해요. 아니면 다른 부서가 해요.
+SANDER|Hvem?|누구요?
+ROGER|Dem i annen etasje.|2층 사람들이요.
+SANDER|Jeg møter dem vel snart.|곧 만나겠죠.
+ROGER|Kanskje. De er litt for seg selv.|아마도요. 좀 따로 노는 사람들이에요.
+SANDER|Hvorfor det?|왜요?
+ROGER|Jeg vet ikke. Det har alltid vært slik.|몰라요. 늘 그랬어요.
+SANDER|Hva slags varer er det mest av?|어떤 화물이 제일 많아요?
+ROGER|Alt mulig. Møbler. Fisk. Maskindeler.|온갖 것요. 가구, 생선, 기계 부품이요.
+SANDER|Og noe spesielt?|특별한 건요?
+ROGER|Nei. Ikke det jeg ser.|아니요. 제가 보는 한은요.
+SANDER|«Ikke det jeg ser.»|"제가 보는 한은."
+ROGER|Ja. Jeg ser bare papirene.|네. 저는 서류만 봐요.
+ROGER|Du kommer til å like deg her.|여기 마음에 들 거예요.
+SANDER|Det håper jeg.|그러길 바라요.
+## 장면 C — 현장
+EINAR|Så du er den nye på kontoret.|사무실에 새로 온 사람이군요.
+SANDER|Ja. Simen.|네. 시멘입니다.
+EINAR|Einar. Jeg er nattsjef på kaia.|아이나르예요. 부두 야간 책임자입니다.
+SANDER|Hyggelig.|반갑습니다.
+EINAR|Du kan se kaia en gang.|언제 부두를 한번 보세요.
+SANDER|Gjerne.|좋아요.
+EINAR|Vi er ikke så pene som kontoret.|우린 사무실만큼 말끔하진 않아요.
+SANDER|Det er det som er interessant.|그래서 흥미로운 거죠.
+EINAR|Er det?|그래요?
+SANDER|Jeg er lei av pene steder.|말끔한 곳엔 질렸어요.
+EINAR|Du passer inn.|잘 어울리겠어요.
+SANDER|Takk.|감사합니다.
+EINAR|Hvor kommer du fra?|어디 출신이에요?
+SANDER|Oslo. Byråkrati. Ville ha noe jordnært.|오슬로요. 관료제에서 왔어요. 현실적인 일을 원했죠.
+EINAR|Mange sier det. Få blir.|많이들 그렇게 말해요. 남는 사람은 적고요.
+SANDER|Jeg blir.|전 남아요.
+EINAR|Vi får se.|두고 보죠.
+SANDER|Hva er det verste ved jobben?|이 일에서 제일 힘든 게 뭐죠?
+EINAR|Nettene.|밤이요.
+SANDER|Og det beste?|제일 좋은 건요?
+EINAR|Nettene.|밤이요.
+SANDER|Det forstår jeg.|무슨 말인지 알겠어요.
+EINAR|Bra. Møt opp i morgen kveld.|좋아요. 내일 저녁에 나오세요.
+SANDER|Kvelden? Jeg trodde jeg skulle sitte på kontoret.|저녁요? 사무실 근무인 줄 알았는데요.
+EINAR|Alle på kontoret går en kveld. Det er opplæring.|사무실 사람은 다들 한 번 저녁에 나가요. 교육이에요.
+SANDER|Greit.|알겠습니다.
+EINAR|Ta med varmt tøy.|따뜻한 옷 가져와요.
+SANDER|Skal gjøre.|그럴게요.
+## 장면 D — 저녁
+SANDER|«Husk melk.»|"우유 사 와."
+MAGNUS|«Husk melk.» Han lever.|"우유 사 와." 살아 있군요.
+EMILIE|Hvem er det?|누구야?
+MAGNUS|Sander. Eller... et signal.|샌더. 아니, 신호야.
+EMILIE|Et signal?|신호?
+MAGNUS|Ja. Han sa at alt er vel.|응. 괜찮다는 뜻이야.
+EMILIE|Du har hemmelige koder?|비밀 암호가 있어?
+MAGNUS|Jeg har en melkekode.|우유 암호가 있지.
+EMILIE|Det er ganske kult.|꽤 멋지네.
+MAGNUS|Det er ikke kult. Det er nødvendig.|멋진 게 아니라 필요한 거야.
+EMILIE|Det kan være begge deler.|둘 다일 수 있어.
+MAGNUS|Det kan det.|그럴 수 있지.
+EMILIE|Hva gjør han?|그 사람은 뭘 해?
+MAGNUS|Han sitter på et kontor. Og ser.|사무실에 앉아서 지켜봐.
+EMILIE|Det høres kjedelig ut.|지루하게 들리네.
+MAGNUS|Det er det som er kunsten.|그게 기술이야.
+EMILIE|Å kjede seg?|지루해하는 거?
+MAGNUS|Å kjede seg uten å gjøre feil.|실수하지 않으면서 지루해하는 거.
+EMILIE|Jeg tror ikke jeg kunne.|난 못 할 것 같아.
+MAGNUS|Nei. Det er derfor jeg ikke gjør det selv.|그래. 그래서 내가 직접 안 하는 거야.
+EMILIE|Du ville ikke klart det.|아빠도 못 했을 거야.
+MAGNUS|Nei.|그래.
+EMILIE|Men du leter etter noen som klarer det.|그래도 해낼 사람을 찾았잖아.
+MAGNUS|Og det er min feil.|그리고 그게 내 잘못이지.
+EMILIE|Det er ikke din feil.|아빠 잘못 아니야.
+MAGNUS|Det er et ansvar.|책임이야.
+EMILIE|Ok. Det er et ansvar.|응. 책임이야.
+#WORDS
+personalansvarlig (en)|인사 담당자|personalansvarlig
+taushetserklæring (en)|비밀유지서약|taushetserklæring
+ansettelse (en)|고용|ansettelsen
+nøkkelkort (et)|출입카드|nøkkelkortet
+booking (en)|부킹, 선적 예약|booking
+konnossement (et)|선하증권|konnossement
+tolldeklarasjon (en)|통관 신고|tolldeklarasjon
+nattsjef (en)|야간 책임자|nattsjef
+kai (en)|부두|kaia
+opplæring (en)|교육|opplæring
+skiftarbeid (et)|교대 근무|Skiftarbeid
+bestilling (en)|주문|bestillinger
+jordnær|현실적인|jordnært
+last (en)|화물|lasten
+#GRAMMAR
+### 1. 현재형으로 습관 서술
+- `Vi tar imot bestillinger. Lager papirene.` (턴 {T:Vi tar imot bestillinger}) — 현재형 나열.
+- `Det har alltid vært slik.` — 현재완료로 지속.
+
+### 2. 조건 생략 `Hvis du er ok med det`
+- `Hvis du er ok med det.` (턴 {T:Hvis du er ok med det}) — 동의를 구하는 표현.
+
+### 3. 제안·명령
+- `Ta med varmt tøy.` (턴 {T:Ta med varmt tøy}) — 명령형.
+- `Møt opp i morgen kveld.` — 지시.
+#EXPR
+Her sier vi du.|여기선 서로 "너"라고 불러요.|직장 첫날|Her sier vi du
+Jeg skriver aldri under noe jeg ikke har lest.|읽지 않은 건 서명하지 않아요.|서류 앞에서|ikke har lest
+Hvis du er ok med det.|괜찮다면요.|동의를 구할 때|ok med det
+Du lærer fort.|빨리 배우네요.|칭찬할 때|lærer fort
+Ikke det jeg ser.|제가 보는 한은요.|책임을 좁게 말할 때|jeg ser
+Jeg ser bare papirene.|서류만 봐요.|업무 범위를 말할 때|bare papirene
+Vi får se.|두고 보죠.|판단을 유보할 때|Vi får se
+Du passer inn.|잘 어울리겠어요.|환영할 때|passer inn
+Det er ikke kult. Det er nødvendig.|멋진 게 아니라 필요한 거야.|정정할 때|er nødvendig
+Det er det som er kunsten.|그게 기술이에요.|요령을 말할 때|er kunsten
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Her sier vi du.`
+2. `Jeg skriver aldri under noe jeg ikke har lest.`
+3. `Vi får se.`
+
+**바꿔 말하기**
+- `Hvis du er ok med X.` → 3문장.
+#NEXT
+7부 6화 「컨테이너」 — 서류와 실물이 어긋난다. 샌더의 첫 야간 근무. 동료들의 은어와 «2층 사람들». 샌더는 본 것을 적되 판단은 미룬다.

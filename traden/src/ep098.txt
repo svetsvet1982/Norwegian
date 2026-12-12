@@ -1,0 +1,190 @@
+#META
+part: 7부 「Smuglerne」
+num: 8
+title: 심문 ② (Avhør II)
+cast: 샌더 «시멘»(SANDER) · 비에른(BJARNE) · 올라브(OLAV) · 마그누스(MAGNUS) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 지하 심문 3시간째. 비에른이 «학교 동기 명단에 이름이 없다»고 허세를 부리고, 샌더는 허세임을 알아본다. 올라브가 샌더의 재킷에 손을 뻗는 순간 마그누스가 정해 둔 15분 규칙에 따라 «엄마가 전화하는» 신호를 건다. 전화가 심문을 끊고, 샌더는 풀려나지만 «시험 기간»이라는 말과 함께 더 위험한 질문을 남긴다. 마그누스는 개입한 책임을 인게르에게 보고한다.
+goal: ① 압박 속 대응 표현 ② 허세/사실 구분 ③ 가정법 `hvis … ville` ④ 위험 앞에서의 결정 표현
+phon: 긴장되고 숨죽인 어조
+culture: 위장 취재의 철수 기준은 **편집장과 사전 합의된 규칙**으로 정해야 한다. 중간에 개입하면 취재는 위험해지지만, 사람의 안전이 우선이다(턴 {T:Jeg tok et ansvar}).
+#TURNS
+## 도입 — 밖
+MAGNUS|Tjue minutter siden siste melding.|마지막 메시지 이후 20분이에요.
+INGER|Du sa femten.|15분이라고 했잖아요.
+MAGNUS|Jeg ventet fem til.|5분 더 기다렸어요.
+INGER|Hva gjør du nå?|이제 어떻게 해요?
+MAGNUS|Jeg ringer ham.|전화해요.
+INGER|Som hvem?|누구로요?
+MAGNUS|Som «mamma».|"엄마"로요.
+INGER|Er det trygt?|안전한가요?
+MAGNUS|Det er avtalt.|합의된 거예요.
+INGER|Gjør det.|하세요.
+MAGNUS|Ikke ennå. Tre minutter.|아직은 아니에요. 3분요.
+## 장면 A — 허세
+BJARNE|Jeg har snakket med Handelshøyskolen.|경영대에 얘기해 봤어요.
+SANDER|Ok.|네.
+BJARNE|De har ingen Simen Lunde i kullet.|그 기수에 시멘 룬데는 없대요.
+SANDER|Hvilket kull?|어느 기수요?
+BJARNE|Det du sa. Tjueseksten.|당신이 말한 거요. 2016이요.
+SANDER|Jeg sa ikke tjueseksten.|전 2016이라고 안 했는데요.
+BJARNE|Hva sa du da?|그럼 뭐라고 했죠?
+SANDER|Jeg sa at jeg begynte der. Ikke når.|거기서 시작했다고 했어요. 언제인지는 안 말했고요.
+BJARNE|Det er et unnvikende svar.|얼버무리는 답이네요.
+SANDER|Det er et nøyaktig svar.|정확한 답이에요.
+SANDER|Skolen kan ikke gi ut navn på tidligere studenter til en privat bedrift.|학교는 옛 학생 이름을 민간 기업에 알려 줄 수 없어요.
+BJARNE|Det kunne de hvis jeg spurte pent.|제가 예의 있게 물으면 줄 수도 있죠.
+SANDER|Ville de det?|그럴까요?
+BJARNE|Det vet du ikke.|당신은 모르죠.
+SANDER|Det vet jeg faktisk.|사실 알아요.
+BJARNE|Hvorfor?|왜요?
+SANDER|Fordi det er personvern. Jeg leste litt om det.|개인정보 보호니까요. 조금 읽어 봤어요.
+BJARNE|Du leser mye.|많이 읽네요.
+SANDER|Det har jeg alltid gjort.|항상 그래 왔어요.
+BJARNE|Hvor kommer du egentlig fra?|진짜 어디 출신이에요?
+SANDER|Oslo. Jeg har sagt det.|오슬로요. 말했잖아요.
+BJARNE|Hvor lenge har du bodd i Oslo?|오슬로에 얼마나 살았죠?
+SANDER|Hele livet.|평생요.
+BJARNE|Det er mange som sier det.|그렇게 말하는 사람 많죠.
+SANDER|Det er mange som er det.|그런 사람도 많죠.
+BJARNE|Jeg liker deg.|당신이 마음에 들어요.
+SANDER|Det var uventet.|뜻밖이네요.
+BJARNE|Det gjør det vanskeligere.|그래서 더 어려워요.
+SANDER|Hvorfor?|왜요?
+BJARNE|Fordi jeg må ta en avgjørelse.|결정을 해야 하니까요.
+## 장면 B — 재킷
+OLAV|Jakken din.|재킷요.
+SANDER|Hva med den?|그게 왜요?
+OLAV|Den henger der.|저기 걸려 있네요.
+SANDER|Ja.|네.
+OLAV|Er det noe i lommene?|주머니에 뭐 있어요?
+SANDER|Nøkler. Lommebok. En penn.|열쇠, 지갑, 펜요.
+OLAV|Jeg vil se.|보고 싶어요.
+SANDER|Det er private ting.|개인 물건이에요.
+BJARNE|Det er et vanlig sikkerhetstiltak.|일반적인 보안 조치예요.
+SANDER|Er det det?|그런가요?
+BJARNE|Hos oss.|우리 회사에선요.
+SANDER|Jeg har ikke fått beskjed om det.|그런 안내는 못 받았는데요.
+OLAV|Du får det nå.|지금 받는 거예요.
+SANDER|Da vil jeg ha en vitne.|그럼 증인을 두고 싶어요.
+OLAV|Vitne?|증인요?
+SANDER|Rogers. Eller Wenche.|로게르나 벤케요.
+BJARNE|Det er ikke nødvendig.|필요 없어요.
+SANDER|Det er det for meg.|저한테는 필요해요.
+SANDER|Det er bare for å være sikker.|확실히 하려는 것뿐이에요.
+OLAV|Sikker på hva?|뭘 확실히요?
+SANDER|At ingen sier jeg stjal noe.|제가 뭘 훔쳤다고 아무도 말하지 않도록요.
+BJARNE|Ingen har sagt det.|아무도 안 했어요.
+SANDER|Nei. Og det vil jeg holde slik.|네. 그렇게 유지하고 싶어요.
+OLAV|Jeg tar en titt uansett.|어쨌든 한번 볼게요.
+SANDER|Det kan du ikke gjøre uten samtykke.|동의 없이는 못 해요.
+SANDER|Jeg ber deg la være.|하지 말라고 부탁하는 거예요.
+OLAV|Jeg gjør det likevel.|그래도 할 거예요.
+BJARNE|Olav.|올라브.
+OLAV|Hva?|뭐요?
+BJARNE|La ham ha jakken.|재킷 그냥 둬요.
+OLAV|Hvorfor?|왜요?
+BJARNE|Fordi vi ikke har grunn.|우리한테 이유가 없으니까.
+## 장면 C — 전화
+SANDER|Telefonen min ringer.|제 휴대폰이 울려요.
+BJARNE|Ikke svar.|받지 마요.
+SANDER|Det er mamma.|엄마예요.
+BJARNE|Det kan vente.|기다리게 해요.
+SANDER|Hun ringer aldri på denne tiden.|엄마는 이 시간에 전화한 적 없어요.
+OLAV|Den ringer en gang til.|한 번 더 울려요.
+SANDER|Jeg må ta den. Det kan være noe galt.|받아야 해요. 무슨 일이 생겼을 수도 있어요.
+BJARNE|Du tar den her.|여기서 받아요.
+SANDER|Ja.|네.
+BJARNE|På høyttaler.|스피커로요.
+SANDER|Det er greit.|좋아요.
+MAGNUS|Hei, gutten min.|얘야.
+SANDER|Hei, mamma.|엄마.
+MAGNUS|Du glemte å ringe i går.|어제 전화하는 걸 깜빡했구나.
+SANDER|Beklager. Jeg har vært på jobb.|미안해요. 일이 있었어요.
+MAGNUS|Har du spist?|밥은 먹었니?
+SANDER|Jeg er midt i en samtale.|지금 대화 중이에요.
+MAGNUS|Du høres sliten ut.|피곤한 목소리구나.
+SANDER|Det er det vel.|그런 거 같아요.
+MAGNUS|Kommer du til middag?|저녁 먹으러 올 거니?
+SANDER|Jeg kommer så fort jeg kan.|가능한 빨리 갈게요.
+MAGNUS|Husk melk.|우유 사 오는 거 잊지 마.
+SANDER|Skal gjøre.|그럴게요.
+MAGNUS|Jeg elsker deg.|사랑한다.
+SANDER|Jeg også, mamma.|저도요, 엄마.
+BJARNE|Det var koselig.|다정하네요.
+SANDER|Hun er sånn.|엄마는 그런 사람이에요.
+BJARNE|Hun hadde en dyp stemme.|목소리가 꽤 낮으시네요.
+SANDER|Hun er forkjølet.|감기에 걸렸어요.
+BJARNE|Hm.|흠.
+## 장면 D — 풀려남
+BJARNE|Du kan gå.|가도 돼요.
+SANDER|Er det alt?|이게 다인가요?
+BJARNE|For i dag.|오늘은요.
+SANDER|Og jobben?|일자리는요?
+BJARNE|Du er på prøve. Som alle.|수습이에요. 다들 그렇듯이요.
+SANDER|Jeg skjønner.|알겠어요.
+BJARNE|Og Simen.|그리고 시멘.
+SANDER|Ja?|네?
+BJARNE|Ikke snakk om dette med noen.|이 일은 아무한테도 말하지 마요.
+SANDER|Jeg skal ikke.|안 할게요.
+BJARNE|Ikke engang med mamma.|엄마한테도요.
+SANDER|Nei.|네.
+BJARNE|God natt.|잘 가요.
+SANDER|God natt.|안녕히 계세요.
+MAGNUS|Han ringte meg. Fra gaten. «Alt vel.»|그가 거리에서 전화했어요. "이상 없음."
+INGER|Du tok en risiko.|위험을 감수했네요.
+MAGNUS|Jeg tok et ansvar.|책임을 졌어요.
+INGER|Er det forskjellen?|그게 차이인가요?
+MAGNUS|Ofte.|자주요.
+INGER|Vi må snakke om reglene.|규칙에 대해 얘기해야 해요.
+MAGNUS|I morgen.|내일요.
+INGER|I morgen.|내일요.
+EMILIE|Pappa, hvorfor ringte du «mamma»?|아빠, 왜 "엄마"처럼 전화했어?
+MAGNUS|Det er en lang historie.|긴 이야기야.
+EMILIE|Jeg har tid.|난 시간 있어.
+MAGNUS|Ikke i kveld.|오늘 밤은 안 돼.
+EMILIE|Greit.|알았어.
+#WORDS
+unnvikende|얼버무리는|unnvikende
+personvern (et)|개인정보 보호|personvern
+avgjørelse (en)|결정|avgjørelse
+sikkerhetstiltak (et)|보안 조치|sikkerhetstiltak
+samtykke (et)|동의|samtykke
+vitne (et)|증인|vitne
+beskjed (en)|안내, 전언|beskjed
+høyttaler (en)|스피커|høyttaler
+lomme (en)|주머니|lommene
+forkjølet|감기에 걸린|forkjølet
+kull (et)|기수|kullet
+risiko (en)|위험|risiko
+ansvar (et)|책임|ansvar
+#GRAMMAR
+### 1. 가정·가능성
+- `Det kunne de hvis jeg spurte pent.` (턴 {T:Det kunne de hvis jeg spurte pent}) — `kunne … hvis`: ~면 할 수 있다.
+- `Ville de det?` — 의문 가정.
+
+### 2. 정확한 인용
+- `Jeg sa ikke tjueseksten.` (턴 {T:Jeg sa ikke tjueseksten}) — 말하지 않은 것을 바로잡는다.
+- `Det er et nøyaktig svar.` — 대응 표현.
+
+### 3. 단어 선택 `la være`
+- `Jeg ber deg la være.` (턴 {T:la være}) — ~하지 말아 달라.
+#EXPR
+Det er et nøyaktig svar.|정확한 답이에요.|유도 질문에 맞설 때|et nøyaktig svar
+Jeg sa ikke tjueseksten.|전 2016이라고 안 했어요.|말을 바로잡을 때|sa ikke
+Jeg ber deg la være.|하지 말라고 부탁해요.|선을 지킬 때|la være
+Det er personvern.|개인정보 보호예요.|정보 요구를 거절할 때|personvern
+Jeg skal ikke.|안 할게요.|지시를 받을 때|skal ikke
+Jeg tok et ansvar.|책임을 졌어요.|위험을 감수한 이유|tok et ansvar
+Ikke engang med mamma.|엄마한테도요.|비밀을 강조할 때|Ikke engang
+Du er på prøve.|수습이에요.|고용 조건을 말할 때|på prøve
+Det er en lang historie.|긴 이야기야.|질문을 미룰 때|lang historie
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er et nøyaktig svar.`
+2. `Jeg ber deg la være.`
+3. `Jeg tok et ansvar.`
+
+**바꿔 말하기**
+- `Jeg sa ikke X. Jeg sa Y.` → 3쌍.
+#NEXT
+7부 9화 「탈출」 — 안전가옥, 마그누스의 죄책감. 샌더가 취재팀의 비밀 거점에서 밤을 지내고, 마그누스는 «나는 지금 누구를 위해 이 일을 하는가»를 묻는다.

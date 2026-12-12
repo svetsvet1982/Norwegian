@@ -1,0 +1,192 @@
+#META
+part: 7부 「Smuglerne」
+num: 6
+title: 컨테이너 (Containeren)
+cast: 샌더 «시멘»(SANDER) · 야간 책임자 아이나르(EINAR) · 부두 노동자 카레(KARE) · 2층 직원 올라브(OLAV) · 로게르(ROGER) · 마그누스(MAGNUS)
+situation: 샌더의 첫 야간 교육. 부두에서 서류와 컨테이너를 대조하는 일을 보게 된다. 컨테이너 번호가 서류와 한 자리 다르지만 «오타»로 처리된다. «2층 사람들»은 서류를 직접 가지러 내려오고, 노동자들은 은어를 쓴다. 샌더는 본 것을 기록하되 판단은 미룬다. 새벽에 마그누스와 암호로 연락한다.
+goal: ① 부두·컨테이너 어휘 ② 관찰 기록 표현 ③ 전치사 `i/på/ved` ④ 은어와 암시
+phon: 밤바람, 철제 소리, 낮은 목소리
+culture: 컨테이너에는 11자리 **ISO-nummer**와 **plombe**(봉인)가 있어 서류와 대조된다. 실제로 번호 불일치가 «오타»로 처리되는 경우도 있어 판단은 신중해야 한다(턴 {T:skrivefeil}).
+#TURNS
+## 도입 — 부두
+EINAR|Her er kaia.|여기가 부두예요.
+SANDER|Større enn jeg trodde.|생각보다 크네요.
+EINAR|Det er stort om natten.|밤에는 더 커 보여요.
+SANDER|Hvorfor det?|왜요?
+EINAR|Fordi du ser mindre.|덜 보이니까요.
+SANDER|Det er en god forklaring.|좋은 설명이네요.
+EINAR|Her. Ta på deg vesten.|자, 조끼 입어요.
+EINAR|Og hjelmen.|헬멧도요.
+EINAR|Aldri gå alene mellom stablene.|더미 사이를 혼자 걷지 마요.
+SANDER|Aldri.|절대 안 가요.
+EINAR|Og alltid ha lommelykt.|그리고 항상 손전등을 가져요.
+SANDER|Har du en ekstra?|여분 있어요?
+EINAR|Her.|여기요.
+## 장면 A — 대조
+KARE|Dette er Simen. Han er ny.|이쪽은 시멘. 신입이야.
+SANDER|Hei.|안녕하세요.
+KARE|Kåre.|카레야.
+KARE|Skal du lære å sjekke nummer?|번호 확인하는 법 배울 거야?
+SANDER|Ja.|네.
+KARE|Her. Du leser av nummeret på døra.|여기. 문에 쓰인 번호를 읽어.
+SANDER|MSKU… sju seks tre fem fire to…|MSKU… 7 6 3 5 4 2…
+KARE|Og så sammenligner du med arket.|그리고 서류와 비교해.
+SANDER|Arket sier sju seks tre fem fire tre.|서류는 7 6 3 5 4 3이라고 해요.
+KARE|Hm.|흠.
+SANDER|Det er ikke likt.|같지 않아요.
+KARE|Det er en skrivefeil.|오타야.
+SANDER|Hvor vet du det fra?|그걸 어떻게 알죠?
+KARE|Det skjer hele tiden.|항상 있는 일이야.
+SANDER|Skal jeg skrive det i systemet?|시스템에 적을까요?
+KARE|Nei. Det trenger du ikke.|아니. 그럴 필요 없어.
+SANDER|Men hvis nummeret ikke stemmer?|그래도 번호가 안 맞으면요?
+KARE|Da stemmer det likevel. På en måte.|그럼 어쨌든 맞는 거야. 어떤 의미에서는.
+SANDER|På en måte.|어떤 의미에서요.
+KARE|Det er ingen som sjekker det.|아무도 안 봐.
+SANDER|Ingen?|아무도요?
+KARE|Ikke på natta.|밤엔 안 봐.
+SANDER|Og tollen?|세관은요?
+KARE|De kommer ikke hit.|여기 안 와.
+SANDER|Aldri?|한 번도요?
+KARE|Ikke ofte.|자주는 안 와.
+SANDER|Hvor ofte?|얼마나 자주요?
+KARE|Når de har tid.|시간 있을 때.
+SANDER|Skjønner.|알겠어요.
+KARE|Du er en grei en.|너 괜찮은 녀석이네.
+KARE|Ikke si til noen at jeg sa det.|내가 말했다고 아무한테도 말하지 마.
+SANDER|Hva sa du?|뭘 말했는데요?
+KARE|Nettopp.|바로 그거야.
+## 장면 B — 은어
+KARE|Det er god bøy på den.|저건 상태가 좋아.
+SANDER|Bøy?|"뷔"요?
+KARE|«God bøy». Det betyr at den går fint.|"좋은 뷔". 문제없이 간다는 뜻이야.
+SANDER|Og «dårlig bøy»?|"나쁜 뷔"는요?
+KARE|Den skal vi ikke røre.|그건 건드리지 않아.
+SANDER|Hvorfor ikke?|왜요?
+KARE|Fordi noen andre tar den.|다른 사람이 가져가니까.
+SANDER|Hvem?|누가요?
+KARE|Dem oppe.|위에 있는 사람들.
+SANDER|Annen etasje?|2층요?
+KARE|Ja.|응.
+SANDER|Hva gjør de?|뭘 하는데요?
+KARE|De kommer ned. De tar papirene. De går opp.|내려와서 서류를 가져가고 올라가.
+SANDER|Og?|그리고요?
+KARE|Og så er det i orden.|그러면 정리가 돼.
+SANDER|Det høres praktisk ut.|실용적으로 들리네요.
+KARE|Det er det.|그래.
+SANDER|Så de gjør jobben for dere?|그럼 그들이 일을 대신 해 주네요?
+KARE|De gjør det vi ikke skal gjøre.|우리가 하지 말아야 하는 걸 그들이 해.
+SANDER|Hva er det?|그게 뭐죠?
+KARE|Spør du mye?|질문이 많네.
+SANDER|Jeg lærer.|배우는 중이에요.
+KARE|Vi sier ikke mye her.|여기선 말이 많지 않아.
+SANDER|Jeg skal huske det.|기억할게요.
+KARE|Det er bra.|좋아.
+EINAR|Kåre, er alt ok?|카레, 괜찮아?
+KARE|Ja. Alt er greit.|응. 문제없어.
+EINAR|Hva gjør dere?|뭐 하고 있어?
+KARE|Han lærer nummer.|번호 배우는 중이야.
+EINAR|Bra.|좋아.
+## 장면 C — 2층
+OLAV|Hei.|안녕하세요.
+EINAR|Olav.|올라브.
+OLAV|Jeg skal hente papirene på container sju seks tre.|컨테이너 763 서류를 가지러 왔어요.
+EINAR|Her.|여기요.
+OLAV|Takk.|고마워요.
+SANDER|Hei. Jeg er Simen.|안녕하세요. 시멘입니다.
+OLAV|Hei.|안녕하세요.
+SANDER|Jeg er ny.|전 신입이에요.
+OLAV|Det ser jeg.|보이네요.
+SANDER|Må jeg også hente slike papirer?|저도 그런 서류를 가져와야 하나요?
+OLAV|Nei. Det er mitt ansvar.|아니요. 제 몫이에요.
+SANDER|Greit.|알겠어요.
+OLAV|Du kan hjelpe til med resten.|나머지는 도와주면 돼요.
+SANDER|Hva er resten?|나머지가 뭐죠?
+OLAV|Det Einar sier.|아이나르가 말하는 거요.
+OLAV|Er du her lenge?|오래 있을 거예요?
+SANDER|Det håper jeg.|그러길 바라요.
+OLAV|Hvorfor?|왜요?
+SANDER|Fordi jeg trives.|마음에 들어서요.
+OLAV|Etter én kveld.|하루 저녁 만에요.
+SANDER|Det er nok for meg.|저한텐 충분해요.
+OLAV|Du er rar.|이상한 사람이네.
+SANDER|Det har jeg hørt.|그런 말 들어 봤어요.
+OLAV|Ha en fin natt.|좋은 밤 보내요.
+SANDER|Du også.|당신도요.
+## 장면 D — 새벽
+SANDER|Husk melk.|우유 사 와.
+MAGNUS|«Husk melk.» Alt vel.|"우유 사 와." 이상 없음.
+SANDER|Notater: tre avvik.|메모: 이탈 세 건.
+MAGNUS|Les dem.|읽어요.
+SANDER|Ett. Et nummer på døra og på arket skiller seg med ett tall.|하나. 문의 번호와 서류의 번호가 한 자리 달라요.
+MAGNUS|Skrivefeil?|오타요?
+SANDER|Det er det jeg ble fortalt.|그렇게 들었어요.
+MAGNUS|Hvem sa det?|누가 그랬죠?
+SANDER|Kåre. Han virket ikke bekymret.|카레요. 걱정하는 눈치는 아니었어요.
+MAGNUS|Skriv det nøyaktig.|정확히 적어요.
+SANDER|Det gjør jeg. To. Ingen tollkontroll på natta.|그래요. 둘. 밤에는 세관 검사가 없어요.
+MAGNUS|Er det han sa eller det du så?|그가 한 말이에요, 직접 본 거예요?
+SANDER|Det han sa.|그가 한 말이에요.
+MAGNUS|Merk det.|표시해 둬요.
+SANDER|Merket. Tre. Folk fra annen etasje henter papirer på natta.|표시했어요. 셋. 2층 사람들이 밤에 서류를 가져가요.
+MAGNUS|Det du så.|직접 본 거죠.
+SANDER|Det jeg så.|직접 본 거예요.
+MAGNUS|Bra.|좋아요.
+SANDER|Skal jeg dra inn noe?|뭘 끌어들일까요?
+MAGNUS|Nei. Det er nok.|아니요. 충분해요.
+SANDER|Jeg er trøtt.|피곤해요.
+MAGNUS|Gå hjem.|집에 가요.
+SANDER|Skal gjøre.|그럴게요.
+MAGNUS|Og Sander.|그리고 샌더.
+SANDER|Ja?|네?
+MAGNUS|Du gjorde det riktig.|잘했어요.
+MAGNUS|Ring meg i morgen kveld.|내일 저녁에 전화해요.
+SANDER|Det gjør jeg.|그럴게요.
+MAGNUS|God natt.|잘 자요.
+#WORDS
+kai (en)|부두|kaia
+container (en)|컨테이너|container
+stabel (en)|더미|stablene
+vest (en)|조끼|vesten
+hjelm (en)|헬멧|hjelmen
+lommelykt (en)|손전등|lommelykt
+skrivefeil (en)|오타|skrivefeil
+nummer (et)|번호|nummeret
+ark (et)|서류, 종이|arket
+tollkontroll (en)|세관 검사|tollkontroll
+avvik (et)|이탈, 불일치|avvik
+bøy (en)|(은어) 상태|bøy
+sammenligne|비교하다|sammenligner
+nøyaktig|정확한|nøyaktig
+#GRAMMAR
+### 1. 전치사 i / på / ved
+- `Det er ingen som sjekker det. Ikke på natta.` (턴 {T:Ikke på natta}) — `på natta`: 밤에.
+- `Nummeret på døra` (턴 {T:nummeret på døra}) — `på døra`: 문에 적힌.
+
+### 2. 직접 vs 전해 들은 것
+- `Det jeg så.` / `Det han sa.` (턴 {T:Det han sa}) — 관계절로 출처를 구분.
+
+### 3. 완곡한 거부
+- `Det trenger du ikke.` (턴 {T:Det trenger du ikke}) — 필요 없다.
+- `Spør du mye?` — 질문이 많다는 견제.
+#EXPR
+Det er en skrivefeil.|오타예요.|불일치를 가볍게 넘길 때|skrivefeil
+Det er ingen som sjekker det.|아무도 안 봐요.|검증 공백을 말할 때|ingen som sjekker det
+Vi sier ikke mye her.|여기선 말이 많지 않아요.|침묵 문화를 말할 때|Vi sier ikke mye
+Er det det han sa eller det du så?|그가 한 말이에요, 직접 본 거예요?|출처를 구분할 때|det han sa eller det du så
+Merk det.|표시해 둬요.|기록을 정리할 때|Merk det
+Det er mitt ansvar.|제 몫이에요.|책임 영역을 말할 때|mitt ansvar
+Du er en grei en.|괜찮은 녀석이네.|호감을 표할 때|grei en
+Ikke si til noen at jeg sa det.|내가 말했다고 말하지 마.|비밀을 부탁할 때|at jeg sa det
+Du gjorde det riktig.|잘했어요.|칭찬할 때|gjorde det riktig
+Skal gjøre.|그럴게요.|지시를 받을 때|Skal gjøre
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er ingen som sjekker det.`
+2. `Er det det han sa eller det du så?`
+3. `Du gjorde det riktig.`
+
+**바꿔 말하기**
+- `Det jeg så. / Det han sa.` → 3쌍.
+#NEXT
+7부 7화 「심문 ①」 — 지하 사무실, 이력 검증이 시작된다. 샌더의 신원을 알아보려는 사람들이 등장하고, 길고 긴 질문이 시작된다.
