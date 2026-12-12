@@ -1,0 +1,208 @@
+#META
+part: 3부 「Systemet」
+num: 11
+title: 회상 (Notatboka)
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE) · 군힐 오스(GUNHILD) · 샌더(SANDER) · 인게르(INGER)
+situation: 일요일. 마그누스는 지하 창고에서 6년 전 «Trygdedirektoratet» 신규 시스템 «NyYtelse» 출범 취재 때의 노트를 찾는다. 딸 에밀리에가 도와주다가 아빠의 옛 메모를 발견한다. 노트에는 "행사 후 F.와 5분 대화, 흰 셔츠, 오메가"라는 메모가 있다. 그날 연사 중 한 명이 전 프로젝트 책임자 군힐 오스였고, 월요일에 마그누스는 은퇴한 그녀를 찾아간다.
+goal: ① 회상·반추 표현 ② `huske å / huske at` ③ 과거 습관 `pleide å` ④ 가족 간 편한 대화
+phon: 지하 창고 장면은 따뜻하고 느린 가족 대화. 군힐은 은퇴한 공무원 특유의 정확한 말씨
+culture: 노르웨이 기자는 **notatbok(수첩)**에 날짜·장소·인용을 손으로 적는 전통이 있고, 이 노트는 **kildevern(취재원 보호)**로 때론 법적으로 중요하다. **NAV**와 유사한 사회보험 기관의 시스템 전환은 **IKT-prosjekt(IT 사업)**의 대표적 위험 사례이다(턴 {T:gikk i produksjon}).
+#TURNS
+## 도입 — 지하 창고
+EMILIE|Pappa, hva leter du etter?|아빠, 뭘 찾아?
+MAGNUS|En notatbok. Fra 2018. Svart. Med gummistrikk.|수첩이야. 2018년 거. 검은색. 고무줄 달린 거.
+EMILIE|Er det den i boksen med «Diverse»?|"기타"라고 쓴 상자 안에 있는 거?
+MAGNUS|Det kan være. Hjelp meg å åpne den.|그럴 수 있어. 열게 도와줘.
+EMILIE|Her er den.|여기 있어.
+MAGNUS|Takk, vennen.|고마워, 우리 딸.
+EMILIE|Hvorfor tar du alltid vare på alt?|왜 아빠는 항상 다 보관해?
+MAGNUS|Fordi det er ikke alltid man vet hva man kommer til å trenge.|뭐가 필요해질지 항상 알 수는 없으니까.
+EMILIE|Du pleide å si at du skulle kaste alt.|아빠는 전부 버릴 거라고 말하곤 했잖아.
+MAGNUS|Det er det jeg sier. Det er ikke det jeg gjør.|말은 그렇게 해. 하는 건 아니고.
+EMILIE|Hva står det i den?|거기 뭐라고 적혀 있어?
+MAGNUS|Jeg vet ikke ennå. Hold lyset.|아직 몰라. 불 좀 비춰 줘.
+EMILIE|Du har forferdelig håndskrift.|아빠 글씨 정말 엉망이야.
+MAGNUS|Jeg skrev fort.|빨리 썼으니까.
+EMILIE|Du skriver fortsatt fort.|지금도 빨리 쓰잖아.
+MAGNUS|Ja. Det er en av tingene som ikke har endret seg.|응. 안 변한 것들 중 하나지.
+## 장면 A — 노트
+EMILIE|«Fredag 14. september. NyYtelse lansering. Fredrikstad? Nei, Oslo.» Hva er NyYtelse?|"9월 14일 금요일. NyYtelse 출범. 프레드릭스타? 아니, 오슬로." NyYtelse가 뭐야?
+MAGNUS|Et nytt system for utbetaling av trygdeytelser. Det skulle erstatte tre gamle.|사회보험 급여 지급 신규 시스템이야. 낡은 세 개를 대체하는 거였어.
+EMILIE|Og det gikk bra?|그래서 잘 됐어?
+MAGNUS|Det gikk i produksjon i 2018. Og siden har det vært mer og mer feil.|2018년에 가동됐어. 그 뒤로 오류가 점점 늘었지.
+EMILIE|Det er det du skriver om nå?|지금 쓰는 게 그거야?
+MAGNUS|Ikke akkurat. Men det henger sammen.|정확히는 아니야. 하지만 연결돼 있어.
+EMILIE|Les mer.|더 읽어 봐.
+MAGNUS|«Pressekonferanse kl. 10. Direktør Brandt åpner. Så to presentasjoner. Én fra Gunhild Aas (prosjektleder). Én fra en rådgiver.»|"기자회견 10시. 브란트 국장이 개회. 이어 발표 두 개. 하나는 군힐 오스(프로젝트 책임자). 하나는 자문역."
+EMILIE|Hvem var rådgiveren?|자문역은 누구였어?
+MAGNUS|Det står «F. fra L&P». Jeg trodde det var en forkortelse for noe annet.|"L&P의 F."라고 쓰여 있어. 다른 약어인 줄 알았어.
+EMILIE|L og P?|L과 P?
+MAGNUS|Lindeberg og Partnere.|린데베르그와 파트너.
+EMILIE|Er det den mannen dere spiste lunsj med?|점심 같이 먹은 그 사람이야?
+MAGNUS|Du har lyttet.|듣고 있었구나.
+EMILIE|Jeg hører alt når du tror jeg ikke hører.|아빠가 안 듣는다고 생각할 때 다 들어.
+MAGNUS|Det er jeg redd for.|그게 걱정돼.
+EMILIE|Les videre.|계속 읽어.
+MAGNUS|«Etter pressekonferansen, kaffe. Snakket 5 min med F. Hvit skjorte. Omega, gammel. Han sa: "Dette systemet vil leve lenger enn oss alle." Tenkte: arrogant. Eller bare ærlig?»|"기자회견 후 커피. F.와 5분 대화. 흰 셔츠. 낡은 오메가. 그가 말했다: '이 시스템은 우리 모두보다 오래 살 겁니다.' 생각: 오만한가. 아니면 그저 솔직한가?"
+EMILIE|Det er litt skummelt.|좀 섬뜩하다.
+MAGNUS|Det er det.|그러네.
+EMILIE|Hvorfor skrev du «ærlig»?|왜 "솔직"이라고 썼어?
+MAGNUS|Fordi jeg ville gi ham fordelen av tvilen.|그에게 의심의 이익을 주고 싶었으니까.
+EMILIE|Pleier du å gjøre det?|항상 그렇게 해?
+MAGNUS|Jeg pleide å gjøre det oftere.|전엔 더 자주 그랬지.
+EMILIE|Og nå?|지금은?
+MAGNUS|Nå gjør jeg det til jeg har grunn til å la være.|지금은 그만둘 이유가 생길 때까지만 해.
+EMILIE|Det er en kompromissløsning.|절충안이네.
+MAGNUS|Du har arvet det ordet fra moren din.|그 단어는 엄마한테서 물려받았구나.
+EMILIE|Det er mitt eget.|내 말이야.
+MAGNUS|Beklager.|미안.
+## 장면 B — 군힐 오스
+GUNHILD|Magnus Halvorsen. Jeg husker deg.|마그누스 할보르센. 기억해요.
+MAGNUS|Gunhild Aas. Takk for at du ville møte meg.|군힐 오스 씨. 만나 주셔서 감사해요.
+GUNHILD|Jeg har pensjonert meg. Jeg har tid.|은퇴했어요. 시간이 있어요.
+MAGNUS|Fortsatt i Oslo?|아직 오슬로에 계세요?
+GUNHILD|Nei. Hvaler. Men jeg tok bussen inn. Jeg ville ha en grunn til å kle meg pent.|아니요. 발레르요. 하지만 버스로 나왔어요. 옷을 차려입을 구실이 필요했거든요.
+MAGNUS|Du ser bra ut.|멋지세요.
+GUNHILD|Takk. Du ser sliten ut. Vil du ha te?|고마워요. 당신은 피곤해 보여요. 차 드실래요?
+MAGNUS|Gjerne.|좋아요.
+GUNHILD|Hva vil du vite?|뭘 알고 싶어요?
+MAGNUS|Om rådgiveren. Fra Lindeberg & Partnere.|자문역에 대해서요. 린데베르그 & 파트너 쪽 사람이요.
+GUNHILD|Fredrik.|프레드리크.
+MAGNUS|Ja.|네.
+GUNHILD|Han var også med på møtene i designgruppen. Han ledet den, faktisk.|설계 그룹 회의에도 참석했어요. 사실 그가 이끌었죠.
+MAGNUS|Han ledet den?|그가 이끌었다고요?
+GUNHILD|Offisielt var det en ekstern fasilitator. Men i praksis bestemte han agendaen.|공식적으로는 외부 진행자였어요. 하지만 실제로는 안건을 그가 정했죠.
+MAGNUS|Husker du noe han bestemte?|그가 정한 걸 기억하세요?
+GUNHILD|Mye. Men én ting. Regelen om tilbakekreving. Den har du jo skrevet om.|많죠. 하지만 한 가지만. 환수 규칙이요. 당신이 쓴 거잖아요.
+MAGNUS|Regelen om tilbakekreving.|환수 규칙요.
+GUNHILD|Der systemet krever tilbake penger automatisk hvis det mener at noen har fått for mye.|시스템이 누군가 너무 많이 받았다고 판단하면 자동으로 돈을 환수하는 규칙이요.
+MAGNUS|Og det var Fredriks ide?|그게 프레드리크의 아이디어였나요?
+GUNHILD|Det var hans forslag. Jeg støttet det ikke.|그의 제안이었어요. 전 지지하지 않았어요.
+MAGNUS|Hvorfor ikke?|왜요?
+GUNHILD|Fordi jeg mente at det burde være en saksbehandler som tok den avgjørelsen. Ikke en algoritme.|그 결정은 담당자가 내려야지 알고리듬이 해선 안 된다고 봤으니까요.
+MAGNUS|Hva sa han?|그는 뭐라 했죠?
+GUNHILD|«Hvis vi skal være effektive, må vi automatisere. Menneskelig skjønn er kostbart.»|"효율적이려면 자동화해야 합니다. 인간의 재량은 비쌉니다."
+MAGNUS|«Menneskelig skjønn er kostbart.»|"인간의 재량은 비싸다."
+GUNHILD|Det var hans setning. Jeg husker den fordi jeg skrev den ned.|그의 문장이에요. 적어 둬서 기억해요.
+MAGNUS|Har du notatet?|그 메모가 있어요?
+GUNHILD|Jeg har det her.|여기 있어요.
+## 장면 C — 문서
+GUNHILD|Se her. Referat fra møte i designgruppen. 23. februar.|이거 보세요. 설계 그룹 회의록. 2월 23일.
+MAGNUS|Kan jeg se?|봐도 될까요?
+GUNHILD|Selvfølgelig. Jeg har kopi.|물론이죠. 사본이에요.
+MAGNUS|«Beslutning: Automatisk tilbakekreving ved avvik over 15 prosent.»|"결정: 편차 15% 초과 시 자동 환수."
+GUNHILD|Det er den.|그거예요.
+MAGNUS|Hvem foreslo 15 prosent?|15%는 누가 제안했죠?
+GUNHILD|Han. Jeg sa at det var for lavt. Han sa at lavere terskel ga bedre «sikkerhetsmargin».|그예요. 너무 낮다고 했어요. 그는 낮은 기준이 더 나은 "안전 마진"을 준다고 했고요.
+MAGNUS|For hvem?|누구를 위한 거요?
+GUNHILD|For staten.|국가를 위한 거죠.
+MAGNUS|Ikke for brukerne.|이용자가 아니고요.
+GUNHILD|Nei.|아니에요.
+MAGNUS|Er du villig til å bekrefte dette offentlig?|이걸 공개적으로 확인해 주실 의향이 있나요?
+GUNHILD|Jeg har tenkt over det. Jeg er pensjonert. Jeg har ingenting å tape.|생각해 봤어요. 은퇴했고 잃을 게 없어요.
+MAGNUS|Det er ikke helt sant. Du har en pensjon. Og et rykte.|전적으로 맞는 말은 아니에요. 연금이 있고 평판이 있죠.
+GUNHILD|Pensjonen blir ikke tatt. Og ryktet mitt er dårligere hvis jeg ikke sier noe.|연금은 안 빼앗겨요. 그리고 제 평판은 아무 말 안 하면 더 나빠져요.
+MAGNUS|Hvorfor?|왜요?
+GUNHILD|Fordi jeg var prosjektleder. Jeg kunne ha stoppet det. Jeg skrev bare «jeg støttet det ikke».|제가 프로젝트 책임자였으니까요. 막을 수 있었어요. "지지하지 않았다"고만 썼죠.
+MAGNUS|Det er ikke samme sak som å bære ansvar alene.|혼자 책임을 지는 것과는 다른 문제예요.
+GUNHILD|Nei. Men det føles som det.|그렇죠. 하지만 그렇게 느껴져요.
+MAGNUS|Jeg skal ikke presse deg. Men dersom du vil snakke med navn, trenger vi en avtale.|압박하지 않을게요. 하지만 이름을 걸고 말하시려면 합의가 필요해요.
+GUNHILD|Jeg vil snakke med navn.|이름을 걸고 말하겠어요.
+MAGNUS|Du er sikker?|확실하세요?
+GUNHILD|Aldri vært sikrere. Jeg har ventet på noen som vil spørre.|이렇게 확실한 적 없어요. 물어 줄 사람을 기다렸어요.
+MAGNUS|Det har jeg hørt før.|전에도 들었어요.
+GUNHILD|Det betyr at mange har ventet.|많은 사람이 기다렸다는 뜻이네요.
+MAGNUS|Det betyr at vi har sviktet dem.|우리가 그들을 저버렸다는 뜻이에요.
+GUNHILD|Eller at ingen spurte riktig.|아니면 아무도 제대로 묻지 않았다는 뜻이죠.
+MAGNUS|Det er det samme.|같은 말이에요.
+## 장면 D — 귀갓길
+SANDER|Hvordan gikk det?|어땠어요?
+MAGNUS|Gunhild Aas bekrefter at Fredrik Lindeberg ledet designgruppen for NyYtelse. Og at han foreslo den automatiske tilbakekrevingen.|군힐 오스가 프레드리크 린데베르그가 NyYtelse 설계 그룹을 이끌었다고 확인했어요. 그리고 자동 환수를 그가 제안했다고요.
+SANDER|Med navn?|실명으로요?
+MAGNUS|Med navn. Hennes og hans.|실명으로요. 그녀 것도, 그의 것도요.
+SANDER|Det er stort.|크네요.
+MAGNUS|Det er første gang vi har en kilde som knytter ham til en regel.|그를 하나의 규칙과 연결하는 취재원이 생긴 건 처음이에요.
+SANDER|Og regelen er den samme som i Eide-saken.|그리고 그 규칙은 에이데 사건의 그 규칙이에요.
+MAGNUS|Ja. Den som krevde tilbake store beløp fra en kvinne som hadde vært syk.|네. 아팠던 여자에게 큰 금액을 환수한 바로 그 규칙이에요.
+SANDER|Solveig.|솔베이.
+MAGNUS|Solveig.|솔베이.
+MAGNUS|Jeg skal ringe Tone først. Så Aune.|먼저 토네에게, 그다음 아우네에게 전화할게요.
+SANDER|Skal vi si det til Solveig og Arne?|솔베이와 아르네에게 말해야 할까요?
+MAGNUS|Ikke ennå. Først må vi vite hva vi kan bevise.|아직은요. 먼저 뭘 증명할 수 있는지 알아야 해요.
+SANDER|Og når vi vet det?|알고 나면요?
+MAGNUS|Da kommer vi til dem selv. Med kaffe. Og med respekt.|그때 직접 찾아가요. 커피를 들고, 존중하는 마음으로요.
+SANDER|Det høres riktig ut.|옳게 들려요.
+INGER|Dere sitter og ser alvorlige ut.|둘 다 심각한 얼굴이네요.
+MAGNUS|Vi har noe. Jeg tar det i morgen.|건졌어요. 내일 정리할게요.
+INGER|Hvor stort?|얼마나 큰데요?
+MAGNUS|Stort nok til å tenke seg om.|생각해 볼 만큼은요.
+INGER|Gå hjem. Sov. Kom tilbake i morgen.|집에 가요. 자요. 내일 돌아와요.
+MAGNUS|Jeg skal.|그럴게요.
+INGER|Og Magnus?|그리고 마그누스?
+MAGNUS|Ja?|네?
+INGER|Takk for at du ikke slutter.|그만두지 않아 줘서 고마워요.
+MAGNUS|Det er ikke så mye å takke for.|고마워할 일도 아니에요.
+INGER|Det er alt.|전부예요.
+#WORDS
+gummistrikk (en)|고무줄|gummistrikk
+lansering (en)|출범, 출시|lansering
+trygdeytelse (en)|사회보험 급여|trygdeytelser
+prosjektleder (en)|프로젝트 책임자|prosjektleder
+fasilitator (en)|진행자|fasilitator
+agenda (en)|안건|agendaen
+tilbakekreving (en)|환수|tilbakekreving
+saksbehandler (en)|담당자|saksbehandler
+skjønn (et)|재량|skjønn
+kostbar|비싼|kostbart
+referat (et)|회의록|Referat
+terskel (en)|기준선|terskel
+sikkerhetsmargin (en)|안전 마진|sikkerhetsmargin
+pensjonist (en)|은퇴자|pensjonert
+rykte (et)|평판|rykte
+svikte|저버리다|sviktet
+effektiv|효율적인|effektive
+automatisere|자동화하다|automatisere
+kompromissløsning (en)|절충안|kompromissløsning
+#GRAMMAR
+### 1. 과거 습관 `pleide å`
+- `Du pleide å si at du skulle kaste alt.` (턴 {T:Du pleide å si})
+- `Pleier du å gjøre det?` — 평소에 그렇게 해?
+- `Jeg pleide å gjøre det oftere.` — 전엔 더 자주 했다.
+- 현재 습관은 `pleier å`, 과거는 `pleide å`.
+
+### 2. `huske å / huske at`
+- `Husk å ta med notatboka.` — ~하는 것을 기억해.
+- `Jeg husker at han sa det.` (턴 {T:Jeg husker deg}) — 변주: ~했던 것이 기억난다.
+- `å huske` 뒤에 `å`는 해야 할 일, `at` 는 사실.
+
+### 3. 회상 서술
+- `Fordi jeg ville gi ham fordelen av tvilen.` — 의심의 이익.
+- `Det gikk i produksjon i 2018.` (턴 {T:Det gikk i produksjon i 2018}) — 가동되다.
+
+### 4. 인용 표시
+- 노트 낭독: `«…»` 로 감싸고, 날짜·장소·사람을 먼저 쓴다.
+- `Det står …` — ~라고 쓰여 있다.
+#EXPR
+Hold lyset.|불 좀 비춰 줘.|어두운 곳에서 도움을 청할 때|Hold lyset
+Det er ikke det jeg gjør.|하는 건 아니에요.|말과 행동이 다를 때|ikke det jeg gjør
+Jeg hører alt når du tror jeg ikke hører.|안 듣는 줄 알 때 다 들어요.|아이의 눈치를 말할 때|tror jeg ikke hører
+Fordelen av tvilen.|의심의 이익.|상대를 믿어 줄 때|fordelen av tvilen
+Jeg ville ha en grunn til å kle meg pent.|옷을 차려입을 구실이 필요했어요.|외출의 이유를 농담으로 말할 때|kle meg pent
+Menneskelig skjønn er kostbart.|인간의 재량은 비싸요.|효율주의를 인용할 때|skjønn er kostbart
+For staten. Ikke for brukerne.|국가를 위해서지 이용자를 위해서가 아니에요.|이해관계를 비판할 때|Ikke for brukerne
+Jeg har ingenting å tape.|잃을 게 없어요.|결의를 말할 때|ingenting å tape
+Jeg har ventet på noen som vil spørre.|물어 줄 사람을 기다렸어요.|오랜 침묵 끝에 말할 때|noen som vil spørre
+Det betyr at vi har sviktet dem.|우리가 그들을 저버렸다는 뜻이에요.|자성할 때|sviktet dem
+Stort nok til å tenke seg om.|생각해 볼 만큼은 커요.|조심스러운 확신을 말할 때|tenke seg om
+Takk for at du ikke slutter.|그만두지 않아 줘서 고마워요.|동료에게 감사할 때|ikke slutter
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg pleide å gjøre det oftere.`
+2. `Det betyr at vi har sviktet dem. Eller at ingen spurte riktig.`
+3. `Takk for at du ikke slutter.`
+
+**바꿔 말하기**
+- `pleide å + 동사` → 3문장.
+- `Jeg husker at … / Husk å …` → 각 2문장.
+#NEXT
+3부 12화 「연결」 — 1부의 환수 규칙 오류가 설계 단계의 해석에서 시작됐다는 증거가 합쳐진다. 군힐 오스의 회의록, 1부의 법무 메모(«ingen hjemmel»), 그리고 2019년 한 장의 이메일이 한 선 위에 놓이고, 솔베이와 아르네에게 알려야 하는 순간이 온다.

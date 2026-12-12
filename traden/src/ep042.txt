@@ -1,0 +1,209 @@
+#META
+part: 3부 「Systemet」
+num: 12
+title: 연결 (Sammenhengen)
+cast: 마그누스(MAGNUS) · 토네(TONE) · 샌더(SANDER) · 솔베이(SOLVEIG) · 아르네(ARNE) · 카리(KARI) · 인게르(INGER)
+situation: 수요일. 화이트보드에 타임라인이 선다. 2018년 2월 설계 그룹 회의록(군힐 오스), 2019년 8월 22일 법무 메모(«ingen hjemmel»), 같은 해 가을 국에서 규칙을 그대로 유지하는 결정. 토네가 법적 의미를 풀고, 마그누스는 솔베이와 아르네를 직접 찾아가 말하기로 한다. 아르네는 처음엔 화를 내고, 솔베이는 조용히 묻는다: "누군가 알고 있었다는 거죠?"
+goal: ① 시간순 서술과 연결어 `deretter`, `samtidig`, `likevel` ② 법적 서술 `mangle hjemmel`, `i strid med` ③ 감정이 실린 질문 ④ 수동 `bli + p.p.`와 책임의 문법
+phon: 회의는 느리고 정확하게. 에이데 부부 방문에선 따뜻한 부엌 소리, 아르네가 목소리를 높였다 낮춘다
+culture: 노르웨이의 사회보험 환수는 **forvaltningsloven(행정법)**의 **hjemmel(법적 근거)**가 필요하고, 환수에는 **forhåndsvarsel(사전 통지)**와 **klagerett(이의 신청권)**가 따라야 한다(턴 {T:mangler det hjemmel}).
+#TURNS
+## 도입 — 화이트보드
+SANDER|Jeg har tegnet en tidslinje. Fra venstre.|타임라인을 그렸어요. 왼쪽부터요.
+MAGNUS|Les den.|읽어요.
+SANDER|23. februar 2018. Designgruppen vedtar automatisk tilbakekreving ved avvik over 15 prosent.|2018년 2월 23일. 설계 그룹이 편차 15% 초과 시 자동 환수를 의결해요.
+MAGNUS|Etter forslag fra Fredrik Lindeberg.|프레드리크 린데베르그의 제안으로요.
+SANDER|Etter forslag fra «ekstern fasilitator». Det står i referatet. Men Gunhild Aas bekrefter hvem det var.|"외부 진행자"의 제안으로요. 회의록엔 그렇게 있어요. 하지만 군힐 오스가 누구인지 확인해 줬어요.
+MAGNUS|Neste.|다음요.
+SANDER|14. september 2018. Systemet lanseres.|2018년 9월 14일. 시스템 출범해요.
+MAGNUS|Neste.|다음요.
+SANDER|Våren 2019. Første sakene om tilbakekreving. Blant annet Solveig Eide.|2019년 봄. 환수 첫 사건들. 그중 솔베이 에이데가 있어요.
+MAGNUS|Neste.|다음요.
+SANDER|22. august 2019. Juridisk notat fra direktoratets egen avdeling. «Ingen hjemmel.»|2019년 8월 22일. 국 내부 법무팀의 법무 메모. "근거 없음."
+MAGNUS|Neste.|다음요.
+SANDER|Marginnotat: «Dette kan ikke brukes. T.H.»|여백 메모: "이건 쓸 수 없다. T.H."
+MAGNUS|Trond Hellesen.|트론 헬레센이죠.
+SANDER|Og så, oktober 2019. Direktoratet beslutter å «videreføre praksis» til «lovendringen er på plass».|그리고 2019년 10월. 국이 "법 개정이 될 때까지 관행을 유지"하기로 결정해요.
+MAGNUS|Det er hele linjen.|이게 전체 선이네요.
+## 장면 A — 법적 의미
+TONE|La meg si hva dette betyr juridisk.|이게 법적으로 무슨 뜻인지 말씀드릴게요.
+MAGNUS|Vær så god.|말씀하세요.
+TONE|En offentlig myndighet kan ikke kreve tilbake penger uten hjemmel. Det er et grunnleggende prinsipp.|공공 기관은 법적 근거 없이 돈을 환수할 수 없어요. 기본 원칙이에요.
+MAGNUS|Og her mangler det hjemmel?|그런데 여기엔 근거가 없나요?
+TONE|Ifølge direktoratets egen jurist mangler det hjemmel. Hun skrev det. Og så kom det en beslutning om å fortsette.|국의 자체 법률가에 따르면 근거가 없어요. 그녀가 썼죠. 그리고 계속하자는 결정이 나왔어요.
+MAGNUS|Er det ulovlig?|불법인가요?
+TONE|Det er i strid med forvaltningsloven. Men «ulovlig» er et ord vi bruker forsiktig.|행정법에 어긋나요. 하지만 "불법"은 우리가 조심스레 쓰는 단어예요.
+MAGNUS|Hva kan vi si?|뭐라고 쓸 수 있죠?
+TONE|At direktoratets egen jurist mente at det manglet hjemmel. At direktoratet likevel fortsatte. Og at tusenvis ble rammet.|국 자체 법률가가 근거가 없다고 봤다고요. 그런데도 국이 계속했다고요. 그리고 수천 명이 피해를 입었다고요.
+MAGNUS|Tusenvis?|수천 명이요?
+TONE|Jon Erik har et tall.|욘 에릭이 숫자를 갖고 있어요.
+JON ERIK|3 412 saker mellom 2019 og 2021.|2019년에서 2021년 사이 3,412건이에요.
+MAGNUS|3 412.|3,412건.
+JON ERIK|Og 612 av dem er senere omgjort. Etter klage.|그중 612건은 이후 이의신청으로 번복됐어요.
+MAGNUS|Det er nesten hver femte.|거의 다섯 건 중 하나네요.
+JON ERIK|18 prosent.|18%예요.
+MAGNUS|Men det betyr også at over 2 800 aldri klaget.|하지만 2,800건 넘게는 이의신청을 하지 않았다는 뜻이기도 하죠.
+JON ERIK|Eller ikke visste at de kunne.|아니면 할 수 있다는 걸 몰랐거나요.
+TONE|Eller ikke orket. Det er den vanligste grunnen.|아니면 엄두를 못 냈거나요. 가장 흔한 이유예요.
+MAGNUS|Og Fredrik Lindeberg?|그럼 프레드리크 린데베르그는요?
+TONE|Hans rolle var å foreslå regelen. Ikke å bestemme at den skulle brukes etter at jurister sa nei.|그의 역할은 규칙을 제안하는 거였어요. 법률가들이 반대한 뒤에 쓰자고 결정한 건 아니고요.
+MAGNUS|Men han var der.|하지만 그는 거기 있었죠.
+TONE|Vi vet det ikke. Vi vet at han foreslo. Vi vet ikke om han var i møtene i oktober.|몰라요. 제안했다는 건 알아요. 10월 회의에 있었는지는 몰라요.
+MAGNUS|Skal vi spørre?|물어볼까요?
+TONE|Ja. Gi ham en sjanse.|네. 그에게 기회를 줘요.
+SANDER|Han vil si «jeg kan ikke kommentere».|"논평할 수 없다"고 하겠죠.
+TONE|Da skriver vi at han ble spurt. Og at han ikke kommenterte.|그러면 질문받았다는 것과 논평하지 않았다는 걸 쓰죠.
+## 장면 B — 에이데 부부 방문
+MAGNUS|Solveig. Arne. Takk for at vi får komme.|솔베이. 아르네. 찾아뵙게 해 주셔서 감사해요.
+SOLVEIG|Kom inn. Jeg har kaffe. Og vafler.|들어와요. 커피 있어요. 와플도요.
+ARNE|Jeg går og henter stolene.|제가 의자를 가져올게요.
+MAGNUS|Vi har noe å fortelle. Det er ikke lett å si.|말씀드릴 게 있어요. 말하기 쉽지 않아요.
+SOLVEIG|Si det. Vi har hørt verre.|말해요. 더 나쁜 것도 들어 봤어요.
+MAGNUS|Vi har funnet at regelen som krevde tilbake pengene deres, ble foreslått av en ekstern rådgiver. I 2018.|두 분께 돈을 환수한 규칙이 외부 자문역의 제안으로 만들어졌다는 걸 찾았어요. 2018년에요.
+ARNE|Hvem?|누구요?
+MAGNUS|Jeg kan ikke si navnet ennå. Men vi publiserer snart.|아직 이름은 말씀드릴 수 없어요. 곧 게재해요.
+ARNE|Hvorfor ikke?|왜 안 되죠?
+MAGNUS|Fordi vi må gi ham en mulighet til å kommentere først.|먼저 그가 논평할 기회를 줘야 하니까요.
+ARNE|Han skal få kommentere?|그에게 논평할 기회를 준다고요?
+MAGNUS|Ja.|네.
+ARNE|Etter alt han har gjort?|그가 한 모든 일 이후에요?
+MAGNUS|Det er reglene. De er til for at vi ikke skal ta feil.|그게 규칙이에요. 우리가 틀리지 않으려고 있는 거예요.
+ARNE|Jeg har vært gift med denne kvinnen i tjuefem år. Hun lå i sengen i fire måneder. Og dere sier at vi må ta hensyn til en mann som lagde en regel.|이 사람과 25년을 살았어요. 넉 달 동안 침대에 누워 있었죠. 그런데 규칙을 만든 사람의 입장을 고려해야 한다고요.
+SOLVEIG|Arne.|아르네.
+ARNE|Jeg er sint, Solveig.|화났어, 솔베이.
+SOLVEIG|Jeg vet. Jeg også. Men la ham snakke.|알아. 나도 그래. 하지만 말하게 둬.
+ARNE|Beklager. Jeg skal være rolig.|죄송해요. 진정할게요.
+MAGNUS|Du trenger ikke være det.|진정하지 않아도 돼요.
+ARNE|Jo. Jeg må.|아니에요. 해야 해요.
+SOLVEIG|Magnus. Kan jeg spørre om noe?|마그누스. 물어봐도 될까요?
+MAGNUS|Selvfølgelig.|그럼요.
+SOLVEIG|Visste noen at det var feil? Mens det skjedde?|누군가 그게 잘못이라는 걸 알았나요? 그 일이 일어나던 때에요?
+MAGNUS|Direktoratets egen jurist skrev i 2019 at det manglet hjemmel.|국 자체 법률가가 2019년에 근거가 없다고 썼어요.
+SOLVEIG|Så noen visste.|그러니 누군가 알았군요.
+MAGNUS|Ja.|네.
+SOLVEIG|Og lot det fortsette.|그리고 계속하게 뒀고요.
+MAGNUS|Ja.|네.
+SOLVEIG|Det er det verste jeg kan høre.|제가 들을 수 있는 가장 나쁜 말이에요.
+MAGNUS|Det er dessverre sant.|안타깝지만 사실이에요.
+SOLVEIG|Takk for at du sa det.|말해 줘서 고마워요.
+## 장면 B2 — 베란다
+ARNE|Magnus. Kan vi ta en luftetur?|마그누스. 바람 좀 쐴까요?
+ARNE|Jeg skammer meg over det jeg sa inne.|안에서 한 말이 부끄러워요.
+MAGNUS|Det er ikke noe å skamme seg over.|부끄러울 거 없어요.
+ARNE|Jo. Jeg ville ikke at Solveig skulle høre at jeg var sint på deg.|아니에요. 솔베이가 제가 당신께 화났다는 걸 듣게 하고 싶지 않았어요.
+MAGNUS|Du var ikke sint på meg.|나한테 화난 게 아니었잖아요.
+ARNE|Nei. Jeg var sint på alt. Du var nærmest.|네. 전부에게 화났어요. 당신이 가장 가까이 있었죠.
+MAGNUS|Det er greit. Det er det vi er til for.|괜찮아요. 우리가 있는 이유가 그거예요.
+ARNE|Du har barn, ikke sant?|아이가 있죠?
+MAGNUS|En datter. Seksten.|딸 하나요. 열여섯이에요.
+ARNE|Da forstår du.|그럼 이해하겠네요.
+MAGNUS|Hva?|뭘요?
+ARNE|At det er ikke pengene. Det er at noen visste, og ikke sa noe.|돈이 문제가 아니에요. 누군가 알고도 말하지 않았다는 거죠.
+MAGNUS|Jeg forstår.|이해해요.
+ARNE|Hva gjør man med det?|그걸 어떻게 해야 하죠?
+MAGNUS|Man sier det høyt. Så andre også vet.|소리 내어 말해요. 그러면 다른 사람들도 알게 돼요.
+ARNE|Og så?|그리고요?
+MAGNUS|Og så får man se.|그다음엔 지켜봐야죠.
+ARNE|Det er ikke mye.|많진 않네요.
+MAGNUS|Det er alt jeg har.|제가 가진 전부예요.
+## 장면 C — 카리
+KARI|Mamma ringte meg. Hun var så rolig at jeg ble redd.|엄마가 전화했어요. 너무 조용해서 무서웠어요.
+MAGNUS|Hun tok det ganske bra.|꽤 잘 받아들이셨어요.
+KARI|Hun gråter ikke. Hun har sluttet å gråte. Det er verre.|울지 않아요. 우는 걸 그쳤어요. 그게 더 나빠요.
+MAGNUS|Jeg er lei for det.|마음이 아파요.
+KARI|Jeg vil si noe til dere. Til avisen.|여러분에게 하고 싶은 말이 있어요. 신문사에요.
+MAGNUS|Vær så god.|말씀하세요.
+KARI|Når dere skriver om dette, vil jeg at dere skal skrive om mamma som et menneske. Ikke som en sak.|이 일을 쓰실 때, 엄마를 사건이 아니라 사람으로 써 주세요.
+MAGNUS|Det har jeg forsøkt å gjøre.|그러려고 노력했어요.
+KARI|Jeg vet. Men jeg vil at dere skal huske det til slutt.|알아요. 하지만 끝까지 기억해 주셨으면 해요.
+MAGNUS|Jeg skal huske.|기억할게요.
+KARI|Jeg stoler på det.|믿어요.
+MAGNUS|Takk, Kari.|고마워요, 카리.
+KARI|Hils Emilie. Hun sendte meg en melding i går.|에밀리에에게 안부 전해 주세요. 어제 메시지를 보내 줬어요.
+MAGNUS|Emilie sendte deg en melding?|에밀리에가 메시지를 보냈다고요?
+KARI|Ja. Hun skrev «jeg tenker på deg». Det var det hele.|네. "네 생각을 하고 있어"라고 썼어요. 그게 전부였어요.
+MAGNUS|Det visste jeg ikke.|몰랐어요.
+KARI|Det er vel derfor hun gjorde det.|그래서 보냈겠죠.
+## 장면 D — 저녁
+INGER|Hvordan gikk det?|어땠어요?
+MAGNUS|Det var vanskelig. Men det var riktig.|힘들었어요. 하지만 옳았어요.
+INGER|Sa de at vi kan bruke historien deres?|그분들의 이야기를 써도 된다고 했나요?
+MAGNUS|De har allerede sagt ja. Nå sa de noe mer.|이미 허락했어요. 오늘은 더 얘기했어요.
+INGER|Hva?|뭐를요?
+MAGNUS|At de vil at vi skal skrive om det som et menneske. Ikke som en sak.|사건이 아니라 사람으로 써 달라고요.
+INGER|Det var det du også sa i starten.|처음에 당신이 한 말이기도 하죠.
+MAGNUS|Det er det jeg også mener.|저도 같은 생각이에요.
+INGER|Så hva gjør vi?|그럼 어떻게 하죠?
+MAGNUS|Vi lager en egen del. Uten tall. Uten ord som «systemer» og «design». Bare folk.|별도의 부를 만들어요. 숫자 없이. "시스템", "설계" 같은 말 없이. 사람만요.
+INGER|Det blir rolig.|조용한 글이 되겠네요.
+MAGNUS|Det er det jeg vil. Noen ganger må det være stille mellom høye ting.|그걸 원해요. 때로는 큰 것들 사이에 고요가 있어야 해요.
+INGER|Du blir poetisk.|시적이 되네요.
+MAGNUS|Jeg er sliten.|피곤해서요.
+INGER|Det er det samme.|같은 거죠.
+MAGNUS|Er det?|그런가요?
+INGER|For deg, ja.|당신에겐요.
+MAGNUS|God natt, Inger.|잘 자요, 인게르.
+INGER|God natt, Magnus. Og takk.|잘 자요, 마그누스. 그리고 고마워요.
+#WORDS
+tidslinje (en)|타임라인|tidslinje
+vedta|의결하다|vedtar
+lansere|출범시키다|lanseres
+hjemmel (en)|법적 근거|hjemmel
+omgjøre|번복하다|omgjort
+klage|이의신청|klage
+videreføre|계속 유지하다|videreføre
+forvaltningslov (en)|행정법|forvaltningsloven
+grunnleggende|기본적인|grunnleggende
+rammet|피해를 입은|rammet
+sjanse (en)|기회|sjanse
+vafler|와플|vafler
+sint|화난|sint
+mulighet (en)|기회|mulighet
+ta hensyn til|고려하다|ta hensyn til
+menneske (et)|사람, 인간|menneske
+verst|가장 나쁜|verste
+rolig|조용한, 차분한|rolig
+poetisk|시적인|poetisk
+sliten|피곤한|sliten
+#GRAMMAR
+### 1. 연결어 `deretter / samtidig / likevel`
+- `Deretter` — 그 다음에. `Samtidig` — 동시에. `Likevel` — 그런데도.
+- `At direktoratet likevel fortsatte.` (턴 {T:likevel fortsatte}) — 법무 메모에도 불구하고 계속.
+- 시간순 서술: `Først …, deretter …, til slutt …`.
+
+### 2. 법적 서술
+- `mangle hjemmel` — 근거가 없다. `Det manglet hjemmel.` (턴 {T:manglet hjemmel})
+- `i strid med` — ~에 어긋나는: `i strid med forvaltningsloven`.
+- `ulovlig` 는 주의해서, `i strid med`는 상대적으로 안전.
+
+### 3. 책임의 문법
+- 수동: `Regelen ble foreslått.` — 행위자 흐림.
+- 능동: `Han foreslo regelen.` — 행위자 명시.
+- 보도에서는 가능하면 능동 + 출처 표시.
+
+### 4. 감정 대화
+- `Jeg er sint.` / `Jeg vet. Jeg også.` — 짧은 감정 교환.
+- `Det er det verste jeg kan høre.` — 최상급 표현.
+#EXPR
+Vi har hørt verre.|더 나쁜 것도 들어 봤어요.|나쁜 소식을 받아들일 때|hørt verre
+Det er reglene. De er til for at vi ikke skal ta feil.|규칙이에요. 우리가 틀리지 않으려고 있어요.|보도 절차를 설명할 때|ikke skal ta feil
+Jeg er sint.|화났어요.|감정을 직설로 말할 때|Jeg er sint
+Så noen visste.|그러니 누군가 알았군요.|결정적 인식을 말할 때|Så noen visste
+Det er det verste jeg kan høre.|제가 들을 수 있는 가장 나쁜 말이에요.|충격을 표현할 때|det verste
+Skrive om mamma som et menneske. Ikke som en sak.|엄마를 사건이 아닌 사람으로 써 주세요.|인간적 보도를 부탁할 때|som et menneske
+Jeg stoler på det.|믿어요.|약속에 답할 때|Jeg stoler på det
+Det er vel derfor hun gjorde det.|그래서 보냈겠죠.|아이의 행동을 이해할 때|derfor hun gjorde det
+Noen ganger må det være stille mellom høye ting.|때로는 큰 것들 사이에 고요가 있어야 해요.|글의 리듬을 말할 때|stille mellom høye ting
+Du blir poetisk. – Jeg er sliten.|시적이 되네요. – 피곤해서요.|피곤함을 농담으로 말할 때|Jeg er sliten
+Gi ham en sjanse.|그에게 기회를 줘요.|공정한 논평 기회를 말할 때|en sjanse
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Så noen visste. Og lot det fortsette.`
+2. `Det er reglene. De er til for at vi ikke skal ta feil.`
+3. `Skriv om mamma som et menneske. Ikke som en sak.`
+
+**바꿔 말하기**
+- `Først …, deretter …, til slutt …` → 3문장.
+- `i strid med / mangler hjemmel` → 각 1문장.
+#NEXT
+3부 13화 「편집국」 — 광고·로비 압력이 들어오고, 신문사 소유주가 인게르를 호출한다. 모엔 국장의 고민. 광고주 한 곳이 컨설팅 업계 단체로부터 "공동 광고 중단"을 시사하고, 마그누스는 발행 일정과 용기 사이에서 인게르를 지켜본다.
