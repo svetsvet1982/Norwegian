@@ -1,0 +1,183 @@
+#META
+part: 9부 「Kjeden」
+num: 11
+title: 노벨 ⑤ (Prisen V)
+cast: 마그누스(MAGNUS) · 라그닐 스트란(RAGNHILD, 전직 방첩 분석관) · 토르 아르네(TOR ARNE) · 카밀라(CAMILA) · 인게르(INGER) · 샌더(SANDER)
+situation: 마그누스는 5부에서 도움을 줬던 라그닐을 다시 찾는다. 라그닐은 «보고서를 믿지 말고 시간표를 보라»고 하면서, 국가가 배후일 가능성을 세 층위로 설명한다. 그리고 카밀라의 휴대폰이 이미 표적이 됐을 수 있다고 경고해, 마그누스는 자신이 건 전화를 후회한다.
+goal: ① 방첩·정보 어휘 ② 확답을 피하는 표현 ③ 경고와 사과 ④ 가능성의 단계
+phon: 낮고 조심스러운 어조
+culture: 노르웨이 PST(경찰보안국)는 연례 «위협 평가»를 공개한다. 외국 정보기관은 상업 컨설팅 회사나 범죄 조직을 **간접 수단**으로 쓰기도 한다(턴 {T:Det er mulig}).
+#TURNS
+## 도입 — 카페
+RAGNHILD|Du har ikke ringt.|전화하지 않았네요.
+MAGNUS|Jeg ville ikke.|하고 싶지 않았어요.
+RAGNHILD|Bra.|잘했어요.
+MAGNUS|Det er lenge siden Kirkenes.|키르케네스 이후 오래됐네요.
+RAGNHILD|Ja. Er du frisk?|네. 건강해요?
+MAGNUS|Jeg lever.|살아 있어요.
+RAGNHILD|Det holder.|그거면 됐죠.
+MAGNUS|Du ser bra ut.|좋아 보여요.
+RAGNHILD|Jeg har sovet to år.|이 년 동안 잤어요.
+MAGNUS|Beklager at jeg forstyrrer.|방해해서 미안해요.
+RAGNHILD|Du forstyrrer ikke. Du minner meg.|방해가 아니에요. 떠올리게 하는 거죠.
+MAGNUS|Minner deg om hva?|뭘 떠올리게요?
+RAGNHILD|Hvorfor jeg sluttet.|내가 왜 그만뒀는지요.
+## 장면 A — 세 층위
+MAGNUS|Jeg trenger råd.|조언이 필요해요.
+RAGNHILD|Jeg gir ikke råd. Jeg beskriver.|전 조언은 안 해요. 묘사하죠.
+MAGNUS|Beskriv da.|그럼 묘사해 줘요.
+RAGNHILD|Det er tre nivåer.|세 층위가 있어요.
+MAGNUS|Gå på.|말해요.
+RAGNHILD|Nivå ett. Kriminelle. De vil ha penger.|1층. 범죄자들. 돈을 원하죠.
+MAGNUS|Det passer.|맞네요.
+RAGNHILD|Nivå to. Stater. De vil ha innflytelse.|2층. 국가. 영향력을 원하죠.
+MAGNUS|Det kunne passe.|그것도 맞을 수 있죠.
+RAGNHILD|Nivå tre. Blandingen.|3층. 혼합이에요.
+MAGNUS|Hva mener du?|무슨 뜻이에요?
+RAGNHILD|Kriminelle som gjør noe for en stat. Eller stater som bruker kriminelle.|국가를 위해 일하는 범죄자들. 또는 범죄자를 쓰는 국가요.
+MAGNUS|Eller rådgivere.|또는 자문가들이죠.
+RAGNHILD|Pass på.|조심해요.
+MAGNUS|Hva?|뭘요?
+RAGNHILD|Du sa «rådgivere» for fort.|"자문가"라는 말을 너무 빨리 했어요.
+MAGNUS|Du synes jeg er partisk.|내가 편향됐다고 생각하는군요.
+RAGNHILD|Jeg synes du har et navn i hodet.|머릿속에 이름이 있다고 봐요.
+MAGNUS|Det har jeg.|있죠.
+RAGNHILD|Legg det bort.|치워 둬요.
+MAGNUS|Jeg prøver.|노력 중이에요.
+RAGNHILD|Se på tidslinjen.|시간표를 봐요.
+MAGNUS|Hva ser du?|뭐가 보여요?
+RAGNHILD|Test på tirsdag. Innsats på torsdag. Offentliggjøring på fredag.|화요일에 테스트, 목요일에 베팅, 금요일에 발표.
+MAGNUS|Og?|그리고요?
+RAGNHILD|Hvem visste hva, når?|누가 언제 뭘 알았죠?
+MAGNUS|Det har vi ikke.|그건 없어요.
+RAGNHILD|Da har du en hypotese. Ikke en sak.|그럼 가설이지 기사가 아니에요.
+MAGNUS|Det vet jeg.|알아요.
+RAGNHILD|Du vet det. Du liker det ikke.|알지만 좋아하진 않죠.
+MAGNUS|Nei.|네.
+## 장면 B — 가능성
+MAGNUS|Er det mulig at en stat står bak?|국가가 배후일 가능성이 있어요?
+RAGNHILD|Det er mulig.|가능해요.
+MAGNUS|Sannsynlig?|그럴 법한가요?
+RAGNHILD|Jeg kan ikke bekrefte.|확인해 줄 수 없어요.
+MAGNUS|Du kan ikke, eller du vil ikke?|못 하는 거예요, 안 하는 거예요?
+RAGNHILD|Begge deler.|둘 다요.
+MAGNUS|Gi meg noe.|뭐든 줘 봐요.
+RAGNHILD|Jeg kan si hva jeg ville ha lett etter.|내가 뭘 찾을지는 말할 수 있어요.
+MAGNUS|Gjør det.|말해 줘요.
+RAGNHILD|Hvem tjener på at denne pris blir mistenkt?|누가 이 상이 의심받길 원할까요?
+MAGNUS|Mange.|많죠.
+RAGNHILD|Hvem tjener på at denne personen vinner?|누가 이 사람이 받는 걸로 이득을 볼까요?
+MAGNUS|Færre.|적죠.
+RAGNHILD|Og hvem tjener på å vite?|그리고 누가 아는 걸로 이득을 볼까요?
+MAGNUS|Pengespillere.|도박꾼들이요.
+RAGNHILD|Og en stat.|그리고 국가요.
+MAGNUS|En stat som ikke vil at hun skal vinne.|그녀가 수상하길 원치 않는 국가요.
+RAGNHILD|Eller en stat som vil vite hvor hun er.|아니면 그녀가 어디 있는지 알고 싶은 국가요.
+MAGNUS|Hvorfor?|왜요?
+RAGNHILD|Fordi vinneren får oppmerksomhet. Og oppmerksomhet gjør folk synlige.|수상자는 주목을 받고, 주목받으면 눈에 띄니까요.
+MAGNUS|Og noen har ventet.|그리고 누군가 기다렸군요.
+RAGNHILD|Jeg sier ikke det.|난 그렇게 말 안 해요.
+MAGNUS|Du sier ikke noe.|당신은 아무 말도 안 하죠.
+RAGNHILD|Det er jobben min. Eller var.|그게 내 일이죠. 아니, 일이었죠.
+MAGNUS|Kanskje fortsatt.|아직도 그럴지도요.
+RAGNHILD|Kanskje.|어쩌면요.
+## 장면 C — 경고
+RAGNHILD|Én ting til.|한 가지 더요.
+MAGNUS|Ja?|네?
+RAGNHILD|Hvem har du snakket med om henne?|그녀에 대해 누구와 얘기했죠?
+MAGNUS|Advokaten. Camila Ortega.|변호사 카밀라 오르테가요.
+RAGNHILD|På telefon?|전화로요?
+MAGNUS|Ja.|네.
+RAGNHILD|Fra din vanlige telefon?|평소 쓰는 전화로요?
+MAGNUS|Ja.|네.
+RAGNHILD|Det var ikke lurt.|영리하진 않았네요.
+MAGNUS|Jeg ville bare advare henne.|그냥 경고하고 싶었어요.
+RAGNHILD|Det var godt ment. Men nå har du gitt dem et nummer.|좋은 뜻이었죠. 하지만 이제 그들에게 번호를 준 셈이에요.
+MAGNUS|Hvem er «dem»?|"그들"이 누구죠?
+RAGNHILD|Alle som lytter.|듣고 있는 모두요.
+MAGNUS|Tror du at hun blir avlyttet?|그녀가 도청당한다고 봐요?
+RAGNHILD|Jeg tror at hun kan bli det.|그럴 수 있다고 봐요.
+MAGNUS|Å nei.|이런.
+RAGNHILD|Ikke føl deg skyldig.|죄책감 느끼지 마요.
+MAGNUS|Det er litt sent.|좀 늦었네요.
+RAGNHILD|Du var forsiktig i innholdet.|내용은 조심스러웠잖아요.
+MAGNUS|Jeg sa ikke navnet på sendingen.|방송 이름은 말하지 않았어요.
+RAGNHILD|Du sa det til henne.|그녀에게는 말했죠.
+MAGNUS|Ja.|네.
+RAGNHILD|Da vet de at noen ringte for å advare.|그러면 누군가 경고하려고 전화했다는 걸 알아요.
+MAGNUS|Og at det er en journalist.|그리고 그게 기자라는 것도요.
+RAGNHILD|Ja.|네.
+MAGNUS|Hva gjør jeg?|어떻게 하죠?
+RAGNHILD|Du bytter telefon. Du ringer henne fra en ny.|전화를 바꿔요. 새 전화로 연락하세요.
+MAGNUS|Og forklarer?|그리고 설명하고요?
+RAGNHILD|Og ber om unnskyldning.|그리고 사과하고요.
+MAGNUS|Den skal jeg gi.|그건 하겠어요.
+RAGNHILD|Den kommer til å bety noe.|의미가 있을 거예요.
+## 장면 D — 사과
+CAMILA|Hvem er dette?|누구시죠?
+MAGNUS|Magnus Halvorsen. Jeg ringer fra et nytt nummer.|마그누스 할보르센이에요. 새 번호로 전화해요.
+CAMILA|Hvorfor nytt nummer?|왜 새 번호죠?
+MAGNUS|Fordi jeg har gjort en feil. Jeg ringte deg fra en telefon som kan bli lyttet til.|제가 실수했어요. 도청될 수 있는 전화로 전화드렸죠.
+CAMILA|Å.|아.
+MAGNUS|Jeg beklager.|죄송해요.
+CAMILA|Det er ikke din skyld.|당신 잘못이 아니에요.
+MAGNUS|Jo. Delvis.|아뇨. 일부는 맞아요.
+CAMILA|Hva skal vi gjøre?|어떻게 하죠?
+MAGNUS|Du bør bytte telefon også.|당신도 전화를 바꿔요.
+CAMILA|Allerede gjort.|이미 했어요.
+MAGNUS|Allerede?|벌써요?
+CAMILA|Jeg har vært i dette lenge.|이 일을 오래 했어요.
+MAGNUS|Er familien trygg?|가족은 안전한가요?
+CAMILA|I dag. Ja.|오늘은요. 네.
+MAGNUS|Jeg skal ikke be om mer.|더 묻지 않을게요.
+CAMILA|Takk for at du ringte igjen.|다시 전화해 줘서 고마워요.
+MAGNUS|Det er det minste jeg kan gjøre.|그게 제가 할 수 있는 최소한이에요.
+CAMILA|Nei. Det er det mest.|아니에요. 그게 가장 큰 거예요.
+MAGNUS|Hvorfor?|왜요?
+CAMILA|Fordi de fleste ikke ringer tilbake.|대부분은 다시 전화하지 않으니까요.
+MAGNUS|Ring meg bare på dette nummeret. Aldri det gamle.|이 번호로만 전화 주세요. 옛 번호는 절대 안 돼요.
+CAMILA|Jeg skriver det ned. Ikke på telefonen.|적어 둘게요. 전화에는 말고요.
+MAGNUS|Det er riktig.|맞아요.
+CAMILA|Jeg skal si til henne at en journalist ringte to ganger.|기자가 두 번 전화했다고 그분께 말할게요.
+MAGNUS|Si at han ba om unnskyldning.|사과했다고 전해 주세요.
+CAMILA|Det skal jeg.|그럴게요.
+CAMILA|Og Magnus. Pass på deg selv.|그리고 마그누스, 몸조심하세요.
+MAGNUS|Det har jeg fått høre i dag.|오늘 많이 들은 말이네요.
+#WORDS
+nivå (et)|층위·수준|nivåer
+innflytelse (en)|영향력|innflytelse
+blanding (en)|혼합|Blandingen
+sannsynlig|그럴 법한|Sannsynlig
+bekrefte|확인하다|bekrefte
+tidslinje (en)|시간표·타임라인|tidslinjen
+partisk|편향된|partisk
+avlytte|도청하다|avlyttet
+advare|경고하다|advare
+skyld (en)|잘못·죄|skyld
+oppmerksomhet (en)|주목|oppmerksomhet
+synlig|눈에 띄는|synlige
+nummer (et)|번호|nummer
+hodet|머리|hodet
+#GRAMMAR
+### 1. 가능성 부사
+- `Det er mulig.` `Sannsynlig?` (턴 {T:Det er mulig}) — 가능성 단계.
+
+### 2. 과거 의무·완료
+- `Det var ikke lurt.` (턴 {T:Det var ikke lurt}) — 평가.
+
+### 3. 부정 명령
+- `Ikke føl deg skyldig.` (턴 {T:Ikke føl deg skyldig}) — 위로 명령.
+#EXPR
+Jeg kan ikke bekrefte.|확인해 줄 수 없어요.|정보기관 어조|ikke bekrefte
+Legg det bort.|치워 둬요.|편견을 경계할 때|Legg det bort
+Ikke føl deg skyldig.|죄책감 느끼지 마요.|위로할 때|føl deg skyldig
+Det var godt ment.|좋은 뜻이었죠.|실수를 이해해 줄 때|godt ment
+Det er det minste jeg kan gjøre.|그게 최소한이에요.|사과의 말|det minste jeg kan gjøre
+Du sa det for fort.|너무 빨리 말했어요.|성급함을 지적할 때|for fort
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg kan ikke bekrefte.`
+2. `Ikke føl deg skyldig.`
+3. `Det er det minste jeg kan gjøre.`
+#NEXT
+9부 12화 「노벨 ⑥」 — 사무국 직원 투녜 베르그에게 의심이 쏠린다. 보안 책임자 올라브가 압박을 가하고, 마그누스는 취재원 보호와 진실 사이에 선다.

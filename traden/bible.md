@@ -214,3 +214,11 @@
 - 123: Marit Østvik(의원 18년, 재무위) 가족회사 Østvik Invest AS(남편·아들) 2월 은행 지분 400만, 3월 보고기준 상향 제안, 찬성표. 주가 +25%. 등록부 비대상(배우자·자녀). Marit «몰랐다». 교수 Tuva: 인상이 핵심. Inger: Marit이 과거 «hei» 전화.
 - 124: Jakob Rud(전 보좌관 6년)→Torget 파트너(넉 달), Torget가 Nordhavn Bank와 «regulatorisk dialog» 계약(5월~). Hanne Torge «vi er åpne». L.P. «av og til».
 - 125: Torget 가을 만찬(아케르 브뤼게). Sander 위장 «Eirik Brenden»(32, 탈린 핀테크 분석가). 신호: «Husk paraplyen»=나가야 함, «Det regner ikke»=정상. Magnus 조건 3개; 차 안 대기. Magnus: «Jeg jobber i et lag.»
+
+## ep126–131 (9부 6–11화)
+- 126: 만찬 잠입 성공(녹음): Hanne «alarmene er håndtert», «gjennomgangen ferdig før jul (Fredrik)», Kristin(Nordhavn 은행), Per(의회 정당 보좌관), K.M. «hilser» but absent; «sikkerhet for en institusjon» (상 관련 보안). 전직 Hovedstadsposten 기자가 샌더를 알아본 듯 → «Husk paraplyen», 탈출 성공. 
+- 127: 전 위원 Gunnar Rød: 위원은 의회가 정당 세력대로 임명, 후보 명단 50년 비공개; Stein Roar Vik(전 정무차관, «samfunnskontakt»)이 직책 후보로 거론; 내기/증시 이득. Olav Skjelstad(보안 책임자) «eksterne rådgivere», 위험 경고. Emilie: 「Den med snømannen」 시작은 ep130.
+- 128: 발표 전날 배당 40:1→2:1(12:00~12:20 세 베팅, 180만 크로네, 암호화폐). Isabel Navarro(야권 지도자, 은신, 가족(딸·남동생) 오슬로 난민). 변호사 Camila Ortega. 보도 방침: 이름 비공개, «이례적 활동»만. 다음 날 11:00 발표=Navarro, 유출 확인.
+- 129: Henning Oss(전 Økokrim 6년): 3개 지갑←F4←KryptoNord 계좌←Kyros Holding Ltd(키프로스) 송금; 테스트 송금 화요일 14:07, 베팅 목요일, 수익 350만→믹서. Silje: S.H.=Stian Hagen(팀장, L.P. 시니어컨설턴트 2019–22, 2년 전 은행 입사).
+- 130: 가설 외부/내부; Jon Erik: «Alt peker på samme navn → mistenk deg selv»; 반증 조건 표; 사무국 Tunje Berg 메시지 «Jeg tror jeg vet hvem. Men jeg tør ikke si det.» Emilie가 「Snømannen」 80쪽.
+- 131: Ragnhild Stran: 세 층위(범죄/국가/혼합), «시간표를 봐라», Magnus가 Camila에게 일반폰으로 전화한 건 실수, 새 번호로 사과.

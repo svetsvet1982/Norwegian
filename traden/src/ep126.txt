@@ -1,0 +1,184 @@
+#META
+part: 9부 「Kjeden」
+num: 6
+title: 잠입 ③ (Under dekke III)
+cast: 마그누스(MAGNUS) · 샌더(SANDER, «에이리크») · 토르 아르네(TOR ARNE) · 한네 토르게(HANNE) · 야코브(JAKOB) · 은행 임원 크리스틴 달(KRISTIN) · 정당 보좌관 페르 수드(PER) · 낯선 남자(MANN)
+situation: «Torget»의 가을 만찬. 샌더는 에이리크 브렌덴으로 자리에 앉아 주머니 속 녹음기를 켠다. 식탁에서 «경보는 처리됐다», «L.P.가 검토를 마친다», «K.M.이 인사를 전했다» 같은 말이 오가고, 한 손님이 샌더를 알아본 듯하자 신호 «Husk paraplyen»을 보낸다. 마그누스는 차 안에서 기다린다.
+goal: ① 사교 대화 어휘 ② 떠보기·화제 전환 ③ 완곡한 노출 ④ 긴장 묘사
+phon: 낮고 빠른 속삭임, 가벼운 사교 어조
+culture: 노르웨이 사교 모임에서는 **Skål**로 건배하고, 눈을 마주쳐야 한다. 직함보다 이름을 부르는 편이라 낯선 사람과도 금세 «du»로 말한다(턴 {T:Skål}).
+#TURNS
+## 도입 — 입구
+TOR ARNE|Husk. Du er Eirik.|기억해요. 당신은 에이리크예요.
+SANDER|Eirik. Tallinn.|에이리크. 탈린.
+TOR ARNE|Og gata?|길 이름은요?
+SANDER|Pärnu mnt.|파르누 마이스테.
+TOR ARNE|Kom.|가요.
+## 장면 A — 식탁
+HANNE|Tor Arne! Så hyggelig.|토르 아르네! 반가워요.
+TOR ARNE|Hanne. Dette er Eirik. En gjest.|한네. 이쪽은 에이리크, 손님이에요.
+HANNE|Hei, Eirik.|안녕하세요, 에이리크.
+SANDER|Hei. Takk for invitasjonen.|안녕하세요. 초대 감사합니다.
+HANNE|Hva gjør du, Eirik?|무슨 일을 하세요, 에이리크?
+SANDER|Jeg er analytiker. Jeg ser på det norske markedet.|분석가예요. 노르웨이 시장을 보고 있어요.
+HANNE|For hvem?|누구를 위해서요?
+SANDER|Et lite selskap i Tallinn.|탈린의 작은 회사요.
+HANNE|Interessant. Sett deg.|흥미롭네요. 앉으세요.
+JAKOB|Jakob.|야코브예요.
+SANDER|Eirik.|에이리크예요.
+JAKOB|Fra hvor?|어디서 오셨죠?
+SANDER|Egentlig Bergen. Nå Tallinn.|원래는 베르겐, 지금은 탈린이요.
+JAKOB|Fint sted.|좋은 곳이죠.
+SANDER|Kaldt om vinteren.|겨울엔 춥지만요.
+JAKOB|Som her.|여기처럼요.
+KRISTIN|Skål, alle sammen.|모두 건배해요.
+SANDER|Skål.|건배.
+KRISTIN|Du er ny.|새로 오셨네요.
+SANDER|Jeg er det.|그래요.
+KRISTIN|Kristin. Jeg jobber i bank.|크리스틴이에요. 은행에서 일해요.
+SANDER|Hvilken?|어느 은행요?
+KRISTIN|Nordhavn.|노르드하운요.
+KRISTIN|Du må ikke bli redd.|무서워하지 마세요.
+SANDER|Redd?|제가요?
+KRISTIN|Mange tror at banksjefer biter.|많은 사람들이 은행 간부는 문다고 생각하거든요.
+SANDER|Jeg er ikke redd for tenner.|이빨은 안 무서워요.
+PER|Er det her du hører til?|여기가 당신 자리인가요?
+SANDER|Jeg er gjest.|손님이에요.
+PER|Det er vi alle.|우리 모두 그렇죠.
+SANDER|Hva gjør du?|무슨 일을 하세요?
+PER|Jeg er rådgiver på Stortinget.|의회 보좌관이에요.
+SANDER|For hvem?|누구의요?
+PER|For et parti.|한 정당요.
+SANDER|Som parti?|무슨 당요?
+PER|Det spiller ingen rolle i kveld.|오늘 밤엔 상관없죠.
+PER|Alle er venner ved dette bordet.|이 식탁에선 다들 친구예요.
+## 장면 B — 대화
+KRISTIN|Så, Hanne. Hvordan går det med saken?|그래, 한네. 그 건은 어떻게 돼요?
+HANNE|Hvilken?|어느 건요?
+HANNE|Vi snakker ikke om det her.|여기선 말 안 해요.
+KRISTIN|Bare ved bordet. Det er hyggelig.|이 식탁에서만요. 편하잖아요.
+HANNE|Alarmene er håndtert.|경보는 처리됐어요.
+KRISTIN|Alle?|전부요?
+HANNE|De fleste.|대부분요.
+KRISTIN|Og tilsynet?|감독 당국은요?
+HANNE|De har ikke spurt.|묻지 않았어요.
+KRISTIN|Og de kommer ikke til å spørre?|묻지도 않을 거고요?
+HANNE|Ikke så lenge den gjennomgangen er ferdig.|그 검토가 끝나 있는 한은요.
+KRISTIN|Når er den ferdig?|언제 끝나죠?
+HANNE|Fredrik sier før jul.|프레드릭이 말하길 연말 전이래요.
+SANDER|Fredrik?|프레드릭요?
+HANNE|En kollega.|동료예요.
+SANDER|Av banken?|은행 쪽이요?
+HANNE|Av en annen.|다른 쪽이에요.
+PER|Er du nysgjerrig, Eirik?|호기심이 많네요, 에이리크?
+SANDER|Det er jobben min.|그게 제 일이에요.
+PER|Pass på.|조심해요.
+SANDER|På hva?|뭘요?
+PER|At du ikke blir for nysgjerrig.|너무 호기심 많아지지 않게요.
+SANDER|Det skal jeg.|그럴게요.
+JAKOB|Er du klar for kveldens program?|오늘 저녁 순서 준비됐어요?
+SANDER|Hva er det?|뭔데요?
+JAKOB|Tale.|연설이요.
+SANDER|Av hvem?|누구 연설요?
+JAKOB|Av en gjest som kommer litt senere.|조금 늦게 오는 손님이요.
+SANDER|Hvem?|누구요?
+JAKOB|Vi kaller ham «K.M.»|우린 «K.M.»이라고 불러요.
+JAKOB|At du ikke trenger å vite mer.|더 알 필요 없다는 뜻이죠.
+SANDER|Skjønner.|알겠어요.
+KRISTIN|K.M. hilser.|K.M.이 안부를 전했어요.
+HANNE|Han kommer ikke i kveld likevel.|오늘 밤엔 안 온대요.
+KRISTIN|Å nei?|아, 그래요?
+HANNE|Han har andre ting å gjøre.|다른 일이 있다네요.
+KRISTIN|Med den prisen?|그 상 일이요?
+HANNE|Ikke nevn det.|언급하지 마요.
+SANDER|Pris?|상이요?
+HANNE|En liten jobb. Sikkerhet for en institusjon.|작은 일이에요. 어느 기관의 보안이요.
+SANDER|Hvilken institusjon?|어떤 기관이죠?
+HANNE|En internasjonal. Ikke noe du trenger å bekymre deg for.|국제 기관이에요. 걱정할 일 아니에요.
+## 장면 C — 위험
+MANN|Beklager. Kjenner jeg deg?|실례합니다. 제가 아는 분인가요?
+SANDER|Jeg tror ikke det.|그런 것 같진 않은데요.
+MANN|Du ligner på noen.|누군가를 닮았어요.
+SANDER|Det får jeg ofte.|자주 듣는 말이에요.
+MANN|Jeg sitter i redaksjonen i en avis.|저는 신문사 편집국에 있어요.
+SANDER|Å?|아, 그래요?
+MANN|Hovedstadsposten. Før.|«호베드스타스포스텐»에요. 예전에.
+SANDER|Det er en god avis.|좋은 신문이죠.
+MANN|Du har ikke vært der?|거기 계신 적 없죠?
+SANDER|Aldri. Jeg er fra Tallinn.|전혀요. 탈린에서 왔어요.
+MANN|Nei, nei. Jeg har bare en følelse.|아뇨, 그냥 느낌이에요.
+SANDER|Unnskyld meg. Jeg må på toalettet.|실례할게요. 화장실 좀 다녀올게요.
+## 장면 D — 신호
+SANDER|(på telefon) Magnus. Husk paraplyen.|(전화로) 마그누스. 우산 챙겨요.
+MAGNUS|Nå?|지금요?
+MAGNUS|Er du ute?|나왔어요?
+SANDER|Jeg er på vei. Kjøkkeninngangen.|가는 중이에요. 주방 입구요.
+SANDER|Hvor står bilen?|차가 어디 있죠?
+MAGNUS|Til høyre. Bak varebilen.|오른쪽. 밴 뒤에요.
+MAGNUS|Gå sakte.|천천히 걸어요.
+MAGNUS|Er det noen som følger deg?|따라오는 사람 있어요?
+SANDER|Jeg vet ikke.|모르겠어요.
+MAGNUS|Ikke se bak deg.|뒤돌아보지 마요.
+SANDER|Jeg ser ikke.|안 봐요.
+MAGNUS|Åpen dør.|문 열렸어요.
+SANDER|Inne.|탔어요.
+MAGNUS|Kjør.|출발해요.
+SANDER|Kjør.|출발.
+MAGNUS|Pust.|숨 쉬어요.
+SANDER|Jeg puster.|쉬고 있어요.
+MAGNUS|Har du opptaket?|녹음 있어요?
+SANDER|Jeg har det.|있어요.
+MAGNUS|Alt?|전부요?
+SANDER|Fra «alarmene er håndtert» til «sikkerhet for en institusjon».|"경보는 처리됐다"부터 "어느 기관의 보안"까지요.
+MAGNUS|Og K.M.?|K.M.도요?
+SANDER|Han kom ikke.|안 왔어요.
+MAGNUS|Skuffet?|아쉬워요?
+SANDER|Lettet.|안도했어요.
+MAGNUS|Begge deler er lov.|둘 다 괜찮아요.
+SANDER|Nå vil jeg ha en kaffe.|이제 커피가 마시고 싶어요.
+MAGNUS|Jeg har en termos.|보온병 있어요.
+SANDER|Takk.|고마워요.
+MAGNUS|Du var bra.|잘했어요.
+SANDER|Jeg var lat.|느슨하게 굴었죠.
+MAGNUS|Du var lat.|그랬어요.
+SANDER|Tor Arne har rett.|토르 아르네 말이 맞았어요.
+MAGNUS|Det har han ofte.|자주 그래요.
+#WORDS
+gjest (en)|손님|gjest
+bord (et)|식탁|bordet
+skål|건배|Skål
+banksjef (en)|은행 간부|banksjefer
+alarm (en)|경보|Alarmene
+håndtere|처리하다|håndtert
+tilsyn (et)|감독 기관|tilsynet
+nysgjerrig|호기심 많은|nysgjerrig
+tale (en)|연설|Tale
+opptak (et)|녹음|opptaket
+kjøkkeninngang (en)|주방 입구|Kjøkkeninngangen
+varebil (en)|밴|varebilen
+lettet|안도한|Lettet
+termos (en)|보온병|termos
+#GRAMMAR
+### 1. 완료 수동
+- `Alarmene er håndtert.` (턴 {T:Alarmene er håndtert}) — be + 과거분사.
+
+### 2. 부정 명령
+- `Ikke se bak deg.` (턴 {T:Ikke se bak deg}) — 하지 마라.
+
+### 3. 의문사 짧은 반문
+- `Hvilken?` `Av hvem?` — 상대 말을 되묻기.
+#EXPR
+Det spiller ingen rolle i kveld.|오늘 밤엔 상관없죠.|분위기를 가볍게 할 때|ingen rolle
+Jeg har bare en følelse.|그냥 느낌이에요.|상대를 떠볼 때|bare en følelse
+Gå sakte.|천천히 걸어요.|도주 중 침착하게|Gå sakte
+Begge deler er lov.|둘 다 괜찮아요.|감정 인정|Begge deler er lov
+Du ligner på noen.|누군가를 닮았어요.|낯익음 표현|ligner på noen
+Pass på.|조심하세요.|경고|Pass på
+Jeg var lat.|느슨하게 굴었어요.|연기 평가|Jeg var lat
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Gå sakte.`
+2. `Begge deler er lov.`
+3. `Pass på.`
+#NEXT
+9부 7화 「노벨 ①」 — 녹음에서 나온 «기관의 보안»을 추적한다. 위원회 임명을 둘러싼 정치 로비, 그리고 이사벨 나바로의 이름이 처음 나온다.

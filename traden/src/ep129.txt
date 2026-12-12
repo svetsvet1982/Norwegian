@@ -1,0 +1,186 @@
+#META
+part: 9부 「Kjeden」
+num: 9
+title: 노벨 ③ (Prisen III)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 헨닝 오스(HENNING, 금융 포렌식, 30대) · 실리에(SILJE) · 인게르(INGER)
+situation: 베팅 계좌와 암호화폐 지갑을 추적하기 위해 전직 경제범죄수사 분석가 헨닝이 합류한다. 그는 지갑 군집과 거래소 기록으로 수익금의 흐름을 보여 준다. 수익금 일부가 «Kyros Holding»과 연결된 거래소 계정에서 온 돈과 섞여 있다. 실리에가 «S.H.»의 전체 이름 «스티안 하겐»을 알려 주고, 그의 이력에 L.P.가 나온다.
+goal: ① 암호화폐·포렌식 어휘 ② 증거의 한계 말하기 ③ 설명하는 어조 ④ 확률·가능성 표현
+phon: 설명하는 침착한 어조
+culture: 블록체인 거래는 공개되지만 **누구의 지갑인지**는 거래소의 고객 확인(KYC) 기록이 있어야 알 수 있다. 수사기관은 영장으로 이를 요구한다(턴 {T:kundekontroll}).
+#TURNS
+## 도입 — 헨닝
+INGER|Dette er Henning Oss.|이쪽은 헨닝 오스예요.
+MAGNUS|Magnus.|마그누스예요.
+HENNING|Jeg vet. Jeg har lest deg.|알아요. 글 읽었어요.
+MAGNUS|Hva gjør du?|뭘 하세요?
+HENNING|Jeg sporer penger. På kjeden.|돈을 추적해요. 체인 위에서요.
+MAGNUS|Hvilken kjede?|무슨 체인요?
+HENNING|Blokkjeden. Men jeg liker ordspillet.|블록체인요. 말장난이 마음에 들긴 하지만요.
+SANDER|Han jobbet i Økokrim.|이분 경제범죄수사청에 계셨어요.
+HENNING|I seks år. Nå er jeg selvstendig.|육 년요. 지금은 독립해서 일해요.
+MAGNUS|Hvorfor sluttet du?|왜 그만뒀어요?
+HENNING|Fordi det gikk for sakte.|너무 느려서요.
+MAGNUS|Det gjør det her også.|여기도 느려요.
+HENNING|Ikke like sakte.|그만큼은 아니죠.
+INGER|Fortell dem hva du har sett.|본 걸 말해 줘요.
+## 장면 A — 지갑
+HENNING|De tre innsatsene kom fra tre lommebøker.|세 베팅은 지갑 세 개에서 왔어요.
+SANDER|Tre ulike.|서로 다른 거죠.
+HENNING|Det ser sånn ut. Men de har en ting felles.|그렇게 보여요. 하지만 한 가지 공통점이 있죠.
+MAGNUS|Hva?|뭔데요?
+HENNING|Alle tre ble fylt opp av den samme fjerde lommeboken.|세 개 모두 같은 네 번째 지갑에서 충전됐어요.
+MAGNUS|Hvem eier den?|그건 누구 거죠?
+HENNING|Det vet jeg ikke ennå.|아직 몰라요.
+MAGNUS|Men du kan finne ut?|하지만 알아낼 수 있죠?
+HENNING|Kanskje. Det avhenger av hvor den fikk pengene.|어쩌면요. 그 돈이 어디서 왔는지에 달렸죠.
+MAGNUS|Og hvor fikk den dem?|어디서 왔는데요?
+HENNING|Fra en børs. Et selskap som veksler krypto til kroner.|거래소에서요. 암호화폐를 크로네로 바꿔 주는 회사예요.
+MAGNUS|Navn?|이름은요?
+HENNING|«KryptoNord». Norsk.|«크립토노르». 노르웨이 회사예요.
+MAGNUS|Da har de kundeopplysninger.|그럼 고객 정보가 있겠네요.
+HENNING|De har kundekontroll. Hvis de er skikkelige.|고객 확인이 있죠. 제대로 한다면요.
+MAGNUS|Kan vi få dem?|우리가 받을 수 있나요?
+HENNING|Ikke uten rettskjennelse.|영장 없이는 안 돼요.
+MAGNUS|Og politiet?|경찰은요?
+HENNING|De kan. Men de må vite hva de skal lete etter.|가능해요. 하지만 뭘 찾을지 알아야 하죠.
+MAGNUS|Vi kan fortelle dem.|우리가 알려 줄 수 있어요.
+HENNING|Og så venter dere et halvt år.|그러고 반년 기다리는 거죠.
+MAGNUS|Det er ikke et alternativ.|그건 대안이 못 돼요.
+MAGNUS|Er det noe vi kan se uten dem?|그들 없이 볼 수 있는 건 없나요?
+HENNING|Ja. Mønsteret.|있죠. 패턴요.
+MAGNUS|Hva slags mønster?|어떤 패턴요?
+HENNING|Hvilke andre lommebøker snakker denne med?|이 지갑이 다른 어떤 지갑과 거래하는지요.
+SANDER|Det er et nettverk.|네트워크군요.
+HENNING|Alt er et nettverk.|모든 게 네트워크죠.
+## 장면 B — 군집
+HENNING|Se her.|여기 보세요.
+HENNING|Hver prikk er en lommebok. Hver strek er en overføring.|점 하나가 지갑 하나, 선 하나가 송금 하나예요.
+MAGNUS|Mange streker.|선이 많네요.
+HENNING|Den fjerde lommeboken har snakket med tjuesju andre.|네 번째 지갑은 스물일곱 개와 거래했어요.
+MAGNUS|Og?|그리고요?
+HENNING|Tre av dem har vi sett før.|그중 셋은 전에 본 적 있어요.
+MAGNUS|Hvor?|어디서요?
+HENNING|I en åpen database over adresser tilknyttet sanksjonerte aktører.|제재 대상 관련 주소를 모은 공개 데이터베이스에서요.
+SANDER|Sanksjonerte.|제재 대상이요.
+HENNING|Ikke de samme personene. Men samme grupper av lommebøker.|같은 사람은 아니지만 같은 지갑 군집이에요.
+MAGNUS|Forklar.|설명해요.
+HENNING|Når to lommebøker gjentatte ganger sender til samme tredje, antar vi at de har samme eier.|두 지갑이 반복해 같은 세 번째 지갑에 보내면 같은 소유자일 거라 가정해요.
+MAGNUS|Antar.|가정이요.
+HENNING|Det er en antagelse. Ikke et bevis.|가정이지 증거는 아니에요.
+MAGNUS|Det må stå i artikkelen.|기사에 그렇게 써야겠네요.
+HENNING|Det må det.|써야죠.
+SANDER|Og tidspunktet?|시각은요?
+HENNING|Det er det mest interessante.|그게 제일 흥미로워요.
+SANDER|Hvorfor?|왜요?
+HENNING|Fordi første lille testtransaksjon skjedde tirsdag klokka fjorten null sju.|첫 소액 테스트 송금이 화요일 14시 7분이었거든요.
+MAGNUS|Tirsdag.|화요일.
+HENNING|To dager før oddsen falt.|배당이 떨어지기 이틀 전이요.
+MAGNUS|Det er før prisen ble offentliggjort.|수상 발표 전이잖아요.
+HENNING|Det er jo poenget.|그게 핵심이죠.
+MAGNUS|Så noen visste tirsdag.|그러니까 누군가 화요일에 알았네요.
+HENNING|Eller noen gjettet tirsdag.|아니면 누군가 화요일에 추측했거나요.
+MAGNUS|Men ikke satset før torsdag.|하지만 목요일에야 걸었고요.
+HENNING|Ikke før klokka tolv.|정오가 돼서야요.
+MAGNUS|Er det en test?|테스트인가요?
+HENNING|Det ser ut som det.|그래 보여요.
+MAGNUS|Å teste at pengene ville komme frem.|돈이 도착하는지 시험한 거네요.
+HENNING|Akkurat.|맞아요.
+MAGNUS|Og pengene kom fra hvor?|그런데 돈은 어디서 왔죠?
+HENNING|Det kommer vi til.|그건 곧 말할게요.
+## 장면 C — 돈
+HENNING|Den første lommeboken. Den fjerde. Kalt «F4».|첫 지갑, 네 번째 지갑. «F4»라 부를게요.
+HENNING|F4 fikk penger fra en konto hos KryptoNord.|F4는 «크립토노르»의 계좌에서 돈을 받았어요.
+MAGNUS|Hvem eier kontoen?|그 계좌는 누구 거죠?
+HENNING|Det vet jeg ikke. Men jeg vet en ting om den.|몰라요. 하지만 하나는 알아요.
+MAGNUS|Hva?|뭔데요?
+HENNING|Den ble fylt opp av en bankoverføring fra Kypros.|키프로스에서 온 은행 송금으로 충전됐어요.
+MAGNUS|Kypros.|키프로스.
+HENNING|Avsender: «Kyros Holding Ltd.»|송금인: «키로스 홀딩 Ltd.»
+SANDER|Der er den.|나왔네요.
+MAGNUS|Er du sikker?|확실해요?
+HENNING|Det står i en rapport jeg har fått av en kilde i børsen.|거래소 쪽 취재원이 준 보고서에 있어요.
+MAGNUS|Hvem er kilden?|취재원이 누구죠?
+HENNING|Det sier jeg ikke.|말 안 해요.
+HENNING|Så vi vet at penger fra Kyros Holding havnet i en lommebok som testet og satset før prisen ble kjent.|그러니까 키로스 홀딩의 돈이 수상 발표 전에 테스트하고 베팅한 지갑으로 갔다는 거죠.
+MAGNUS|Og gevinsten?|그리고 수익은요?
+HENNING|Utbetalt til en ny lommebok. Tre og en halv million.|새 지갑으로 지급됐어요. 350만이에요.
+MAGNUS|Og den?|그건요?
+HENNING|Pengene er allerede videresendt. Gjennom en miksertjeneste.|돈은 벌써 다시 보내졌어요. 믹싱 서비스를 거쳐서요.
+MAGNUS|Mikser.|믹서.
+HENNING|Der mister jeg sporet.|거기서 추적이 끊겨요.
+MAGNUS|Helt?|완전히요?
+HENNING|Nesten. Jeg kan se hvor de gikk inn. Ikke hvor de kom ut.|거의요. 들어간 곳은 보이지만 나온 곳은 못 봐요.
+MAGNUS|Det er nok til en sak?|기사로는 충분한가요?
+HENNING|Det er nok til å si at noe er feil.|뭔가 잘못됐다고 말하기엔 충분해요.
+MAGNUS|Ikke nok til å si hvem.|누구인지 말하기엔 부족하고요.
+HENNING|Ikke nok til å si hvem.|누구인지 말하기엔 부족해요.
+MAGNUS|Det er en ærlig vurdering.|솔직한 평가네요.
+HENNING|Jeg er alltid ærlig. Det er derfor jeg ikke tjener noe.|전 늘 솔직해요. 그래서 돈을 못 벌어요.
+## 장면 D — 이름
+SILJE|Jeg har navnet.|이름을 알아냈어요.
+MAGNUS|Hvem?|누구예요?
+SILJE|«S.H.» Stian Hagen.|«S.H.»는 스티안 하겐이에요.
+MAGNUS|Teamleder.|팀장이요.
+SILJE|Ja. Han lukket alle tohundreogfjorten.|네. 214건을 전부 종결했어요.
+MAGNUS|Hvor lenge har han jobbet i banken?|은행에 얼마나 있었죠?
+SILJE|To år.|이 년이요.
+MAGNUS|Og før det?|그 전에는요?
+SILJE|Det står i hans CV på intranettet.|사내망 이력서에 있어요.
+MAGNUS|Les.|읽어요.
+SILJE|«Seniorkonsulent, Lindeberg og Partnere, 2019 til 2022.»|"시니어 컨설턴트, 린데베르그 & 파트너, 2019~2022."
+MAGNUS|L.P.|L.P.
+SILJE|L.P.|L.P.요.
+SANDER|Han kom rett fra gjennomgangen.|검토에서 곧장 왔네요.
+SILJE|Ja.|네.
+MAGNUS|Da er den en kjede.|그럼 이건 사슬이군요.
+INGER|Dette er første gang jeg tror på den.|이게 사슬이라고 처음 믿어지네요.
+MAGNUS|Hva?|뭐라고요?
+INGER|Kjeden.|사슬요.
+MAGNUS|Du har vært skeptisk.|회의적이었죠.
+INGER|Det er jobben min.|그게 제 일이에요.
+MAGNUS|Det er også min.|제 일이기도 해요.
+INGER|Vi må få opp den neste lenken.|다음 고리를 찾아야 해요.
+MAGNUS|Hvem er den?|그게 누구죠?
+INGER|Hvem lekket navnet?|누가 이름을 유출했을까요?
+SANDER|Det er det vi må finne ut.|그걸 알아내야 해요.
+#WORDS
+lommebok (en)|지갑(암호화폐)|lommebøker
+børs (en)|거래소·증시|børs
+overføring (en)|송금|overføring
+utbetaling (en)|지급|Utbetalt
+testtransaksjon (en)|테스트 송금|testtransaksjon
+rettskjennelse (en)|영장|rettskjennelse
+antagelse (en)|가정|antagelse
+sanksjonert|제재된|Sanksjonerte
+mikser (en)|믹서|miksertjeneste
+gevinst (en)|수익|gevinsten
+sporet|추적(된)|sporet
+ordspill (et)|말장난|ordspillet
+avsender (en)|송금인·발신자|Avsender
+teamleder (en)|팀장|Teamleder
+#GRAMMAR
+### 1. 현재완료와 과거
+- `Den fjerde har snakket med tjuesju andre.` — 지금까지의 관계.
+- `Den ble fylt opp.` (턴 {T:Den ble fylt opp}) — 수동 과거.
+
+### 2. 확실성의 정도
+- `Det ser ut som det.` (턴 {T:Det ser ut som det}) — 추정.
+- `Det er en antagelse. Ikke et bevis.` — 구분.
+
+### 3. 부정 대비
+- `Ikke nok til å si hvem.` (턴 {T:Ikke nok til å si hvem}) — 부족 표현.
+#EXPR
+Det er en antagelse. Ikke et bevis.|가정이지 증거는 아니에요.|엄밀한 구분|Ikke et bevis
+Det er jo poenget.|그게 핵심이죠.|논점을 짚을 때|jo poenget
+Der mister jeg sporet.|거기서 추적이 끊겨요.|한계를 밝힐 때|mister jeg sporet
+Det er nok til å si at noe er feil.|뭔가 잘못됐다고 말하기엔 충분해요.|증거의 수준을 말할 때|noe er feil
+Jeg er alltid ærlig. Det er derfor jeg ikke tjener noe.|늘 솔직해서 돈을 못 벌어요.|자조적 유머|Det er derfor
+Hvem lekket navnet?|누가 이름을 유출했을까요?|다음 질문 제기|lekket navnet
+Vi må få opp den neste lenken.|다음 고리를 찾아야 해요.|조사를 이어 갈 때|neste lenken
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er jo poenget.`
+2. `Der mister jeg sporet.`
+3. `Hvem lekket navnet?`
+#NEXT
+9부 10화 「노벨 ④」 — 내부인가 외부 해킹인가. 5부 복선을 회수하고, 칼리닌그라드 IP의 의미가 다시 열린다.

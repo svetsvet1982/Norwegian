@@ -1,0 +1,184 @@
+#META
+part: 9부 「Kjeden」
+num: 7
+title: 노벨 ① (Prisen I)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 트리네(TRINE) · 전 위원 군나르 뢰드(GUNNAR, 70대) · 로비스트 스타인 로아르 비크(STEIN ROAR, 50대) · 보안 책임자 올라브 셸스타(OLAV, 50대) · 에밀리(EMILIE)
+situation: 녹음에서 나온 «어느 국제 기관의 보안»을 추적한다. 팀은 오슬로의 «노벨 연구소»(가상)를 떠올리고, 마그누스는 전직 위원 군나르에게 위원 임명 방식을 묻는다. 전 정무차관 스타인 로아르 비크가 위원 후보로 거론된다는 사실이 드러나고, 보안 책임자 올라브가 마그누스를 점심에 초대한다.
+goal: ① 위원회·임명 어휘 ② 정치적 균형 설명 ③ 정중한 거절 표현 ④ 비밀 보호 표현
+phon: 격식 있는 어조
+culture: 노벨 평화상 후보 명단은 **50년간 비공개**다. 본문의 모든 기관과 인물은 허구이며, 실제 위원회와는 무관하다(턴 {T:femti år}).
+#TURNS
+## 도입 — 녹음
+INGER|Spill det igjen.|다시 틀어 봐요.
+MAGNUS|«Sikkerhet for en institusjon. En internasjonal.»|"어느 기관의 보안. 국제 기관."
+INGER|Hvilken institusjon?|어느 기관일까요?
+TRINE|Det finnes ikke så mange i Oslo.|오슬로에 그런 곳이 많진 않죠.
+MAGNUS|Det finnes ett som vi allerede har sett.|우리가 이미 본 곳이 하나 있어요.
+INGER|Nobelinstituttet.|노벨 연구소.
+MAGNUS|Sander fant Kaliningrad-IP-en i en åpen rapport for sekretariatet.|샌더가 사무국 공개 보고서에서 칼리닌그라드 IP를 찾았잖아요.
+INGER|Det var for lenge siden.|오래된 일이죠.
+MAGNUS|Seks måneder.|여섯 달이에요.
+INGER|Og nå sier Hanne Torge: «sikkerhet for en institusjon».|그리고 지금 한네 토르게가 "어느 기관의 보안"이라 말했고요.
+TRINE|Det er ikke bevis.|증거는 아니죠.
+MAGNUS|Det er en retning.|방향이에요.
+INGER|Dere vet hvor følsomt dette er.|이게 얼마나 민감한지 알죠.
+MAGNUS|Ja.|네.
+INGER|Det er en av de få institusjonene i verden som alle tror på.|세상에서 모두가 믿는 몇 안 되는 기관이에요.
+MAGNUS|Det er derfor vi må være nøye.|그래서 더 정확해야죠.
+## 장면 A — 전 위원
+GUNNAR|Jeg er pensjonert, men jeg husker alt.|은퇴했지만 다 기억해요.
+MAGNUS|Takk for at du tar imot oss.|맞아 주셔서 감사합니다.
+GUNNAR|Hva vil dere vite?|뭘 알고 싶으세요?
+MAGNUS|Hvordan blir medlemmene valgt?|위원은 어떻게 선출되죠?
+GUNNAR|Av Stortinget. Etter partienes styrke.|의회가 뽑아요. 정당 세력 비율대로요.
+MAGNUS|Politisk, altså.|정치적이군요.
+GUNNAR|Utnevningen er politisk. Arbeidet skal ikke være det.|임명은 정치적이에요. 일은 그렇지 않아야 하고요.
+MAGNUS|Men noen ganger er det det.|하지만 가끔은 그렇죠.
+GUNNAR|Det har blitt sagt.|그런 말이 있었죠.
+MAGNUS|Hvem foreslår kandidatene?|후보는 누가 제안하죠?
+GUNNAR|Partiene. Bak lukkede dører.|정당들이요. 닫힌 문 뒤에서요.
+MAGNUS|Og lobbyister?|로비스트는요?
+GUNNAR|Offisielt ingen.|공식적으론 없죠.
+MAGNUS|Og uoffisielt?|비공식적으론요?
+GUNNAR|Det er et lite land.|작은 나라잖아요.
+MAGNUS|Det er det jeg har hørt.|그 말 자주 들었어요.
+GUNNAR|Jeg skal ikke si navn.|이름은 말하지 않을 거예요.
+GUNNAR|Men jeg kan si hva jeg har lagt merke til.|하지만 눈에 띈 걸 말할 순 있죠.
+MAGNUS|Gjerne.|좋아요.
+GUNNAR|De siste årene har det vært et nytt navn i korridorene.|최근 몇 해 복도에 새 이름이 돌았어요.
+MAGNUS|Hvilket?|어떤 이름요?
+GUNNAR|Stein Roar Vik.|스타인 로아르 비크.
+MAGNUS|Den tidligere statssekretæren.|전 정무차관이요.
+GUNNAR|Nå «samfunnskontakt» i et rådgivningsfirma.|지금은 자문 회사의 "대외 협력" 담당이죠.
+MAGNUS|Hvilket firma?|어느 회사요?
+GUNNAR|Det vet jeg ikke.|그건 몰라요.
+MAGNUS|Tror du han er aktuell for et verv?|그가 어떤 직책 후보라고 보세요?
+GUNNAR|Jeg tror at noen ønsker det.|누군가 원한다고 봐요.
+MAGNUS|Hvem?|누가요?
+GUNNAR|De som ønsker innsyn.|내부 사정을 알고 싶은 사람들요.
+MAGNUS|Innsyn.|내부 사정.
+GUNNAR|I en institusjon der alt er hemmelig i femti år.|50년간 모든 게 비밀인 기관에서요.
+GUNNAR|Kandidatlisten. Nominasjonene. Alt.|후보 명단, 추천서, 전부요.
+MAGNUS|Og du tror noen vil ha den før femti år?|그 전에 보고 싶어 하는 사람이 있다고 보세요?
+GUNNAR|Alle som tjener på det.|득을 보는 모든 사람이죠.
+MAGNUS|Hvem tjener på det?|누가 득을 보죠?
+GUNNAR|Veddemål. Børs. Politikk.|내기, 증시, 정치죠.
+MAGNUS|Veddemål?|내기요?
+GUNNAR|Folk veddet på hvem som vinner. Det er ikke nytt.|누가 받을지 내기를 하죠. 새로운 건 아니에요.
+MAGNUS|Og hvis noen visste svaret på forhånd?|누군가 미리 답을 안다면요?
+GUNNAR|Da er det mye penger.|돈이 아주 많겠죠.
+## 장면 B — 스타인 로아르
+STEIN ROAR|Magnus Halvorsen. Jeg leser deg.|마그누스 할보르센. 당신 글 읽어요.
+STEIN ROAR|Ikke alltid med glede.|항상 기쁘게 읽진 않지만요.
+STEIN ROAR|Jeg har litt tid.|시간이 좀 있어요.
+MAGNUS|Du er i et rådgivningsfirma nå.|지금은 자문 회사에 계시죠.
+STEIN ROAR|Jeg er selvstendig.|저는 독립 컨설턴트예요.
+MAGNUS|Hvem er kundene dine?|고객이 누구죠?
+STEIN ROAR|Det er konfidensielt.|기밀이에요.
+MAGNUS|Er Lindeberg og Partnere en av dem?|린데베르그 & 파트너가 그중 하나인가요?
+STEIN ROAR|Jeg har snakket med mange firmaer.|많은 회사와 얘기했어요.
+MAGNUS|Det var ikke et svar.|그건 답이 아니네요.
+STEIN ROAR|Det var heller ikke et nei.|아니라는 말도 아니죠.
+MAGNUS|Rykter sier at du kan bli foreslått til et verv.|어떤 직책에 추천될 수 있다는 소문이 있어요.
+STEIN ROAR|Rykter.|소문.
+MAGNUS|Et verv i en institusjon i Oslo.|오슬로의 한 기관의 직책요.
+STEIN ROAR|Jeg kommenterer ikke rykter.|소문은 논평 안 해요.
+MAGNUS|Og hvis det er sant?|그게 사실이라면요?
+STEIN ROAR|Da er det en ære.|그럼 영광이죠.
+MAGNUS|Og en risiko.|그리고 위험이기도 하고요.
+STEIN ROAR|For hvem?|누구에게요?
+MAGNUS|For institusjonen.|그 기관에요.
+STEIN ROAR|Du overdriver.|과장하시네요.
+MAGNUS|Gjør jeg?|제가요?
+STEIN ROAR|Alle vil være en del av noe viktig.|누구나 중요한 일의 일부가 되고 싶어 하죠.
+STEIN ROAR|Jeg også.|저도요.
+MAGNUS|Takk for tiden.|시간 내 주셔서 감사합니다.
+STEIN ROAR|Ha en fin dag, Halvorsen.|좋은 하루 보내세요, 할보르센.
+## 장면 C — 점심
+OLAV|Magnus Halvorsen?|마그누스 할보르센 씨죠?
+MAGNUS|Ja.|네.
+OLAV|Olav Skjelstad. Jeg er sikkerhetssjef.|올라브 셸스타입니다. 보안 책임자예요.
+MAGNUS|Av institusjonen?|그 기관의요?
+OLAV|Ja. Takk for at du tok turen.|네. 와 줘서 고맙습니다.
+MAGNUS|Du inviterte meg.|초대하셨잖아요.
+OLAV|Ja. Fordi jeg hørte at dere stiller spørsmål.|네. 질문을 하고 다닌다고 들어서요.
+MAGNUS|Hvem sa det?|누가 그러던가요?
+OLAV|Det er et lite land.|작은 나라니까요.
+MAGNUS|Det hører jeg ofte.|자주 듣는 말이네요.
+OLAV|Jeg vil gjerne være åpen.|솔직하게 말하고 싶어요.
+MAGNUS|Vær så snill.|그러세요.
+OLAV|Vi har et sikkerhetsregime. Det er konfidensielt.|우린 보안 체계가 있어요. 기밀이죠.
+MAGNUS|Hvem har laget det?|누가 만들었죠?
+OLAV|Vi har brukt eksterne rådgivere.|외부 자문가를 썼어요.
+MAGNUS|Hvilke?|어느 쪽이요?
+OLAV|Det kan jeg ikke si.|말할 수 없어요.
+MAGNUS|Hvorfor ikke?|왜요?
+OLAV|Fordi det ville være en sikkerhetsrisiko.|보안 위험이 되니까요.
+MAGNUS|Å nevne navnet på et firma?|회사 이름을 말하는 게요?
+OLAV|Å nevne hvem som vet hva.|누가 뭘 아는지를 말하는 게요.
+OLAV|Jeg ber deg ikke om å la være å skrive.|쓰지 말라고 부탁하는 건 아니에요.
+MAGNUS|Nei?|아니에요?
+OLAV|Jeg ber deg om å ikke skrive noe som setter noen i fare.|누군가를 위험에 빠뜨릴 글은 쓰지 말라는 부탁이죠.
+MAGNUS|Hvem kan komme i fare?|누가 위험해질 수 있나요?
+OLAV|Kandidater. Ansatte. Familier.|후보자, 직원, 가족이죠.
+MAGNUS|Jeg skal huske det.|기억할게요.
+MAGNUS|Har dere hatt hendelser?|사고가 있었나요?
+OLAV|Det kan jeg ikke svare på.|그건 답할 수 없어요.
+MAGNUS|Jeg tar det som et ja.|그럼 있다는 뜻으로 알게요.
+OLAV|Du kan ta det som du vil.|마음대로 받아들이세요.
+## 장면 D — 에밀리
+EMILIE|Hvorfor er du stille?|아빠, 왜 조용해?
+MAGNUS|Jeg tenker.|생각 중이야.
+EMILIE|På hva?|뭘?
+MAGNUS|På en pris.|어떤 상.
+EMILIE|Hvilken?|무슨 상?
+MAGNUS|En som mange tror på.|많은 사람이 믿는 상.
+EMILIE|Er det en god ting?|좋은 거야?
+MAGNUS|Det er en god ting. Hvis den er rein.|좋은 거지. 깨끗하다면.
+EMILIE|Er den ikke rein?|깨끗하지 않아?
+MAGNUS|Jeg vet ikke ennå.|아직 몰라.
+EMILIE|Du sier ikke det om mye.|아빠는 그런 말 잘 안 하잖아.
+MAGNUS|Det er sant.|맞아.
+EMILIE|Da er det alvorlig.|그럼 심각한 거네.
+MAGNUS|Det kan det være.|그럴 수 있어.
+EMILIE|Skal jeg lage kamille?|캐모마일 끓일까?
+MAGNUS|Det vil jeg gjerne.|그러면 좋지.
+#WORDS
+utnevning (en)|임명|Utnevningen
+medlem (et)|위원|medlemmene
+kandidat (en)|후보|kandidatene
+lobbyist (en)|로비스트|lobbyister
+nominasjon (en)|추천|Nominasjonene
+innsyn (et)|내부 열람·공개|innsyn
+veddemål (et)|내기|Veddemål
+verv (et)|직책|verv
+sikkerhetssjef (en)|보안 책임자|sikkerhetssjef
+sikkerhetsregime (et)|보안 체계|sikkerhetsregime
+hemmelig|비밀의|hemmelig
+rykte (et)|소문|Rykter
+konfidensiell|기밀의|konfidensielt
+hendelse (en)|사건·사고|hendelser
+#GRAMMAR
+### 1. 수동 `bli` + 과거분사
+- `Hvordan blir medlemmene valgt?` (턴 {T:blir medlemmene valgt}) — 행위자 부각.
+
+### 2. 부정 부탁
+- `Jeg ber deg om å ikke skrive …` (턴 {T:om å ikke skrive}) — 부정 부탁.
+
+### 3. 조건
+- `Hvis den er rein.` — 조건 `hvis`.
+#EXPR
+Det er et lite land.|작은 나라니까요.|연결을 설명할 때|lite land
+Det var ikke et svar. Det var heller ikke et nei.|답도 아니고 아니라는 것도 아니네요.|회피를 지적할 때|heller ikke et nei
+Jeg tar det som et ja.|그럼 있다는 뜻으로 알게요.|침묵을 해석할 때|som et ja
+Du kan ta det som du vil.|마음대로 받아들이세요.|방어적으로 응수할 때|som du vil
+Jeg kommenterer ikke rykter.|소문은 논평 안 해요.|정치인의 방어|ikke rykter
+Da er det mye penger.|그럼 돈이 아주 많겠죠.|이득 구조를 말할 때|mye penger
+Jeg vet ikke ennå.|아직 몰라요.|판단을 유보할 때|ikke ennå
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det var ikke et svar.`
+2. `Jeg tar det som et ja.`
+3. `Jeg vet ikke ennå.`
+#NEXT
+9부 8화 「노벨 ②」 — 발표 전날 가상 수상자의 이름이 샌다. 베팅 사이트의 배당이 갑자기 요동치고, 마그누스는 이사벨 나바로라는 이름을 처음 마주한다.
