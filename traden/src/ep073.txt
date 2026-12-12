@@ -1,0 +1,195 @@
+#META
+part: 5부 「Spionen」
+num: 13
+title: 부실 (Svikten)
+cast: 샌더(SANDER) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 항해사 카리 오센(KARI) · 인게르(INGER) · 토네(TONE) · 에밀리(EMILIE)
+situation: 충돌 사흘 뒤. 샌더와 욘 에릭이 조달·훈련 문서를 파고든다. 항해 시스템 입찰은 최저가를 고른 결과 훈련 시간이 40% 줄었고, 시뮬레이터 교육은 «나중에»로 밀렸다. 항해사 카리 오센은 익명으로 "그날 밤 교대는 일정표에 이미 있었다"고 증언한다. 인게르는 «사람 탓»이 아니라 «시스템 탓»으로 가는 기사 구조를 정한다.
+goal: ① 조달·훈련 어휘 ② 구조적 책임 어법 ③ `å spare inn / å kutte` 절약 동사 ④ 익명 취재원 대화 매너
+phon: 서류와 숫자를 읽는 건조한 편집국, 마지막은 부드러운 집
+culture: 노르웨이 국방 조달에서 **laveste pris**와 **best verdi for pengene** 원칙이 충돌한다. 공공조달법은 단순히 최저가를 요구하지 않지만 현실은 종종 그렇게 흐른다(턴 {T:billigste tilbudet}).
+#TURNS
+## 도입 — 숫자
+SANDER|Jeg har lest tolv hundre sider.|천이백 쪽을 읽었어요.
+INGER|Hvilke?|뭘요?
+SANDER|Anskaffelsen av navigasjonssystemet. Åpne dokumenter.|항해 시스템 조달요. 공개 문서들이요.
+INGER|Og?|그래서요?
+SANDER|Ingen tydelig feil. Men et mønster.|뚜렷한 오류는 없어요. 하지만 패턴이 있어요.
+INGER|Forklar.|설명해요.
+SANDER|De valgte det billigste tilbudet.|가장 싼 입찰을 골랐어요.
+INGER|Det er normalt.|흔한 일이죠.
+SANDER|Ja. Men det billigste var ikke det beste.|네. 하지만 가장 싼 게 최고는 아니었어요.
+INGER|Hvordan vet du?|어떻게 알죠?
+SANDER|Evalueringsgruppen skrev det selv. «Teknisk score: 61 av 100».|평가단이 직접 썼어요. "기술 점수: 100점 중 61점".
+INGER|Og de andre?|다른 건요?
+SANDER|83 og 79.|83점과 79점이에요.
+INGER|Så de valgte 61.|그런데 61점을 골랐군요.
+SANDER|Fordi det var 22 prosent billigere.|22퍼센트 싸서요.
+INGER|Det er mye.|많네요.
+SANDER|Det er 140 millioner.|1억 4천만 크로네예요.
+INGER|Noen har vært glade for den besparelsen.|그 절약에 기뻐한 사람이 있었겠네요.
+SANDER|Det var en presentasjon i departementet. «Vi sparte 140 millioner».|부처에서 발표가 있었어요. "1억 4천만을 절약했다".
+INGER|Og hva skjedde med opplæringen?|그리고 교육은 어떻게 됐죠?
+SANDER|Den ble kuttet.|줄었어요.
+INGER|Hvor mye?|얼마나요?
+SANDER|Førti prosent.|40퍼센트요.
+## 장면 A — 훈련
+JON ERIK|Jeg har gått gjennom treningsloggene.|훈련 기록을 훑어봤어요.
+MAGNUS|Er de åpne?|공개돼 있어요?
+JON ERIK|Delvis. Det finnes en sammendrag til Stortinget hvert år.|부분적으로요. 매년 의회에 제출하는 요약본이 있어요.
+MAGNUS|Og hva står der?|거기엔 뭐라고 쓰여 있죠?
+JON ERIK|«Simulatortreningen for navigasjonsoffiserer er utsatt til 2024.»|"항해장교 시뮬레이터 훈련은 2024년으로 연기."
+MAGNUS|Utsatt.|연기됐네요.
+JON ERIK|Og da skjedde ulykken i 2023.|그런데 사고는 2023년에 났죠.
+MAGNUS|Så de som skulle bruke systemet hadde ikke trent på det.|그러니 시스템을 쓸 사람들이 훈련하지 않았던 거네요.
+JON ERIK|Ikke fullt ut.|완전히는 아니에요.
+MAGNUS|Kan vi si det?|그렇게 쓸 수 있나요?
+JON ERIK|Det står i dokumentet.|문서에 있어요.
+MAGNUS|Skriv det i neste avsnitt.|다음 단락에 쓰세요.
+JON ERIK|Jeg skal ikke si «skylden». Jeg skal si «sammenhengen».|"책임"이라고 쓰지 않을 거예요. "맥락"이라고 쓸 거예요.
+MAGNUS|Det er klokt.|현명하네요.
+JON ERIK|Jeg har lært det av deg.|당신한테 배웠어요.
+MAGNUS|Jeg har lært det av Svein Dahle.|저는 스벤 달레에게 배웠어요.
+JON ERIK|Hvem?|누구요?
+MAGNUS|En pensjonert mann som ikke vil bli sitert.|인용되기 싫어하는 은퇴한 사람요.
+JON ERIK|Jeg skal huske det.|기억할게요.
+## 장면 B — 항해사
+KARI|Hallo?|여보세요?
+MAGNUS|Er det Kari?|카리 씨인가요?
+KARI|Ja. Hvem er dette?|네. 누구세요?
+MAGNUS|Jeg er journalist. Svein Dahle ga meg nummeret.|기자예요. 스벤 달레가 번호를 줬어요.
+KARI|Jeg har sagt til Svein at jeg ikke vil snakke.|스벤에게 말하고 싶지 않다고 했어요.
+MAGNUS|Han sa det. Men han sa at du kanskje ombestemte deg.|그랬어요. 하지만 마음을 바꿀 수도 있다고요.
+KARI|Han sa ikke det.|그는 그렇게 말 안 했어요.
+MAGNUS|Nei. Det sa jeg.|아니요. 제가 했어요.
+KARI|Du har dårlig humor.|유머 감각이 나쁘네요.
+MAGNUS|Det har jeg hørt.|그런 말 들어요.
+KARI|Jeg kan ikke snakke på telefon.|전화로는 말할 수 없어요.
+MAGNUS|Hvor kan vi møtes?|어디서 만날까요?
+KARI|I Bergen. På en kafé ved Fisketorget. Imorgen klokka ti.|베르겐 어시장 옆 카페요. 내일 10시에요.
+MAGNUS|Kommer du alene?|혼자 오세요?
+KARI|Ja. Og du kommer alene.|네. 그리고 당신도 혼자 오세요.
+MAGNUS|Det går.|그러죠.
+KARI|Ikke ta opp.|녹음하지 마요.
+MAGNUS|Jeg tar ikke opp. Jeg skriver for hånd.|녹음 안 해요. 손으로 써요.
+KARI|Papir.|종이.
+MAGNUS|Papir.|종이.
+KARI|Det er forskjellen mellom en som vil høre og en som vil ha.|듣고 싶은 사람과 가지려는 사람의 차이네요.
+MAGNUS|Jeg vil høre.|듣고 싶어요.
+KARI|Bra.|좋아요.
+## 장면 C — 증언
+KARI|Jeg var på broa den natten.|그날 밤 저는 함교에 있었어요.
+MAGNUS|Du var der?|거기 계셨어요?
+KARI|Som utkikk. Ikke som offiser.|견시로요. 장교로는 아니고요.
+MAGNUS|Hva skjedde?|무슨 일이 있었죠?
+KARI|Det var vaktskifte klokka 03.30. Midt i innseilingen.|3시 30분에 교대였어요. 입항 한가운데서요.
+MAGNUS|Hvem bestemte det?|누가 정했죠?
+KARI|Det sto i planen. Fra oppholdet.|계획에 있었어요. 정박 전부터요.
+MAGNUS|Fra før de seilte?|출항 전부터요?
+KARI|Ja. Planen ble laget uten å tenke på fjorden.|네. 피오르를 생각하지 않고 만든 계획이었어요.
+MAGNUS|Hvorfor?|왜요?
+KARI|Fordi de som lagde planen ikke hadde vært i fjorden.|계획을 만든 사람들이 피오르에 가 본 적이 없었어요.
+MAGNUS|Hvem lagde den?|누가 만들었죠?
+KARI|En operasjonsavdeling. På land.|작전 부서요. 육지에서요.
+MAGNUS|Navn?|이름은요?
+KARI|Jeg vet ikke. Det kom i et dokument uten navn.|몰라요. 이름 없는 문서로 왔어요.
+MAGNUS|Du sa utkikk. Hvem var den andre?|견시라고 하셨죠. 다른 한 명은요?
+KARI|Han var ny. Han hadde vært tre dager ombord.|신입이었어요. 승선한 지 사흘 됐고요.
+MAGNUS|Tre dager?|사흘요?
+KARI|Han hadde ikke trent på systemet.|시스템 훈련을 받지 않았어요.
+MAGNUS|Hva gjorde han da?|그럼 어떻게 했죠?
+KARI|Han stolte på meg. Og jeg stolte på systemet.|저를 믿었어요. 그리고 저는 시스템을 믿었고요.
+MAGNUS|Og systemet?|그리고 시스템은요?
+KARI|Systemet viste en annen farge enn jeg hadde sett før.|시스템이 전에 본 것과 다른 색을 보여 줬어요.
+MAGNUS|Hva betyr det?|그게 무슨 뜻이죠?
+KARI|At tankbåten var rød på skjermen. Og jeg trodde rød betød «i bevegelse».|유조선이 화면에서 빨간색이었어요. 저는 빨강이 "움직이는 중"이라고 생각했어요.
+MAGNUS|Og hva betød rød?|빨강은 뭘 뜻했죠?
+KARI|«Ankret».|"닻 내림"요.
+MAGNUS|Så fargen var motsatt.|그러니 색이 정반대였군요.
+KARI|Fra den gamle versjonen. Ja.|옛 버전과요. 네.
+MAGNUS|Og ingen hadde fortalt dere?|그리고 아무도 알려 주지 않았고요?
+KARI|Det stod i en manual. Femten hundre sider.|매뉴얼에 있었어요. 천오백 쪽짜리요.
+MAGNUS|Ingen leser femten hundre sider.|천오백 쪽을 읽는 사람은 없죠.
+KARI|Nei. Derfor har vi opplæring.|그래서 교육이 있는 거죠.
+MAGNUS|Som ble kuttet.|줄어든.
+KARI|Som ble kuttet.|줄어든.
+MAGNUS|Takk, Kari. Jeg bruker ikke navnet ditt.|고마워요, 카리. 이름은 쓰지 않을게요.
+KARI|Og ikke fargen på skjermen.|화면 색도 쓰지 마요.
+MAGNUS|Det skal jeg avklare med Inger.|인게르와 상의할게요.
+## 장면 D — 밤
+INGER|Hva har du?|뭐 있어요?
+MAGNUS|Det er ikke menneskelig svikt. Det er et system.|사람의 실수가 아니에요. 시스템이에요.
+INGER|Kan du bevise det?|증명할 수 있어요?
+MAGNUS|Jeg har dokumenter. Og to kilder.|문서가 있어요. 그리고 취재원 둘요.
+INGER|Én vil ikke bli navngitt.|하나는 이름을 밝히지 않을 거고요.
+MAGNUS|Ja.|네.
+INGER|Vi skriver det som «et besetningsmedlem».|"승조원 한 명"으로 써요.
+MAGNUS|Ja.|네.
+INGER|Og vi bruker ikke noe som kan identifisere henne.|그리고 그녀를 특정할 수 있는 건 쓰지 않아요.
+MAGNUS|Ikke engang farge på skjermen?|화면 색도요?
+INGER|Det er et problem.|그건 문제죠.
+MAGNUS|Det er hele poenget.|그게 핵심이에요.
+INGER|Da spør vi henne først.|그럼 그녀에게 먼저 물어요.
+MAGNUS|Jeg ringer i morgen.|내일 전화할게요.
+INGER|Ikke ringe. Møt.|전화하지 말고 만나요.
+MAGNUS|Jeg møter henne i Bergen.|베르겐에서 만나요.
+EMILIE|Pappa?|아빠?
+MAGNUS|Ja?|응?
+EMILIE|Hvorfor er du i Bergen?|왜 베르겐에 있어?
+MAGNUS|Jeg rakk det første flyet.|첫 비행기를 탔어.
+EMILIE|Du glemte at jeg har en prøve i morgen.|나 내일 시험 있는 거 잊었지.
+MAGNUS|Nei.|아니.
+EMILIE|Ja.|맞아.
+MAGNUS|Beklager.|미안.
+EMILIE|Det går bra. Jeg har lest.|괜찮아. 공부했어.
+MAGNUS|Du er flink.|잘하네.
+EMILIE|Jeg har det fra deg.|아빠한테서 배웠어.
+#WORDS
+anskaffelse (en)|조달|Anskaffelsen
+navigasjonssystem (et)|항해 시스템|navigasjonssystemet
+tilbud (et)|입찰|tilbudet
+evalueringsgruppe (en)|평가단|Evalueringsgruppen
+besparelse (en)|절약|besparelsen
+opplæring (en)|교육|opplæringen
+simulator (en)|시뮬레이터|Simulatortreningen
+vaktskifte (et)|교대|vaktskifte
+innseiling (en)|입항|innseilingen
+besetning (en)|승조원|besetningsmedlem
+manual (en)|매뉴얼|manual
+ankre|닻을 내리다|Ankret
+sammenheng (en)|맥락|sammenhengen
+utsette|연기하다|utsatt
+#GRAMMAR
+### 1. 구조적 책임의 어법
+- `Det er ikke menneskelig svikt. Det er et system.` (턴 {T:Det er et system}) — 개인이 아니라 구조를 원인으로 두는 대구.
+- `sammenhengen` vs `skylden` — 인과적 맥락 vs 책임.
+
+### 2. 절약·삭감 동사
+- `å spare / å kutte / å utsette` (턴 {T:Den ble kuttet}) — 수동 `bli + p.p.`.
+- `22 prosent billigere` — 비교급과 퍼센트.
+
+### 3. 익명 약속
+- `Ikke ta opp.` / `Jeg skriver for hånd.` (턴 {T:for hånd}) — 녹음 거부와 수기.
+#EXPR
+Det er ikke menneskelig svikt. Det er et system.|사람의 실수가 아니에요. 시스템이에요.|구조적 원인을 말할 때|Det er et system
+Jeg skal si «sammenhengen», ikke «skylden».|"맥락"이라 쓸 거예요, "책임"이 아니라.|보도 어휘를 고를 때|sammenhengen
+Det billigste var ikke det beste.|가장 싼 게 최고는 아니었어요.|조달을 비판할 때|ikke det beste
+Den ble kuttet.|줄어들었어요.|삭감을 말할 때|ble kuttet
+Jeg kan ikke snakke på telefon.|전화로는 말할 수 없어요.|보안을 이유로 대면을 요청할 때|på telefon
+Ikke ta opp.|녹음하지 마요.|취재 조건을 말할 때|Ikke ta opp
+Jeg skriver for hånd.|손으로 써요.|조건을 수용할 때|for hånd
+Han stolte på meg. Og jeg stolte på systemet.|그는 나를 믿고 나는 시스템을 믿었어요.|연쇄적 신뢰를 설명할 때|stolte på systemet
+Ingen leser femten hundre sider.|천오백 쪽을 읽는 사람은 없어요.|현실을 짚을 때|femten hundre sider
+Derfor har vi opplæring.|그래서 교육이 있는 거죠.|이유를 대조할 때|opplæring
+Jeg rakk det første flyet.|첫 비행기를 탔어요.|이동을 말할 때|rakk det første
+Beklager.|미안해요.|사과할 때|Beklager
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er ikke menneskelig svikt. Det er et system.`
+2. `Han stolte på meg. Og jeg stolte på systemet.`
+3. `Ingen leser femten hundre sider.`
+
+**바꿔 말하기**
+- `X ble kuttet / utsatt / avlyst` → 수동 문장 3개.
+- `Det er ikke X. Det er Y.` → 3문장.
+#NEXT
+5부 14화 「공방」 — 해군과 조달 기관이 서로에게 책임을 돌린다. 국방부 청문회와 «국방 자문»의 이름. 서류 맨 아래에 다시 «Lindeberg & Partnere».

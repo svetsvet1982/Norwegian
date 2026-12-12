@@ -1,0 +1,193 @@
+#META
+part: 5부 「Spionen」
+num: 10
+title: 내부인가 외부인가 (Innenfra eller utenfra)
+cast: 욘 에릭(JON ERIK) · 토르 아르네(TOR ARNE) · 샌더(SANDER) · 인게르(INGER) · 마그누스(MAGNUS) · 토네(TONE) · 에밀리(EMILIE)
+situation: 지하실 회의. 욘 에릭은 "새는 곳은 안쪽"이라며 토르 아르네를 의심한다. 샌더가 로그를 다시 훑어 로그인 시도가 «Hellevik» 이메일이 나가기 사흘 전에 이미 시작됐음을 찾는다. 토르 아르네의 옛 센트룸 계정에 전달 규칙이 남아 있었다는 사실도 밝혀진다. 인게르는 사람에 대한 의심과 시스템에 대한 점검을 분리한다. 욘 에릭과 토르 아르네의 첫 충돌과 어색한 정리.
+goal: ① 의심과 반박의 어법 ② `å anklage / å bli anklaget` ③ 사실 확인 뒤 사과 표현 ④ 팀 갈등 중재 어휘
+phon: 지하실의 건조한 긴장, 낮은 목소리가 점점 올라가다 가라앉는다
+culture: 노르웨이 직장 문화에서 **konfliktløsning**은 직접적이되 사람이 아니라 사안을 향하는 것이 이상으로 여겨진다. 이를 **saklighet(사안 중심)**이라 부른다(턴 {T:saklig}).
+#TURNS
+## 도입 — 지하실
+INGER|Telefonene i boksen. Alle.|휴대폰은 상자에요. 전부요.
+JON ERIK|Jeg la den inn.|넣었어요.
+TOR ARNE|Jeg også.|저도요.
+SANDER|Magnus?|마그누스는요?
+MAGNUS|Jeg la den inn. Den er av.|넣었어요. 꺼져 있어요.
+INGER|Bra. Sett dere.|좋아요. 앉아요.
+JON ERIK|Jeg vil si noe først.|먼저 말하고 싶은 게 있어요.
+INGER|Gjør det.|하세요.
+JON ERIK|Det er en lekkasje. Og den er innenfra.|유출이 있어요. 그리고 안에서 새요.
+INGER|Hvordan vet du?|어떻게 알아요?
+JON ERIK|Fordi de visste at vi snakket om «Hellevik».|그들이 우리가 "헬레비크"를 말한다는 걸 알았으니까요.
+INGER|Vi vet ikke at de visste.|그들이 알았는지는 우리도 몰라요.
+JON ERIK|De logget inn på tre kontoer. På de tre som snakket om ham.|계정 세 개에 로그인했어요. 그에 대해 이야기하던 세 계정에요.
+INGER|Det er en tolkning.|해석이네요.
+JON ERIK|Det er det eneste som gir mening.|말이 되는 건 그것뿐이에요.
+TOR ARNE|Du mener at det er meg.|제가 그렇다는 거군요.
+JON ERIK|Jeg sa ikke det.|그렇게 말 안 했어요.
+TOR ARNE|Du sa «innenfra». Jeg er den siste som kom.|"안에서"라고 했죠. 마지막에 들어온 건 저예요.
+TOR ARNE|Det er et faktum som du bruker som et våpen.|그걸 무기처럼 쓰는 사실이에요.
+INGER|Stopp. Begge to.|그만해요. 둘 다요.
+## 장면 A — 충돌
+JON ERIK|Jeg beskylder ikke. Jeg stiller spørsmål.|비난하는 게 아니에요. 질문하는 거예요.
+TOR ARNE|Du stiller dem med en tone.|어조를 담아서 하죠.
+TOR ARNE|Du har sagt hver dag at du ikke stoler på meg.|매일 저를 믿지 않는다고 하셨어요.
+JON ERIK|Jeg har sagt det tre ganger.|세 번 말했어요.
+JON ERIK|Det er ikke personlig.|개인적인 게 아니에요.
+TOR ARNE|Det føles personlig.|개인적으로 느껴져요.
+MAGNUS|Kan jeg si noe?|제가 말해도 될까요?
+INGER|Ja.|네.
+MAGNUS|Vi har et problem. Og to menn som krangler.|문제가 있어요. 그리고 다투는 두 남자가 있고요.
+MAGNUS|Problemet er ikke Tor Arne. Problemet er at vi ikke vet.|문제는 토르 아르네가 아니에요. 우리가 모른다는 거예요.
+JON ERIK|Og å ikke vite er verre enn å vite.|그리고 모르는 건 아는 것보다 나빠요.
+MAGNUS|Det er det.|그렇죠.
+JON ERIK|Jeg trenger bevis.|증거가 필요해요.
+MAGNUS|Det gjør vi alle.|우리 모두 그래요.
+SANDER|Jeg har noe.|찾았어요.
+INGER|Vis.|보여 줘요.
+SANDER|Innloggingsforsøkene startet 13. februar.|로그인 시도는 2월 13일에 시작됐어요.
+INGER|Og e-posten med «Hellevik»?|그리고 "헬레비크" 이메일은요?
+SANDER|Sendt 16. februar.|2월 16일에 보냈어요.
+JON ERIK|Tre dager senere.|사흘 뒤군요.
+SANDER|Så e-posten kan ikke ha vært utløseren.|그러니 이메일이 발단일 수 없어요.
+JON ERIK|Hva mener du?|무슨 뜻이죠?
+SANDER|At de var etter oss før «Hellevik» ble nevnt.|"헬레비크"가 언급되기 전에 이미 우리를 노렸다는 거예요.
+INGER|Etter oss, eller etter Magnus.|우리 말고 마그누스를 노렸을 수도 있고요.
+MAGNUS|Etter meg?|저를요?
+INGER|Du har skrevet om Lindeberg. Du har skrevet om kraft.|린데베르그에 대해 썼죠. 전력에 대해서도요.
+MAGNUS|Det er mange som ville lese mine e-poster.|제 이메일을 읽고 싶은 사람은 많죠.
+## 장면 B — 전달 규칙
+SANDER|Det er mer.|더 있어요.
+TOR ARNE|Hva?|뭐죠?
+SANDER|Din gamle konto. Fra Sentrum Konsult.|당신의 옛 계정이요. 센트룸 컨설트 거요.
+TOR ARNE|Den er stengt.|닫혔어요.
+SANDER|Den er ikke stengt. Den har en videresendingsregel.|닫히지 않았어요. 전달 규칙이 있어요.
+TOR ARNE|Hva?|뭐라고요?
+SANDER|Alt til din nye adresse, siden oktober.|10월부터 새 주소로 전부 전달돼요.
+TOR ARNE|Jeg har ikke satt opp noe slikt.|제가 설정한 적 없어요.
+SANDER|Nei. Det er IT på Sentrum som gjorde det.|네. 센트룸 IT가 했어요.
+TOR ARNE|Hvorfor?|왜요?
+SANDER|For å lese alt du fikk. Også etter at du sluttet.|받은 걸 전부 읽으려고요. 그만둔 뒤에도요.
+TOR ARNE|Det er ulovlig.|불법이에요.
+SANDER|Ja.|네.
+TOR ARNE|Så de leste alt jeg hadde fra dere?|그럼 그들이 제가 여러분에게서 받은 걸 다 읽었나요?
+SANDER|Alt som kom til den kontoen. Ikke mer.|그 계정으로 온 것 전부요. 그 이상은 아니고요.
+TOR ARNE|Og jeg ga dere adressen.|그리고 제가 여러분에게 그 주소를 줬고요.
+SANDER|Nei. Du ga oss den nye. Men Hellevik-e-posten ble sendt fra den gamle ved en feil.|아니요. 새 주소를 줬죠. 하지만 헬레비크 이메일은 실수로 옛 주소에서 보내졌어요.
+TOR ARNE|Det kan ikke stemme.|그럴 리 없어요.
+SANDER|Se her.|여기 보세요.
+TOR ARNE|Jeg ser det.|보이네요.
+TOR ARNE|Min mailklient valgte feil avsender.|메일 프로그램이 발신자를 잘못 골랐네요.
+SANDER|Det skjer.|그럴 수 있어요.
+TOR ARNE|Det skjer meg. Det er meg.|저한테 일어난 일이에요. 저예요.
+INGER|Det er ikke din skyld at Sentrum har lest.|센트룸이 읽은 건 당신 잘못이 아니에요.
+TOR ARNE|Men det er min feil at jeg sendte den derfra.|하지만 거기서 보낸 건 제 실수예요.
+INGER|Ja.|네.
+TOR ARNE|Jeg tar den.|그건 제가 지겠어요.
+INGER|Du tar den. Og så går vi videre.|지세요. 그리고 넘어가요.
+JON ERIK|Så det var ikke innenfra.|그럼 안에서가 아니었군요.
+SANDER|Det var innenfra. Fra fortiden hans.|안에서였어요. 그의 과거에서요.
+JON ERIK|Det er et helt annet.|완전히 달라요.
+## 장면 C — 사과
+JON ERIK|Tor Arne.|토르 아르네.
+TOR ARNE|Ja.|네.
+JON ERIK|Jeg tok feil.|내가 틀렸어요.
+TOR ARNE|Du tok ikke feil om å spørre.|물은 게 틀린 건 아니에요.
+JON ERIK|Jeg tok feil om tonen.|어조가 틀렸어요.
+TOR ARNE|Jeg har hørt verre.|더한 것도 들었어요.
+JON ERIK|Det gjør det ikke bedre.|그게 나아지게 하진 않아요.
+TOR ARNE|Nei. Men det gjør det til noe jeg kan leve med.|아니죠. 하지만 견딜 수 있는 일로는 만들어요.
+JON ERIK|Skal vi ta en kaffe?|커피 할까요?
+TOR ARNE|Den er dårlig.|맛없잖아요.
+JON ERIK|Det er alltid dårlig.|언제나 그렇죠.
+TOR ARNE|Da tar vi én.|그럼 한 잔 해요.
+MAGNUS|Det der var pent.|보기 좋았어요.
+JON ERIK|Ikke si det.|그런 말 마요.
+MAGNUS|Jeg sier det.|할게요.
+JON ERIK|Det var ikke noe pent.|보기 좋은 거 아니었어요.
+MAGNUS|Det var saklig.|사안 중심이었어요.
+JON ERIK|Det er et pent ord for det.|그건 그걸 예쁘게 부르는 말이죠.
+MAGNUS|Jeg er god på ord.|전 말을 잘해요.
+JON ERIK|Det vet jeg.|알아요.
+INGER|Vi har et nytt problem.|새 문제가 있어요.
+MAGNUS|Hva?|뭐죠?
+INGER|De har sett oss. Og de vet hva vi har.|우리를 봤어요. 우리가 가진 걸 알고요.
+MAGNUS|Det betyr at tiden er knapp.|시간이 부족하다는 뜻이네요.
+INGER|Ja.|네.
+MAGNUS|Skal vi publisere?|게재할까요?
+INGER|Ikke ennå. Tone?|아직은요. 토네?
+TONE|Vi har ikke nok. Men vi har nok til å spørre PST.|충분하지 않아요. 하지만 PST에 물을 만큼은 있어요.
+INGER|Gjør det. Skriftlig. I dag.|하세요. 서면으로. 오늘요.
+TONE|Jeg skriver.|쓸게요.
+INGER|Og kopier alt til Tor Arne.|그리고 전부 토르 아르네에게도 복사해요.
+TOR ARNE|Til meg?|저한테요?
+INGER|Du er med nå.|당신은 이제 팀이에요.
+## 장면 D — 집
+EMILIE|Pappa, du ser lettet ut.|아빠, 안도한 얼굴이야.
+MAGNUS|Gjør jeg?|그래?
+EMILIE|Ja. Hva skjedde?|응. 무슨 일이야?
+MAGNUS|To menn som ikke likte hverandre drakk kaffe.|서로 안 좋아하던 두 남자가 커피를 마셨어.
+EMILIE|Det er lite.|별거 아니네.
+MAGNUS|Det er mye.|꽤 큰 일이야.
+EMILIE|Er det slik at man må krangle først?|먼저 다퉈야 하는 거야?
+MAGNUS|Nei. Men det hjelper.|아니. 하지만 도움이 돼.
+EMILIE|Jeg kranglet med mamma i går.|어제 엄마랑 다퉜어.
+MAGNUS|Hva handlet det om?|뭐 때문에?
+EMILIE|Om deg.|아빠 때문에.
+MAGNUS|Meg?|나?
+EMILIE|Hun mener du jobber for mye.|엄마는 아빠가 일을 너무 많이 한다고 해.
+MAGNUS|Hun har kanskje rett.|맞을 수도 있겠네.
+EMILIE|Jeg sa at du jobber akkurat nok.|난 딱 적당하다고 했어.
+MAGNUS|Takk.|고마워.
+EMILIE|Jeg vet ikke om jeg mente det.|진심이었는지는 모르겠어.
+MAGNUS|Det er ærlig.|솔직하네.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+#WORDS
+lekkasje (en)|유출|lekkasje
+beskylde|비난하다|beskylder
+krangle|다투다|krangler
+utløser (en)|발단|utløseren
+videresendingsregel (en)|전달 규칙|videresendingsregel
+avsender (en)|발신자|avsender
+mailklient (en)|메일 프로그램|mailklient
+saklig|사안 중심의|saklig
+knapp|부족한|knapp
+lettet|안도한|lettet
+faktum (et)|사실|faktum
+våpen (et)|무기|våpen
+stengt|닫힌|stengt
+#GRAMMAR
+### 1. 의심과 반박
+- `Du stiller dem med en tone.` (턴 {T:med en tone}) — 질문 자체가 아니라 어조를 문제 삼음.
+- `Det er et faktum som du bruker som et våpen.` — 관계절 `som` + 은유.
+
+### 2. 책임 수용
+- `Jeg tar den.` (턴 {T:Jeg tar den}) — 그 책임을 진다. `ta + 대명사`.
+- `Du tok ikke feil om å spørre.` — `ta feil om`: ~에 대해 틀리다.
+
+### 3. 시간의 선후
+- `Tre dager senere.` / `før … ble nevnt` (턴 {T:før «Hellevik» ble nevnt}) — 선후 관계 표현.
+#EXPR
+Det er ikke personlig.|개인적인 게 아니에요.|비판을 누그러뜨릴 때|ikke personlig
+Det føles personlig.|개인적으로 느껴져요.|상처를 표현할 때|føles personlig
+Jeg tok feil.|내가 틀렸어요.|사과할 때|tok feil
+Jeg har hørt verre.|더한 것도 들었어요.|상처받지 않았음을 보일 때|hørt verre
+Det gjør det ikke bedre.|그게 나아지게 하진 않아요.|사과를 받으며|ikke bedre
+Jeg kan leve med det.|견딜 수 있어요.|받아들일 때|leve med
+Det var saklig.|사안 중심이었어요.|칭찬할 때|saklig
+Du er med nå.|이제 한 팀이에요.|환영할 때|med nå
+Det er et helt annet.|완전히 달라요.|구분할 때|helt annet
+Jeg tar den.|제가 지겠어요.|책임질 때|Jeg tar den
+Det skjer.|그럴 수 있어요.|위로할 때|Det skjer
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det er ikke personlig.`
+2. `Jeg tar den.`
+3. `Du er med nå.`
+
+**바꿔 말하기**
+- `ta feil om + 명사` → 3문장.
+- `før X ble nevnt` → 3문장.
+#NEXT
+5부 11화 「계약」 — «Lindeberg»의 보안 자문 계약이 연구소와 군에 맞닿아 있음을 발견한다. 한 사무국 네트워크에 남은 탐색 흔적(노벨 복선). 토네와 샌더가 서류를 추적한다.
