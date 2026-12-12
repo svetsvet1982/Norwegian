@@ -162,3 +162,8 @@
 - ep85: Kenneth(24, 전직 갱 가담자, 동생 때문에 탈퇴): «Det finnes ingen butikk. Det er bare folk.» 경찰 Hilde Brenna: «Det er ikke en kultur. Det er et marked.» / «Det er ikke lovverket som mangler.» 기사 제목 «Det finnes ingen butikk», 가해자와 갱의 연결은 쓰지 않음.
 - ep86: 법안(감시 확대), 의견수렴 2주. 국가비서관 Ola Berg; 변호사 Kari Sør «Lover laget i frykt blir stående». Inger 사설. Nora와 통화(전처). Emilie «Jeg har ikke noe å skjule.»
 - ep87: 문화센터 대표 Siri Molland, 댓글란 3건 닫음, Tone moderering 규칙. Magnus "평범한 화요일에 오라" 약속. Emilie은 의사가 되고 싶다; 아빠 메모를 몰래 읽음(취재원 보호 문제).
+
+## ep88–90 (6부 13–15화) — 6부 완결
+- ep88: 국회 청문회. PST 청장 Marianne Krog «ansvaret ikke tydelig plassert»; 경찰청장 Lars «rutiner»; 장관 «ansvar, men ikke for noe». Sander의 표. Emilie: «ingen sa jeg».
+- ep89: 추모 특집 «De som er savnet». Marit(카스페르 실명·사진), Sverre(«En ung kvinne»). Hole 인용(Frelseren): «Det er første gang jeg hører deg prioritere de levende foran de døde.» (인용 슬롯 6부 14화 사용 완료). Emilie는 의사가 되고 싶다.
+- ep90: 법정 기록에 탄약 로트 «7-19-C»; Fjellvik 2021 수출보고서에 중동 수출·sluttbrukererklæring; 경찰 Linn Vest 확인·부인 모두 거절; Roar «Papirene er alltid riktige»; 변호사 Øyvind Stor; Inger가 8주 부여(매주 보고). Emilie: 일요일에 쉬겠다 약속.

@@ -1,0 +1,191 @@
+#META
+part: 6부 「Skuddene」
+num: 14
+title: 결정 (Beslutningen)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 샌더(SANDER) · 유가족 마리트 비에르케(MARIT) · 유가족 스베레 달(SVERRE) · 에밀리(EMILIE)
+situation: 총격 한 달 후 추모 특집 지면이 정해진다. 마리트는 아들 카스페르의 이름과 얼굴을 써 달라고 하고, 스베레는 딸의 이름을 쓰지 말라고 한다. 마그누스는 «동의한 가족만 이름을 싣는다»는 원칙을 확정하지만, 지면에 이름이 있는 사람과 없는 사람 사이의 불균형을 어떻게 다룰지 오래 고민한다. 『구원자』 속 한 문장이 떠오른다.
+goal: ① 추모·동의 어휘 ② 결정을 설명하는 표현 ③ 조동사 `skulle/burde` ④ 보도 윤리의 불완전성
+phon: 조용하고 느린 어조
+culture: 노르웨이 언론의 **Vær Varsom-plakaten**은 유가족과 피해자 보호를 강조하고, 이름·사진 공개는 개별 판단과 동의를 중시한다(턴 {T:Det er respekt}).
+#TURNS
+## 도입 — 책상
+INGER|Hva har du bestemt?|결정했어요?
+MAGNUS|Jeg har ikke bestemt noe ennå.|아직 결정 못 했어요.
+INGER|Vi trykker på torsdag.|목요일에 인쇄해요.
+MAGNUS|Jeg vet.|알아요.
+INGER|Hva er problemet?|문제가 뭐죠?
+MAGNUS|Det er ikke ett problem. Det er mange små.|문제 하나가 아니에요. 작은 게 여럿이죠.
+INGER|Gi meg det viktigste.|가장 중요한 걸 말해 봐요.
+MAGNUS|Én familie vil ha navnet med. En annen vil ikke.|한 가족은 이름을 넣길 원하고, 다른 가족은 원치 않아요.
+INGER|Da følger vi dem begge.|그럼 둘 다 따르죠.
+MAGNUS|Men da står det ett navn og ett tomt rom.|그러면 이름 하나와 빈칸 하나가 돼요.
+INGER|Det er ikke en feil. Det er respekt.|실수가 아니에요. 존중이죠.
+MAGNUS|Det vet jeg. Men leseren ser bare det tomme rommet.|알아요. 하지만 독자는 빈칸만 봐요.
+INGER|Da forklarer vi det.|그럼 설명하죠.
+MAGNUS|Hvordan?|어떻게요?
+INGER|En kort boks. «Noen familier har valgt å ikke oppgi navn.»|짧은 박스요. "일부 유가족은 이름을 밝히지 않기로 했다."
+MAGNUS|Det er godt.|좋네요.
+INGER|Det er ikke perfekt. Men det er riktig.|완벽하진 않아요. 하지만 옳아요.
+MAGNUS|Det er det vi har.|우리가 가진 건 그것뿐이죠.
+INGER|Ta deg tid til i kveld.|오늘 저녁까지 시간 갖고 생각해요.
+MAGNUS|Takk.|고마워요.
+## 장면 A — 마리트
+MARIT|Magnus?|마그누스 씨?
+MAGNUS|Hei, Marit. Takk for at du ringer.|안녕하세요, 마리트 씨. 전화 주셔서 고맙습니다.
+MARIT|Jeg ville bare høre om dere skriver navnet hans.|그냥 당신들이 아들 이름을 쓰는지 알고 싶었어요.
+MAGNUS|Det gjør vi. Om du fortsatt vil.|쓸 겁니다. 아직도 원하시면요.
+MARIT|Jeg vil.|원해요.
+MAGNUS|Og bildet?|사진은요?
+MARIT|Jeg sendte tre. Jeg vet ikke hvilket jeg vil ha.|세 장 보냈어요. 어느 걸 원하는지 모르겠어요.
+MAGNUS|Det kan vi hjelpe deg med.|도와 드릴 수 있어요.
+MARIT|Han liker det der han ler. Men det er ikke et pent bilde.|웃는 사진을 좋아했어요. 하지만 예쁜 사진은 아니에요.
+MAGNUS|Det er kanskje det beste.|어쩌면 그게 가장 좋은 사진이에요.
+MARIT|Hvorfor?|왜요?
+MAGNUS|Fordi det er ham.|그 애니까요.
+MARIT|Takk.|감사해요.
+MAGNUS|Skal jeg lese for deg hva vi har skrevet?|우리가 쓴 걸 읽어 드릴까요?
+MARIT|Ja.|네.
+MAGNUS|«Kasper var tjuesju år. Han likte å lage mat for vennene sine.»|"카스페르는 스물일곱 살이었다. 그는 친구들에게 요리해 주는 걸 좋아했다."
+MARIT|Det stemmer.|맞아요.
+MAGNUS|Er det noe som ikke stemmer?|틀린 게 있나요?
+MARIT|Nei. Men det er bare så lite.|아뇨. 그냥 너무 적어서요.
+MAGNUS|Hva ville du lagt til?|뭘 덧붙이고 싶으세요?
+MARIT|At han alltid kom for sent. At han ringte meg hver søndag.|항상 늦게 왔다는 것. 일요일마다 전화했다는 것요.
+MAGNUS|Det skal med.|그건 넣을게요.
+MARIT|Det er viktig for meg.|제게 중요해요.
+MAGNUS|Det er viktig for oss også.|우리에게도 중요해요.
+MARIT|Takk for at dere spør.|물어 줘서 고마워요.
+## 장면 B — 스베레
+SVERRE|Jeg har ikke endret mening.|생각을 바꾸지 않았어요.
+MAGNUS|Det forstår jeg.|이해합니다.
+SVERRE|Dere skal ikke skrive navnet hennes.|딸 이름은 쓰지 마세요.
+MAGNUS|Vi skriver det ikke.|쓰지 않겠습니다.
+SVERRE|Heller ikke alderen.|나이도요.
+MAGNUS|Heller ikke alderen.|나이도 아닙니다.
+SVERRE|Og ikke bydelen.|그리고 동네도요.
+MAGNUS|Ikke bydelen.|동네도 아닙니다.
+SVERRE|Hva skal dere skrive da?|그럼 뭐라고 쓰죠?
+MAGNUS|«En ung kvinne.»|"한 젊은 여성."
+SVERRE|Det er nok.|그걸로 충분해요.
+MAGNUS|Er du sikker?|확실합니까?
+SVERRE|Hun var ikke «en ung kvinne». Men det er det jeg tåler.|딸은 "한 젊은 여성"이 아니었어요. 하지만 그게 제가 견딜 수 있는 거예요.
+MAGNUS|Jeg skal skrive det så godt jeg kan.|최대한 잘 쓰겠습니다.
+SVERRE|Jeg ber ikke om pen skriving. Jeg ber om stillhet.|예쁜 글을 부탁하는 게 아니에요. 정적을 부탁하는 거예요.
+MAGNUS|Du får det.|그렇게 하겠습니다.
+SVERRE|Mange sa at jeg burde snakke.|많은 사람이 말해야 한다고 했어요.
+MAGNUS|Du skylder ingen noe.|누구에게도 빚진 게 없어요.
+SVERRE|Det er godt å høre.|들으니 좋네요.
+MAGNUS|Jeg mener det.|진심입니다.
+SVERRE|Da sier vi det.|그럼 그렇게 하죠.
+## 장면 C — 한 문장
+SANDER|Du har en bok på pulten.|책상에 책이 있네요.
+MAGNUS|Frelseren.|『구원자』요.
+SANDER|Du leser den nå?|지금 읽고 있어요?
+MAGNUS|Jeg leser én setning om igjen.|한 문장을 다시 읽고 있어요.
+SANDER|Hvilken?|어떤 건데요?
+MAGNUS|«Gammel og menneskelig. Det er første gang jeg hører deg prioritere de levende foran de døde.»|"낡고 인간적이군. 자네가 죽은 자보다 산 자를 우선하는 걸 듣는 건 처음이야." — 『구원자』
+SANDER|Hvem sier det?|누가 하는 말이죠?
+MAGNUS|En kollega til Harry. Når han har sagt noe overraskende.|해리의 동료요. 해리가 뜻밖의 말을 했을 때요.
+SANDER|Hva betyr den for deg nå?|지금 당신에게 무슨 의미죠?
+MAGNUS|At jeg alltid har tenkt på de døde først. Navnene. Sakene.|저는 항상 죽은 이들을 먼저 생각해 왔다는 거요. 이름이고 사건이고요.
+SANDER|Og nå?|그런데 지금은요?
+MAGNUS|Nå tenker jeg på dem som blir.|지금은 남은 사람들을 생각해요.
+SANDER|Det er en endring.|변화네요.
+MAGNUS|Det er en ny setning å leve med.|함께 살아야 할 새 문장이에요.
+SANDER|Du siterer Hole ganske ofte nå.|요즘 홀레를 꽤 자주 인용하네요.
+MAGNUS|Det er en dårlig vane.|나쁜 습관이죠.
+SANDER|Jeg synes den er god.|전 좋다고 생각해요.
+MAGNUS|Det gjør meg redd.|그게 저를 겁나게 해요.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Fordi jeg lenge trodde det var en feil å la et menneske være noe annet enn en sak.|오랫동안 사람이 사건 이상이 되게 두는 건 실수라고 믿었으니까요.
+SANDER|Og nå vet du bedre.|이제는 더 잘 알고요.
+MAGNUS|Nå vet jeg at det koster.|이젠 그게 대가가 든다는 걸 알아요.
+## 장면 D — 지면
+TONE|Jeg har lagt ut siden.|지면을 짰어요.
+MAGNUS|La meg se.|볼게요.
+TONE|Tolv bilder. Åtte navn. Fire bokser med «En ung kvinne» og lignende.|사진 열둘. 이름 여덟. "한 젊은 여성" 같은 박스 넷요.
+MAGNUS|Det ser ut som det er.|있는 그대로 보이네요.
+TONE|Er det for hardt?|너무 가혹한가요?
+MAGNUS|Nei. Det er ærlig.|아니요. 정직해요.
+TONE|Jeg la også inn en minneboks.|추모 박스도 넣었어요.
+MAGNUS|Hva står der?|뭐라고 쓰여 있죠?
+TONE|«Noen familier har valgt å ikke oppgi navn. Vi respekterer det.»|"일부 유가족은 이름을 밝히지 않기로 했습니다. 우리는 그 뜻을 존중합니다."
+MAGNUS|Det holder.|충분해요.
+TONE|Vil du lese over?|한 번 읽어 볼래요?
+MAGNUS|Gjerne.|그럴게요.
+TONE|Her.|여기요.
+MAGNUS|Ett komma for mye.|쉼표 하나가 많아요.
+TONE|Fikset.|고쳤어요.
+MAGNUS|Og tittelen?|제목은요?
+TONE|«De som var der».|"그곳에 있었던 사람들."
+MAGNUS|Nei.|아니요.
+TONE|Nei?|아니라고요?
+MAGNUS|«De som er savnet».|"그리워지는 사람들."
+TONE|Det er bedre.|더 좋네요.
+MAGNUS|Det er riktig.|옳아요.
+TONE|Jeg bytter.|바꿀게요.
+## 장면 E — 밤
+EMILIE|Pappa, jeg så på avisen din på nett.|아빠, 인터넷으로 아빠 신문 봤어.
+MAGNUS|Hvilken side?|어느 면?
+EMILIE|Den med bildene.|사진 있는 면.
+MAGNUS|Den er ikke ferdig ennå.|아직 완성 안 됐어.
+EMILIE|Jeg ser det. Men den er fin.|보여. 하지만 예뻐.
+MAGNUS|«Fin» er kanskje ikke ordet.|"예쁘다"는 맞는 말이 아닐 수도.
+EMILIE|Nei. «Riktig» er ordet.|응. "옳다"가 맞는 말이야.
+MAGNUS|Det er et godt ord.|좋은 말이네.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+MAGNUS|Du sier det så mye nå.|요즘 그 말 참 많이 한다.
+EMILIE|Fordi det er sant.|사실이니까.
+MAGNUS|Kamille?|캐모마일?
+EMILIE|Kamille.|캐모마일.
+MAGNUS|Jeg setter på vann.|물 올릴게.
+EMILIE|Jeg tar koppene.|내가 컵 가져올게.
+EMILIE|Pappa?|아빠?
+MAGNUS|Ja?|응?
+EMILIE|Takk for at du skrev dem riktig.|그분들을 제대로 써 줘서 고마워.
+MAGNUS|Det er jobben.|그게 일이니까.
+#WORDS
+navn (et)|이름|navnet
+minneboks (en)|추모 박스|minneboks
+pårørende (en)|유가족, 가족|familier
+oppgi|밝히다|oppgi
+respektere|존중하다|respekterer
+stillhet (en)|정적|stillhet
+prioritere|우선하다|prioritere
+de levende|산 자들|de levende
+de døde|죽은 자들|de døde
+tåle|견디다|tåler
+lignende|비슷한|lignende
+tittel (en)|제목|tittelen
+savnet|그리워진·실종된|savnet
+#GRAMMAR
+### 1. 조동사 burde / skulle
+- `Mange sa at jeg burde snakke.` (턴 {T:jeg burde snakke}) — `burde`: ~해야 한다(권고).
+- `Dere skal ikke skrive navnet hennes.` — `skal ikke`: 금지의 요구.
+
+### 2. 간접 의문
+- `Jeg ville bare høre om dere skriver navnet hans.` (턴 {T:om dere skriver}) — `om`: ~인지 아닌지.
+
+### 3. 부정의 반복
+- `Heller ikke alderen.` (턴 {T:Heller ikke alderen}) — `heller ikke`: ~도 아니다.
+#EXPR
+Det er ikke en feil. Det er respekt.|실수가 아니라 존중이에요.|결정을 설명할 때|Det er respekt
+Det er ikke perfekt. Men det er riktig.|완벽하진 않지만 옳아요.|한계를 인정할 때|Men det er riktig
+Jeg ber ikke om pen skriving. Jeg ber om stillhet.|예쁜 글이 아니라 정적을 부탁해요.|유가족의 부탁|ber om stillhet
+Du skylder ingen noe.|누구에게도 빚진 게 없어요.|상대의 부담을 덜어줄 때|skylder ingen noe
+Det er det jeg tåler.|그게 제가 견딜 수 있는 거예요.|한계를 말할 때|det jeg tåler
+Heller ikke alderen.|나이도 아닙니다.|제외 조건을 확인할 때|Heller ikke alderen
+Nå tenker jeg på dem som blir.|지금은 남은 사람들을 생각해요.|시선의 변화를 말할 때|dem som blir
+Det er første gang jeg hører deg …|네가 …하는 건 처음 들어.|놀라움을 표현할 때|første gang jeg hører deg
+Jeg har det fra deg.|아빠한테 배웠어요.|배움을 인정할 때|fra deg
+Vi respekterer det.|우리는 그 뜻을 존중합니다.|공식 표현|Vi respekterer det
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er ikke perfekt. Men det er riktig.`
+2. `Du skylder ingen noe.`
+3. `Heller ikke alderen.`
+
+**바꿔 말하기**
+- `Heller ikke X.` → 이름·나이·동네 3문장.
+#NEXT
+6부 15화 「일련번호」 — 탄약 로트가 «Fjellvik» 수출품과 일치. 샌더가 공개 수출 통계와 탄약 로트 번호를 대조하다가 7부 「Smuglerne」의 문을 연다.

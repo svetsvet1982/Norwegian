@@ -1,0 +1,193 @@
+#META
+part: 6부 「Skuddene」
+num: 13
+title: 청문 (Høringen)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 국회 위원장 에이빈 달(EIVIND) · PST 청장 마리안 크로그(MARIANNE) · 경찰청장 라르스 올센(LARS) · 위원 투릴(TURID) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 국회 공개 청문회. PST, 경찰, 법무부가 총격 대응 실패에 대해 증언한다. 모두 «체계의 문제»를 말하지만 아무도 «내 책임»이라고 하지 않는다. 마그누스는 방청석에서 «책임의 분산»이 어떻게 말로 만들어지는지 기록한다.
+goal: ① 청문회 어휘 ② 책임 회피/수용 표현 ③ 수동·비인칭 문장 ④ 간접화법
+phon: 형식적이고 느린 어조
+culture: 노르웨이 국회의 **kontroll- og konstitusjonskomité**가 공개 청문회를 열 수 있다. 증언은 **åpen høring**으로 중계된다(턴 {T:åpen høring}).
+#TURNS
+## 도입 — 방청석
+SANDER|Jeg har aldri vært på en høring.|청문회에 와 본 적이 없어요.
+MAGNUS|Det er mye venting.|기다리는 시간이 많아요.
+SANDER|Og mye stillhet.|그리고 정적도 많죠.
+MAGNUS|Og mange dresser.|양복도 많고요.
+SANDER|Hvem skal vi følge med på?|누구를 주목하죠?
+MAGNUS|PST-sjefen. Hun har aldri svart på dette offentlig.|PST 청장요. 이 일에 공개적으로 답한 적이 없어요.
+SANDER|Og politisjefen?|경찰청장은요?
+MAGNUS|Han kommer til å si «rutiner».|"절차"라고 말할 거예요.
+SANDER|Skal jeg notere hvor mange ganger?|몇 번 말하는지 적을까요?
+MAGNUS|Gjør det.|그러세요.
+## 장면 A — 개회
+EIVIND|Jeg erklærer høringen for åpnet.|청문회 개회를 선언합니다.
+EIVIND|Dette er en åpen høring. Vitnene har plikt til å si sannheten.|공개 청문회입니다. 증인은 진실을 말할 의무가 있습니다.
+EIVIND|Første vitne er direktøren for PST, Marianne Krog.|첫 증인은 PST 청장 마리안 크로그입니다.
+MARIANNE|Takk, leder.|감사합니다, 위원장님.
+EIVIND|Dere hadde et varsel. Hva skjedde med det?|경고가 있었습니다. 그건 어떻게 됐습니까?
+MARIANNE|Varselet kom inn til en felles postkasse som ikke lenger var i bruk.|경고는 더는 쓰이지 않는 공용 우편함으로 들어갔습니다.
+EIVIND|Hvem hadde ansvaret for den postkassen?|그 우편함은 누가 책임졌습니까?
+MARIANNE|Det er vanskelig å si. Ansvaret var delt.|말하기 어렵습니다. 책임이 나뉘어 있었습니다.
+EIVIND|Delt mellom hvem?|누구 사이에서요?
+MARIANNE|Politiet og PST.|경찰과 PST입니다.
+EIVIND|Så ingen hadde ansvaret?|그러니 아무도 책임지지 않았다는 겁니까?
+MARIANNE|Det er ikke en presis formulering.|정확한 표현이 아닙니다.
+EIVIND|Hva er en presis formulering?|정확한 표현은 뭡니까?
+MARIANNE|At ansvaret ikke var tydelig plassert.|책임이 분명히 놓이지 않았다는 겁니다.
+SANDER|«Ikke tydelig plassert».|"분명히 놓이지 않았다".
+MAGNUS|Skriv det ned.|적어요.
+SANDER|Det er første i tabellen.|표의 첫 항목이에요.
+TURID|Jeg har et spørsmål.|질문이 있습니다.
+EIVIND|Vær så god.|하세요.
+TURID|Hvem ba om at postkassen ble avviklet?|누가 우편함을 폐쇄하라고 했습니까?
+MARIANNE|Det var en beslutning i forbindelse med omorganiseringen.|조직 개편 과정의 결정이었습니다.
+TURID|Hvem tok beslutningen?|누가 결정했습니까?
+MARIANNE|Den ble tatt i en prosess.|과정 속에서 내려졌습니다.
+TURID|Den «ble tatt».|"내려졌다".
+MARIANNE|Ja.|네.
+TURID|Av hvem?|누구에 의해서요?
+MARIANNE|Jeg kommer tilbake til det.|그 부분은 다시 말씀드리겠습니다.
+TURID|Det håper jeg.|그러길 바랍니다.
+## 장면 B — 경찰청장
+EIVIND|Neste vitne er politidirektøren.|다음 증인은 경찰청장입니다.
+LARS|Takk. Jeg vil først si at vi tar dette på største alvor.|감사합니다. 먼저 이 일을 가장 엄중히 받아들인다고 말씀드립니다.
+SANDER|«Alvor».|"엄중".
+MAGNUS|Det er en fyllfrase.|채움말이죠.
+EIVIND|Hvor lang tid tok det før første patrulje var på stedet?|첫 순찰이 현장에 도착하기까지 얼마나 걸렸습니까?
+LARS|Sytten minutter.|17분입니다.
+EIVIND|Og bevæpnet?|무장 병력은요?
+LARS|Tjueni minutter.|29분입니다.
+EIVIND|Er det akseptabelt?|받아들일 수 있습니까?
+LARS|Det var innenfor det som var planlagt.|계획된 범위 안이었습니다.
+EIVIND|Planlagt av hvem?|누가 계획했습니까?
+LARS|Av oss. Og av departementet.|우리와 부처가요.
+EIVIND|Så dere mener at 29 minutter er greit?|그러니 29분이 괜찮다는 겁니까?
+LARS|Jeg sier at vi har fulgt rutinene.|절차는 따랐다는 겁니다.
+SANDER|Rutiner. Nummer én.|절차. 첫 번째.
+MAGNUS|Det kommer flere.|더 나올 거예요.
+TURID|Er rutinene gode?|절차는 좋습니까?
+LARS|Rutinene er i tråd med anbefalingene.|절차는 권고에 부합합니다.
+TURID|Hvilke anbefalinger?|어떤 권고요?
+LARS|De fra etter 2011.|2011년 이후의 것입니다.
+TURID|Det er over ti år siden.|10년도 더 지났습니다.
+LARS|Ja.|네.
+TURID|Har dere oppdatert dem?|갱신했습니까?
+LARS|Vi har igangsatt en gjennomgang.|검토를 시작했습니다.
+TURID|Når?|언제요?
+LARS|Etter hendelsen.|사건 이후에요.
+TURID|Altså etter.|그러니 이후군요.
+LARS|Ja.|네.
+## 장면 C — 휴식
+INGER|Hvordan går det?|어때요?
+MAGNUS|Alle sier «systemet».|다들 "체계"라고 해요.
+INGER|Systemet har ikke et ansikt.|체계에는 얼굴이 없어요.
+MAGNUS|Nei. Og det er poenget.|네. 그게 요점이고요.
+INGER|Hva skriver du?|뭘 쓰죠?
+MAGNUS|«Ingen har ansvar fordi alle har litt.»|"모두에게 조금씩 있어서 아무도 책임지지 않는다."
+INGER|Det er ganske godt.|꽤 좋네요.
+MAGNUS|Det er Sanders.|샌더 거예요.
+SANDER|Jeg sa det i en spøk.|농담으로 한 말이에요.
+INGER|Bruk det.|쓰세요.
+MAGNUS|Husk at vi også er et ledd.|우리도 하나의 고리라는 걸 기억해요.
+INGER|Hva mener du?|무슨 뜻이죠?
+MAGNUS|Vi har skrevet «ingen konkret trussel» i åresvis.|우리는 몇 년이고 "구체적 위협 없음"이라고 써 왔어요.
+INGER|Jeg vet.|알아요.
+MAGNUS|Det må stå i saken.|그건 기사에 있어야 해요.
+INGER|Hvor?|어디에요?
+MAGNUS|I fjerde avsnitt. Ikke på slutten.|넷째 문단에요. 끝이 아니라.
+INGER|Det er modig.|용감하네요.
+MAGNUS|Det er riktig.|옳은 거예요.
+## 장면 D — 최종 증언
+EIVIND|Siste vitne er justisministeren.|마지막 증인은 법무부 장관입니다.
+SANDER|Nå kommer det.|이제 나오겠네요.
+MAGNUS|Hold tabellen klar.|표 준비해요.
+EIVIND|Statsråden, hvem har ansvaret?|장관님, 누가 책임집니까?
+MAGNUS|Han kommer til å si «vi».|"우리"라고 말할 거예요.
+SANDER|Han sa «vi».|"우리"라고 했어요.
+EIVIND|Hvem er «vi»?|"우리"가 누구입니까?
+MAGNUS|«Regjeringen.»|"정부."
+SANDER|Han sa «regjeringen».|"정부"라고 했어요.
+EIVIND|Så du tar ikke personlig ansvar?|그럼 개인적 책임은 지지 않는다는 겁니까?
+MAGNUS|Han bytter ord.|말을 바꾸네요.
+SANDER|Han sier «det overordnede ansvaret».|"전반적 책임"이라고 해요.
+MAGNUS|Det er ikke det samme.|같은 게 아니죠.
+EIVIND|Jeg gjentar. Tar du personlig ansvar?|다시 묻습니다. 개인적으로 책임집니까?
+SANDER|Han sier ja. Under visse forutsetninger.|네라고 해요. 어떤 전제 아래서요.
+MAGNUS|Det er ikke et ja.|그건 네가 아니에요.
+MAGNUS|Skriv: «Statsråden tar ansvar. Men ikke for noe.»|써요. "장관은 책임진다. 하지만 아무것에 대해서도 아니다."
+SANDER|Det er sterkt.|강하네요.
+MAGNUS|Det er nøyaktig.|정확한 거예요.
+SANDER|Skal vi gå?|갈까요?
+MAGNUS|Vi blir til slutten.|끝까지 있어요.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Fordi det alltid er en setning til.|항상 한 문장이 더 있으니까요.
+## 장면 E — 밤
+EMILIE|Pappa, jeg så høringen på nett.|아빠, 청문회를 인터넷으로 봤어.
+MAGNUS|Hele?|전부?
+EMILIE|Litt av den.|조금.
+MAGNUS|Og?|그래서?
+EMILIE|De sa mange ord. Men ingen sa «jeg».|말은 많이 하는데 아무도 "나"라고 안 하더라.
+MAGNUS|Du la merke til det.|알아챘구나.
+EMILIE|Det var jo ganske tydelig.|꽤 뻔했어.
+MAGNUS|Nettopp.|그래.
+EMILIE|Hvorfor sier ikke folk «jeg»?|사람들은 왜 "나"라고 말 안 해?
+MAGNUS|Fordi «jeg» kan straffes.|"나"는 처벌받을 수 있으니까.
+EMILIE|Men «vi» kan ikke?|그런데 "우리"는 안 돼?
+MAGNUS|«Vi» er et skjold.|"우리"는 방패야.
+EMILIE|Det er feigt.|비겁해.
+MAGNUS|Det er menneskelig. Men det er også feigt.|인간적이지. 하지만 비겁하기도 해.
+EMILIE|Jeg vil si «jeg».|난 "나"라고 말할래.
+MAGNUS|Det er det vanskeligste.|그게 제일 어려워.
+MAGNUS|Jeg er stolt av deg.|네가 자랑스러워.
+EMILIE|Du sier det mye.|그 말 자주 하네.
+MAGNUS|Fordi det er sant.|사실이니까.
+EMILIE|Greit. Takk.|알았어. 고마워.
+MAGNUS|Hva vil du ha til kvelds?|저녁에 뭐 먹을래?
+EMILIE|Samme som deg.|아빠랑 같은 거.
+#WORDS
+høring (en)|청문회|høringen
+vitne (et)|증인|Vitnene
+postkasse (en)|우편함|postkasse
+omorganisering (en)|조직 개편|omorganiseringen
+rutine (en)|절차|rutinene
+anbefaling (en)|권고|anbefalingene
+gjennomgang (en)|검토|gjennomgang
+statsråd (en)|장관|Statsråden
+forutsetning (en)|전제|forutsetninger
+skjold (et)|방패|skjold
+ansvar (et)|책임|ansvaret
+fyllfrase (en)|채움말|fyllfrase
+avsnitt (et)|문단|avsnitt
+åpen|공개의|åpen høring
+#GRAMMAR
+### 1. 수동태와 행위자 숨기기
+- `Den ble tatt i en prosess.` (턴 {T:Den ble tatt i en prosess}) — `ble + p.p.`로 행위자를 감춘다. `Av hvem?`로 되묻는다.
+- `Ansvaret var delt.` — 상태 수동.
+
+### 2. 간접 인용
+- `Han kommer til å si «rutiner».` (턴 {T:kommer til å si}) — `komme til å + 동사`: 예측.
+- `Jeg sier at vi har fulgt rutinene.` — `si at` 간접화법.
+
+### 3. 비교와 정정
+- `Det er ikke det samme.` (턴 {T:Det er ikke det samme}) — 같지 않다.
+#EXPR
+Ansvaret var ikke tydelig plassert.|책임이 분명히 놓이지 않았어요.|책임 회피를 지적할 때|tydelig plassert
+Den ble tatt i en prosess.|과정 속에서 내려졌어요.|행위자를 숨기는 표현|ble tatt i en prosess
+Av hvem?|누구에 의해서요?|숨은 행위자를 물을 때|Av hvem
+Jeg kommer tilbake til det.|그 부분은 다시 말씀드리겠습니다.|질문을 미룰 때|kommer tilbake til det
+Ingen har ansvar fordi alle har litt.|모두에게 조금씩 있어서 아무도 책임지지 않아요.|분산된 책임을 요약할 때|alle har litt
+Det er en fyllfrase.|채움말이에요.|공허한 말을 지적할 때|fyllfrase
+«Vi» er et skjold.|"우리"는 방패예요.|화법을 분석할 때|et skjold
+Det er ikke det samme.|같은 게 아니에요.|구분을 지을 때|ikke det samme
+Det er alltid en setning til.|항상 한 문장이 더 있어요.|끝까지 취재할 때|en setning til
+Det er menneskelig. Men det er også feigt.|인간적이지만 비겁하기도 해요.|양면을 인정할 때|også feigt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Av hvem?`
+2. `«Vi» er et skjold.`
+3. `Det er alltid en setning til.`
+
+**바꿔 말하기**
+- `Det ble besluttet / gjort / sagt` → `Av hvem?`로 되묻기 3쌍.
+#NEXT
+6부 14화 「결정」 — 마그누스가 총격 피해자 이름을 쓸지 정한다. 유가족의 동의와 편집 원칙 사이에서, 그는 오래 읽은 소설의 한 문장을 떠올린다.
