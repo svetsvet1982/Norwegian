@@ -1,0 +1,216 @@
+#META
+part: 2부 「Barna」
+num: 7
+title: 회상 2016 (Sommeren 2016)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 샌더(SANDER) · (2016년 회상) 데스크 팀장 올레(OLE, 당시 편집부 데스크) · (회상) 해외 특파원 페트르(PETR, 체코 기자, 40대) · (회상) 젊은 마그누스(MAGNUS 2016)
+situation: 목요일. 마그누스는 신문 아카이브에서 2016년 여름 자신이 쓴 기사 「Utlendinger forstår ikke oss」(외국인은 우리를 이해하지 못한다)를 다시 읽는다. 당시 해외 언론의 노르웨이 아동보호 비판에 맞서 제도를 변호한 글이었다. 회상 속 데스크와 체코 특파원 페트르와의 논쟁이 되살아난다. 현재의 마그누스는 페트르에게 전화해 그때 무엇을 놓쳤는지 묻는다.
+goal: ① 과거완료 반성 `hadde vært / skulle ha` ② `ikke … før`(~해서야 비로소) ③ 의무·후회 `burde ha + 과거분사` ④ 정도 부사 `nesten / så vidt / knapt`
+phon: 아카이브 장면은 조용한 독백조. 2016 회상은 약간 빠르고 자신감 있는 어조로 대비를 둔다. 페트르는 약한 외국인 억양의 노르웨이어(더듬거리는 느낌)
+culture: 2010년대 중반 노르웨이 아동보호는 해외 언론과 일부 정치인에게서 **비판의 대상**이 되었고, 국내 언론은 대개 "외국은 맥락을 모른다"는 입장을 취했다. 이 화의 인물과 기사는 모두 허구이며, 당시 분위기를 모티프로만 사용한다. 신문사의 **아카이브(arkiv)**는 과거 기사를 검색하게 해 주고, 기자는 자신의 과거 기사에 책임을 질 수 있다(턴 {T:arkivet}).
+#TURNS
+## 도입 — 아카이브
+SANDER|Hva leter du etter i arkivet?|아카이브에서 뭘 찾으세요?
+MAGNUS|Noe jeg skrev i 2016. Jeg husker bare overskriften.|2016년에 쓴 거예요. 제목만 기억나요.
+SANDER|Hva het den?|제목이 뭐였죠?
+MAGNUS|«Utlendinger forstår ikke oss.»|"외국인은 우리를 이해하지 못한다."
+SANDER|Det høres ut som et kommentarfelt.|댓글창 같은 제목이네요.
+MAGNUS|Det var en kommentar. Jeg var 36 og trodde jeg visste alt.|논평이었어요. 36세였고 다 안다고 생각했어요.
+SANDER|Skal jeg finne den?|제가 찾아드릴까요?
+MAGNUS|Jeg har den. Jeg ville bare ikke lese den alene.|찾았어요. 혼자 읽고 싶지 않았을 뿐이에요.
+SANDER|Da leser jeg over skulderen din.|그럼 어깨 너머로 읽을게요.
+MAGNUS|Gjør det. Og hvis du ler, så skriv det ikke ned.|그러세요. 웃게 되면 적지는 마세요.
+SANDER|Jeg skal ikke le.|웃지 않을게요.
+MAGNUS|«Når utenlandske medier skriver at Norge tar barn fra foreldre, er det ofte fordi de ikke kjenner systemet.»|"해외 언론이 노르웨이가 부모에게서 아이를 빼앗는다고 쓸 때, 대개는 제도를 모르기 때문이다."
+SANDER|Det høres ikke så galt ut.|그렇게 나쁘게 들리진 않는데요.
+MAGNUS|Les videre.|계속 읽어 봐요.
+SANDER|«Vi har et av verdens beste barnevern.»|"우리는 세계 최고 수준의 아동보호 제도를 갖고 있다."
+## 장면 A — 글을 읽다
+MAGNUS|Jeg skrev «et av verdens beste». Hvem sammenlignet jeg med?|"세계 최고 중 하나"라고 썼어요. 누구와 비교했던 걸까요?
+SANDER|Det står ikke.|안 나와 있어요.
+MAGNUS|Det står ikke. Og jeg skrev fem tusen tegn.|안 나와 있죠. 그런데 저는 5천 자를 썼어요.
+SANDER|Jeg ser det. Det er mye tekst.|보여요. 글이 많네요.
+MAGNUS|Jeg hadde en kilde. Én. En kommunal leder. Hun sa at alt var bra.|출처는 하나였어요. 지자체 팀장 한 명. 모든 게 좋다고 했죠.
+SANDER|Hadde du snakket med noen foreldre?|부모를 만난 적은 있었어요?
+MAGNUS|Nei.|아니요.
+MAGNUS|Jeg ringte én. Hun ville ikke snakke. Jeg tok det som et tegn på at hun hadde noe å skjule.|한 명에게 전화했어요. 말하려 하지 않았어요. 숨길 게 있다는 신호라고 받아들였죠.
+SANDER|Å nei.|이런.
+MAGNUS|Jeg burde ha ringt flere. Jeg burde ha forstått at taushet ikke er et svar.|더 걸었어야 했어요. 침묵이 답이 아니라는 걸 알았어야 했고요.
+SANDER|Det er ikke ditt problem alene. Hele avisen skrev slik.|혼자만의 문제가 아니에요. 신문사 전체가 그렇게 썼잖아요.
+MAGNUS|Det er ikke en unnskyldning.|변명이 되지 못해요.
+SANDER|Nei. Men det er en kontekst.|그렇죠. 하지만 맥락이긴 해요.
+MAGNUS|Jeg skal ikke be om en kontekst. Jeg skal be om en korrigering.|맥락을 요구하지는 않겠어요. 정정을 요구하겠어요.
+SANDER|Av deg selv?|본인에 대해서요?
+MAGNUS|Av meg selv.|제 자신에 대해서요.
+SANDER|Det er uvanlig.|드문 일이에요.
+MAGNUS|Det er nødvendig. Det er noe annet.|필요한 일이에요. 다른 문제죠.
+SANDER|Vil du høre noe du ikke vil høre?|듣기 싫은 걸 들어 보실래요?
+MAGNUS|Gå på.|말해 봐요.
+SANDER|Den var godt skrevet.|그 글, 잘 쓰여 있어요.
+MAGNUS|Det er det verste.|그게 최악이죠.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Fordi gode setninger kan skjule dårlig journalistikk.|좋은 문장이 나쁜 저널리즘을 가릴 수 있으니까요.
+SANDER|Magnus, hva skjedde etter at du publiserte?|마그누스, 게재 후에 어떻게 됐어요?
+MAGNUS|Den fikk mange delinger. Jeg fikk en pris for «årets kommentar». Og jeg fikk en e-post.|공유가 많았어요. "올해의 논평" 상을 받았죠. 그리고 이메일을 한 통 받았어요.
+SANDER|Fra hvem?|누구한테서요?
+MAGNUS|Fra en journalist i Praha. Han het Petr.|프라하의 기자한테서요. 이름이 페트르였어요.
+SANDER|Svarte du?|답장했어요?
+MAGNUS|Nei. Jeg slettet den.|아니요. 지웠어요.
+SANDER|Å nei.|이런.
+## 장면 B — 회상: 2016년 여름
+OLE|Magnus! Kom inn her. Jeg har lest kommentaren din. Den er glimrende.|마그누스! 이리 와 봐. 네 논평 읽었어. 훌륭해.
+MAGNUS 2016|Takk. Jeg ville si ifra før noen andre gjorde det.|고마워요. 다른 누가 하기 전에 말해야겠다고 생각했어요.
+OLE|Og du gjorde det. Utlendinger har ikke fått det med seg.|그리고 네가 했지. 외국 사람들은 이해하지 못했어.
+MAGNUS 2016|Det er det jeg skrev. De forstår ikke konteksten.|그렇게 썼어요. 맥락을 모르죠.
+OLE|Vi lar den stå på forsiden i morgen.|내일 1면에 올리자.
+MAGNUS 2016|Jeg er beæret.|영광입니다.
+OLE|Én ting. Du har fått en e-post fra en tsjekkisk journalist. Han skriver at han vil intervjue deg.|하나 더. 체코 기자에게서 이메일이 왔어. 너를 인터뷰하고 싶대.
+MAGNUS 2016|Hva vil han?|뭘 원한대요?
+OLE|Han mener du tar feil. Du kan ta det som en kompliment.|네가 틀렸다고 한대. 칭찬으로 받아들여도 돼.
+MAGNUS 2016|Jeg svarer ikke. Jeg har ikke tid.|답 안 할래요. 시간이 없어요.
+OLE|Det er smart. Man skal aldri gi dem mer plass.|영리해. 그들에게 지면을 더 주면 안 돼.
+MAGNUS 2016|Jeg sletter den.|지울게요.
+OLE|Gjør det.|그렇게 해.
+PETR|God dag, Halvorsen. Jeg er Petr Novák. Jeg ringer fra Praha.|안녕하세요, 할보르센 씨. 프라하에서 전화드리는 페트르 노바크입니다.
+MAGNUS 2016|Hvordan fikk du nummeret mitt?|제 번호를 어떻게 알았어요?
+PETR|Fra en kollega. Jeg vil ikke ta mye tid. Du skrev om at utlendinger ikke forstår.|동료한테서요. 시간은 많이 뺏지 않을게요. 외국인이 이해하지 못한다고 쓰셨죠.
+MAGNUS 2016|Det stemmer.|맞아요.
+PETR|Jeg har snakket med femten familier i Norge. De sier at det ikke handler om at jeg ikke forstår. Det handler om at ingen har spurt dem.|저는 노르웨이 가정 열다섯 곳과 이야기했어요. 제가 이해 못 하는 문제가 아니라, 아무도 그들에게 묻지 않았다고 해요.
+MAGNUS 2016|Det er anekdoter.|일화일 뿐이에요.
+PETR|Femten anekdoter er også data.|열다섯 개의 일화도 데이터예요.
+MAGNUS 2016|Jeg har ikke tid.|시간이 없어요.
+PETR|Jeg forstår. Én ting: Hvis du en dag får en sak som handler om et barn, ringer du meg da?|알겠어요. 한 가지만요. 언젠가 아이에 관한 사건이 들어오면 저한테 전화하시겠어요?
+MAGNUS 2016|Ha en fin dag.|좋은 하루 보내세요.
+PETR|Du også. Jeg har en tsjekkisk setning: «Den som ikke spør, får ikke svar.»|마그누스 씨도요. 체코 속담이 하나 있어요. "묻지 않는 자는 답을 얻지 못한다."
+MAGNUS 2016|Det er det samme på norsk.|노르웨이어에도 같은 말이 있어요.
+PETR|Da trenger du ikke å høre det av meg.|그럼 제게서 들을 필요도 없겠네요.
+MAGNUS 2016|Vær så snill å ikke ring igjen.|제발 다시는 전화하지 마세요.
+PETR|Jeg skal ikke. Lykke til.|안 할게요. 행운을 빌어요.
+## 장면 C — 현재: 페트르에게 전화
+MAGNUS|Jeg lette etter nummeret hans i to timer. Sander fant det på LinkedIn.|그의 번호를 두 시간 찾았어요. 샌더가 링크드인에서 찾았죠.
+INGER|Er du sikker på at du vil ringe?|전화하는 게 확실해요?
+MAGNUS|Nei. Men jeg skylder ham det.|아니요. 하지만 그에게 빚이 있어요.
+INGER|Ring da.|그럼 걸어요.
+PETR|Novák.|노바크입니다.
+MAGNUS|Hei, Petr. Dette er Magnus Halvorsen fra Oslo.|안녕하세요, 페트르. 오슬로의 마그누스 할보르센입니다.
+PETR|Ah. Magnus. Det er ti år siden.|아. 마그누스. 10년 만이네요.
+MAGNUS|Ja. Jeg ringer for å si at jeg tok feil.|네. 제가 틀렸다는 말을 하려고 전화했어요.
+PETR|Det er en uvanlig åpning for en journalist.|기자의 첫 마디치고는 드문데요.
+MAGNUS|Det er en uvanlig sak. Jeg jobber med noe som handler om barn.|드문 사건이에요. 아이들에 관한 걸 취재 중이에요.
+PETR|Da ringer du meg, slik jeg ba deg.|그럼 제가 부탁한 대로 전화하신 거네요.
+MAGNUS|Ti år for sent.|10년 늦었죠.
+PETR|Bedre sent enn aldri. Det sier dere vel også?|늦더라도 안 하는 것보다 낫죠. 노르웨이에서도 그렇게 말하죠?
+MAGNUS|Det sier vi. Vi gjør det bare ikke ofte.|그렇게 말하죠. 다만 자주 그러진 않아요.
+PETR|Hva trenger du?|뭐가 필요하세요?
+MAGNUS|Jeg trenger å vite hva du så den gangen, som jeg ikke så.|그때 제가 못 본 걸 당신이 뭘 봤는지 알고 싶어요.
+PETR|Jeg så at foreldrene ikke hadde noen å ringe. Ingen sted å klage.|부모들이 전화할 곳이 없다는 걸 봤어요. 호소할 곳이 없었죠.
+MAGNUS|I Norge har vi nemnder, domstoler, tilsyn.|노르웨이에는 위원회, 법원, 감독 기관이 있어요.
+PETR|Ja. Men de som trenger dem, vet ofte ikke at de finnes.|네. 하지만 필요한 사람들은 그것이 있는 줄도 모르는 경우가 많아요.
+MAGNUS|Og i dag?|지금은요?
+PETR|I dag har dere et annet problem. Dere har systemer som er så godt dokumentert at ingen kan klage.|지금은 다른 문제가 있죠. 시스템이 너무 잘 문서화돼 있어서 아무도 이의를 제기하지 못해요.
+MAGNUS|Du har fulgt med.|계속 지켜보셨군요.
+PETR|Jeg har fulgt Norge i ti år. Jeg er blitt gift med en nordmann.|10년 동안 노르웨이를 지켜봤어요. 노르웨이 사람과 결혼도 했고요.
+MAGNUS|Du er det?|그러셨어요?
+PETR|Hun er fra Bergen. Hun mener jeg tar for hardt i.|베르겐 출신이에요. 제가 너무 세게 나간다고 해요.
+MAGNUS|Det har hun nok rett i.|맞는 말일 수도 있어요.
+PETR|Det har hun alltid.|늘 그래요.
+MAGNUS|Petr, kan jeg sitere deg?|페트르, 인용해도 될까요?
+PETR|Ja. Med fullt navn. Jeg har ventet på det i ti år.|네. 풀네임으로요. 10년을 기다렸어요.
+MAGNUS|Takk.|고마워요.
+## 장면 D — 편집국에서
+INGER|Hva sa han?|뭐라고 하던가요?
+MAGNUS|Han tilga meg ikke. Han sa «bedre sent enn aldri».|용서해 주지 않았어요. "늦더라도 안 하는 것보단 낫다"고 했어요.
+INGER|Det er nesten det samme.|거의 같은 말이네요.
+MAGNUS|Det er knapt nok.|간신히 비슷하죠.
+INGER|Hva skal du gjøre med kommentaren fra 2016?|2016년 논평은 어떻게 할 건가요?
+MAGNUS|Jeg skal skrive en tilføyelse. Ikke slette den. Legge til.|부기를 쓸게요. 지우지 않고 덧붙여요.
+INGER|Hva skal det stå?|뭐라고 쓸 건데요?
+MAGNUS|«Jeg tok feil. Her er hva jeg ikke så.»|"제가 틀렸다. 제가 보지 못한 것은 이것이다."
+INGER|Det er modig.|용기 있네요.
+MAGNUS|Det er sent. Det er noe annet.|늦은 거예요. 다른 문제죠.
+INGER|Jeg skal se på det i morgen.|내일 볼게요.
+MAGNUS|Takk. Jeg skal ikke be om at den publiseres. Jeg ber om at den er ærlig.|고마워요. 게재해 달라는 게 아니에요. 정직하게 써 달라는 거예요.
+INGER|Det er en god forskjell.|좋은 구분이에요.
+SANDER|Magnus, jeg har tall på bydel nummer fire.|마그누스, 네 번째 구 숫자가 나왔어요.
+MAGNUS|La høre.|들어 봅시다.
+SANDER|Det er en av de som har dobbelt så mange undersøkelser. Og de har en ekstra ting.|조사가 두 배 많은 구 중 하나예요. 그리고 추가로 하나 더 있어요.
+MAGNUS|Hva?|뭔데요?
+SANDER|En månedlig «kvalitetsgjennomgang» med en ekstern. Det står i møteplanen.|외부 인사와 하는 월간 "품질 검토"요. 회의 일정표에 나와요.
+MAGNUS|Hvem er den eksterne?|그 외부 인사가 누구죠?
+SANDER|Det står bare «F.»|그냥 "F."라고만 써 있어요.
+MAGNUS|«F.» Fredrik?|"F." 프레드릭이요?
+SANDER|Jeg vet ikke. Men jeg ville ikke tippet mot det.|모르죠. 하지만 아니라고 내기하진 않겠어요.
+MAGNUS|Nei.|저도요.
+INGER|Dere ser blek ut, begge to.|두 분 다 창백해 보여요.
+MAGNUS|Vi har sett en bokstav.|글자 하나를 봤어요.
+INGER|En bokstav kan være nok.|글자 하나로도 충분할 수 있죠.
+#WORDS
+arkiv (et)|아카이브, 기록 보관소|arkivet
+kommentar (en)|논평|kommentar
+unnskyldning (en)|변명, 사과|unnskyldning
+korrigering (en)|정정|korrigering
+nødvendig|필요한|nødvendig
+glimrende|훌륭한|glimrende
+beæret|영광으로 여기는|beæret
+anekdote (en)|일화|anekdoter
+tilføyelse (en)|부기, 덧붙임|tilføyelse
+kvalitetsgjennomgang (en)|품질 검토|kvalitetsgjennomgang
+møteplan (en)|회의 일정표|møteplanen
+tilgi|용서하다|tilga
+skylde|빚지다|skylder
+delinger|공유(건수)|delinger
+åpning (en)|시작, 서두|åpning
+tilsyn (et)|감독|tilsyn
+dokumentert|문서화된|dokumentert
+klage|이의 제기하다|klage
+kompliment (en)|칭찬|kompliment
+kontekst (en)|맥락|konteksten
+forside (en)|1면|forsiden
+slette|삭제하다|slettet
+tippe|내기하다, 추측하다|tippet
+blek|창백한|blek
+sammenligne|비교하다|sammenlignet
+#GRAMMAR
+### 1. 후회와 반성: `burde ha / skulle ha + 과거분사`
+- `Jeg **burde ha ringt** flere.` (턴 {T:burde ha ringt flere}) — 더 걸었어야 했다.
+- `Jeg **skulle ha** forstått at taushet ikke er et svar.` — 알았어야 했다.
+- `burde`는 "~해야 했다"(약한 의무), `skulle`은 더 강한 의무·계획. 둘 다 과거에는 `ha + 과거분사`를 붙인다.
+
+### 2. 과거완료로 되돌아보기
+- `Jeg **hadde** en kilde.` / `Hadde du snakket med noen foreldre?` (턴 {T:Hadde du snakket med noen}) — 당시 이미 일어났는지를 묻는다.
+- 10화의 `hadde skrevet`와 같은 용법이다. 과거의 기준 시점보다 앞선 사건이다.
+- 연습: `Hadde du spist da jeg ringte?`
+
+### 3. 부정과 시간: `ikke … før`
+- `Man får ikke vite det **før** i morgen.` — 내일이 되어서야 알 수 있다.
+- 이 화에서는 `ikke … ennå`와 대비: `før`는 "~가 돼서야", `ennå`는 "아직".
+- `Jeg forstod det ikke før nå.` — 지금에서야 이해했다.
+
+### 4. 정도 부사 `nesten / knapt / så vidt`
+| 부사 | 뜻 | 예 |
+|---|---|---|
+| **nesten** | 거의 | `Det er nesten det samme.` (턴 {T:Det er nesten det samme}) |
+| **knapt** | 간신히, 거의 ~않는 | `Det er knapt nok.` (턴 {T:Det er knapt nok}) |
+| **så vidt** | 겨우 | `Jeg så vidt rakk toget.` |
+- `nesten`은 긍정적 근접, `knapt`은 부정적 근접이다.
+#EXPR
+Jeg ville bare ikke lese den alene.|혼자 읽고 싶지 않았을 뿐이에요.|부끄러운 과거를 동료와 함께 볼 때|ikke lese den alene
+Det er ikke en unnskyldning.|변명이 되지 못해요.|자기 책임을 인정할 때|ikke en unnskyldning
+Bedre sent enn aldri.|늦더라도 안 하는 것보다 낫죠.|뒤늦은 사과를 받아들일 때|Bedre sent enn aldri
+Den som ikke spør, får ikke svar.|묻지 않는 자는 답을 얻지 못해요.|속담|ikke spør, får ikke svar
+Femten anekdoter er også data.|열다섯 개의 일화도 데이터예요.|질적 자료를 변호할 때|anekdoter er også data
+Jeg tok feil.|제가 틀렸어요.|정정할 때|Jeg tok feil
+La høre.|들어 봅시다.|보고를 청할 때|La høre
+Jeg ville ikke tippet mot det.|아니라고 내기하진 않겠어요.|짐작을 인정할 때|tippet mot det
+En bokstav kan være nok.|글자 하나로도 충분할 수 있죠.|작은 단서의 가치를 말할 때|En bokstav kan være nok
+Det er modig.|용기 있네요.|결단을 칭찬할 때|Det er modig
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg burde ha ringt flere. Jeg burde ha forstått at taushet ikke er et svar.`
+2. `Femten anekdoter er også data.`
+3. `Bedre sent enn aldri. Vi gjør det bare ikke ofte.`
+
+**바꿔 말하기**
+- `Jeg burde ha + 과거분사` → 3문장.
+- `nesten / knapt` → 각각 2문장.
+#NEXT
+2부 8화 「통계」 — 금요일. 샌더가 구별 조사율의 편차를 지도와 그래프로 보여 준다. 네 번째 구의 "품질 검토" 회의록에 이름 "F."가 등장하고, 마그누스는 계약서를 찾아 시청 문서과를 찾아간다.

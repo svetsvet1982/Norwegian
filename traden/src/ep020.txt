@@ -1,0 +1,224 @@
+#META
+part: 2부 「Barna」
+num: 5
+title: 익명 인터뷰 (Anonymt intervju)
+cast: 마그누스(MAGNUS) · 마리우스(MARIUS) · 서점 직원(BOKHANDLEREN) · 토네(TONE) · 인게르(INGER)
+situation: 화요일 저녁. 모퉁이 서점의 "Magnus H." 이름 아래에서 접힌 메모를 찾는다. 약속 장소는 그뤼네르뢰카의 셀프 빨래방. 마리우스는 TryggVurdering의 신호등 점수표가 판단을 어떻게 좌우하는지, 반대 의견이 "방어적 문서화"라는 이름으로 어떻게 사라지는지 털어놓는다. 그는 교육 자료 한 장을 건네고, 마그누스는 토네와 내부고발자 보호 문제를 상의한다.
+goal: ① 수량어 `noen / få / mange / mye / lite / litt` ② 한정어 `bare / kun / ikke annet enn` ③ 접속 `enten … eller / verken … eller` ④ 서수와 날짜 읽기
+phon: 빨래방의 기계 소리 속에서 낮은 목소리. 마리우스는 빠르고 숨 가쁘게, 마그누스는 천천히 되묻는다
+culture: 노르웨이에는 직원이 비위를 알릴 **varslingsrett(내부고발 권리)**가 법에 있고, 방식은 먼저 내부 보고, 필요하면 외부 기관과 언론으로 넓어진다(턴 {T:varslingsrett}). 아동보호 직원은 **taushetsplikt(비밀유지 의무)**가 엄격해 가정 정보는 절대 밝힐 수 없지만, 제도의 문제를 비식별로 말하는 것은 별개로 본다. **vaskeri(셀프 빨래방)**는 오래된 아파트 지역에 아직 많다.
+#TURNS
+## 도입 — 서점
+BOKHANDLEREN|Kan jeg hjelpe deg?|도와드릴까요?
+MAGNUS|Jeg ser etter en bok. Eller kanskje en beskjed. Jeg heter Magnus H.|책을 찾고 있어요. 어쩌면 메모를요. 마그누스 H.라고 해요.
+BOKHANDLEREN|Magnus H. Et øyeblikk.|마그누스 H.요. 잠시만요.
+BOKHANDLEREN|Her. Under «H» i krimavdelingen. En brun konvolutt.|여기요. 범죄소설 코너 "H" 칸에 있었어요. 갈색 봉투예요.
+MAGNUS|Under «H» i krim. Han har humor.|범죄소설 "H" 칸이라. 유머 감각이 있네요.
+BOKHANDLEREN|Er det Hole? Vi har alle bøkene hans.|홀레 말씀이세요? 그의 책은 다 있어요.
+MAGNUS|Det er sannsynligvis tilfeldig.|아마 우연일 거예요.
+BOKHANDLEREN|Tilfeldigheter og nyanser, vet du.|우연과 뉘앙스죠, 아시잖아요.
+MAGNUS|Du kan det?|그 문장을 아세요?
+BOKHANDLEREN|Jeg selger dem. Jeg leser dem. Jeg kan ikke la være.|제가 팔고 읽는걸요. 안 읽을 수가 없어요.
+MAGNUS|Takk. Du har ikke sett meg.|고맙습니다. 저를 못 보신 거예요.
+BOKHANDLEREN|Jeg har aldri sett en journalist i hele mitt liv.|저는 평생 기자를 본 적이 없어요.
+MAGNUS|Det er en god bokhandler.|훌륭한 서점 주인이시네요.
+BOKHANDLEREN|Ha en fin kveld.|좋은 저녁 보내세요.
+MAGNUS|Du også.|당신도요.
+## 장면 A — 빨래방
+MARIUS|Hei. Er du alene?|안녕하세요. 혼자 오셨어요?
+MAGNUS|Ja. Ingen fulgte etter. Jeg tok en omvei gjennom parken.|네. 아무도 안 따라왔어요. 공원을 가로질러 돌아왔어요.
+MARIUS|Bra. Sett deg. Det er en maskin som alltid er ledig, nummer fire.|좋아요. 앉으세요. 항상 비어 있는 기계가 4번이에요.
+MAGNUS|Hvorfor et vaskeri?|왜 빨래방이죠?
+MARIUS|Fordi ingen leser en bok mens vaskemaskinen går. Og fordi ingen spør hvorfor man er her.|세탁기가 돌아가는 동안 책 읽는 사람이 없으니까요. 그리고 왜 왔는지 묻는 사람도 없고요.
+MAGNUS|Er du villig til å fortelle?|말해 줄 의향이 있나요?
+MARIUS|Ja. Men på mine vilkår. Ingen navn. Ingen bilder. Ingen datoer jeg kan kjennes igjen på.|네. 하지만 제 조건대로요. 이름 없이, 사진 없이, 제가 특정될 날짜도 없이.
+MAGNUS|Avtalt. Jeg tar ikke opptak.|좋아요. 녹음은 안 해요.
+MARIUS|Det begynte for to år siden. Alle i teamet måtte på kurs. TryggVurdering.|2년 전에 시작됐어요. 팀 전원이 교육을 받아야 했죠. TryggVurdering.
+MAGNUS|Hvem holdt kurset?|누가 강의했나요?
+MARIUS|En mann og en kvinne. De var veldig dyktige. De hadde slides, de hadde videoer, de hadde eksempler.|남자와 여자였어요. 아주 능숙했고요. 슬라이드, 영상, 사례까지 갖췄어요.
+MARIUS|De kalte seg «utviklere». Jeg tror de var innleid.|"개발자"라고 했어요. 외부 인력이었을 거예요.
+MAGNUS|Hva lærte dere?|뭘 배웠나요?
+MARIUS|Å bruke et skjema med trettito spørsmål. For hver svar får man poeng. Til slutt får man en farge.|서른두 개 질문의 서식을 쓰는 법이요. 답마다 점수가 붙고 마지막에 색이 나와요.
+MAGNUS|Hvilke farger?|무슨 색이죠?
+MARIUS|Grønn, gul, rød. Grønn er «ingen bekymring». Gul er «oppfølging». Rød er «umiddelbare tiltak».|초록, 노랑, 빨강. 초록은 "우려 없음", 노랑은 "추적 관찰", 빨강은 "즉각 조치"예요.
+MAGNUS|Og hvem avgjør poengene?|점수는 누가 정하죠?
+MARIUS|Jeg. Men jeg må velge mellom svar som ligger inne i systemet. Det finnes ikke «jeg vet ikke».|제가요. 하지만 시스템에 있는 보기 중에서 골라야 해요. "모르겠다"는 선택지가 없어요.
+MAGNUS|Ingen «vet ikke»?|"모르겠다"가 없다고요?
+MARIUS|Nei. Man må velge enten «ja» eller «nei». Verken «delvis» eller «uklart».|네. "예"나 "아니요" 중 하나를 골라야 해요. "부분적"이나 "불분명"도 없고요.
+MAGNUS|Det er ikke slik virkeligheten er.|현실은 그렇지 않잖아요.
+MARIUS|Nei. Det er derfor vi har begynt å lyve litt.|그래요. 그래서 저희가 조금씩 거짓말을 하기 시작했어요.
+MAGNUS|Lyve?|거짓말이요?
+MARIUS|Ikke grovt. Men man velger det svaret som gir en farge man kan forsvare.|심하진 않아요. 하지만 방어할 수 있는 색이 나오는 답을 고르게 돼요.
+MAGNUS|Hva er det du forsvarer deg mot?|무엇을 방어하는 거죠?
+MARIUS|Mot at noen spør hvorfor jeg ikke gjorde mer.|왜 더 하지 않았느냐고 누가 물을 때요.
+MAGNUS|Og hvis fargen er gul?|색이 노랑이면요?
+MARIUS|Da må jeg skrive en begrunnelse. Hvis den er rød og jeg ikke gjør noe, må jeg skrive en lang begrunnelse.|그럼 이유서를 써야 해요. 빨강인데 아무것도 안 하면 긴 이유서를 써야 하고요.
+MAGNUS|Og hvis fargen er rød og du ikke ønsker tiltak?|색이 빨강인데 조치를 원하지 않으면요?
+MARIUS|Du må forklare overfor lederen. Og det blir loggført.|팀장에게 설명해야 해요. 그리고 기록돼요.
+MAGNUS|Hvem ser på loggen?|그 기록은 누가 보죠?
+MARIUS|Det blir laget en månedsrapport. Den går til kommunen. Og kommunen sender en kopi til leverandøren.|월간 보고서가 만들어져요. 시로 가고, 시는 사본을 업체에 보내요.
+MAGNUS|Leverandøren får en kopi?|업체가 사본을 받는다고요?
+MARIUS|Ja. Som «kvalitetssikring».|네. "품질 관리"로요.
+## 장면 B — 점수표의 힘
+MARIUS|Jeg skal vise deg noe. Jeg tok med én side fra kurset.|보여 드릴게요. 교육 자료에서 한 장을 가져왔어요.
+MAGNUS|Er det tillatt?|허용되나요?
+MARIUS|Nei. Men det er ikke en pasientjournal. Det er en slide.|아니요. 하지만 환자 기록이 아니라 슬라이드예요.
+MAGNUS|Det er en gråsone.|회색지대네요.
+MARIUS|Jeg vet. Les.|알아요. 읽어 보세요.
+MAGNUS|«Avvik fra anbefalt fargekode skal begrunnes skriftlig innen to arbeidsdager.»|"권고 색상 코드와 다른 경우 영업일 이틀 안에 서면으로 이유를 밝힌다."
+MARIUS|Og her: «Gjentatte avvik kan utløse veiledning.»|그리고 여기: "반복되는 이탈은 지도를 유발할 수 있다."
+MAGNUS|Veiledning. Er det en høflig variant av «tilsyn»?|지도라. "감독"의 점잖은 표현인가요?
+MARIUS|Det er en samtale med lederen, og det går inn i personalmappen.|팀장과 면담하는 건데 인사 기록에 들어가요.
+MAGNUS|Har noen fått det?|그걸 받은 사람이 있나요?
+MARIUS|Fire kolleger. Alle fire hadde brukt skjønn og valgt grønt der systemet sa gult.|동료 네 명이요. 모두 판단을 해서 시스템이 노랑이라는 곳에 초록을 골랐던 사람들이에요.
+MAGNUS|Og hva skjedde med dem?|그분들은 어떻게 됐나요?
+MARIUS|To sluttet. En fikk sykemelding. Én har lært å velge gult.|두 명은 그만뒀고, 한 명은 병가를 냈고, 한 명은 노랑을 고르는 법을 배웠어요.
+MAGNUS|Hvem var det som sluttet?|그만둔 사람이 누구죠?
+MARIUS|Jeg sier ikke navn. Den ene hadde vært her i femten år.|이름은 말하지 않을게요. 한 명은 15년 근무했어요.
+MAGNUS|Femten år. Og hvordan forklarte hun hvorfor hun sluttet?|15년이요. 그만둔 이유를 어떻게 설명했나요?
+MARIUS|Hun sa at hun ikke lenger kjente igjen jobben. At hun var gått fra å vurdere familier til å fylle ut skjema.|더 이상 이 일이 낯설지 않다고요. 가정을 평가하던 사람에서 서식을 채우는 사람이 됐다고요.
+MAGNUS|Det er sterkt.|강한 말이네요.
+MARIUS|Og det er ikke det verste. Det verste er at skjemaet gjør at jeg også tror på det.|그게 최악도 아니에요. 최악은 서식 때문에 저도 그걸 믿게 된다는 거예요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+MARIUS|Når jeg ser en rød farge, ser jeg en rød familie. Jeg ser ikke mer enn det.|빨강이 나오면 저는 빨간 가정을 봐요. 그 이상은 못 봐요.
+MAGNUS|Som om fargen er blitt sannheten.|마치 색이 진실이 된 것처럼요.
+MARIUS|Ja. Jeg tror det er det som skremmer meg mest.|네. 그게 제일 무서운 것 같아요.
+MAGNUS|Har du noen eksempler, uten navn?|이름 없이 사례를 들어 줄 수 있나요?
+MARIUS|Én familie. Foreldrene mistet inntekt etter en tilbakekreving. Skjemaet har et spørsmål: «Har familien stabil inntekt?» Svaret var nei. Det ga to røde poeng.|한 가정이요. 부모가 환수 때문에 소득을 잃었어요. 서식에 "안정적 소득이 있는가?"라는 질문이 있고 답은 아니요였죠. 빨간 점수 두 점이 나왔어요.
+MAGNUS|Og årsaken?|원인은요?
+MARIUS|Det er ikke et felt for årsak. Bare for tilstand.|원인 칸은 없어요. 상태 칸만 있어요.
+MAGNUS|Bare tilstand.|상태만요.
+MARIUS|Systemet kan ikke skille mellom en forelder som har sluttet å jobbe, og en forelder som har blitt fratatt pengene sine.|시스템은 일을 그만둔 부모와 돈을 빼앗긴 부모를 구분하지 못해요.
+MAGNUS|Det er hele saken i én setning.|그게 사건 전체를 한 문장으로 말한 거예요.
+MARIUS|Du kan ikke sitere meg. Men jeg er glad hvis du bruker den.|저를 인용하실 순 없지만, 쓰신다면 기쁘겠어요.
+MAGNUS|Jeg bruker den uten navn.|이름 없이 쓸게요.
+MAGNUS|Kan jeg spørre om tallene? Hvor mange røde får dere?|숫자를 여쭤봐도 될까요? 빨강이 몇 건이나 나오죠?
+MARIUS|Det kommer an. Men etter at systemet kom, har andelen røde økt fra ti til tjuefem prosent.|상황마다 달라요. 하지만 시스템이 들어온 뒤 빨강 비율이 10%에서 25%로 늘었어요.
+MAGNUS|Og hvem har sett de tallene?|그 숫자를 본 사람은 누구죠?
+MARIUS|Bare lederen. Og leverandøren, antar jeg.|팀장뿐이에요. 그리고 업체도요, 아마도.
+## 장면 C — 선택
+MAGNUS|Hva vil du at jeg skal gjøre med dette?|이걸로 제가 뭘 하길 원하세요?
+MARIUS|Jeg vet ikke. Jeg vil at noen skal sjekke om skjemaet gjør feil. Jeg vil at det skal komme fra noen andre enn meg.|모르겠어요. 서식이 잘못되는지 누가 점검했으면 해요. 저 말고 다른 사람에게서 나오면 좋겠어요.
+MAGNUS|Hvorfor ikke fra deg?|왜 마리우스 씨 쪽에서는 안 되죠?
+MARIUS|Fordi jeg har ei leilighet og ei lån. Og fordi jeg liker jobben, selv om jeg ikke liker det jeg gjør.|아파트와 대출이 있으니까요. 그리고 하는 일이 마음에 안 들어도 이 직업은 좋아서요.
+MAGNUS|Du kan varsle internt.|내부에 신고할 수 있어요.
+MARIUS|Det har jeg gjort. Jeg skrev til lederen. Hun svarte at jeg «bør delta mer i opplæringen».|그렇게 했어요. 팀장에게 썼고, "교육에 더 참여하라"는 답이 왔어요.
+MAGNUS|Det er ikke et svar.|답이 아니네요.
+MARIUS|Nei. Det er en tilsnikelse.|네. 슬쩍 눌러 두는 거죠.
+MAGNUS|Du har lovfestet varslingsrett. Vet du det?|법으로 보장된 내부고발 권리가 있어요. 아시죠?
+MARIUS|Jeg vet. Men jeg vet også hvor mange varslere som har fått beholde jobben.|알아요. 하지만 일자리를 유지한 내부고발자가 몇이나 되는지도 알아요.
+MAGNUS|Få.|드물죠.
+MARIUS|Svært få.|아주 드물죠.
+MAGNUS|Jeg skal snakke med vår jurist. Vi finner en måte som beskytter deg. Enten du er med eller ikke.|저희 변호사와 상의할게요. 마리우스 씨를 보호하는 방법을 찾을 거예요. 참여하든 안 하든요.
+MARIUS|Er det mulig?|가능한가요?
+MAGNUS|Ofte. Ikke alltid.|자주요. 항상은 아니고요.
+MARIUS|Det er ærlig.|솔직하네요.
+MAGNUS|Det er hele jobben.|그게 이 일의 전부예요.
+MARIUS|Takk. Jeg må gå. Nå kommer noen og skal vaske.|고마워요. 가야겠어요. 빨래하러 누가 와요.
+MAGNUS|Marius. Gjør ingenting. Vent på meg.|마리우스. 아무것도 하지 마요. 저를 기다려요.
+MARIUS|Jeg skal ikke. Hvis jeg gjør noe, vil jeg si fra til deg først.|안 할게요. 뭘 하게 되면 먼저 말씀드릴게요.
+MAGNUS|Det er alt jeg ber om.|그게 제가 바라는 전부예요.
+MARIUS|God natt.|안녕히 가세요.
+MAGNUS|God natt.|안녕히 가세요.
+## 장면 D — 토네와 통화
+MAGNUS|Tone, jeg beklager at jeg ringer så sent.|토네, 늦은 시간에 전화해서 미안해요.
+TONE|Det går bra. Jeg satt og leste kontrakter. Fortell.|괜찮아요. 계약서를 읽고 있었어요. 말해 봐요.
+MAGNUS|Jeg har snakket med en saksbehandler i barnevernet. Han har vist meg en slide fra et kurs.|아동보호서비스의 담당자와 이야기했어요. 교육에서 슬라이드 한 장을 보여 줬고요.
+TONE|Har du den?|그거 갖고 있어요?
+MAGNUS|Nei. Jeg har skrevet av hva som står.|아니요. 적힌 내용을 옮겨 적었어요.
+TONE|Bra. Det er tryggere.|좋아요. 그게 더 안전해요.
+MAGNUS|Han er redd for å varsle. Hva skal jeg si til ham?|그는 신고하는 걸 두려워해요. 뭐라고 해 줘야 하죠?
+TONE|At varslerbeskyttelsen finnes, men at den ikke er en rustning. Han bør snakke med en advokat først.|내부고발자 보호가 있지만 갑옷은 아니라고요. 먼저 변호사와 이야기해야 해요.
+MAGNUS|Aune?|아우네요?
+TONE|Ja. Eller en advokat fra Juridisk rådgivning for varslere. De er gratis.|네. 아니면 내부고발자 법률 지원 쪽 변호사요. 무료예요.
+MAGNUS|Og taushetsplikten? Han kan ikke gi oss familieopplysninger.|그리고 비밀유지 의무는요? 가정 정보는 우리에게 줄 수 없어요.
+TONE|Nei. Og det må du aldri be om. Systemkritikk er lov. Enkeltsaker ikke.|네. 그건 절대 요구하면 안 돼요. 제도 비판은 허용되고 개별 사건은 안 돼요.
+MAGNUS|Jeg har ikke bedt om det.|요구하지 않았어요.
+TONE|Bra. Hold deg til mønstre. Skjemaet. Tallene. Kurset.|좋아요. 패턴에 머물러요. 서식, 숫자, 교육이요.
+MAGNUS|Det er det jeg gjør.|그렇게 하고 있어요.
+TONE|Og Magnus. Skriv ikke en eneste setning som kan lede folk til ham.|그리고 마그누스. 그에게 이를 수 있는 문장은 하나도 쓰지 마요.
+MAGNUS|Det skal jeg passe på.|조심하겠습니다.
+TONE|Jeg skal skrive et notat i morgen. Du får det før lunsj.|내일 메모를 쓸게요. 점심 전에 받으실 거예요.
+MAGNUS|Takk. Du er alltid et steg foran.|고마워요. 늘 한 발 앞서 계시네요.
+TONE|Det er betalt for.|그러라고 돈 받는 거죠.
+MAGNUS|God natt, Tone.|잘 자요, 토네.
+TONE|God natt. Og Magnus? Husk å spise.|잘 자요. 그리고 마그누스? 챙겨 먹어요.
+#WORDS
+konvolutt (en)|봉투|konvolutt
+omvei (en)|우회로|omvei
+vaskeri (et)|빨래방|vaskeri
+vilkår (et)|조건|vilkår
+utvikler (en)|개발자|utviklere
+innleid|외부에서 데려온|innleid
+skjema (et)|서식|skjema
+poeng (et)|점수|poeng
+fargekode (en)|색상 코드|fargekode
+avvik (et)|이탈, 차이|Avvik
+begrunnelse (en)|이유서, 근거|begrunnelse
+loggføre|기록하다|loggført
+månedsrapport (en)|월간 보고서|månedsrapport
+gråsone (en)|회색지대|gråsone
+veiledning (en)|지도, 상담|Veiledning
+personalmappe (en)|인사 기록|personalmappen
+skjønn (et)|재량, 판단|skjønn
+sykemelding (en)|병가 진단서|sykemelding
+tilstand (en)|상태|tilstand
+andel (en)|비율|andelen
+tilsnikelse (en)|슬쩍 눌러 두는 일|tilsnikelse
+varsler (en)|내부고발자|varslere
+rustning (en)|갑옷|rustning
+fratatt|빼앗긴|fratatt
+systemkritikk (en)|제도 비판|Systemkritikk
+#GRAMMAR
+### 1. 수량어 `noen / få / mange / mye / lite / litt`
+| 단어 | 뜻 | 쓰임 |
+|---|---|---|
+| **mange** | 많은(셀 수 있는) | `mange kolleger` |
+| **mye** | 많은(셀 수 없는) | `mye tid` |
+| **noen** | 몇몇(복수) | `noen kolleger` |
+| **få** | 적은(셀 수 있는) | `Få. Svært få.` (턴 {T:Svært få}) |
+| **lite** | 적은(셀 수 없는) | `lite penger` |
+| **litt** | 조금 | `litt lyving` |
+- `Det er et problem som mange kjenner til.` 셀 수 있으면 mange/få, 없으면 mye/lite.
+
+### 2. 한정어 `bare / kun / ikke annet enn`
+- `Bare lederen.` (턴 {T:Bare lederen}) — 팀장뿐이다.
+- `Det er **bare** et skjema.` / `**Kun** for ansatte.` (격식체)
+- `Det er ikke annet enn …` — ~에 지나지 않는다. 같은 뜻이지만 문어체.
+- 위치: `bare`는 한정하려는 말 앞에 놓는다.
+
+### 3. `enten … eller / verken … eller`
+- `Man må velge **enten** «ja» **eller** «nei».` (턴 {T:enten «ja» eller «nei»}) — 둘 중 하나.
+- `**Verken** «delvis» **eller** «uklart».` (턴 {T:Verken «delvis»}) — 둘 다 아니다.
+- `enten … eller`는 선택, `verken … eller`는 부정. 동사는 `eller` 뒤에서 도치되지 않고 문장 구조를 따른다.
+
+### 4. 서수와 기간 읽기
+- `første, andre, tredje, fjerde, femte, sjette …` / `tjuende`(20번째).
+- `innen to arbeidsdager`(영업일 이틀 안), `for to år siden`(2년 전).
+- 날짜는 `den fjerde mai`처럼 서수로 읽는다. 연습: `den første januar`, `den tjuende juni`.
+#EXPR
+Ingen leser en bok mens vaskemaskinen går.|세탁기가 도는 동안 책 읽는 사람은 없죠.|비밀 만남 장소의 이유를 설명할 때|vaskemaskinen går
+Det finnes ikke «jeg vet ikke».|"모르겠다"는 선택지가 없어요.|시스템의 경직성을 말할 때|ikke «jeg vet ikke»
+Man velger det svaret som gir en farge man kan forsvare.|방어할 수 있는 색이 나오는 답을 고르게 돼요.|방어적 행정을 설명할 때|en farge man kan forsvare
+Det er en gråsone.|회색지대예요.|윤리적 경계를 말할 때|gråsone
+Hun kjente ikke igjen jobben.|그녀는 더 이상 이 일을 알아보지 못했어요.|직업 정체성이 바뀔 때|kjente igjen jobben
+Fargen er blitt sannheten.|색이 진실이 됐어요.|지표가 판단을 대체할 때|blitt sannheten
+Det er ikke et felt for årsak.|원인 칸이 없어요.|시스템의 맹점을 짚을 때|felt for årsak
+Det er hele saken i én setning.|사건 전체를 한 문장으로 말한 거예요.|핵심을 정리할 때|hele saken i én setning
+Det er en tilsnikelse.|슬쩍 눌러 두는 거예요.|조용한 억압을 말할 때|tilsnikelse
+Ofte. Ikke alltid.|자주요. 항상은 아니고요.|보장할 수 없음을 솔직히 말할 때|Ikke alltid
+Hold deg til mønstre.|패턴에 머물러요.|개별 사건 대신 구조를 쓰라고 할 때|Hold deg til mønstre
+Du er alltid et steg foran.|늘 한 발 앞서 계시네요.|전문가를 칭찬할 때|et steg foran
+Det er betalt for.|그러라고 돈 받는 거죠.|칭찬에 겸손히 답할 때|Det er betalt for
+Husk å spise.|챙겨 먹어요.|걱정을 표현할 때|Husk å spise
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Man må velge enten «ja» eller «nei». Verken «delvis» eller «uklart».`
+2. `Bare lederen. Og leverandøren, antar jeg.`
+3. `Systemet kan ikke skille mellom en forelder som har sluttet å jobbe, og en forelder som har blitt fratatt pengene sine.`
+
+**바꿔 말하기**
+- `enten … eller …` → 3문장.
+- `mange / mye / få / lite` → 각각 1문장.
+#NEXT
+2부 6화 「보호가정」 — 수요일. 한 아이의 시선으로 하루를 따라간다. 아침 식탁, 낯선 학교 가방, 면회 전날 밤. 기자가 아니라 여섯 살 요나스의 눈으로 본 장면이 이어진다.
