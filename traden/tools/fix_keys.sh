@@ -15,8 +15,9 @@ for l in L:
     if l.startswith('#'): sec=l
     if sec in('#WORDS','#EXPR') and l.split('|')[-1]==k: hit=True; continue
     o.append(l)
-if not hit: print("NOT IN WORDS/EXPR:",k)
+if not hit: print("NOT IN WORDS/EXPR (fix placeholder):",k); sys.exit(3)
 open(p,'w',encoding='utf-8').write('\n'.join(o))
 PY
+    [ $? -eq 3 ] && break
   else echo "$out"; break; fi
 done

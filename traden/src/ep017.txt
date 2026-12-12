@@ -1,0 +1,219 @@
+#META
+part: 2부 「Barna」
+num: 2
+title: 센터 방문 (Besøk på senteret)
+cast: 마그누스(MAGNUS) · 힐데 방(HILDE, 아동보호 센터 팀장, 50대) · 마리우스(MARIUS, 29세, 담당 사회복지사) · 접수 직원(RESEPSJONEN) · 샌더(SANDER)
+situation: 목요일. 마그누스는 공식 언론 방문 절차로 아동보호서비스 센터를 찾아 팀장 힐데 방을 만난다. 힐데는 신고 건수, 담당 사건 수, 절차를 숫자로 설명하며 "우리는 아이를 지키는 일을 한다"고 말한다. 볼 가족 사건의 서류에 환수 다툼이 빠져 있다는 질문에 팀장은 방어적이지만 솔직한 부분도 있다. 복도에서 젊은 담당자 마리우스가 눈짓으로 무언가를 전하려 한다.
+goal: ① 일반 주어 `man`과 `en` ② 숫자·비율 표현(`fire tusen`, `tretti prosent`, `hver tredje`) ③ 의향·여력 `orke / ha lyst til / klare` ④ 진행 `være i ferd med å`
+phon: 센터 안은 조용하고 정돈된 어조, 힐데는 숫자를 말할 때 또박또박, 방어할 때 약간 빨라진다. 마리우스는 낮고 빠르게
+culture: 노르웨이 아동보호서비스는 **bekymringsmelding(우려 신고)**을 받으면 정해진 기간 안에 **undersøkelse(조사)**를 시작해야 하고, 보통 3개월 이내에 마친다(턴 {T:Tre måneder}). 직원 한 명당 담당 사건 수가 많아 **saksmengde(업무량)**가 늘 논쟁거리다. 아동보호서비스를 부를 때 일상어로 **«barnevernet»**을 쓴다.
+#TURNS
+## 도입 — 센터 앞 계단
+SANDER|Er du sikker på at du vil gå inn alene?|혼자 들어가시는 게 확실해요?
+MAGNUS|Det er et pressebesøk. Det er avtalt i går. Jeg har fått møte teamlederen.|언론 방문이에요. 어제 약속했어요. 팀장을 만나게 됐어요.
+SANDER|Og de vet hvem du er?|그 사람들은 마그누스 씨가 누군지 알아요?
+MAGNUS|De vet. Og det er derfor de sa ja. Man sier gjerne ja når man tror man kan forklare.|알아요. 그래서 수락한 거죠. 사람들은 설명할 수 있다고 믿을 때 승낙하는 법이에요.
+SANDER|Skal jeg vente utenfor?|밖에서 기다릴까요?
+MAGNUS|Nei. Gå til biblioteket og se på tall. Jeg vil ha kommunale rapporter om meldinger og undersøkelser.|아니요. 도서관에 가서 숫자를 봐요. 신고와 조사에 관한 지자체 보고서가 필요해요.
+SANDER|Hvor mange år tilbake?|몇 년 치요?
+MAGNUS|Ti. Og alle bydeler. Jeg vil se forskjellene.|10년 치. 그리고 모든 구요. 차이를 보고 싶어요.
+SANDER|Det er et stort arbeid.|큰 작업이에요.
+MAGNUS|Det er derfor du får det. Jeg tror du har lyst.|그래서 샌더 씨에게 맡기는 거예요. 하고 싶어 하잖아요.
+SANDER|Jeg har lyst, men jeg orker ikke bli like sliten som deg.|하고 싶긴 한데 마그누스 씨처럼 지치고 싶진 않아요.
+MAGNUS|Det er en klok holdning.|현명한 태도예요.
+SANDER|Ringer du etterpå?|끝나고 전화 주실 거죠?
+MAGNUS|Ja. Jeg er i ferd med å åpne døra.|네. 지금 문을 열고 있어요.
+RESEPSJONEN|God dag. Kan jeg hjelpe deg?|안녕하세요. 도와드릴까요?
+MAGNUS|Magnus Halvorsen. Jeg har avtale med Hilde Vang.|마그누스 할보르센입니다. 힐데 방 씨와 약속이 있어요.
+## 장면 A — 힐데 방의 설명
+HILDE|Velkommen. Sett deg. Jeg har satt frem kaffe og en oversikt.|어서 오세요. 앉으세요. 커피와 현황 자료를 준비했어요.
+MAGNUS|Takk. Kan jeg ta opp samtalen?|감사합니다. 녹음해도 될까요?
+HILDE|Ja. Men jeg vil ikke snakke om enkeltsaker. Bare generelt.|네. 하지만 개별 사건은 말하지 않겠어요. 일반론만요.
+MAGNUS|Det forstår jeg. Fortell meg først hvordan et vanlig forløp ser ut.|이해합니다. 먼저 일반적인 흐름을 알려 주세요.
+HILDE|Det begynner med en bekymringsmelding. Den kan komme fra naboer, skole, lege, politi.|우려 신고에서 시작합니다. 이웃, 학교, 의사, 경찰에게서 올 수 있어요.
+MAGNUS|Hvor mange meldinger får dere?|신고를 얼마나 받나요?
+HILDE|I vårt område omtrent fire tusen i året. Det er mer enn for ti år siden.|우리 구역에서 연간 약 4천 건이에요. 10년 전보다 늘었어요.
+HILDE|Fordi folk er blitt flinkere til å melde. Og fordi samfunnet har blitt mer skjerpet.|사람들이 신고를 더 잘하게 됐고, 사회가 더 예민해졌기 때문이에요.
+MAGNUS|Hva skjer med en melding?|신고가 들어오면 어떻게 되나요?
+HILDE|Innen en uke avgjør vi om vi åpner en undersøkelse. Vi åpner ca. hver tredje.|일주일 안에 조사를 열지 결정해요. 대략 세 건 중 한 건을 열어요.
+MAGNUS|Hver tredje. Og resten?|세 건 중 한 건이요. 나머지는요?
+HILDE|Avvises, eller vi gir veiledning. Det er alltid en faglig vurdering.|기각하거나 상담을 제공해요. 언제나 전문적 판단이에요.
+MAGNUS|Hvor lang tid har dere på en undersøkelse?|조사에는 시간이 얼마나 있나요?
+HILDE|Tre måneder. I særlige tilfeller seks.|3개월이에요. 특별한 경우엔 6개월이고요.
+MAGNUS|Og hvor mange saker har hver saksbehandler?|그리고 담당자 한 명당 사건이 몇 건이죠?
+HILDE|Det varierer. Mange har tjuefem til tretti.|다양해요. 많은 사람이 25~30건이에요.
+HILDE|Det er for mye. Men jeg sier det ikke til politikerne, for da lover de penger, og så får vi ikke dem.|너무 많죠. 하지만 정치인한테는 말하지 않아요. 그러면 돈을 약속하고 결국 안 주니까요.
+MAGNUS|Hvor mange av de som har en undersøkelse, ender med tiltak?|조사를 받은 가정 중 몇 건이 조치로 이어지나요?
+HILDE|Omtrent femti prosent. De fleste er hjelpetiltak, som økonomisk støtte eller besøksvenn.|약 50퍼센트예요. 대부분이 경제적 지원이나 방문 도우미 같은 지원 조치예요.
+MAGNUS|Og omsorgsovertakelse?|그리고 양육권 인수는요?
+HILDE|Veldig få. Under én prosent. Men det er de sakene som blir synlige.|아주 적어요. 1퍼센트 미만이에요. 하지만 눈에 띄는 건 그런 사건이죠.
+MAGNUS|Hva er «akuttvedtak»?|"긴급 결정"이 뭔가요?
+HILDE|Når barnet er i umiddelbar fare. Man kan ikke vente på en domstol.|아이가 즉각적 위험에 처했을 때예요. 재판을 기다릴 수 없어요.
+MAGNUS|Hører økonomi med?|경제 상황도 포함되나요?
+HILDE|Ja. Men fattigdom alene er aldri grunn til flytting. Det er lovfestet.|네. 하지만 가난만으로는 결코 이주 사유가 되지 않아요. 법으로 정해져 있죠.
+MAGNUS|Så hvordan skiller man mellom fattigdom og omsorgssvikt?|그럼 가난과 돌봄 실패를 어떻게 구분하죠?
+HILDE|Det er det vanskeligste vi gjør. Man må se hva som er årsaken og hva som er virkningen.|저희가 하는 일 중 가장 어려운 부분이에요. 원인과 결과를 봐야 해요.
+MAGNUS|Og hvis årsaken er en tilbakekreving?|그런데 원인이 환수라면요?
+HILDE|Da skal det stå i vurderingen. Hvis det gjør det, vil jeg se det.|그럼 평가서에 있어야 해요. 있다면 제가 확인하겠죠.
+MAGNUS|Jeg tror det ikke står der.|거기엔 없다고 생각해요.
+HILDE|Det kan jeg ikke kommentere.|그건 논평할 수 없어요.
+## 장면 B — 서류의 구멍
+MAGNUS|Jeg skal spørre hypotetisk. Hvis et barn flyttes og foreldrenes økonomi kollapset på grunn av et forvaltningsvedtak, må barneverntjenesten undersøke det vedtaket?|가정적으로 묻겠습니다. 행정 결정으로 부모의 경제가 무너져 아이가 옮겨졌다면, 아동보호서비스는 그 결정을 조사해야 하나요?
+HILDE|Vi vurderer forholdene i hjemmet. Vi vurderer ikke andre etaters vedtak.|우리는 가정의 상황을 평가해요. 다른 기관의 결정을 평가하지는 않아요.
+MAGNUS|Men dere må forstå årsaken.|하지만 원인을 이해해야 하잖아요.
+HILDE|Vi forstår, men vi kan ikke kreve at vi får innsyn i en annen etats saksbehandling.|이해해요. 하지만 다른 기관의 사건 처리를 열람하라고 요구할 수는 없어요.
+MAGNUS|Hvorfor ikke?|왜요?
+HILDE|Taushetsplikt går begge veier. Og ingen har laget en rutine for det.|비밀유지 의무가 양방향이니까요. 그리고 그 일을 위한 절차를 만든 사람이 없어요.
+MAGNUS|Så to etater kan hver for seg følge reglene, og likevel kan en familie falle mellom dem?|그러니까 두 기관이 각자 규칙을 지켜도 가족이 그 틈새로 떨어질 수 있다는 거죠?
+HILDE|Det kan skje.|그럴 수 있어요.
+MAGNUS|Har det skjedd?|그런 일이 있었나요?
+HILDE|Jeg har ikke tall.|숫자는 없어요.
+MAGNUS|Finnes det noen som har tallene?|숫자를 가진 사람이 있나요?
+HILDE|Ikke så langt jeg vet. Ingen har bedt om dem.|제가 아는 한 없어요. 아무도 요청하지 않았으니까요.
+MAGNUS|Hvis jeg ber om det, hva skjer?|제가 요청하면 어떻게 되나요?
+HILDE|Da må vi gå gjennom saker manuelt. Det tar tid, og vi har ikke tid.|수작업으로 사건을 훑어야 해요. 시간이 걸리는데 우린 시간이 없어요.
+MAGNUS|Orker dere det?|감당하실 수 있겠어요?
+HILDE|Jeg orker ikke alt, men jeg orker dette. Hvis det er riktig, vil jeg vite det.|전부 감당하진 못해도 이건 감당해요. 사실이라면 알고 싶어요.
+HILDE|Ja. Jeg har vært her i tjuetre år. Jeg vil ikke avslutte med å ha tatt barn på feil grunnlag.|네. 이곳에서 23년 일했어요. 잘못된 근거로 아이를 데려간 사람으로 끝나고 싶지 않아요.
+MAGNUS|Jeg skriver det du sier, med ditt navn. Hvis du godkjenner.|말씀하신 걸 이름과 함께 쓰겠습니다. 승인하신다면요.
+HILDE|La meg tenke på det.|생각해 볼게요.
+MAGNUS|Hvem opplærer saksbehandlerne i hvordan de skal vurdere «omsorgssvikt»?|"돌봄 실패"를 어떻게 판단하는지는 누가 교육하나요?
+HILDE|Det er internt, men også noen eksterne kurs. Vi har en rammeavtale med en leverandør.|내부 교육도 있고 외부 과정도 있어요. 한 업체와 기본 계약을 맺고 있어요.
+MAGNUS|Hvilken leverandør?|어느 업체요?
+HILDE|Det er ikke jeg som bestemmer. Det står i kommunens avtale.|제가 결정하는 게 아니에요. 지자체 계약서에 있어요.
+MAGNUS|Husker du navnet?|이름 기억나세요?
+HILDE|Jeg tror det var et konsulentfirma med et navn av typen «Utvikling og noe». Jeg kan sjekke.|"개발 어쩌고" 같은 이름의 컨설팅 회사였던 것 같아요. 확인해 볼 수 있어요.
+MAGNUS|Det ville jeg satt pris på.|그러면 감사하겠습니다.
+HILDE|Jeg sender deg en e-post.|이메일 보낼게요.
+MAGNUS|Takk. Det var alt for nå. Jeg vil gjerne gå rundt og se.|감사합니다. 지금은 그게 다예요. 둘러보고 싶은데요.
+HILDE|Bare ikke ta bilder av skjermer. Resten går bra.|화면 사진만 찍지 마세요. 나머지는 괜찮아요.
+MAGNUS|Jeg tar ingen bilder. Jeg ser og lytter.|사진은 안 찍어요. 보고 들을게요.
+HILDE|Det er det beste du kan gjøre.|그게 가장 좋은 방법이죠.
+MAGNUS|Det finnes ingen enkel versjon av dette, ikke sant?|이건 단순한 버전이 없죠?
+HILDE|Nei. Det finnes ingen enkel versjon. Bare en lang.|없어요. 긴 버전만 있죠.
+## 장면 C — 사무실을 둘러보다
+MARIUS|Unnskyld. Er du journalisten?|실례합니다. 기자님이세요?
+MAGNUS|Ja. Magnus. Og du?|네. 마그누스예요. 그쪽은요?
+MARIUS|Marius. Jeg er saksbehandler her.|마리우스입니다. 여기 담당자예요.
+MAGNUS|Hyggelig. Hvor lenge har du jobbet her?|반갑습니다. 여기서 얼마나 일했어요?
+MARIUS|To år. Jeg er 29.|2년이요. 스물아홉이에요.
+MARIUS|Jeg elsker den. Og jeg er redd for den.|좋아해요. 그리고 무섭기도 해요.
+MAGNUS|Det er en usedvanlig ærlig setning.|아주 솔직한 말이네요.
+MARIUS|Hvem har du snakket med hittil?|지금까지 누구와 이야기하셨어요?
+MAGNUS|Hilde. Og jeg har møtt en familie, utenfor.|힐데요. 그리고 센터 밖에서 한 가족을 만났어요.
+MARIUS|Vold?|볼이요?
+MAGNUS|Jeg kan ikke bekrefte navn.|이름은 확인해 드릴 수 없어요.
+MARIUS|Jeg skjønner. Jeg spør ikke. Men jeg vil si at jeg leste artiklene dine.|알겠어요. 묻지 않을게요. 하지만 기사를 읽었다는 말은 하고 싶어요.
+MAGNUS|Hva tenkte du?|어떻게 생각하셨어요?
+MARIUS|At jeg har sett det samme. Men jeg hadde ikke ord for det.|저도 같은 걸 봤다고요. 하지만 그걸 표현할 말이 없었어요.
+MAGNUS|Hva har du sett?|뭘 보셨어요?
+MARIUS|Ikke her. Ikke nå.|여기선 안 돼요. 지금은 안 돼요.
+MAGNUS|Når passer det?|언제가 괜찮을까요?
+MARIUS|Jeg legger igjen en melding i bokhandelen på hjørnet. Under «Magnus H.»|모퉁이 서점에 메모를 남길게요. "Magnus H." 이름 아래에요.
+MAGNUS|Det er ... litt filmatisk.|좀… 영화 같네요.
+MARIUS|Jeg har sett for mange serier. Men jeg tør ikke bruke e-post.|드라마를 너무 많이 봤죠. 하지만 이메일은 못 쓰겠어요.
+MAGNUS|Det forstår jeg.|이해해요.
+MARIUS|Jeg må gå. Jeg har et hjemmebesøk om ti minutter.|가야 해요. 10분 뒤에 가정 방문이 있어요.
+MAGNUS|Lykke til.|행운을 빌어요.
+MARIUS|Takk. Det trenger jeg.|고마워요. 필요해요.
+MAGNUS|Takk for at du tør.|용기를 내 줘서 고마워요.
+MARIUS|Jeg tør ikke. Men jeg gjør det likevel.|용기 없어요. 그래도 하는 거죠.
+## 장면 D — 거리와 도서관
+MAGNUS|Sander? Jeg er ute. Hvor er du?|샌더? 나왔어요. 어디예요?
+SANDER|På biblioteket. Jeg har funnet tre rapporter. Vil du høre?|도서관이에요. 보고서 세 개를 찾았어요. 들을래요?
+MAGNUS|Ja. Ta det viktigste først.|네. 중요한 것부터요.
+SANDER|I fjor fikk kommunene til sammen over sytti tusen meldinger. Det er ti prosent mer enn året før.|작년에 지자체들이 합쳐서 7만 건 넘는 신고를 받았어요. 전년보다 10퍼센트 많아요.
+MAGNUS|Og undersøkelsene?|조사는요?
+SANDER|Rundt tjuesju tusen. Omtrent hver tredje melding, akkurat som Hilde sa.|약 2만 7천 건이요. 힐데 말대로 세 건 중 한 건이에요.
+MAGNUS|Og forskjellene mellom bydelene?|구별 차이는요?
+SANDER|Det er det rare. En bydel har dobbelt så mange undersøkelser per tusen barn som en annen. Med lik befolkning og økonomi.|이상한 부분이 그거예요. 한 구는 다른 구보다 아이 천 명당 조사 건수가 두 배예요. 인구와 경제 수준이 비슷한데도요.
+MAGNUS|Det er ikke et tilfeldig tall.|우연한 숫자가 아니에요.
+SANDER|Nei. Det må være praksis. Eller opplæring.|아니죠. 관행이거나 교육 때문이에요.
+MAGNUS|Opplæring. Det var ordet jeg trengte.|교육. 제가 찾던 단어예요.
+SANDER|Hvorfor?|왜요?
+MAGNUS|Hilde sa at det er en rammeavtale med et konsulentfirma. Navnet er noe med «Utvikling».|힐데가 컨설팅 회사와 기본 계약이 있다고 했어요. 이름은 "개발"이 들어가요.
+SANDER|«Utvikling og noe». Kan det være ... L og P?|"개발 어쩌고". 혹시… L 앤드 P?
+MAGNUS|Det vet jeg ikke. Vi kan ikke gjette.|몰라요. 추측하면 안 돼요.
+SANDER|Men vi kan lete.|하지만 찾아볼 수는 있죠.
+MAGNUS|Ja. Lete er lov. Gjette er ikke.|네. 찾는 건 되고 추측은 안 돼요.
+SANDER|Kan det være tilfeldig at forskjellene følger kommunegrensene?|구별 차이가 지자체 경계를 따라가는 게 우연일 수 있어요?
+MAGNUS|Det er en av tingene vi skal finne ut.|그걸 우리가 알아내야 할 것 중 하나예요.
+SANDER|Bra. Jeg elsker tall som ikke stemmer.|좋아요. 저는 맞지 않는 숫자가 좋아요.
+SANDER|Skal jeg ta kommuneavtalene?|지자체 계약서를 맡을까요?
+MAGNUS|Ja. Og jeg tar bokhandelen på hjørnet.|네. 저는 모퉁이 서점을 맡을게요.
+SANDER|Bokhandelen?|서점이요?
+MAGNUS|En lang historie. Jeg forteller den i morgen.|긴 이야기예요. 내일 말해 줄게요.
+#WORDS
+pressebesøk (et)|언론 방문|pressebesøk
+bydel (en)|구(區)|bydeler
+forskjell (en)|차이|forskjellene
+orke|감당하다, 힘이 있다|orker
+bekymringsmelding (en)|우려 신고|bekymringsmelding
+forløp (et)|흐름, 경과|forløp
+skjerpet|예민해진, 엄격해진|skjerpet
+avvise|기각하다, 거부하다|Avvises
+veiledning (en)|상담, 안내|veiledning
+hjelpetiltak (et)|지원 조치|hjelpetiltak
+omsorgsovertakelse (en)|양육권 인수|omsorgsovertakelse
+umiddelbar|즉각적인|umiddelbar
+omsorgssvikt (en)|돌봄 실패(방임)|omsorgssvikt
+årsak (en)|원인|årsaken
+virkning (en)|영향, 결과|virkningen
+forvaltningsvedtak (et)|행정 결정|forvaltningsvedtak
+taushetsplikt (en)|비밀유지 의무|Taushetsplikt
+rammeavtale (en)|기본 계약|rammeavtale
+leverandør (en)|공급업체|leverandør
+usedvanlig|보기 드문|usedvanlig
+hjemmebesøk (et)|가정 방문|hjemmebesøk
+bokhandel (en)|서점|bokhandelen
+filmatisk|영화 같은|filmatisk
+befolkning (en)|인구|befolkning
+opplæring (en)|교육, 훈련|opplæring
+manuelt|수작업으로|manuelt
+#GRAMMAR
+### 1. 일반 주어 `man`과 `en`
+- `**Man** sier gjerne ja når **man** tror **man** kan forklare.` (턴 {T:Man sier gjerne ja}) — 사람들은 설명할 수 있다고 믿을 때 승낙하는 법이다.
+- `man`은 "일반적인 사람", 구어에서 목적어일 때는 `en`도 쓴다: `Det gjør **en** trist.`
+- `man`은 영어의 one/you와 같아 설명·일반론에 두루 쓴다.
+
+### 2. 숫자·비율 표현
+- `fire tusen`(4천), `sytti tusen`(7만), `ti prosent`(10%), `omtrent femti prosent`(약 50%).
+- `hver tredje`(세 번째마다, 세 건 중 하나): `Vi åpner ca. **hver tredje**.` (턴 {T:hver tredje})
+- `dobbelt så mange … som`(두 배): `En bydel har **dobbelt så mange** undersøkelser som en annen.` (턴 {T:dobbelt så mange})
+- 연습: `en av ti`, `to av tre`, `halvparten`.
+
+### 3. 의향·여력 동사 `orke / ha lyst til / klare`
+| 동사 | 뜻 | 예 |
+|---|---|---|
+| **orke** | 체력·기운이 있다 | `Jeg orker ikke bli like sliten.` (턴 {T:orker ikke bli like sliten}) |
+| **ha lyst til** | ~하고 싶다 | `Jeg har lyst.` (턴 {T:Jeg har lyst, men}) |
+| **klare** | 해내다 | `Vi klarte oss.` |
+- 부정과 함께 자주 쓴다: `Jeg orker ikke mer.` (더는 못 하겠다)
+
+### 4. 진행 `være i ferd med å`
+- `Jeg **er i ferd med å** åpne døra.` (턴 {T:er i ferd med å åpne døra}) — 막 문을 열려는 참이다.
+- 일이 곧 일어나거나 진행되는 중임을 나타낸다. `Han er i ferd med å sovne.` / `De er i ferd med å bli ferdige.`
+#EXPR
+Man sier gjerne ja når man tror man kan forklare.|설명할 수 있다고 믿을 때 승낙하는 법이에요.|인터뷰를 수락한 이유를 짐작할 때|Man sier gjerne ja
+Det er en klok holdning.|현명한 태도예요.|동료의 조심성을 인정할 때|klok holdning
+Jeg er i ferd med å åpne døra.|지금 문을 열려는 참이에요.|막 시작하려는 순간|i ferd med å åpne døra
+Det er mer enn for ti år siden.|10년 전보다 늘었어요.|변화를 숫자로 말할 때|mer enn for ti år siden
+Det kan skje.|그럴 수 있어요.|가능성을 인정할 때|Det kan skje
+Jeg har ikke tall.|숫자는 없어요.|통계가 없음을 인정할 때|Jeg har ikke tall
+La meg tenke på det.|생각해 볼게요.|결정을 미룰 때|La meg tenke på det
+Det finnes ingen enkel versjon.|단순한 버전은 없어요.|복잡한 사안을 요약할 때|ingen enkel versjon
+Jeg elsker den. Og jeg er redd for den.|좋아해요. 그리고 무섭기도 해요.|양가감정을 말할 때|Og jeg er redd for den
+Jeg tør ikke. Men jeg gjør det likevel.|용기 없어요. 그래도 하는 거예요.|두려움 속에서도 행동할 때|gjør det likevel
+Lete er lov. Gjette er ikke.|찾는 건 되고 추측은 안 돼요.|취재 원칙을 말할 때|Gjette er ikke
+Ta det viktigste først.|중요한 것부터 말해요.|보고를 재촉할 때|det viktigste først
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Man sier gjerne ja når man tror man kan forklare.`
+2. `Vi åpner omtrent hver tredje. Under én prosent ender med omsorgsovertakelse.`
+3. `Jeg er i ferd med å åpne døra.`
+
+**바꿔 말하기**
+- `man + 동사` 일반 진술 → 3문장.
+- `hver + 서수` → 3문장 (hver andre, hver tredje, hver fjerde).
+#NEXT
+2부 3화 「개입 결정」 — 금요일. 아동복지위원회의 심리 날. 마그누스는 문 밖에서 위원장과 짧게 대화하고, 볼 부부의 결과를 기다린다. 임시 배치 6주, 주 2회 면회. 첫 면회는 낯설고 어색하다.
