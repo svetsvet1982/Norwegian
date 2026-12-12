@@ -1,0 +1,187 @@
+#META
+part: 8부 「Vindmøllene」
+num: 8
+title: 딜레마 (Dilemmaet)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 샌더(SANDER) · 엘레 리스텐(ELLE RISTEN) · 에밀리(EMILIE)
+situation: 마그누스의 글이 막힌다. 기후 목표와 원주민 권리, 둘 다 옳은데 한쪽에 서면 다른 쪽을 배신하는 기분이다. 인게르는 «편을 들라»가 아니라 «기준을 밝혀라»고 말한다. 엘레는 «판결이 이미 기준을 정했다»고 상기시킨다. 마그누스는 초안을 지우고 새 서두를 쓴다.
+goal: ① 딜레마·기준 어휘 ② 입장을 정리하는 표현 ③ 접속법적 가정 ④ 글쓰기의 기준
+phon: 고뇌하다 정리해 가는 어조
+culture: 노르웨이 언론은 **Vær Varsom-plakaten**과 **redaktørplakaten**에 따라 편집 독립을 지킨다. 보도는 «편들기»가 아니라 «사실과 기준의 제시»여야 한다는 합의가 강하다(턴 {T:Skriv enkelt}).
+#TURNS
+## 도입 — 빈 화면
+INGER|Hvor er teksten?|글은요?
+MAGNUS|Her.|여기요.
+INGER|Det står bare én linje.|한 줄뿐이네요.
+MAGNUS|Den er ikke god.|좋지 않아요.
+INGER|Les den.|읽어 봐요.
+MAGNUS|«Det er ikke lett å vite hvem som har rett.»|"누가 옳은지 알기 쉽지 않다."
+INGER|Det er en unnskyldning.|변명이네요.
+MAGNUS|Det er sant.|사실이잖아요.
+INGER|Sant. Men ikke en åpning.|사실이죠. 하지만 서두는 아니에요.
+MAGNUS|Jeg har skrevet åtte åpninger. Slettet åtte.|서두를 여덟 개 썼어요. 여덟 개 지웠고요.
+INGER|Hva var galt?|뭐가 문제였죠?
+MAGNUS|De tok parti.|한쪽 편을 들었어요.
+INGER|Hvilket?|어느 쪽요?
+MAGNUS|Begge.|양쪽 다요.
+INGER|Det er et problem.|문제네요.
+MAGNUS|Ja.|네.
+## 장면 A — 기준
+INGER|Du tror at du må ta parti.|편을 들어야 한다고 생각하죠.
+MAGNUS|Ja.|네.
+INGER|Du må ikke.|아니에요.
+MAGNUS|Hva må jeg?|그럼 뭘 해야 하죠?
+INGER|Du må si hvilket mål du bruker.|어떤 기준을 쓰는지 말해야 해요.
+MAGNUS|Mål?|기준요?
+INGER|Hva er det du måler dem opp mot?|무엇에 비추어 그들을 재는 거죠?
+MAGNUS|Klimaet. Rettighetene.|기후요. 권리요.
+INGER|Det er to ting. Hva er felles?|두 가지네요. 공통점이 뭐죠?
+MAGNUS|Loven.|법이에요.
+INGER|Du trenger ikke å mene hvem som har mest rett.|누가 더 옳은지 의견을 낼 필요 없어요.
+MAGNUS|Nei?|아니요?
+INGER|Du trenger å vise hva loven sier. Og hva som er gjort.|법이 뭐라 하는지, 무엇이 이행됐는지 보여 주면 돼요.
+MAGNUS|Det er et mål.|기준이네요.
+INGER|Det er det eneste vi har.|우리가 가진 유일한 기준이죠.
+MAGNUS|Men er ikke det en snever måte å se det på?|하지만 너무 좁은 시각 아닌가요?
+INGER|Det er en ærlig måte.|솔직한 시각이에요.
+MAGNUS|Hva med klimaet?|기후는요?
+INGER|Det er et mål, ja. Et politisk mål.|목표 맞죠. 정치적 목표요.
+MAGNUS|Men ikke en dom.|하지만 판결은 아니고요.
+INGER|Men ikke en dom.|판결은 아니에요.
+MAGNUS|Og derfor teller dommen mer.|그래서 판결이 더 무게 있고요.
+INGER|I vår sammenheng. Ja.|우리 맥락에서는요. 네.
+MAGNUS|Det er en klargjøring.|정리가 되네요.
+INGER|Takk.|고마워요.
+MAGNUS|Det er et mål jeg kan skrive ut fra.|그 기준으로 쓸 수 있어요.
+INGER|Gjør det.|하세요.
+MAGNUS|Og jeg vil skrive om kostnadene også.|그리고 비용에 대해서도 쓰고 싶어요.
+INGER|Hvilke?|어떤 비용요?
+MAGNUS|Dem for energi. Dem for liv.|에너지의 비용. 삶의 비용요.
+INGER|Begge.|둘 다요.
+MAGNUS|Begge.|둘 다요.
+## 장면 B — 엘레
+ELLE RISTEN|Hei, Magnus.|안녕하세요, 마그누스.
+MAGNUS|Hei, Elle Risten. Er det greit at jeg ringer?|안녕하세요, 엘레 리스텐. 전화해도 괜찮아요?
+ELLE RISTEN|Alltid.|언제든요.
+MAGNUS|Jeg sitter fast.|막혔어요.
+ELLE RISTEN|Med hva?|뭐가요?
+MAGNUS|Med hvordan jeg skal skrive det.|어떻게 써야 할지요.
+ELLE RISTEN|Si det til meg først.|저한테 먼저 말해 봐요.
+MAGNUS|Hva?|뭘요?
+ELLE RISTEN|Hva er det som er vanskelig?|뭐가 어려워요?
+MAGNUS|At de ikke er skurker.|그들이 악당이 아니라는 거요.
+ELLE RISTEN|Hvem?|누구요?
+MAGNUS|Selskapet. De sa mye fornuftig.|회사요. 합리적인 말을 많이 했어요.
+ELLE RISTEN|Det gjør de ofte.|그들은 자주 그래요.
+MAGNUS|Er det noe galt i det?|그게 잘못인가요?
+ELLE RISTEN|Nei. Men det er ikke hele sannheten.|아니요. 하지만 전체 진실은 아니에요.
+MAGNUS|Hva er hele sannheten?|전체 진실이 뭐죠?
+ELLE RISTEN|At klima og rett ikke må stå mot hverandre.|기후와 권리가 서로 맞서면 안 된다는 거예요.
+MAGNUS|Men det gjør det.|하지만 맞서고 있어요.
+ELLE RISTEN|Fordi noen har valgt å la dem gjøre det.|누군가 맞서게 두기로 했으니까요.
+MAGNUS|Hvem?|누구요?
+ELLE RISTEN|Dem som kunne planlagt annerledes.|다르게 계획할 수 있었던 사람들요.
+MAGNUS|Staten.|국가요.
+ELLE RISTEN|Og dem som rådgir staten.|그리고 국가에 자문하는 사람들요.
+MAGNUS|L.P.|L.P.
+ELLE RISTEN|Jeg sa ikke det.|그렇게 말하진 않았어요.
+MAGNUS|Du sa «dem som rådgir».|"자문하는 사람들"이라고 했어요.
+ELLE RISTEN|Ja. Og jeg står ved det.|네. 그리고 그 말을 유지해요.
+MAGNUS|Takk.|고마워요.
+ELLE RISTEN|Skriv enkelt. Skriv ikke for mye.|단순하게 쓰세요. 너무 많이 쓰지 말고요.
+MAGNUS|Hvorfor?|왜요?
+ELLE RISTEN|Fordi sannheten ikke trenger pynt.|진실에는 꾸밈이 필요 없으니까요.
+## 장면 C — 새 서두
+SANDER|Du ser lettet ut.|마음이 놓인 얼굴이네요.
+MAGNUS|Jeg har en åpning.|서두가 생겼어요.
+SANDER|Les.|읽어요.
+MAGNUS|«For tre år og to måneder siden sa Norges høyeste domstol at vindmøllene i Skarvåsen ikke hadde lovlig tillatelse. De står fortsatt.»|"3년 2개월 전 노르웨이 최고 법원은 스카르보센 풍력 터빈에 적법한 허가가 없다고 판결했다. 터빈은 여전히 서 있다."
+SANDER|Det er bra.|좋네요.
+MAGNUS|Er det?|그래요?
+SANDER|Det er faktisk. Og kort.|사실이고, 짧아요.
+MAGNUS|Det var Ingers regel.|인게르의 규칙이에요.
+SANDER|Lang er ofte løgn.|"긴 건 종종 거짓"이죠.
+MAGNUS|Hun sa det.|그녀가 그랬죠.
+SANDER|Jeg elsker den regelen.|그 규칙을 좋아해요.
+MAGNUS|Hva er andre avsnitt?|두 번째 문단은요?
+SANDER|Selskapets tall. Tolv hundre gigawattimer.|회사의 수치요. 1,200기가와트시.
+MAGNUS|Og tredje?|세 번째는요?
+SANDER|Ante og Inga. Med navn.|안테와 잉가. 이름과 함께요.
+MAGNUS|Fjerde?|네 번째는요?
+SANDER|Det du fant i bunnteksten.|바닥글에서 찾은 것요.
+MAGNUS|L.P.|L.P.
+SANDER|Med «kanskje».|"어쩌면"을 붙여서요.
+MAGNUS|Ikke ennå.|아직은요.
+SANDER|Ikke i denne saken.|이 기사에선 안 돼요.
+MAGNUS|Men i neste.|하지만 다음 기사에서는요.
+SANDER|Ja.|네.
+MAGNUS|Du er blitt god.|훌륭해졌네요.
+SANDER|Jeg har lært av deg.|당신한테 배웠어요.
+MAGNUS|Slutt.|그만해요.
+## 장면 D — 밤
+EMILIE|Pappa, har du skrevet noe?|아빠, 뭐 썼어?
+MAGNUS|Ja. En åpning.|응. 서두를.
+EMILIE|Les den.|읽어 줘.
+MAGNUS|«For tre år og to måneder siden…»|"3년 2개월 전..."
+EMILIE|Det er bra.|좋네.
+MAGNUS|Synes du?|그렇게 생각해?
+EMILIE|Det er det du vet. Ikke det du mener.|아빠가 아는 거잖아. 아빠가 생각하는 게 아니라.
+MAGNUS|Hvorfor betyr det noe?|그게 왜 중요해?
+EMILIE|Fordi da kan ingen si at du tar parti.|그러면 아무도 아빠가 편든다고 못 하니까.
+MAGNUS|Og du?|너는?
+EMILIE|Jeg mener noe.|난 의견이 있어.
+MAGNUS|Hva?|뭔데?
+EMILIE|At møllene bør fjernes.|터빈은 철거해야 한다고.
+MAGNUS|Hvorfor?|왜?
+EMILIE|Fordi retten sa det.|법원이 그랬으니까.
+MAGNUS|Det er et godt argument.|좋은 논거네.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+MAGNUS|Det er jeg glad for.|기쁘다.
+EMILIE|Jeg vil gå i toget.|나 행진에 갈래.
+MAGNUS|Hvilket tog?|무슨 행진?
+EMILIE|Det på lørdag.|토요일에 있는 거.
+MAGNUS|Hvem sa det?|누가 그래?
+EMILIE|Sofie. Og noen fra skolen.|소피랑 학교 애들.
+MAGNUS|Vi snakker om det i morgen.|내일 얘기하자.
+EMILIE|Greit.|알았어.
+#WORDS
+mål (et)|기준, 목표|mål
+parti (et)|편|parti
+klargjøring (en)|정리, 명확화|klargjøring
+sammenheng (en)|맥락|sammenheng
+snever|좁은|snever
+kostnad (en)|비용|kostnadene
+pynt (en)|꾸밈|pynt
+skurk (en)|악당|skurker
+fornuftig|합리적인|fornuftig
+domstol (en)|법원|domstol
+åpning (en)|서두|åpning
+avsnitt (et)|문단|avsnitt
+tog (et)|행진, 기차|toget
+#GRAMMAR
+### 1. 접속사 `fordi / siden`
+- `Fordi sannheten ikke trenger pynt.` (턴 {T:Fordi sannheten ikke trenger pynt}) — 이유 `fordi`.
+- `Fordi noen har valgt å la dem gjøre det.` — 이유절.
+
+### 2. `kunne + 완료`
+- `Dem som kunne planlagt annerledes.` (턴 {T:kunne planlagt annerledes}) — ~할 수 있었던.
+
+### 3. 명령·조언
+- `Skriv enkelt.` (턴 {T:Skriv enkelt}) — 부사로 방식.
+#EXPR
+Du trenger ikke å mene hvem som har mest rett.|누가 더 옳은지 의견 낼 필요 없어요.|보도의 기준을 말할 때|mene hvem som har mest rett
+Sannheten ikke trenger pynt.|진실에는 꾸밈이 필요 없어요.|문체를 말할 때|ikke trenger pynt
+Jeg står ved det.|그 말을 유지해요.|발언을 지킬 때|står ved det
+De står fortsatt.|여전히 서 있어요.|현실과 판결의 모순|står fortsatt
+Jeg sitter fast.|막혔어요.|글이 막힐 때|sitter fast
+Vi snakker om det i morgen.|내일 얘기하자.|대화를 미룰 때|snakker om det i morgen
+Det er ærlig.|솔직해요.|평가할 때|ærlig
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er det du vet. Ikke det du mener.`
+2. `Jeg sitter fast.`
+3. `Sannheten trenger ikke pynt.`
+
+**바꿔 말하기**
+- `Fordi X.` → 이유 3문장.
+#NEXT
+8부 9화 「에밀리」 — 딸이 시위에 참여한다. 토요일 행진에 가고 싶다는 에밀리와 마그누스의 첫 진짜 충돌. 노라가 중재한다.

@@ -188,3 +188,14 @@
 - ep103: 12/4 밤 Trine가 공공 보행로에서 촬영; 컨테이너 MSKU 763542 = 96화 서류와 한 자리 다르던 번호. Jon Erik 아버지 «Vær forsiktig» 전화. Sander 병가.
 - ep104: Tormod 내부 조사 위기, Øyvind 3원칙, Roar 동료 «1층의 누군가»; Bjarne가 Sander에게 «Magnus Halvorsen» 언급 → Sander 5일 남음.
 - ep105: 자금흐름 Havnelogistikk→Nordhavn Frakt→Kyros Holding(키프로스)→Nordre Kapital(룩셈부르크, 4부 연결), 연 4~6백만. 아버지 Harald(이름만 이사; 실제 결정자 Bjarne). 감정가 Marianne Bø: 위조 단정 불가, 유사성 비정상. Inger: 일요일 1차 보도 «Papirene er alltid riktige». Sander 철수.
+
+## ep106–114 (8부 1–9화) — 가상 지명 Skarvåsen(풍력 54기, 130m)
+- ep106: 북쪽 출장(마티아스 동행). 안테(목동)·잉가·(잉가의 어머니 비르가 82). 판결 후 3년 2개월 터빈 그대로. 원칙: 초대받지 않고 사진 안 찍음, 아이 사진 금지.
+- ep107: 판결문 낭독(«Konsesjonen er ugyldig…»), 사촌 미켈(24)—일부 목동은 보상·자문 계약 수령(이름 비공개). 부처 국장 Trond Hovde «snart», «ny vurdering». 시간표: 1년 «prosess», 2년 «dialog», 3년 «ny vurdering».
+- ep108: 변호사 Elle Risten Utsi(트롬쇠; 아이 12·15살) «Domstolene har ikke et politi», FN 위원회 진정. 부처 편지 바닥글 «L.P.» = Lindeberg & Partnere 단서.
+- ep109: 판결일 회상(10:07, 방청객 212명). Magnus: 5년 전 Nora가 짐 싼 밤 «Du er her, men du er aldri hjemme» / 노라에게 사과 통화. Emilie는 의사 희망.
+- ep110: 진실화해위원회 보고서, 비르가의 «ábbi» 이야기. Sander 복귀(상담 화요일). Snømannen식 «Alle har et mønster»(짧게, 샌더가 인용).
+- ep111: 오슬로 시위 3일차: 순니바(22)·닐스(19), 경찰 에이릭(전 마약팀, 전보), 터빈 노동자 Hans(180명). Emilie «Jeg kunne vært der».
+- ep112: Vestvind Energi(Marte Haug 홍보, Olav Storm 기술이사), 1200 GWh/5만 가구; 연례 보고서 «Eksterne interessenter» 1300만, 부록 «Lindeberg & Partnere AS. Rådgivning vedr. berørte parter».
+- ep113: 글막힘→Inger «mål=loven/Høyesterett». 기사 서두 «For tre år og to måneder siden…». Emilie 토요일 행진에 가고 싶다.
+- ep114: 부녀 충돌, Nora 중재: Nora가 Emilie와 동행, Magnus는 집에서 저녁 요리(그 행진은 취재하지 않음; 이해충돌 방지 규칙).

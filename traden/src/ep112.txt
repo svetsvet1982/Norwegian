@@ -1,0 +1,188 @@
+#META
+part: 8부 「Vindmøllene」
+num: 7
+title: 기업 (Selskapet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 풍력회사 홍보 책임자 마르테 하우그(MARTE) · 회사 기술 이사 올라브 스토름(OLAV STORM) · 인게르(INGER) · 에밀리(EMILIE)
+situation: 터빈을 운영하는 가상의 에너지 기업 «Vestvind Energi»를 방문한다. 홍보 책임자와 기술 이사는 «기후 목표를 위한 전환»이라는 논리를 차분히 설명한다. 마그누스는 반박하지 않고 숫자를 묻는다. 샌더는 회사 보고서에서 «외부 이해관계자 관리» 항목의 컨설턴트 이름이 지워져 있다는 것을 발견한다. 마그누스는 «옳은 쪽과 옳은 쪽의 충돌»이라는 사실을 받아들이기 시작한다.
+goal: ① 기후·에너지 어휘 ② 상대 논리를 인정하며 묻는 표현 ③ 양보절 ④ 균형 잡힌 질문
+phon: 정중하고 매끈한 어조
+culture: 노르웨이는 수력 중심의 전력 체계에서 풍력으로 확장해 왔고, **grønn omstilling**(녹색 전환)은 정치적 합의가 폭넓다. 그러나 **arealbruk**(토지 이용)와 원주민 권리 충돌이 반복된다(턴 {T:Ikke bare et poeng}).
+#TURNS
+## 도입 — 도착
+SANDER|Så de har et eget besøkssenter.|방문객 센터까지 있네요.
+MAGNUS|Det er pent.|예쁘네요.
+SANDER|Det er et salgsrom.|영업 공간이죠.
+MAGNUS|Det kan det også være.|그럴 수도 있죠.
+SANDER|Hva forventer du?|뭘 기대해요?
+MAGNUS|At de har gode argumenter.|좋은 논거가 있을 거란 거요.
+SANDER|Du er rolig.|침착하네요.
+MAGNUS|Jeg er nysgjerrig.|호기심이 있는 거예요.
+SANDER|Vil du høre dem?|그들 말을 듣고 싶어요?
+MAGNUS|Jeg må.|그래야죠.
+MARTE|Velkommen.|환영합니다.
+MAGNUS|Takk.|고맙습니다.
+## 장면 A — 설명
+MARTE|Jeg heter Marte Haug. Jeg leder kommunikasjon.|마르테 하우그예요. 홍보를 맡고 있습니다.
+MAGNUS|Magnus Halvorsen.|마그누스 할보르센입니다.
+MARTE|Og dette er Olav Storm, teknisk direktør.|그리고 이쪽은 기술 이사 올라브 스토름입니다.
+OLAV STORM|Hei.|안녕하세요.
+MAGNUS|Takk for at dere tok imot oss.|맞이해 주셔서 감사합니다.
+MARTE|Vi har ingenting å skjule.|우린 숨길 게 없어요.
+MAGNUS|Det er godt å høre.|다행이네요.
+MARTE|Vi har lest tekstene dine.|당신 기사를 읽었어요.
+MAGNUS|Og?|그리고요?
+MARTE|De er rettferdige. Mer enn de fleste.|공정하더군요. 대부분보다 더요.
+MAGNUS|Takk.|고맙습니다.
+MARTE|Men jeg vil forklare vår side.|하지만 우리 입장을 설명하고 싶어요.
+MAGNUS|Gjerne.|그러세요.
+OLAV STORM|Norge har et klimamål.|노르웨이에는 기후 목표가 있어요.
+MAGNUS|Femti prosent kutt innen to tusen og tretti.|2030년까지 50퍼센트 감축이죠.
+OLAV STORM|Du kan det.|잘 아시네요.
+MAGNUS|Jeg har lest.|읽었어요.
+OLAV STORM|Da vet du at det ikke går uten ny kraft.|그럼 새 전력 없이는 안 된다는 걸 아시겠네요.
+MAGNUS|Og den kommer fra vind.|그 전력은 바람에서 나오고요.
+OLAV STORM|Blant annet.|그 밖에도요.
+MAGNUS|Hvorfor akkurat der?|왜 하필 거기죠?
+OLAV STORM|Fordi det blåser der.|거기 바람이 부니까요.
+MAGNUS|Det sa datteren min.|제 딸이 그렇게 말했어요.
+OLAV STORM|Kloke datter.|똑똑한 따님이네요.
+MAGNUS|Hun sa også at det var et dårlig svar.|하지만 나쁜 대답이라고도 했어요.
+OLAV STORM|Det er et enkelt svar. Ikke nødvendigvis et dårlig.|단순한 답이에요. 꼭 나쁜 건 아니죠.
+MARTE|Vi har brukt ti år på å finne de beste stedene.|최적의 장소를 찾는 데 10년을 썼어요.
+MAGNUS|Og reindriften?|그럼 순록 목축은요?
+MARTE|Vi tok hensyn til den.|그것도 고려했어요.
+MAGNUS|Retten sa det ikke ble gjort.|법원은 고려되지 않았다고 했죠.
+MARTE|Retten sa at vurderingen var mangelfull.|법원은 평가가 미흡했다고 했어요.
+MAGNUS|Er det forskjell?|차이가 있나요?
+MARTE|Ja.|네.
+MAGNUS|Hvilken?|어떤 차이요?
+MARTE|Mangelfull betyr at det kan rettes.|미흡하다는 건 고칠 수 있다는 뜻이에요.
+MAGNUS|Og kan det rettes?|그럼 고칠 수 있나요?
+MARTE|Vi mener det.|우리는 그렇게 봐요.
+## 장면 B — 질문
+MAGNUS|Hvor mye kraft produserer Skarvåsen?|스카르보센은 전력을 얼마나 생산하죠?
+OLAV STORM|Tolv hundre gigawattimer i året.|연간 1,200기가와트시요.
+MAGNUS|Hvor mange husholdninger?|몇 가구분이죠?
+OLAV STORM|Femti tusen.|5만 가구요.
+MAGNUS|Og hvis dere fjerner møllene?|터빈을 철거하면요?
+OLAV STORM|Da mister vi femti tusen husholdninger.|5만 가구분을 잃어요.
+MAGNUS|Finnes det alternativ?|대안이 있나요?
+OLAV STORM|Ja. Havvind. Men det er dyrere og tar lenger tid.|있어요. 해상풍력요. 하지만 더 비싸고 오래 걸려요.
+MAGNUS|Hvor lenge?|얼마나요?
+OLAV STORM|Ti år.|10년요.
+MAGNUS|Og i mellomtiden?|그 사이에는요?
+OLAV STORM|Gass. Eller import.|가스나 수입요.
+MAGNUS|Det er et poeng.|일리 있네요.
+OLAV STORM|Ikke bare et poeng. Det er virkeligheten.|일리가 아니라 현실이에요.
+MAGNUS|Hvem betaler for den virkeligheten?|그 현실의 비용은 누가 내죠?
+OLAV STORM|Alle.|모두요.
+MAGNUS|Likt?|똑같이요?
+OLAV STORM|Nei.|아니요.
+MAGNUS|Hvem betaler mest?|누가 가장 많이 내죠?
+MARTE|Det er et godt spørsmål.|좋은 질문이네요.
+MAGNUS|Det er ikke et svar.|대답은 아니죠.
+MARTE|Nei. Men det er et ærlig spørsmål.|네. 하지만 솔직한 질문이에요.
+MAGNUS|Beklager at jeg presser.|몰아붙여서 죄송해요.
+MARTE|Det er jobben din.|당신 일이니까요.
+MAGNUS|Og jobben deres er å forklare.|그리고 당신들 일은 설명하는 거고요.
+MARTE|Ja. Og det gjør vi.|네. 그리고 하고 있죠.
+MAGNUS|Hva med samisk kompensasjon?|사미 보상은요?
+MARTE|Vi har tilbudt mer enn loven krever.|법이 요구하는 것보다 더 제안했어요.
+MAGNUS|Hvor mye?|얼마나요?
+MARTE|Det er konfidensielt.|기밀이에요.
+MAGNUS|Til hvem?|누구한테요?
+MARTE|Til dem det angår.|관련된 사람들에게요.
+MAGNUS|Hvem er det?|누구죠?
+MARTE|Det kan jeg ikke si.|말할 수 없어요.
+MAGNUS|Jeg skjønner.|알겠어요.
+## 장면 C — 보고서
+SANDER|Jeg har sett på årsrapporten.|연례 보고서를 봤어요.
+MAGNUS|Hva står der?|뭐라고 쓰여 있죠?
+SANDER|En post som heter «Eksterne interessenter».|"외부 이해관계자"라는 항목요.
+MAGNUS|Hva er det?|그게 뭐죠?
+SANDER|Det er det de bruker på kommunikasjon og rådgivning.|홍보와 자문에 쓰는 돈이에요.
+MAGNUS|Hvor mye?|얼마나요?
+SANDER|Tretten millioner.|1,300만이에요.
+MAGNUS|Til hvem?|누구에게요?
+SANDER|Det står ikke. Bare «ekstern bistand».|안 나와요. "외부 지원"이라고만요.
+MAGNUS|Står det noe om L.P.?|L.P. 얘기는 있나요?
+SANDER|Ikke i den delen.|그 부분엔 없어요.
+MAGNUS|I andre deler?|다른 부분은요?
+SANDER|I et vedlegg. Små bokstaver.|부록에요. 작은 글씨로요.
+MAGNUS|Les.|읽어요.
+SANDER|«Lindeberg & Partnere AS. Rådgivning vedr. berørte parter.»|"린데베르그 & 파트너. 영향 당사자 관련 자문."
+MAGNUS|Berørte parter.|영향 당사자.
+SANDER|Samme ord som i departementets brev.|부처 편지와 같은 말이네요.
+MAGNUS|Det er ikke tilfeldig.|우연이 아니에요.
+SANDER|Nei.|네.
+MAGNUS|Det er ikke bevis.|증거는 아니고요.
+SANDER|Nei.|네.
+MAGNUS|Men det er et spor.|하지만 단서죠.
+SANDER|Ja.|네.
+## 장면 D — 밤
+EMILIE|Pappa, hva synes du?|아빠, 어떻게 생각해?
+MAGNUS|Om hva?|뭘?
+EMILIE|Om vindmøllene. Er de gode eller dårlige?|풍력 터빈. 좋은 거야 나쁜 거야?
+MAGNUS|Det er ikke så enkelt.|그렇게 간단하지 않아.
+EMILIE|Hvorfor ikke?|왜?
+MAGNUS|Fordi begge sider har rett i noe.|양쪽 다 어떤 점에선 옳으니까.
+EMILIE|Det er irriterende.|짜증 나네.
+MAGNUS|Det er det.|그래.
+EMILIE|Hvem har mest rett?|누가 더 옳아?
+MAGNUS|Det vet jeg ikke ennå.|아직 모르겠어.
+EMILIE|Du er ærlig.|솔직하네.
+MAGNUS|Jeg prøver.|노력 중이야.
+EMILIE|Er det derfor du ikke skriver?|그래서 못 쓰는 거야?
+MAGNUS|Skriver jeg ikke?|내가 안 쓰고 있어?
+EMILIE|Du sitter bare og ser på skjermen.|화면만 보고 앉아 있잖아.
+MAGNUS|Det er sant.|맞아.
+EMILIE|Skriv noe. Det kan du ordne senere.|뭐든 써. 나중에 고치면 되잖아.
+MAGNUS|Det er et godt råd.|좋은 조언이네.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+MAGNUS|Jeg har begynt.|시작했어.
+EMILIE|Hva skrev du?|뭐라고 썼어?
+MAGNUS|«Begge sider har rett i noe.»|"양쪽 다 어떤 점에선 옳다."
+EMILIE|Det er en god begynnelse.|좋은 시작이네.
+#WORDS
+klimamål (et)|기후 목표|klimamål
+kraft (en)|전력|kraft
+husholdning (en)|가구|husholdninger
+havvind (en)|해상풍력|Havvind
+kommunikasjon (en)|홍보, 소통|kommunikasjon
+interessent (en)|이해관계자|interessenter
+mangelfull|미흡한|mangelfull
+konfidensiell|기밀의|konfidensielt
+vedlegg (et)|부록|vedlegg
+bistand (en)|지원|bistand
+alternativ (et)|대안|alternativ
+#GRAMMAR
+### 1. 양보와 인정
+- `Det er et enkelt svar. Ikke nødvendigvis et dårlig.` (턴 {T:Ikke nødvendigvis et dårlig}) — `ikke nødvendigvis`.
+- `Beklager at jeg presser.` — 사과 + `at`절.
+
+### 2. 가정
+- `Og hvis dere fjerner møllene?` (턴 {T:Og hvis dere fjerner møllene}) — 가정 질문.
+
+### 3. 강조
+- `Ikke bare et poeng. Det er virkeligheten.` (턴 {T:Ikke bare et poeng}) — `ikke bare … men`.
+#EXPR
+Vi har ingenting å skjule.|우린 숨길 게 없어요.|공개를 강조할 때|ingenting å skjule
+Ikke nødvendigvis et dårlig.|꼭 나쁜 건 아니에요.|판단을 약하게 할 때|nødvendigvis
+Det er ikke et svar.|대답이 아니에요.|질문 회피를 지적할 때|ikke et svar
+Det er jobben din. Og jobben vår er å forklare.|당신 일이죠. 우리 일은 설명하는 거고요.|서로의 역할을 말할 때|å forklare
+Begge sider har rett i noe.|양쪽 다 어떤 점에선 옳아요.|균형을 말할 때|har rett i noe
+Det er ikke tilfeldig.|우연이 아니에요.|패턴을 지적할 때|ikke tilfeldig
+Det er konfidensielt.|기밀이에요.|답변 거부|konfidensielt
+Skriv noe. Det kan du ordne senere.|뭐든 써. 나중에 고치면 되잖아.|글이 막힐 때|ordne senere
+Beklager at jeg presser.|몰아붙여서 죄송해요.|양해를 구할 때|at jeg presser
+Dem det angår.|관련된 사람들이에요.|모호한 표현|det angår
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Vi har ingenting å skjule.`
+2. `Begge sider har rett i noe.`
+3. `Skriv noe. Det kan du ordne senere.`
+
+**바꿔 말하기**
+- `Ikke bare X. Men Y.` → 3쌍.
+#NEXT
+8부 8화 「딜레마」 — 기후와 권리 사이, 마그누스의 글이 막힌다. 그는 밤새 쓴 초안을 지우고, 인게르와 에밀리의 말에서 새 문장을 찾는다.
