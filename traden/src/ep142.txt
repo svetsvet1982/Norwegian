@@ -1,0 +1,184 @@
+#META
+part: 10부 「Granskingen」
+num: 7
+title: 사퇴 (Presset)
+cast: 인게르(INGER) · 이사회 의장 카를 프레드리크 홀름(HOLM) · 소유주 대표 올레 크리스티안(OLE CHRISTIAN) · 마그누스(MAGNUS) · 시니(SINI) · 편집국 기자 마이켄(MAIKEN)
+situation: 소송과 광고 중단으로 이사회가 인게르에게 «소송 기간 동안 자리에서 물러나라»고 요구한다. 인게르는 사퇴 대신 이사회가 공개적으로 이유를 밝히라고 맞선다. 밤에 마그누스와 단둘이 앉아 두려움을 털어놓고, 다음 날 편집국은 그녀 곁에 선다.
+goal: ① 이사회·사퇴 어휘 ② 압박에 대응하는 표현 ③ 두려움을 인정하는 어조 ④ 결의 표현
+phon: 공식 → 사적 어조
+culture: 노르웨이 신문은 **redaktørplakaten**으로 편집권을 소유주로부터 독립시킨다. 이사회가 편집국장을 해임하려면 편집권 침해 논란을 감수해야 한다(턴 {T:Redaktørplakaten}).
+#TURNS
+## 도입 — 회의실
+HOLM|Takk for at du kom, Inger.|와 줘서 고마워요, 인게르.
+INGER|Jeg ble innkalt.|소환됐죠.
+HOLM|Det er ikke et ord jeg liker.|그 표현은 좋아하지 않아요.
+INGER|Det er det riktige.|정확한 표현이에요.
+HOLM|Sett deg.|앉아요.
+INGER|Jeg står.|서 있을게요.
+HOLM|Som du vil.|마음대로요.
+## 장면 A — 이사회
+HOLM|Styret har diskutert stevningen.|이사회가 소장에 대해 논의했습니다.
+INGER|Og?|그리고요?
+HOLM|Vi er bekymret.|우려하고 있어요.
+INGER|For hva?|무엇에 대해서요?
+HOLM|For avisens fremtid.|신문의 미래에요.
+INGER|Det er jeg også.|저도 그래요.
+HOLM|Vi mener at det er best om du går til side.|당신이 한 걸음 물러나는 게 최선이라 판단합니다.
+INGER|Til side.|물러나라고요.
+HOLM|Midlertidig. Mens saken pågår.|일시적으로요. 소송이 진행되는 동안.
+INGER|Hvem overtar?|누가 맡죠?
+HOLM|En konstituert redaktør.|직무대행 국장이요.
+INGER|Hvem?|누구요?
+HOLM|Det har vi ikke bestemt.|아직 정하지 않았어요.
+INGER|Men dere har tenkt på noen.|하지만 생각해 둔 사람은 있겠죠.
+HOLM|Det kan hende.|그럴 수도 있죠.
+INGER|La meg si det slik.|이렇게 말할게요.
+INGER|Jeg går ikke til side.|저는 물러나지 않습니다.
+HOLM|Inger.|인게르.
+INGER|Jeg går ikke.|안 나갑니다.
+HOLM|Du kan bli sagt opp.|해임될 수 있어요.
+INGER|Da må dere si hvorfor.|그럼 이유를 말해야죠.
+HOLM|Vi kan si det er økonomisk.|경제적 이유라고 할 수 있죠.
+INGER|Og det er det?|그게 사실인가요?
+HOLM|Delvis.|부분적으로요.
+INGER|Da må dere si hele sannheten.|그럼 전체 사실을 말해야 해요.
+HOLM|Hva mener du?|무슨 뜻이죠?
+INGER|At dere vil bytte ut redaktøren fordi tre annonsører ringte.|광고주 셋이 전화했다고 편집국장을 바꾼다는 걸요.
+HOLM|Det er ikke slik.|그런 게 아니에요.
+INGER|Det er nøyaktig slik.|정확히 그래요.
+HOLM|Du er urettferdig.|부당한 말이군요.
+INGER|Jeg er presis.|정확한 겁니다.
+OLE CHRISTIAN|Karl Fredrik.|카를 프레드리크.
+HOLM|Ja?|네?
+OLE CHRISTIAN|Hun har et poeng.|그녀 말에 일리가 있어요.
+HOLM|Hvilket?|어떤 거요?
+OLE CHRISTIAN|At vi ikke kan si det høyt. Og at vi ikke vil se det i avisen.|우린 그걸 소리 내어 말할 수 없고, 신문에 실리는 것도 원치 않죠.
+HOLM|Det er ikke et argument.|그건 논거가 못 돼요.
+OLE CHRISTIAN|Det er det eneste argumentet.|그게 유일한 논거예요.
+HOLM|Redaktørplakaten gjelder ikke dette.|편집인 규약은 여기에 적용되지 않아요.
+INGER|Den gjelder akkurat dette.|바로 이 경우에 적용돼요.
+HOLM|Hvordan?|어떻게요?
+INGER|Den sier at eier ikke kan instruere redaktøren om innhold.|소유주는 편집국장에게 내용을 지시할 수 없다고 하죠.
+HOLM|Vi instruerer ikke innhold.|우린 내용을 지시하지 않아요.
+INGER|Dere instruerer personen.|사람을 지시하고 있죠.
+HOLM|Det er ikke det samme.|같지 않아요.
+INGER|I praksis er det det.|실제로는 같아요.
+HOLM|Vi tar en pause.|잠시 쉽시다.
+INGER|Jeg venter.|기다리겠습니다.
+## 장면 B — 밤
+MAGNUS|Har du spist?|밥 먹었어요?
+INGER|Nei.|아니요.
+MAGNUS|Jeg har med meg pizza.|피자 가져왔어요.
+INGER|Du er snill.|친절하네요.
+MAGNUS|Jeg er sulten.|배고파서요.
+INGER|Det kan også stemme.|그것도 맞겠죠.
+MAGNUS|Hvordan gikk det?|어땠어요?
+INGER|De vil ha meg ut.|내가 나가길 원해요.
+MAGNUS|Midlertidig?|일시적으로요?
+INGER|Ordet de bruker er «midlertidig». Men jeg kjenner dem.|그들이 쓰는 말은 "일시적"이죠. 하지만 난 그들을 알아요.
+MAGNUS|Og du?|당신은요?
+INGER|Jeg sa nei.|싫다고 했어요.
+MAGNUS|Bra.|잘했어요.
+INGER|Jeg er redd, Magnus.|나 무서워요, 마그누스.
+MAGNUS|Det forstår jeg.|이해해요.
+INGER|Jeg har aldri sagt det til noen.|누구에게도 그렇게 말한 적 없어요.
+MAGNUS|Du sier det til meg.|제게는 하네요.
+INGER|Fordi du ikke forteller det videre.|당신은 전하지 않으니까요.
+MAGNUS|Nei.|네.
+INGER|Hva om de får viljen sin?|그들이 뜻대로 되면요?
+MAGNUS|Da vil vi gå.|그러면 우리가 나갈 거예요.
+INGER|Alle?|전부요?
+MAGNUS|Jeg tror det.|그렇다고 생각해요.
+INGER|Ikke si noe du ikke kan holde.|지킬 수 없는 말은 하지 마요.
+MAGNUS|Jeg har ikke spurt dem.|아직 물어보진 않았어요.
+INGER|Da vet du ikke.|그럼 모르는 거죠.
+MAGNUS|Nei.|네.
+INGER|Spør dem i morgen.|내일 물어봐요.
+MAGNUS|Er du sikker?|확실해요?
+INGER|Nei. Spør.|아니요. 그래도 물어요.
+## 장면 C — 편집국
+MAIKEN|Kan jeg si noe?|제가 말해도 될까요?
+MAGNUS|Selvfølgelig.|그럼요.
+MAIKEN|Vi har snakket sammen i går kveld.|어제 저녁에 우리끼리 얘기했어요.
+MAGNUS|Hvem?|누가요?
+MAIKEN|Alle på desken. Og noen av reporterne.|데스크 전원과 기자 몇몇이요.
+MAGNUS|Og?|그리고요?
+MAIKEN|Hvis Inger går, går vi.|인게르가 나가면 우리도 나가요.
+MAGNUS|Alle?|전부요?
+MAIKEN|Tjuetre av tretti.|서른 명 중 스물세 명요.
+MAGNUS|Det er mye.|많네요.
+MAIKEN|Det er flertall.|과반이에요.
+MAGNUS|Har dere skrevet det ned?|문서로 썼어요?
+MAIKEN|Et brev. Til styret.|이사회에 보내는 편지예요.
+MAGNUS|Les.|읽어 봐요.
+MAIKEN|«Vi ber styret trekke sitt forslag. Redaktørens uavhengighet er ikke til forhandling.»|"이사회가 제안을 철회해 주십시오. 편집국장의 독립성은 협상의 대상이 아닙니다."
+MAGNUS|Det er pent.|깔끔하네요.
+MAIKEN|Det er kort.|짧죠.
+MAGNUS|Det er det beste.|그게 최선이에요.
+MAIKEN|Skal jeg sende?|보낼까요?
+MAGNUS|Sjekk med Inger først.|인게르에게 먼저 확인해요.
+MAIKEN|Hun ville sagt nei.|그녀는 안 된다고 할 거예요.
+MAGNUS|Ja.|네.
+MAIKEN|Derfor sender jeg uten å spørre.|그래서 묻지 않고 보낼게요.
+MAGNUS|Det er ikke min avgjørelse.|그건 제가 결정할 일이 아니에요.
+MAIKEN|Nei. Det er vår.|네. 우리 결정이죠.
+## 장면 D — 아침
+INGER|Hva har du gjort?|무슨 짓을 한 거예요?
+MAIKEN|Jeg sendte et brev.|편지를 보냈어요.
+INGER|Uten å spørre.|묻지도 않고요.
+MAIKEN|Ja.|네.
+INGER|Det var ikke din oppgave.|당신 일이 아니었어요.
+MAIKEN|Det var vår.|우리 일이었어요.
+INGER|Hvem er «vi»?|"우리"가 누구죠?
+MAIKEN|Tjuetre av tretti.|서른 명 중 스물세 명요.
+INGER|Det er ikke riktig.|그건 옳지 않아요.
+MAIKEN|Hvorfor ikke?|왜요?
+INGER|Fordi dere risikerer jobbene deres.|여러분의 일자리가 위험해지니까요.
+MAIKEN|Det vet vi.|알아요.
+INGER|Og dere gjør det likevel.|그런데도 하는군요.
+MAIKEN|Ja.|네.
+INGER|Dere er dumme.|바보들이네요.
+MAIKEN|Du har ansatt oss.|국장님이 뽑았잖아요.
+INGER|Det er sant.|맞아요.
+MAIKEN|Takk for at du ansatte oss.|우리를 뽑아 줘서 고마워요.
+INGER|Gå og skriv.|가서 기사나 써요.
+MAIKEN|Ja, sjef.|네, 국장님.
+#WORDS
+styre (et)|이사회|Styret
+konstituert|직무대행의|konstituert
+midlertidig|일시적인|Midlertidig
+uavhengighet (en)|독립성|uavhengighet
+eier (en)|소유주|eier
+instruere|지시하다|instruerer
+annonsør (en)|광고주|annonsører
+flertall (et)|과반|flertall
+forhandling (en)|협상|forhandling
+bekymret|걱정하는|bekymret
+urettferdig|부당한|urettferdig
+presis|정확한|presis
+trekke tilbake|철회하다|trekke
+oppgave (en)|임무|oppgave
+#GRAMMAR
+### 1. 수동 조동사
+- `Du kan bli sagt opp.` (턴 {T:Du kan bli sagt opp}) — 수동 가능.
+
+### 2. 가정
+- `Hvis Inger går, går vi.` (턴 {T:Hvis Inger går}) — 조건문.
+
+### 3. 이유
+- `Fordi dere risikerer jobbene deres.` (턴 {T:Fordi dere risikerer}) — 이유.
+#EXPR
+Jeg går ikke.|안 나갑니다.|물러서지 않을 때|Jeg går ikke
+Jeg er presis.|정확한 겁니다.|부당하단 말에 응수할 때|Jeg er presis
+Det er nøyaktig slik.|정확히 그래요.|사실을 단언할 때|nøyaktig slik
+Det er det eneste argumentet.|그게 유일한 논거예요.|본질을 짚을 때|eneste argumentet
+Hvis Inger går, går vi.|인게르가 나가면 우리도 나가요.|연대 선언|går vi
+Derfor sender jeg uten å spørre.|그래서 묻지 않고 보낼게요.|독립적 결단|uten å spørre
+Du har ansatt oss.|국장님이 뽑았잖아요.|농담 섞인 애정|ansatt oss
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg går ikke.`
+2. `Det er nøyaktig slik.`
+3. `Hvis Inger går, går vi.`
+#NEXT
+10부 8화 「딸」 — 마그누스와 에밀리, 아버지의 일. 에밀리가 «이 일을 그만두라»고 하지는 않지만 한 가지를 묻는다.

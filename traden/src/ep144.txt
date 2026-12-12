@@ -1,0 +1,183 @@
+#META
+part: 10부 「Granskingen」
+num: 9
+title: 화해 (Forsoning)
+cast: 욘 에릭(JON ERIK) · 하랄(HARALD) · 마그누스(MAGNUS) · 인게르(INGER)
+situation: 욘 에릭이 아버지 집을 찾아가 마주 선다. 하랄은 «이름을 걸고 의회 청문에서 증언하겠다»고 선언한다. 욘 에릭은 마그누스에게 전화해 만나자고 하고, 두 사람은 작은 카페에서 화해한다. 인게르는 조건을 달아 그를 팀에 다시 받아들인다.
+goal: ① 화해·사과 어휘 ② 비난 없이 감정 말하기 ③ 조건과 약속 ④ 농담으로 긴장 풀기
+phon: 낮고 솔직한 어조
+culture: 노르웨이에서는 아버지와 아들이 **직접적이고 간결하게** 말하는 경향이 있다. 감정 표현은 적은 단어로, 행동으로 보여 주는 것이 미덕으로 여겨진다(턴 {T:Det er ikke mange ord}).
+#TURNS
+## 도입 — 현관
+HARALD|Jon Erik.|욘 에릭.
+JON ERIK|Pappa.|아버지.
+HARALD|Kom inn. Du er kald.|들어와라. 얼었구나.
+JON ERIK|Det er november.|십일월이잖아요.
+HARALD|Jeg har suppe.|수프 있다.
+JON ERIK|Jeg er ikke sulten.|배 안 고파요.
+HARALD|Du er alltid sulten.|넌 늘 배고프잖니.
+JON ERIK|Jeg var det da jeg var ti.|열 살 때는 그랬죠.
+HARALD|Sett deg.|앉아라.
+## 장면 A — 아버지와 아들
+JON ERIK|Jeg har tenkt i to uker.|이 주 동안 생각했어요.
+HARALD|Jeg også.|나도 그랬다.
+JON ERIK|Jeg vil si noe først.|제가 먼저 말할게요.
+HARALD|Si.|말해라.
+JON ERIK|Jeg er sint.|화났어요.
+HARALD|Det vet jeg.|안다.
+JON ERIK|Ikke fordi du satt i styret.|이사회에 앉았기 때문이 아니에요.
+HARALD|Hvorfor da?|그럼 왜냐?
+JON ERIK|Fordi du ikke sa det til meg.|아버지가 제게 말하지 않았기 때문이에요.
+HARALD|Jeg trodde jeg beskyttet deg.|너를 보호하는 줄 알았다.
+JON ERIK|Du beskyttet deg selv.|아버지는 자신을 보호한 거예요.
+HARALD|Begge deler.|둘 다였다.
+JON ERIK|Det er ikke det samme.|같지 않아요.
+HARALD|Nei.|그래.
+JON ERIK|Og så ba du Magnus om å utelate navnet ditt.|그러곤 마그누스에게 이름을 빼 달라고 했죠.
+HARALD|Det var feil.|잘못이었다.
+JON ERIK|Hva?|뭐라고요?
+HARALD|Det var feil. Jeg har tenkt på det hver kveld.|잘못이었다. 매일 밤 생각했다.
+JON ERIK|Du sa ikke det i går.|어제는 그렇게 말하지 않았잖아요.
+HARALD|Jeg sier det nå.|지금 말하는 거다.
+JON ERIK|Hvorfor nå?|왜 지금이죠?
+HARALD|Fordi jeg har bestemt meg.|결심했기 때문이다.
+JON ERIK|Hva har du bestemt?|무엇을요?
+HARALD|Jeg skal vitne.|증언하겠다.
+JON ERIK|For komiteen?|위원회에서요?
+HARALD|Ja. Med navn.|그래. 이름을 걸고.
+JON ERIK|Pappa.|아버지.
+HARALD|Jeg har tenkt på det. Jeg er sytti-en. Jeg har ikke mye å miste.|생각해 봤다. 난 일흔한 살이다. 잃을 게 많지 않아.
+JON ERIK|Du har meg.|저를 갖고 있잖아요.
+HARALD|Det er derfor jeg gjør det.|그래서 하는 거다.
+JON ERIK|Jeg forstår ikke.|이해가 안 돼요.
+HARALD|Jeg vil at du skal kunne se meg i øynene.|네가 나를 똑바로 볼 수 있게 하고 싶다.
+JON ERIK|Det kan jeg allerede.|이미 볼 수 있어요.
+HARALD|Nei. Ikke helt.|아니, 완전하진 않지.
+JON ERIK|Ikke helt.|완전하진 않죠.
+HARALD|Det er greit. Jeg tar det.|괜찮다. 받아들이마.
+JON ERIK|Du trenger ikke gjøre dette for meg.|저 때문에 안 해도 돼요.
+HARALD|Jeg gjør det for meg.|나 때문에 하는 거다.
+JON ERIK|Og litt for meg.|그리고 조금은 저 때문에요.
+HARALD|Og litt for deg.|그리고 조금은 너 때문에.
+JON ERIK|Det er fint å høre.|그 말 들으니 좋네요.
+HARALD|Det er ikke mange ord.|말은 많지 않지.
+JON ERIK|Det er nok.|충분해요.
+## 장면 B — 카페
+JON ERIK|Magnus.|마그누스.
+MAGNUS|Jon Erik.|욘 에릭.
+JON ERIK|Takk for at du kom.|와 줘서 고마워요.
+MAGNUS|Takk for at du ringte.|전화해 줘서 고마워요.
+JON ERIK|Jeg ville ringe tidligere.|더 일찍 하고 싶었어요.
+MAGNUS|Det er greit.|괜찮아요.
+JON ERIK|Nei. Det er ikke greit.|아뇨. 괜찮지 않아요.
+MAGNUS|Nei?|아니에요?
+JON ERIK|Jeg var urettferdig.|제가 부당했어요.
+MAGNUS|Du var sint.|화났던 거죠.
+JON ERIK|Det er ikke en unnskyldning.|그게 변명이 되진 않죠.
+MAGNUS|Nei. Men det er en forklaring.|아니죠. 하지만 설명은 돼요.
+JON ERIK|Du har lært mye.|많이 배웠네요.
+MAGNUS|Jeg har lært av en god mann.|좋은 사람에게서 배웠어요.
+JON ERIK|Hvem?|누구요?
+MAGNUS|Han som sa «hør på deg selv».|"자기 말을 들어 봐요"라고 한 사람이요.
+JON ERIK|Å, ham.|아, 그 사람.
+MAGNUS|Ham.|그 사람요.
+JON ERIK|Du hadde rett om artikkelen.|기사에 대해선 당신이 옳았어요.
+MAGNUS|Jeg tok feil i måten.|하지만 방식에서는 틀렸어요.
+JON ERIK|Hvordan?|어떻게요?
+MAGNUS|Jeg skulle ha snakket med deg først. Før jeg sa nei til faren din.|아버지께 안 된다고 하기 전에 당신과 먼저 얘기했어야 했어요.
+JON ERIK|Ville det endret noe?|그게 뭔가 바꿨을까요?
+MAGNUS|Kanskje ikke i artikkelen. Men for oss.|기사에서는 아닐지 몰라도 우리 사이엔요.
+JON ERIK|Det er rettferdig.|공정하네요.
+MAGNUS|Jeg beklager.|미안해요.
+JON ERIK|Jeg beklager også.|나도 미안해요.
+MAGNUS|Da er vi kvitt.|그럼 비긴 거네요.
+JON ERIK|Vi er aldri kvitt.|우린 절대 비기지 않아요.
+MAGNUS|Nei. Men vi kan late som.|네. 하지만 그런 척할 수는 있죠.
+JON ERIK|Pappa vil vitne.|아버지가 증언하겠대요.
+MAGNUS|Det er modig.|용기 있네요.
+JON ERIK|Det er dumt. Og modig.|어리석고 용감하죠.
+MAGNUS|Det var det jeg også sa om Randi.|란디에게도 내가 한 말이에요.
+JON ERIK|Ja. Det er det samme.|그래요. 같은 거죠.
+MAGNUS|Jeg vil gjerne snakke med ham.|그분과 얘기하고 싶어요.
+JON ERIK|Før han vitner?|증언 전에요?
+MAGNUS|Som en venn. Ikke som journalist.|친구로서요. 기자로서가 아니라.
+JON ERIK|Jeg skal spørre.|물어볼게요.
+## 장면 C — 복귀
+INGER|Du vil tilbake i laget.|팀에 돌아오고 싶다고요.
+JON ERIK|Ja.|네.
+INGER|Jeg har noen betingelser.|조건이 있어요.
+JON ERIK|La høre.|들어 보죠.
+INGER|Én. Du er fortsatt inhabil i L.P.-saken.|하나. L.P. 건에서는 계속 제척이에요.
+JON ERIK|Det er jeg enig i.|동의해요.
+INGER|To. Du jobber med komiteens arbeid. Ikke med faren din.|둘. 위원회 취재를 해요. 아버지 건은 안 돼요.
+JON ERIK|Det er rettferdig.|공정하네요.
+INGER|Tre. Du sier ifra hvis du føler at du ikke klarer å være objektiv.|셋. 객관적이기 힘들면 바로 말해요.
+JON ERIK|Det skal jeg.|그럴게요.
+INGER|Jeg kommer til å spørre.|제가 물을 거예요.
+JON ERIK|Jeg regner med det.|예상하고 있어요.
+INGER|Bra.|좋아요.
+INGER|Velkommen tilbake.|돌아온 걸 환영해요.
+JON ERIK|Takk.|고마워요.
+INGER|Magnus?|마그누스?
+MAGNUS|Ja?|네?
+INGER|Du smiler.|웃고 있네요.
+MAGNUS|Gjør jeg?|제가요?
+INGER|Det er første gang på tre uker.|삼 주 만에 처음이에요.
+MAGNUS|Det er ikke sant.|아니에요.
+INGER|Det er sant.|맞아요.
+JON ERIK|Skal vi feire?|축하할까요?
+MAGNUS|Med hva?|뭘로요?
+JON ERIK|Kaffe. Og noe sukker.|커피랑 설탕 좀요.
+MAGNUS|Jeg tar kaffen.|커피는 제가 살게요.
+JON ERIK|Og jeg tar kanelbolla.|전 계피빵을 살게요.
+INGER|Dere er barnslige.|둘 다 애들 같아요.
+MAGNUS|Det er også en kvalitet.|그것도 장점이죠.
+JON ERIK|Magnus, én ting.|마그누스, 한 가지만요.
+MAGNUS|Ja?|네?
+JON ERIK|Pappa vil møte Emilie. En gang.|아버지가 에밀리를 한 번 만나고 싶대요.
+MAGNUS|Hvorfor?|왜요?
+JON ERIK|Han vil si unnskyld for noe jeg ikke forsto.|제가 이해 못 한 일에 대해 사과하고 싶대요.
+MAGNUS|Hva da?|무슨 일요?
+JON ERIK|Han sier at han leste artiklene om deg og henne.|아버지가 당신과 그 애에 대한 기사를 읽었대요.
+MAGNUS|Det var ikke om oss.|우리에 대한 기사가 아니었는데요.
+JON ERIK|Nei. Men han leste det slik.|네. 하지만 그렇게 읽었대요.
+MAGNUS|Da skal jeg spørre henne.|그럼 에밀리에게 물어볼게요.
+#WORDS
+sint|화난|sint
+beskytte|보호하다|beskyttet
+vitne|증언하다|vitne
+miste|잃다|miste
+øyne|눈|øynene
+urettferdig|부당한|urettferdig
+rettferdig|공정한|rettferdig
+kvitt|비긴·청산된|kvitt
+objektiv|객관적인|objektiv
+betingelse (en)|조건|betingelser
+inhabil|제척된|inhabil
+velkommen|환영하는|Velkommen
+barnslig|아이 같은|barnslige
+#GRAMMAR
+### 1. 현재완료와 시간
+- `Jeg har tenkt i to uker.` (턴 {T:Jeg har tenkt i to uker}) — 계속.
+
+### 2. 조건
+- `Hvis du føler at …` — 조건.
+- `Før han vitner?` (턴 {T:Før han vitner}) — 시간.
+
+### 3. 비교 구문
+- `Det er også en kvalitet.` (턴 {T:en kvalitet}) — 첨가.
+#EXPR
+Jeg er sint.|화났어요.|감정을 직접 말할 때|Jeg er sint
+Jeg beklager også.|나도 미안해요.|쌍방 사과|beklager også
+Vi er aldri kvitt.|우린 절대 비기지 않아요.|관계를 말할 때|aldri kvitt
+Det er dumt. Og modig.|어리석고 용감하죠.|증언 결심에 대해|Og modig
+Jeg regner med det.|예상하고 있어요.|조건을 받아들일 때|regner med det
+Velkommen tilbake.|돌아온 걸 환영해요.|복귀를 맞이할 때|Velkommen tilbake
+Det er ikke mange ord. Det er nok.|말은 많지 않지만 충분해요.|부자 사이 대화|Det er nok
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg er sint.`
+2. `Jeg beklager også.`
+3. `Velkommen tilbake.`
+#NEXT
+10부 10화 「보호」 — 토르 아르네의 정보원을 둘러싼 선택. 그의 옛 취재원이 위험에 놓이고, 마그누스는 누구를 지킬지 결정해야 한다.

@@ -1,0 +1,185 @@
+#META
+part: 10부 「Granskingen」
+num: 5
+title: 증언 (Forklaringen)
+cast: 샌더(SANDER) · 변호사 비르기트(BIRGIT, 형사 변호인) · 수사관 비에른(BJØRN) · 마그누스(MAGNUS) · 올레아(OLEA, 샌더의 누나)
+situation: 하운로지스티크(Havnelogistikk)가 «시몬 룬데»의 위조 이력서를 고발해 샌더가 경찰 조사를 받는다. 변호인과 사전 상담을 한 뒤 샌더는 경위를 솔직히 진술한다. 수사관은 «왜 이 방법이었나»를 묻고, 샌더는 책임을 피하지 않는다. 밤에 누나 올레아가 전화한다.
+goal: ① 법적 절차 어휘 ② 진술하는 표현 ③ 조건과 가능성 ④ 책임·결과 말하기
+phon: 차분한 진술 어조
+culture: 노르웨이에서 용의자는 **진술을 거부할 권리**가 있다. 그러나 언론은 «공익을 위한 취재»라도 문서위조는 별개로 처벌될 수 있다(턴 {T:forklare deg}).
+#TURNS
+## 도입 — 변호인
+BIRGIT|Sander Moe?|샌더 모에 씨죠?
+SANDER|Ja.|네.
+BIRGIT|Birgit Sæther. Jeg er forsvareren din.|비르기트 세테르예요. 당신 변호인이에요.
+SANDER|Takk for at du tok saken.|맡아 주셔서 고맙습니다.
+BIRGIT|Sett deg. Kaffe?|앉아요. 커피?
+SANDER|Nei takk.|괜찮아요.
+BIRGIT|Du er nervøs.|긴장했네요.
+SANDER|Det er jeg.|네.
+BIRGIT|La meg si tre ting før vi går inn.|들어가기 전에 세 가지만 말할게요.
+SANDER|Ja.|네.
+BIRGIT|Én. Du har rett til å nekte å forklare deg.|하나. 진술을 거부할 권리가 있어요.
+SANDER|Jeg vet.|알아요.
+BIRGIT|To. Hvis du velger å forklare deg, så si bare det som er sant.|둘. 진술하기로 하면 사실만 말해요.
+SANDER|Det er planen.|그게 계획이에요.
+BIRGIT|Tre. Svar kort. Ikke gjett.|셋. 짧게 답하고 추측하지 마요.
+SANDER|Det kan jeg.|할 수 있어요.
+## 장면 A — 조사
+BJØRN|Vi starter opptaket.|녹음 시작합니다.
+BJØRN|Klokka er ti null null. Tirsdag.|시각은 10시 정각, 화요일입니다.
+BJØRN|Til stede: Sander Moe, forsvarer Birgit Sæther, og undertegnede.|참석자: 샌더 모에, 변호인 비르기트 세테르, 그리고 본인입니다.
+BJØRN|Du er mistenkt for dokumentfalsk. Forstår du?|문서위조 혐의를 받고 있습니다. 이해합니까?
+SANDER|Ja.|네.
+BJØRN|Du har rett til å tie. Vil du forklare deg?|묵비할 권리가 있습니다. 진술하겠습니까?
+SANDER|Ja.|네.
+BJØRN|Hva heter du?|이름이 뭡니까?
+SANDER|Sander Moe.|샌더 모에입니다.
+BJØRN|Har du brukt et annet navn?|다른 이름을 쓴 적이 있습니까?
+SANDER|Ja. Simen Lunde.|네. 시몬 룬데요.
+BJØRN|Når?|언제요?
+SANDER|Da jeg søkte jobb hos Havnelogistikk. I februar.|하운로지스티크에 지원할 때요. 2월에요.
+BJØRN|Du leverte en CV.|이력서를 제출했죠.
+SANDER|Ja.|네.
+BJØRN|Var den sann?|사실이었습니까?
+SANDER|Delvis.|부분적으로요.
+BJØRN|Forklar.|설명하세요.
+SANDER|Jeg brukte min egen erfaring. Men jeg endret navn og skolen.|제 실제 경력을 썼어요. 하지만 이름과 학교를 바꿨어요.
+BJØRN|Hvorfor?|왜요?
+SANDER|For å bli ansatt uten at de sjekket meg.|검증받지 않고 채용되기 위해서요.
+BJØRN|Du sa at du var noen andre.|다른 사람이라고 했군요.
+SANDER|Ja.|네.
+BJØRN|Visste du at det var ulovlig?|불법이란 걸 알았습니까?
+SANDER|Jeg visste at det kunne være det.|불법일 수 있다고는 알았어요.
+BJØRN|Og gjorde du det likevel?|그래도 했고요?
+SANDER|Ja.|네.
+BJØRN|Hvorfor?|왜요?
+SANDER|Fordi jeg mente at det var viktigere enn risikoen.|위험보다 중요하다고 믿었으니까요.
+BJØRN|Hva var viktig?|무엇이 중요했죠?
+SANDER|At vi skulle forstå hvordan containere ble registrert feil.|컨테이너가 어떻게 잘못 등록되는지 이해하는 거요.
+BJØRN|Det var oppdraget fra avisen.|신문사의 지시였습니까?
+SANDER|Det var min beslutning også.|제 결정이기도 했어요.
+BJØRN|Hvem ba deg?|누가 요청했습니까?
+SANDER|Redaktøren godkjente. Jeg meldte meg.|편집국장이 승인했고, 제가 지원했어요.
+SANDER|Jeg vet. Jeg sier det som det er.|알아요. 있는 대로 말하는 거예요.
+BIRGIT|Min klient forklarer seg fritt og uten press.|제 의뢰인은 자유롭게, 압박 없이 진술합니다.
+## 장면 B — 질문
+BJØRN|Hva gjorde du hos Havnelogistikk?|하운로지스티크에서 뭘 했습니까?
+SANDER|Jeg jobbet som lagermedarbeider. Natt.|창고 직원으로 일했어요. 야간에요.
+BJØRN|Hvor lenge?|얼마나요?
+SANDER|Åtte uker.|팔 주요.
+BJØRN|Tok du noe med deg?|가져간 게 있습니까?
+SANDER|Ingenting fra firmaet.|회사 물건은 없어요.
+BJØRN|Dokumenter?|문서는요?
+SANDER|Nei. Jeg skrev notater. Etterpå. Hjemme.|아뇨. 노트를 썼어요. 나중에, 집에서요.
+BJØRN|Tok du bilder?|사진은 찍었습니까?
+SANDER|Nei.|아니요.
+BJØRN|Hvorfor ikke?|왜요?
+SANDER|Fordi det ville ha vært overtredelse av reglene.|규칙 위반이 됐을 테니까요.
+BJØRN|Hvilke regler?|무슨 규칙요?
+SANDER|Vi hadde en intern avtale. Ingen bilder inne på området.|내부 약속이 있었어요. 구내에선 사진 금지였죠.
+BJØRN|Hvem bestemte det?|누가 정했죠?
+SANDER|Redaktøren. Og min bekymring.|편집국장과 제 걱정이요.
+BJØRN|Så du fulgte begrensninger.|그러니 제한을 지켰군요.
+SANDER|Jeg prøvde.|노력했어요.
+BJØRN|Hva skjedde i uke seks?|육 주차에 무슨 일이 있었습니까?
+SANDER|Det var et forhør.|심문이 있었어요.
+BJØRN|Av hvem?|누구에 의한 거죠?
+SANDER|Sikkerhetssjefen. Bjarne.|보안 책임자 비야르네요.
+BJØRN|Var du redd?|무서웠습니까?
+SANDER|Ja.|네.
+BJØRN|Hva gjorde de?|그들이 뭘 했습니까?
+SANDER|De tok telefonen min. De spurte i flere timer.|제 전화기를 가져갔고 몇 시간 질문했어요.
+BJØRN|Truet de deg?|위협했습니까?
+SANDER|Ikke med ord.|말로는 아니에요.
+BJØRN|Og likevel var du redd.|그런데도 무서웠고요.
+SANDER|Ja. Veldig.|네. 아주요.
+BJØRN|Anmeldte du det?|신고했습니까?
+SANDER|Nei.|아니요.
+BJØRN|Hvorfor ikke?|왜요?
+SANDER|Fordi jeg ikke kunne forklare hvorfor jeg var der.|왜 거기 있었는지 설명할 수 없어서요.
+BJØRN|Det er en rimelig forklaring.|합리적인 설명이군요.
+BIRGIT|Jeg ber om at det noteres.|기록해 주시기 바랍니다.
+BJØRN|Det er notert.|기록했습니다.
+BJØRN|Siste spørsmål.|마지막 질문입니다.
+BJØRN|Angrer du?|후회합니까?
+SANDER|Jeg angrer på hva jeg gjorde mot dem som jobbet der.|거기서 일한 사람들에게 한 짓은 후회해요.
+BJØRN|Hva mener du?|무슨 뜻입니까?
+SANDER|At jeg løy til folk som var snille mot meg.|친절했던 사람들에게 거짓말한 거요.
+BJØRN|Og for det andre?|다른 건요?
+SANDER|Jeg angrer ikke på hva vi fant.|우리가 찾아낸 건 후회하지 않아요.
+BJØRN|Takk. Opptaket avsluttes.|감사합니다. 녹음을 종료합니다.
+## 장면 C — 복도
+MAGNUS|Hvordan gikk det?|어땠어요?
+SANDER|Jeg sa alt.|다 말했어요.
+MAGNUS|Det var klokt?|현명했나요?
+BIRGIT|Det var ærlig. Det er ikke alltid det samme.|솔직했어요. 늘 같은 건 아니죠.
+MAGNUS|Hva skjer nå?|이제 어떻게 되죠?
+BIRGIT|Påtalemyndigheten vurderer. Det tar uker.|검찰이 검토해요. 몇 주 걸려요.
+MAGNUS|Kan han bli tiltalt?|기소될 수 있나요?
+BIRGIT|Det kan han.|그럴 수 있어요.
+MAGNUS|Hva er straffen?|형량은요?
+BIRGIT|Hvis han blir dømt, bot. Kanskje betinget fengsel.|유죄가 되면 벌금이죠. 어쩌면 집행유예요.
+MAGNUS|Det er ikke ingenting.|적지 않네요.
+BIRGIT|Nei. Men jeg tror ikke at de vil.|네. 하지만 기소하지 않을 거라 생각해요.
+MAGNUS|Hvorfor ikke?|왜요?
+BIRGIT|Fordi det vil være en dårlig sak. For dem.|그들에겐 나쁜 사건이 될 테니까요.
+MAGNUS|Du er sikker?|확실해요?
+BIRGIT|Nei. Men jeg har sett mange.|아뇨. 하지만 많이 봤어요.
+## 장면 D — 올레아
+OLEA|Sander. Hvordan gikk det?|샌더. 어땠어?
+SANDER|Bra. Tror jeg.|괜찮았어. 아마.
+OLEA|Hva sa de?|뭐라고 했어?
+SANDER|At det kan ta uker.|몇 주 걸릴 수도 있대.
+OLEA|Er du redd?|무서워?
+SANDER|Litt.|조금.
+OLEA|Husk at du er snill.|넌 착한 사람이란 걸 기억해.
+SANDER|Det er ikke et forsvar.|그건 변론이 못 돼.
+OLEA|Nei. Men det er sant.|아니지. 하지만 사실이야.
+SANDER|Jeg vet.|알아.
+OLEA|Mamma har laget suppe. Du kommer i morgen.|엄마가 수프를 끓였어. 내일 와.
+SANDER|Det skal jeg.|갈게.
+OLEA|Og Sander.|그리고 샌더.
+SANDER|Ja?|응?
+OLEA|Jeg er stolt av deg.|난 네가 자랑스러워.
+SANDER|Takk, Olea.|고마워, 올레아.
+#WORDS
+forsvarer (en)|변호인|forsvareren
+mistenkt|용의자의|mistenkt
+dokumentfalsk (et)|문서위조|dokumentfalsk
+forklare seg|진술하다|forklare deg
+tie|침묵하다|tie
+påtalemyndighet (en)|검찰|Påtalemyndigheten
+tiltale|기소하다|tiltalt
+betinget|집행유예의|betinget
+bot (en)|벌금|bot
+klient (en)|의뢰인|klient
+forhør (et)|심문|forhør
+overtredelse (en)|위반|overtredelse
+rimelig|합리적인|rimelig
+angre|후회하다|angrer
+#GRAMMAR
+### 1. 현재완료와 과거
+- `Jeg søkte jobb i februar.` — 과거의 시점.
+- `Jeg har sett mange.` (턴 {T:jeg har sett mange}) — 경험.
+
+### 2. 조건과 결과
+- `Hvis han blir dømt, bot.` (턴 {T:Hvis han blir dømt}) — 조건.
+
+### 3. 간접 인정
+- `Jeg visste at det kunne være det.` (턴 {T:kunne være det}) — 가능성.
+#EXPR
+Du har rett til å tie.|묵비할 권리가 있어요.|수사 절차에서|rett til å tie
+Svar kort. Ikke gjett.|짧게 답하고 추측하지 마요.|변호인의 조언|Ikke gjett
+Jeg sier det som det er.|있는 대로 말하는 거예요.|솔직하게 말할 때|som det er
+Det er en rimelig forklaring.|합리적인 설명이에요.|상대 설명을 인정할 때|rimelig forklaring
+Jeg angrer ikke på hva vi fant.|우리가 찾은 건 후회하지 않아요.|신념을 말할 때|angrer ikke
+Det var ærlig. Det er ikke alltid det samme.|솔직했지만 늘 현명한 건 아니에요.|조언할 때|ikke alltid det samme
+Jeg er stolt av deg.|난 네가 자랑스러워.|가족의 응원|stolt av deg
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Svar kort. Ikke gjett.`
+2. `Jeg sier det som det er.`
+3. `Jeg angrer ikke på hva vi fant.`
+#NEXT
+10부 6화 「반소」 — 린데베르그 측이 마그누스와 신문사를 상대로 명예훼손 소송을 건다. 법정 서류가 도착한다.
