@@ -1,0 +1,191 @@
+#META
+part: 8부 「Vindmøllene」
+num: 10
+title: 막후 (Bak lukkede dører)
+cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 토베 오스룬(TOVE, 에너지부 과장) · 샌더(SANDER) · 인게르(INGER)
+situation: 토요일 행진은 평화롭게 끝났다. 마그누스는 집에서 요리하며 기다리고, 에밀리는 노라와 함께 무사히 돌아온다. 월요일 에너지부의 토베가 «합의안 초안이 비공개로 오가고 있다»고 배경 설명을 해 준다. 초안에는 «비밀유지 조항»과 «철거 시점 유예»가 있다. 샌더와 인게르는 합법적인 정보공개 청구 전략을 짠다.
+goal: ① 협상·초안·공개청구 어휘 ② 배경 설명과 인용 구분 표현 ③ 수동태·조건문 ④ 합법적 입수 방법
+phon: 담담하고 조용한 어조
+culture: 노르웨이 **offentleglova**는 내부 초안을 **organinternt dokument**로 비공개할 수 있게 한다. 그러나 **merinnsyn**(확대 공개) 원칙으로 일부는 공개될 수 있다(턴 {T:organinternt}).
+#TURNS
+## 도입 — 토요일
+EMILIE|Pappa! Vi er hjemme!|아빠! 우리 왔어!
+MAGNUS|Endelig.|드디어.
+EMILIE|Det var så bra!|너무 좋았어!
+MAGNUS|Fortell.|말해 봐.
+EMILIE|Vi sang. Vi gikk fra Youngstorget til Stortinget.|노래했어. 영스토리에트에서 국회까지 걸었어.
+MAGNUS|Hvor mange var dere?|몇 명이었어?
+NORA|Tre tusen. Politiet sa tre tusen.|3천 명. 경찰이 3천이라고 했어.
+MAGNUS|Og alt gikk fredelig?|그리고 평화로웠어?
+NORA|Helt rolig.|아주 평온했어.
+EMILIE|Det var en gammel dame som delte ut kaffe.|나이 든 할머니가 커피를 나눠 줬어.
+MAGNUS|Det er Norge.|노르웨이답네.
+EMILIE|Hun sa at hun har gått i tog siden nitten sytti.|1970년부터 행진에 나왔대.
+MAGNUS|Jeg lagde middag.|저녁 만들었어.
+EMILIE|Hva?|뭘?
+MAGNUS|Pasta.|파스타.
+## 장면 A — 토베
+TOVE|Det er Tove Aaslund.|토베 오스룬이에요.
+MAGNUS|Tove. Hei.|토베. 안녕하세요.
+TOVE|Har du tid?|시간 있어요?
+MAGNUS|Alltid.|언제든요.
+TOVE|Ikke på telefon. Kan vi møtes?|전화로는 안 돼요. 만날 수 있나요?
+MAGNUS|Hvor?|어디서요?
+TOVE|Kafeen ved Nationaltheatret. Klokka ni.|국립극장 옆 카페요. 9시에요.
+MAGNUS|Er det trygt?|안전한가요?
+TOVE|Det er offentlig. Det er det som er trygt.|공개된 곳이에요. 그게 안전한 거죠.
+MAGNUS|Jeg kommer.|갈게요.
+TOVE|Ikke ta med mikrofon.|마이크는 가져오지 마요.
+MAGNUS|Det gjør jeg aldri første gang.|첫 만남에는 안 가져가요.
+TOVE|Takk for at du kom.|와 줘서 고마워요.
+MAGNUS|Hva har skjedd?|무슨 일이에요?
+TOVE|Jeg skal snakke på bakgrunn.|배경으로만 말할게요.
+MAGNUS|Forstått.|알겠어요.
+TOVE|Det betyr at du ikke siterer. Ikke refererer til meg. Ikke dokumenterer.|인용도, 저에 대한 언급도, 기록도 하지 않는다는 뜻이에요.
+MAGNUS|Jeg bruker det bare som veiledning.|길잡이로만 쓸게요.
+MAGNUS|Hva veileder jeg mot?|무엇을 향한 길잡이죠?
+TOVE|Det finnes et utkast.|초안이 있어요.
+MAGNUS|Til hva?|무엇의요?
+TOVE|Til en avtale. Mellom staten, selskapet og noen samiske parter.|합의안요. 국가, 회사, 일부 사미 당사자 사이의요.
+MAGNUS|Hva står i den?|무슨 내용이죠?
+TOVE|To ting jeg synes du bør vite.|알아야 할 두 가지가 있어요.
+MAGNUS|Si dem.|말해요.
+TOVE|En. En taushetsklausul. Alle parter forplikter seg til ikke å uttale seg.|하나. 비밀유지 조항요. 모든 당사자가 발언하지 않기로 약속해요.
+MAGNUS|Også de samiske partene?|사미 당사자들도요?
+TOVE|Også dem.|그들도요.
+MAGNUS|To?|둘은요?
+TOVE|Fjerning av møllene utsettes til to tusen og trettifem.|터빈 철거를 2035년으로 미뤄요.
+MAGNUS|Ti år.|10년.
+TOVE|Ti år.|10년요.
+MAGNUS|Mot kompensasjon.|보상을 대가로요.
+TOVE|Mot kompensasjon. Og en rådgivningsavtale.|보상과 자문 계약을 대가로요.
+MAGNUS|Hvem rådgir hvem?|누가 누구에게 자문하죠?
+TOVE|Det står ikke i det jeg har sett.|제가 본 부분에는 없어요.
+MAGNUS|Står det noe om «L.P.»?|"L.P." 얘기는 있나요?
+TOVE|Jeg sier verken ja eller nei.|네도 아니오도 말하지 않을게요.
+MAGNUS|Det er også et svar.|그것도 대답이에요.
+TOVE|Det er hva det er.|그건 그저 그런 거예요.
+## 장면 B — 이유
+MAGNUS|Hvorfor forteller du meg dette?|왜 이걸 말해 주죠?
+TOVE|Fordi jeg synes det er feil.|잘못됐다고 생각해서요.
+MAGNUS|Hva er feil?|뭐가 잘못됐죠?
+TOVE|At de som har vunnet, må tie.|이긴 사람들이 침묵해야 한다는 거요.
+MAGNUS|Risikerer du noe?|위험을 감수하나요?
+TOVE|Alltid.|언제나요.
+TOVE|Jobben.|일자리요.
+MAGNUS|Da skal vi ikke bruke deg.|그럼 당신을 쓰지 않을게요.
+TOVE|Dere skal ikke. Men dere skal grave.|쓰지 마세요. 하지만 파세요.
+MAGNUS|Hvordan?|어떻게요?
+TOVE|Be om innsyn. I utkastet. I møtelogger.|열람을 청구하세요. 초안과 회의 기록에요.
+MAGNUS|De vil avslå.|거절할 거예요.
+TOVE|Ja. Men dere kan klage.|네. 하지만 이의 제기할 수 있어요.
+MAGNUS|Og da?|그러면요?
+TOVE|Da må de begrunne. Og begrunnelsen blir en historie.|이유를 대야 해요. 그 이유가 이야기가 돼요.
+MAGNUS|Det er smart.|영리하네요.
+TOVE|Det er prosess.|절차예요.
+MAGNUS|Du vet hva du gjør.|뭘 하는지 아시네요.
+TOVE|Etter tjuefem år, ja.|25년 하면 알죠.
+MAGNUS|Takk, Tove.|고마워요, 토베.
+TOVE|Ikke takk. Bare ikke ring meg.|고마워하지 마요. 그냥 전화하지 마요.
+MAGNUS|Det skal jeg ikke.|안 할게요.
+TOVE|Og Magnus.|그리고 마그누스.
+MAGNUS|Ja?|네?
+TOVE|Det er mer enn dette.|이게 다가 아니에요.
+MAGNUS|Hva mener du?|무슨 뜻이죠?
+TOVE|Jeg vet ikke ennå. Men jeg kjenner det.|아직 몰라요. 하지만 느껴져요.
+## 장면 C — 전략
+SANDER|Hva sa hun?|뭐라고 했어요?
+MAGNUS|På bakgrunn. Ikke sitat.|배경으로요. 인용 불가요.
+SANDER|Ok. Hva har vi lov til?|알겠어요. 뭘 할 수 있죠?
+MAGNUS|Be om innsyn. Fremfor alt.|무엇보다 열람 청구요.
+SANDER|I hva?|무엇에 대해서요?
+MAGNUS|Utkast til avtale. Møtelogger. Mandat for forhandlerne.|합의안 초안. 회의 기록. 협상단 위임장요.
+SANDER|De vil si «organinternt».|"조직 내부 문서"라고 할 거예요.
+MAGNUS|Ja.|네.
+SANDER|Da klager vi.|그럼 이의 제기하죠.
+MAGNUS|Og ber om meroffentlighet.|그리고 확대 공개를 요구하죠.
+SANDER|Det er en lang prosess.|긴 절차예요.
+MAGNUS|Hvor lang?|얼마나요?
+SANDER|Tre uker. Hvis de er raske. Seks hvis ikke.|3주요. 빠르면요. 아니면 6주.
+MAGNUS|Nå har vi fire.|지금 4주 있어요.
+SANDER|Da må de være raske.|그럼 빨라야겠네요.
+MAGNUS|Eller vi publiserer på det vi har.|아니면 가진 것으로 게재해요.
+SANDER|Hva har vi?|뭐가 있죠?
+MAGNUS|Ikke nok.|부족해요.
+SANDER|Ikke nok.|부족하죠.
+INGER|Dere snakker om innsyn.|열람 얘기를 하고 있군요.
+MAGNUS|Ja.|네.
+INGER|Send i dag.|오늘 보내요.
+SANDER|Jeg sender i dag.|오늘 보낼게요.
+INGER|Og kopi til Elle Risten.|엘레 리스텐에게도 사본을요.
+MAGNUS|Hvorfor?|왜요?
+INGER|Så hun kan bruke det i sin sak.|그녀가 자기 사건에 쓸 수 있도록요.
+MAGNUS|Det er ikke vår jobb.|그건 우리 일이 아닌데요.
+INGER|Nei. Men det er riktig.|아니죠. 하지만 옳아요.
+## 장면 D — 밤
+EMILIE|Pappa, hva leser du?|아빠, 뭐 읽어?
+MAGNUS|Offentleglova.|정보공개법.
+EMILIE|Er det en bok?|책이야?
+MAGNUS|Nesten.|거의.
+EMILIE|Er det spennende?|재밌어?
+MAGNUS|Det kommer an på hvem man spør.|누구에게 묻느냐에 달렸지.
+EMILIE|Hvem synes det er spennende?|누가 재밌다고 해?
+MAGNUS|Sander.|샌더.
+EMILIE|Det forklarer alt.|다 설명되네.
+MAGNUS|Du har møtt ham.|그 사람 만나 봤잖아.
+EMILIE|Det var derfor.|그래서야.
+MAGNUS|Gå og legg deg.|가서 자.
+EMILIE|Det er fredag.|금요일이야.
+MAGNUS|Hva?|응?
+EMILIE|Hvorfor leser du ikke en bok med en morder i?|왜 살인자가 나오는 책은 안 읽어?
+MAGNUS|Jeg gjør det.|읽어.
+EMILIE|Hvilken?|어떤 거?
+MAGNUS|Den jeg har på nattbordet.|침대 옆에 있는 거.
+EMILIE|Les den.|그걸 읽어.
+MAGNUS|Det skal jeg.|읽을게.
+#WORDS
+utkast (et)|초안|utkast
+avtale (en)|합의, 계약|avtale
+taushetsklausul (en)|비밀유지 조항|taushetsklausul
+forplikte|의무를 지우다|forplikter
+utsette|미루다|utsettes
+innsyn (et)|열람|innsyn
+møtelogg (en)|회의 기록|møtelogger
+mandat (et)|위임, 권한|Mandat
+forhandler (en)|협상가|forhandlerne
+meroffentlighet (en)|확대 공개|meroffentlighet
+organintern|기관 내부의|organinternt
+begrunne|이유를 대다|begrunne
+avslå|거절하다|avslå
+tog (et)|행진|tog
+#GRAMMAR
+### 1. 수동태
+- `Fjerning av møllene utsettes til 2035.` (턴 {T:utsettes til}) — `-s` 수동형.
+- `Alle parter forplikter seg.` — 재귀.
+
+### 2. 가정과 조건
+- `Hvis de er raske.` (턴 {T:Hvis de er raske}) — 조건절.
+
+### 3. 배경 설명
+- `Jeg skal snakke på bakgrunn.` (턴 {T:Jeg skal snakke på bakgrunn}) — 취재원 약속.
+#EXPR
+Jeg skal snakke på bakgrunn.|배경으로만 말할게요.|취재원이 조건을 제시할 때|på bakgrunn
+Ikke sitere. Ikke referere til meg.|인용도, 저에 대한 언급도 하지 마요.|배경 설명의 조건|Ikke referere
+Jeg sier verken ja eller nei.|네도 아니오도 말하지 않을게요.|확인도 부인도 않을 때|verken ja eller nei
+Begrunnelsen blir en historie.|이유가 이야기가 돼요.|거절의 효과를 말할 때|blir en historie
+Det er prosess.|절차예요.|전략을 설명할 때|Det er prosess
+Det kommer an på hvem man spør.|누구에게 묻느냐에 달렸어요.|답을 흐릴 때|kommer an på
+Det forklarer alt.|다 설명되네요.|농담할 때|forklarer alt
+Det er mer enn dette.|이게 다가 아니에요.|직감을 말할 때|mer enn dette
+At de som har vunnet, må tie.|이긴 사람들이 침묵해야 한다는 것.|부당함을 말할 때|må tie
+Fremfor alt.|무엇보다요.|우선순위를 말할 때|Fremfor alt
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg skal snakke på bakgrunn.`
+2. `Det kommer an på hvem man spør.`
+3. `Det er mer enn dette.`
+
+**바꿔 말하기**
+- `Hvis X, kan Y.` → 3문장.
+#NEXT
+8부 11화 「보상」 — 토지 보상 자문의 이름 속에서 «Lindeberg»를 다시 본다. 샌더가 보상 자문 계약서의 위탁 명세를 발견하고, 마그누스는 4부에서 만난 사람들이 이 이야기에도 있다는 걸 알게 된다.

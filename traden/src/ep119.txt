@@ -1,0 +1,191 @@
+#META
+part: 8부 「Vindmøllene」
+num: 14
+title: 합의 공개 (Avtalen offentliggjort)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 안테(ANTE) · 요한 헨리크(JOHAN HENRIK) · 에밀리(EMILIE)
+situation: 정보공개 이의 제기가 부분 인용되어 합의안의 일부가 공개된다. 마그누스와 샌더는 «비밀유지 조항»과 «자문 계약» 조항을 확인하고, 당사자 전원에게 사전 설명을 한 뒤 기사를 낸다. 안테는 «처음 읽는다»고 말하고, 요한 헨리크는 «우리 선택이었다»고 방어한다. 기사 공개 직후 정부는 «검토하겠다»는 입장을 낸다.
+goal: ① 공개·비공개 서류 어휘 ② 반론 요청과 인용 표현 ③ 조건절·수동 ④ 사전 설명과 공개
+phon: 정돈된 어조
+culture: 노르웨이 **klagenemnda for offentlighetsloven**(정보공개 이의 심판)은 비공개 결정을 뒤집을 수 있다. 공개된 문서는 모두에게 열려 있다(턴 {T:Du kan skrive at}).
+#TURNS
+## 도입 — 결정
+SANDER|Svaret kom.|답이 왔어요.
+MAGNUS|Fra departementet?|부처에서요?
+SANDER|Fra klageinstansen.|이의 심판 기관에서요.
+MAGNUS|Og?|그리고요?
+SANDER|De har delvis gitt oss rett.|부분적으로 우리 손을 들어 줬어요.
+MAGNUS|Hva får vi?|뭘 받죠?
+SANDER|Sidene to til sju. Og vedlegg ett.|2쪽에서 7쪽, 그리고 부록 1요.
+MAGNUS|Og resten?|나머지는요?
+SANDER|Lukket.|비공개요.
+MAGNUS|Hvorfor?|왜요?
+SANDER|«Hensyn til pågående forhandlinger».|"진행 중인 협상에 대한 고려."
+MAGNUS|Som alltid.|항상 그렇죠.
+SANDER|Som alltid.|항상요.
+MAGNUS|Vis meg det vi har.|받은 것부터 보여 줘요.
+SANDER|Her.|여기요.
+MAGNUS|Leser.|읽을게요.
+## 장면 A — 읽기
+MAGNUS|Punkt ett. «Partene skal behandle avtalens innhold konfidensielt.»|1항. "당사자들은 합의 내용을 기밀로 다룬다."
+SANDER|Taushetsklausulen.|비밀유지 조항이네요.
+MAGNUS|Punkt tre. «Rettighetshaverne frasier seg retten til å kreve fjerning før 2035.»|3항. "권리자들은 2035년 전 철거를 요구할 권리를 포기한다."
+SANDER|Og?|그리고요?
+MAGNUS|Punkt fem. «Selskapet dekker kostnader til rådgiver som utpekes i fellesskap.»|5항. "회사는 공동으로 지정한 자문가의 비용을 부담한다."
+SANDER|Utpekes i fellesskap.|공동으로 지정.
+MAGNUS|Hvem er rådgiveren?|자문가가 누구죠?
+SANDER|Vedlegg ett.|부록 1이에요.
+MAGNUS|Les.|읽어요.
+SANDER|«Lindeberg & Partnere AS.»|"린데베르그 & 파트너."
+MAGNUS|Der er det.|드디어 나왔네요.
+SANDER|Svart på hvitt.|확실히요.
+MAGNUS|Det er ikke «kanskje».|"어쩌면"이 아니네요.
+SANDER|Nei.|아니죠.
+MAGNUS|Det er et sitat.|인용 가능해요.
+SANDER|Det er et sitat.|인용 가능하죠.
+MAGNUS|Selskapet betaler. De samiske partene får en rådgiver som er betalt av selskapet.|회사가 지불해요. 사미 당사자들은 회사가 돈을 낸 자문가를 받고요.
+SANDER|Og samtidig er L.P. underleverandør for departementet.|그리고 동시에 L.P.는 부처의 하청이고요.
+MAGNUS|Tre parter. Én rådgiver.|세 당사자. 자문가는 하나.
+SANDER|Det er en interessekonflikt.|이해충돌이에요.
+MAGNUS|Det må vi la dem forklare.|그건 그들이 해명하게 해야 해요.
+SANDER|Alle parter.|모든 당사자요.
+MAGNUS|Alle parter.|모든 당사자요.
+## 장면 B — 반론
+MAGNUS|Ante, jeg ringer fordi jeg har noe.|안테, 전화드린 건 가진 게 있어서예요.
+ANTE|Hva?|뭔데요?
+MAGNUS|Vi har fått deler av avtalen.|합의안 일부를 받았어요.
+ANTE|Jeg har ikke lest den.|저는 읽은 적 없어요.
+MAGNUS|Jeg vet. Det er derfor jeg ringer.|알아요. 그래서 전화한 거예요.
+ANTE|Les for meg.|읽어 주세요.
+MAGNUS|Punkt tre. Dere fraskriver dere retten til å kreve fjerning før to tusen og trettifem.|3항. 여러분은 2035년 전 철거를 요구할 권리를 포기한다고 되어 있어요.
+ANTE|Jeg vet. Det sa Johan Henrik.|알아요. 요한 헨리크가 말했죠.
+MAGNUS|Punkt fem. Rådgiver. Lindeberg & Partnere.|5항. 자문가. 린데베르그 & 파트너요.
+ANTE|Hvem er det?|그게 누구죠?
+MAGNUS|Et rådgivningsfirma i Oslo.|오슬로의 자문 회사예요.
+ANTE|Betalt av selskapet?|회사가 돈을 대고요?
+MAGNUS|Ja.|네.
+ANTE|Jeg visste ikke det.|몰랐어요.
+MAGNUS|Det er en av tingene jeg vil skrive.|그게 제가 쓰려는 것 중 하나예요.
+ANTE|Skriv det.|쓰세요.
+MAGNUS|Med navnet ditt?|이름을 넣어도 되나요?
+ANTE|Ja.|네.
+MAGNUS|Er du sikker?|확실해요?
+ANTE|Jeg har ikke lenger noe å tape.|더는 잃을 게 없어요.
+MAGNUS|Det er ikke sant.|사실이 아니에요.
+ANTE|Nei. Men det er en grei måte å si det på.|아니죠. 하지만 그렇게 말하는 게 편해서요.
+MAGNUS|Jeg ringer Johan Henrik.|요한 헨리크에게도 전화할게요.
+ANTE|Han blir sint.|화낼 거예요.
+MAGNUS|Det forstår jeg.|이해해요.
+JOHAN HENRIK|Halvorsen. Du har ringt.|할보르센. 전화했더군요.
+MAGNUS|Ja. Jeg har et dokument. Og jeg vil gi deg mulighet til å svare.|네. 서류가 있고, 답변할 기회를 드리고 싶어요.
+JOHAN HENRIK|Hvilket dokument?|무슨 서류요?
+MAGNUS|Delvis avtaleteksten. Vedlegg ett.|합의안 일부요. 부록 1요.
+JOHAN HENRIK|Det er konfidensielt.|기밀이에요.
+MAGNUS|Det er offentliggjort av klagenemnda.|이의 심판 기관이 공개했어요.
+JOHAN HENRIK|Da har jeg ingenting å si.|그럼 할 말 없습니다.
+MAGNUS|Du kan kommentere rådgiveren.|자문가에 대해 논평하실 수 있어요.
+JOHAN HENRIK|Rådgiveren ble valgt i fellesskap.|자문가는 공동으로 선택됐습니다.
+MAGNUS|Av hvem?|누가요?
+JOHAN HENRIK|Av partene.|당사자들이요.
+MAGNUS|Av dem alle?|전원이요?
+JOHAN HENRIK|Av de fleste.|대부분이요.
+MAGNUS|Av hvor mange?|몇 명이요?
+JOHAN HENRIK|Det vil jeg ikke gå inn på.|거기엔 들어가고 싶지 않습니다.
+MAGNUS|Skal jeg skrive at du ikke vil kommentere?|논평하지 않겠다고 써도 될까요?
+JOHAN HENRIK|Du kan skrive at jeg mener avtalen er en god løsning.|합의안이 좋은 해법이라고 믿는다고 쓰세요.
+MAGNUS|Det skriver jeg.|그건 쓸게요.
+JOHAN HENRIK|Takk.|감사합니다.
+## 장면 C — 게재
+ØYVIND|Jeg har lest teksten.|기사 읽었어요.
+INGER|Og?|그리고요?
+ØYVIND|Det er riktig. Det er presist.|정확해요. 엄밀하고요.
+INGER|Er det noe vi må endre?|바꿀 게 있나요?
+ØYVIND|«Interessekonflikt» bør være i anførselstegn.|"이해충돌"은 따옴표 안에 넣어야 해요.
+MAGNUS|Det er Sanders ord.|샌더의 표현이에요.
+ØYVIND|Da bør vi sitere ham som kilde.|그럼 그를 출처로 인용해야죠.
+SANDER|Jeg er ikke en kilde.|저는 취재원이 아닌데요.
+ØYVIND|Du er en ekspert i dette tilfellet.|이 경우엔 전문가죠.
+SANDER|Jeg tar det.|받아들일게요.
+ØYVIND|Videre. «Svart på hvitt» er en kommentar.|다음. "확실히"는 논평이에요.
+MAGNUS|Det kan vi ta ut.|빼도 돼요.
+INGER|Gjør det.|빼요.
+MAGNUS|Gjort.|뺐어요.
+INGER|Tittel?|제목은요?
+MAGNUS|«Rådgiveren som betales av dem han rådgir mot».|"자기가 상대할 쪽에게 돈 받는 자문가."
+INGER|For lang.|너무 길어요.
+MAGNUS|«Samme rådgiver. Tre parter.»|"같은 자문가. 세 당사자."
+INGER|Bedre.|더 낫네요.
+MAGNUS|Publisert klokka seks?|6시에 게재할까요?
+INGER|Klokka seks.|6시요.
+MAGNUS|Og departementet?|부처는요?
+INGER|De fikk spørsmålene i går. Svarfrist er i dag klokka tolv.|어제 질문을 받았어요. 답변 기한은 오늘 12시예요.
+MAGNUS|Har de svart?|답했나요?
+INGER|Klokka elleve femti.|11시 50분에요.
+MAGNUS|Hva sa de?|뭐라고 했나요?
+INGER|«Vi vil se nærmere på saken.»|"사안을 더 자세히 검토하겠습니다."
+MAGNUS|Som alltid.|언제나처럼요.
+## 장면 D — 밤
+EMILIE|Pappa, jeg leste artikkelen.|아빠, 기사 읽었어.
+MAGNUS|Allerede?|벌써?
+EMILIE|Den er ute. Halv ni.|나왔어. 8시 반에.
+MAGNUS|Hva synes du?|어때?
+EMILIE|Det er en god tittel.|제목 좋아.
+MAGNUS|Inger valgte den.|인게르가 골랐어.
+EMILIE|Det forklarer alt.|다 설명되네.
+MAGNUS|Du synes ikke det er for hardt?|너무 세지 않아?
+EMILIE|Det er ikke hardt. Det er riktig.|세지 않아. 옳아.
+MAGNUS|Det er ikke det samme.|같은 건 아니야.
+EMILIE|Det er det noen ganger.|가끔은 같아.
+MAGNUS|Jeg har det fra deg.|너한테 배웠어.
+EMILIE|Nå sier du det.|이제 아빠가 그 말을 하네.
+MAGNUS|Det er en sløyfe.|고리야.
+EMILIE|Det er det.|그래.
+MAGNUS|Nå skal jeg lage kamille.|이제 캐모마일 차 끓일게.
+EMILIE|Det trenger du ikke.|그럴 필요 없어.
+MAGNUS|Jo. Det er en rutine.|아냐, 필요해. 습관이잖아.
+EMILIE|Da sier jeg ja takk.|그럼 좋아, 고마워.
+#WORDS
+offentliggjøre|공개하다|offentliggjort
+klageinstans (en)|이의 심판 기관|klageinstansen
+delvis|부분적으로|delvis
+konfidensiell|기밀의|konfidensielt
+fraskrive seg|포기하다|fraskriver dere
+rettighetshaver (en)|권리자|Rettighetshaverne
+rådgiver (en)|자문가|rådgiver
+interessekonflikt (en)|이해충돌|interessekonflikt
+anførselstegn (et)|따옴표|anførselstegn
+svarfrist (en)|답변 기한|Svarfrist
+presis|정확한|presist
+utpeke|지정하다|utpekes
+vedlegg (et)|부록|Vedlegg
+forhandling (en)|협상|forhandlinger
+#GRAMMAR
+### 1. 수동태 `-s`
+- `Rådgiveren utpekes i fellesskap.` (턴 {T:utpekes i fellesskap}) — `-es` 수동.
+- `Det er offentliggjort.` — 상태 수동.
+
+### 2. 접속과 대조
+- `Det er ikke hardt. Det er riktig.` (턴 {T:Det er ikke hardt}) — 대비.
+
+### 3. 조건
+- `Hvis du vil.` — 허락. `Du kan skrive at …` (턴 {T:Du kan skrive at}) — 가능.
+#EXPR
+Svart på hvitt.|확실히요. 문서로요.|증거를 확인할 때|Svart på hvitt
+Det er ikke «kanskje».|"어쩌면"이 아니에요.|단서에서 확증으로 갈 때|ikke «kanskje»
+Tre parter. Én rådgiver.|세 당사자, 자문가 하나.|구조를 요약할 때|Én rådgiver
+Jeg har ikke lenger noe å tape.|더는 잃을 게 없어요.|결의를 말할 때|noe å tape
+Det vil jeg ikke gå inn på.|거기엔 들어가고 싶지 않아요.|답변 회피|gå inn på
+Vi vil se nærmere på saken.|사안을 더 자세히 검토하겠습니다.|관료 답변|se nærmere på
+Jeg gir deg mulighet til å svare.|답변할 기회를 드립니다.|반론권을 줄 때|mulighet til å svare
+Det er en kommentar. Det kan vi ta ut.|논평이에요. 빼도 돼요.|기사 편집|ta ut
+Du er en ekspert i dette tilfellet.|이 경우엔 전문가죠.|역할을 말할 때|i dette tilfellet
+Det er ikke hardt. Det er riktig.|세지 않아요. 옳아요.|평가할 때|Det er riktig
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Svart på hvitt.`
+2. `Vi vil se nærmere på saken.`
+3. `Jeg gir deg mulighet til å svare.`
+
+**바꿔 말하기**
+- `Det er ikke X. Det er Y.` → 3쌍.
+#NEXT
+8부 15화 「사과」 — 사과인가 면피인가. 정부가 공식 사과를 발표하지만 철거 일정은 그대로고, 마그누스는 한 어르신과 대화하며 «사과란 무엇인가»를 배운다.

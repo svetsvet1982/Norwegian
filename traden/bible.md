@@ -199,3 +199,11 @@
 - ep112: Vestvind Energi(Marte Haug 홍보, Olav Storm 기술이사), 1200 GWh/5만 가구; 연례 보고서 «Eksterne interessenter» 1300만, 부록 «Lindeberg & Partnere AS. Rådgivning vedr. berørte parter».
 - ep113: 글막힘→Inger «mål=loven/Høyesterett». 기사 서두 «For tre år og to måneder siden…». Emilie 토요일 행진에 가고 싶다.
 - ep114: 부녀 충돌, Nora 중재: Nora가 Emilie와 동행, Magnus는 집에서 저녁 요리(그 행진은 취재하지 않음; 이해충돌 방지 규칙).
+
+## ep115–120 (8부 후반)
+- ep115: Tove Aaslund(에너지국, 배경 취재) — 합의안 초안에 비밀유지 조항, 철거 2035년 연기, 보상, 자문 계약. 마그누스/샌더 innsyn 요청(엘레 리스텐에 사본).
+- ep116: 안테가 «Prosjektteamet»의 «개인 대화» 편지를 보여 줌. Torget AS 하청(L.P., 9.2M). Tor Arne 일반 설명.
+- ep117: 표결 31–30(기권 2) 통과.
+- ep118: 의원 Vik 입장 선회; 재단 «Grønn Framtid» 이사 선임(3주 전). 기부자: Vestvind Energi, 펀드, 익명.
+- ep119: 이의 심판 기관이 부분 공개(2~7쪽, 부록 1). 비밀유지 조항, 철거 2035 포기, 자문가 = Lindeberg & Partnere(회사 부담). 요한 헨리크 «좋은 해법». 기사 제목 «Samme rådgiver. Tre parter.» 부처: «se nærmere på saken».
+- ep120: 정부 «beklager»(유감) 발표, 사과 아님. 비르가: 사과 = 행동. 엘레 리스텐이 UN에 진정. 요한 헨리크 사과 전화, 진정 지지 고려. 샌더: 익명 기부자 = 룩셈부르크 Nordre Kapital → 항구·무기·바람 «하나의 사슬». 9부 연결.
