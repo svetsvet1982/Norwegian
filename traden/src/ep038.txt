@@ -1,0 +1,207 @@
+#META
+part: 3부 「Systemet」
+num: 8
+title: 이름 (Navnet)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 토네(TONE) · 인게르(INGER) · 비아르네(BJARNE)
+situation: 월요일 아침, 편집국 우편함에 뵐레르 소인이 찍힌 봉투가 도착한다. 안에는 PasientLinje 기본 계약서의 마지막 서명면 사본 한 장과 메모 없음. 서명란에 «For rådgiver: Lindeberg & Partnere AS, v/ Fredrik Lindeberg, partner»가 있다. 샌더와 욘 에릭은 1부 서류와 2부 서류를 다시 꺼내 L.P.와 F.L.을 한 줄로 맞춘다. 토네는 "이름이 나왔다고 사건이 된 건 아니다"라고 제동을 건다.
+goal: ① 정보 확인 어휘 ② `kunne ha + p.p.` ③ 부정·조건 `med mindre`, `så fremt` ④ 간접 증거 어법 `tyder på`, `indikerer`
+phon: 우편함 앞에서는 조용하다가, 이름이 나오는 순간 실내가 정적이 된다. 토네의 목소리는 일정하다
+culture: 노르웨이의 **rådgivningsbransjen(컨설팅 업계)**에서 **partner(파트너)**는 지분을 가진 공동 경영자를 가리키며, 이들이 공공 부문의 **faglig rådgiver(전문 자문역)**로 계약하는 일이 흔하다. **Brønnøysundregistrene(법인등기소)**의 정보는 공개된다(턴 {T:Brønnøysund}).
+#TURNS
+## 도입 — 월요일 아침
+MAGNUS|Er det post til meg?|제 앞으로 우편 왔나요?
+SANDER|Det kom en konvolutt. Håndskrift. Poststempel fra Bøler.|봉투가 왔어요. 손글씨에요. 소인은 뵐레르예요.
+MAGNUS|Gi meg den.|줘요.
+SANDER|Skal jeg ta hansker?|장갑 낄까요?
+MAGNUS|Ja. Vi åpner den på bordet. Foran alle.|네. 테이블에서 열죠. 모두 앞에서요.
+SANDER|Hvorfor foran alle?|왜 모두 앞에서요?
+MAGNUS|Fordi den som sendte den, kan en dag bli spurt hvordan den ble åpnet.|보낸 사람이 언젠가 어떻게 열렸는지 질문받을 수 있으니까요.
+TONE|Jeg skal filme. Har dere noe imot det?|제가 촬영할게요. 괜찮죠?
+INGER|Gjør det.|그렇게 해요.
+MAGNUS|Det er ett ark. En kopi. Et brev er det ikke.|한 장이에요. 사본이고요. 편지는 아니에요.
+SANDER|Les det.|읽어요.
+MAGNUS|«Rammeavtale om leveranse av pasientjournalløsning. Signatursiden.»|"환자 기록 솔루션 공급 기본 계약. 서명 면."
+INGER|Les signaturene.|서명을 읽어요.
+## 장면 A — 서명란
+MAGNUS|«For leverandørkonsortiet: Nordisk Helse IT, MedBridge Solutions, Sentrum Konsult.»|"공급 컨소시엄 측: 노르디스크 헬세 IT, 메드브리지 솔루션스, 센트룸 콘술트."
+MAGNUS|«For sykehuset: Knut Haugen, direktør.»|"병원 측: 크누트 하우겐, 이사."
+MAGNUS|Og under, med en annen skrift. «For rådgiver: Lindeberg & Partnere AS, v/ Fredrik Lindeberg, partner.»|그리고 그 아래 다른 글씨체로요. "자문 측: 린데베르그 & 파트너 AS, 프레드리크 린데베르그 대표 파트너."
+SANDER|Lindeberg & Partnere.|린데베르그 & 파트너.
+JON ERIK|L og P.|L과 P.
+MAGNUS|L.P.|L.P.
+BJARNE|Lindeberg og Partnere.|린데베르그와 파트너.
+MAGNUS|Og «Fredrik Lindeberg».|그리고 "프레드리크 린데베르그".
+JON ERIK|F.L.|F.L.
+MAGNUS|F.L.|F.L.
+INGER|Det er ikke tilfeldig.|우연이 아니네요.
+TONE|Vent.|잠깐만요.
+MAGNUS|Tone.|토네.
+TONE|Vent. Det er et ark. Vi vet ikke hvem som har sendt det. Vi vet ikke om det er ekte.|잠깐만요. 한 장이에요. 누가 보냈는지 몰라요. 진짜인지도 몰라요.
+MAGNUS|Det kan vi sjekke.|확인할 수 있어요.
+TONE|Ja. Det må vi.|네. 해야죠.
+SANDER|Jeg sjekker i Brønnøysund. Jeg ser om det finnes et selskap som heter det.|브뢰뇌위순에서 확인해요. 그런 이름의 회사가 있는지요.
+MAGNUS|Gjør det nå.|지금 해요.
+SANDER|Lindeberg & Partnere AS. Stiftet 2008. Organisasjonsnummer 9-9-1.|린데베르그 & 파트너 AS. 2008년 설립. 조직번호 9-9-1...
+MAGNUS|Vi trenger ikke nummeret.|번호는 필요 없어요.
+SANDER|Jeg leser det likevel. Adresse: Vika, Oslo.|그래도 읽을게요. 주소: 오슬로 비카.
+MAGNUS|Daglig leder?|대표는요?
+SANDER|Fredrik Lindeberg.|프레드리크 린데베르그.
+SANDER|Han er også styreleder. Og majoritetseier.|이사회 의장이기도 해요. 최대 주주고요.
+MAGNUS|Hvor mange ansatte?|직원은 몇 명이죠?
+SANDER|141.|141명이요.
+MAGNUS|Omsetning?|매출은요?
+SANDER|Ifølge siste årsregnskap: 612 millioner.|최근 결산에 따르면 6억 1,200만이에요.
+MAGNUS|Det er ikke en liten butikk.|작은 가게가 아니네요.
+SANDER|Nei. Dette er en av de store.|네. 큰 곳 중 하나예요.
+## 장면 B — 1부 서류와의 대조
+JON ERIK|Jeg henter de første dokumentene. Fra del 1.|1부 서류를 가져올게요.
+MAGNUS|Hvilke?|어떤 거요?
+JON ERIK|Alle dem som nevner «Fredrik».|"프레드리크"가 나오는 모든 서류요.
+MAGNUS|Du har dem?|갖고 있어요?
+JON ERIK|Jeg har en egen mappe. «Fredrik, ukjent».|전용 폴더가 있어요. "프레드리크, 미상".
+MAGNUS|Du er bedre enn jeg trodde.|생각보다 더 대단하네요.
+JON ERIK|Jeg er bedre enn du sier.|말씀하신 것보다 더 나아요.
+INGER|Dere to.|두 분요.
+JON ERIK|Beklager.|죄송해요.
+JON ERIK|Her. Fra Trygdedirektoratet, 2019. «F. kvalitetssikrer i vurderingsprosessen.»|여기요. 트뤼그데 국, 2019년. "F.가 평가 과정을 품질 검증."
+MAGNUS|Og her.|그리고 여기요.
+JON ERIK|Fra Hellesen-saken. «F. gjennomgang». Samme måned.|포세 사건에서요. "F. 검토". 같은 달이에요.
+MAGNUS|Og her. Bydel fire. «Kvalitetsgjennomgang v/ F.»|그리고 여기요. 4구. "품질 검토, F. 담당."
+INGER|F. Hvor mange ganger?|F.가 몇 번이죠?
+JON ERIK|Seksten. Jeg har telt.|열여섯 번이요. 세어 봤어요.
+INGER|I tre ulike saker.|세 가지 다른 사건에서요.
+INGER|Er det nok?|충분한가요?
+TONE|Til hva?|무엇에요?
+INGER|Til å si at vi har et navn.|이름이 있다고 말하기에요.
+TONE|Til å si at «Fredrik Lindeberg» er en person som er nevnt på et dokument som vi har fått anonymt? Ja.|익명으로 받은 문서에 "프레드리크 린데베르그"라는 사람이 언급되어 있다고 말하기엔 충분해요.
+INGER|Til å si at han er «F.»?|그가 "F."라고 말하기엔요?
+TONE|Nei. Det må vi kunne belegge.|아니요. 그걸 입증할 수 있어야 해요.
+MAGNUS|Hvordan belegger vi det?|어떻게 입증하죠?
+TONE|Med en kilde som sier at «F.» er Fredrik Lindeberg. Eller et dokument som sier det.|"F."가 프레드리크 린데베르그라고 말하는 취재원으로요. 아니면 그렇게 쓰인 문서로요.
+SANDER|Olav Stein sa «Fredrik».|올라브 스테인이 "프레드리크"라고 했어요.
+TONE|Det er ett fornavn. Det er ikke nok.|이름 하나예요. 충분하지 않아요.
+SANDER|Kristine sa «en mann i fin dress».|크리스티네는 "멋진 양복 입은 남자"라고 했고요.
+TONE|Ikke nok.|부족해요.
+MAGNUS|Jeg skal se på det bildet. Fra «Digital helse 2019».|그 사진을 볼게요. "디지털 헬스 2019"에서요.
+SANDER|Jeg har det. Her.|제가 갖고 있어요. 여기요.
+MAGNUS|Nederst til høyre. Han ser ikke på kameraet.|오른쪽 아래. 카메라를 보지 않아요.
+SANDER|Det er ham. Høy, grånende. Hvit skjorte.|그 사람이네요. 키 크고 머리 세어 가고 흰 셔츠.
+MAGNUS|Og bildeteksten?|사진 설명은요?
+SANDER|«F. Lindeberg, rådgiver.»|"F. 린데베르그, 자문역."
+TONE|Nå begynner vi å snakke.|이제 이야기가 되기 시작하네요.
+INGER|Er det nok nå?|이제 충분한가요?
+TONE|Det er begynnelsen på nok. Jeg vil ha ett ekstra kildeledd. Helst en som ikke vil nekte det.|충분함의 시작이에요. 출처 하나를 더 원해요. 가급적 부인하지 않을 곳으로요.
+## 장면 C — 전략
+INGER|Hva gjør vi nå?|이제 어떻게 하죠?
+MAGNUS|Vi ber om en kommentar. Fra ham.|그에게 논평을 요청해요.
+TONE|Ikke ennå.|아직은 안 돼요.
+MAGNUS|Hvorfor ikke?|왜요?
+TONE|Fordi han da vil ha tid til å forberede seg. Og til å forberede en advokat.|그러면 준비할 시간이 생기니까요. 변호사를 준비할 시간도요.
+MAGNUS|Han får det uansett.|어차피 얻게 돼요.
+TONE|Ja. Men vi bestemmer når.|네. 하지만 시점은 우리가 정해요.
+INGER|Jeg vil ha et møte med ham først. Uformelt.|먼저 그를 만나고 싶어요. 비공식으로요.
+MAGNUS|Du?|당신이요?
+INGER|Jeg. Som redaktør. For å høre om han vil snakke.|제가요. 편집장으로서요. 이야기할 의향이 있는지 들어 보려고요.
+MAGNUS|Det er risikabelt.|위험해요.
+INGER|Alt er risikabelt. Men det er også en måte å vise at vi er seriøse på.|전부 위험해요. 하지만 우리가 진지하다는 걸 보여 주는 방식이기도 해요.
+MAGNUS|Jeg vil være med.|저도 같이 가고 싶어요.
+INGER|Det er det jeg har tenkt. Men ikke som journalist. Som min kollega.|그럴 생각이었어요. 하지만 기자로서가 아니라 제 동료로서요.
+MAGNUS|Hva er forskjellen?|차이가 뭐죠?
+INGER|At du ikke noterer. Du ser.|메모하지 않는다는 거요. 보기만 해요.
+MAGNUS|Den eldste metoden i verden.|세상에서 가장 오래된 방법이네요.
+INGER|Den som fungerer.|통하는 방법이에요.
+MAGNUS|Når?|언제요?
+INGER|Jeg ringer til kontoret hans i dag. Jeg ber om en lunsj.|오늘 그의 사무실에 전화할게요. 점심을 청해요.
+MAGNUS|Han kommer til å si ja.|그는 응할 거예요.
+INGER|Hvorfor tror du det?|왜 그렇게 생각해요?
+MAGNUS|Fordi han ikke kan si nei til en redaktør. Det ville se skyldig ut.|편집장에게 거절할 수 없으니까요. 죄지은 것처럼 보일 테니까요.
+INGER|Eller fordi han liker å bli sett.|아니면 눈에 띄는 걸 좋아해서일 수도 있죠.
+MAGNUS|Det også.|그것도요.
+## 장면 D — 저녁
+EIRIK|Du kan ikke være sikker på at det var meg.|그게 저라고 확신할 수는 없어요.
+MAGNUS|Hva?|뭐라고요?
+EIRIK|Konvolutten. Jeg vet at du tror det var meg. Men du kan ikke bevise det.|봉투요. 제가 보냈다고 생각하겠죠. 하지만 증명할 수는 없잖아요.
+MAGNUS|Nei.|맞아요.
+EIRIK|Det er viktig for meg.|그게 저에겐 중요해요.
+MAGNUS|Jeg skal ikke si det til noen.|누구에게도 말하지 않을게요.
+EIRIK|Takk.|감사해요.
+MAGNUS|Eirik. Jeg vil si noe. Du har gjort noe modig.|에이리크. 한 가지 말할게요. 용기 있는 일을 하셨어요.
+EIRIK|Jeg har sendt et ark. Det er ikke modig.|한 장을 보냈을 뿐이에요. 용기가 아니죠.
+MAGNUS|Det er det.|용기 맞아요.
+EIRIK|Jeg sov i natt. Første gang på tre år.|어젯밤에 잤어요. 3년 만에 처음으로요.
+MAGNUS|Hvor lenge?|얼마나요?
+EIRIK|Seks timer.|여섯 시간요.
+MAGNUS|Det er mye.|많이 잤네요.
+EIRIK|Det er nok. Jeg ringer ikke igjen, hvis det er greit.|충분해요. 다시 전화하진 않을게요, 괜찮다면요.
+MAGNUS|Det er greit.|괜찮아요.
+EIRIK|Men hvis dere trenger meg i retten...|하지만 법정에서 필요하다면...
+MAGNUS|Jeg skal ikke si noe om det nå.|지금은 그 얘기 하지 않을게요.
+EIRIK|Nei. Det er best.|네. 그게 좋겠어요.
+MAGNUS|God natt, Eirik.|안녕히 주무세요, 에이리크.
+EIRIK|God natt.|안녕히 주무세요.
+SANDER|Magnus. Jeg har funnet noe.|마그누스. 찾은 게 있어요.
+MAGNUS|Hva?|뭔데요?
+SANDER|Lindeberg & Partnere står også som rådgiver på tre av de fire bydelsavtalene i Volds-saken.|린데베르그 & 파트너가 폴드 사건 구 계약 네 건 중 세 건의 자문역으로도 있어요.
+MAGNUS|Det er ikke tilfeldig.|우연이 아니네요.
+#WORDS
+signatursiden|서명 면|Signatursiden
+rådgiver (en)|자문역|rådgiver
+partner (en)|파트너|partner
+poststempel (et)|소인|Poststempel
+hansker|장갑|hansker
+stifte|설립하다|Stiftet
+organisasjonsnummer (et)|조직번호|Organisasjonsnummer
+majoritetseier (en)|최대 주주|majoritetseier
+omsetning (en)|매출|Omsetning
+årsregnskap (et)|연간 결산|årsregnskap
+kvalitetssikre|품질 보증하다|kvalitetssikrer
+belegge|입증하다|belegge
+kildeledd (et)|출처 단계|kildeledd
+bildetekst (en)|사진 설명|bildeteksten
+uformell|비공식의|Uformelt
+risikabel|위험한|risikabelt
+skyldig|죄가 있는|skyldig
+modig|용감한|modig
+mappe (en)|폴더|mappe
+#GRAMMAR
+### 1. `kunne ha + p.p.`
+- `Fordi den som sendte den, kan en dag bli spurt hvordan den ble åpnet.` 앞서 `kan bli`를 썼고, 과거 가능성은 `kunne ha + p.p.`: `Han kunne ha sendt den selv.`
+- 이 화의 문장: `Det kan vi sjekke.` (턴 {T:Det kan vi sjekke}) — 가능.
+- `Jeg kunne ha ringt.` — 전화할 수 있었다(하지 않았다).
+
+### 2. 조건 `med mindre` / `så fremt`
+- `med mindre` — ~하지 않는 한: `Vi publiserer ikke, med mindre vi har bevis.`
+- `så fremt` — 만일 ~라면(격식).
+- 이 화의 변주: `Hvis det er greit.` (턴 {T:hvis det er greit})
+
+### 3. 간접 증거 어법
+- `tyder på` — ~를 시사한다: `Dette tyder på sammenheng.`
+- `indikerer`, `peker mot`.
+- 반대로 `Det er ikke tilfeldig.` (턴 {T:Det er ikke tilfeldig}) — 강한 암시.
+
+### 4. 긴 숫자 읽기
+- `612 millioner`, `141 ansatte`, `16 ganger`.
+- 조직번호: `9-9-1 …` 한 자리씩.
+#EXPR
+Vi åpner den på bordet. Foran alle.|테이블에서 열어요. 모두 앞에서요.|증거를 다룰 때|Foran alle
+Det er ett ark. Et brev er det ikke.|한 장이에요. 편지는 아니에요.|익명 우편을 설명할 때|Et brev er det ikke
+Vent.|잠깐만요.|제동을 걸 때|Vent
+Vi vet ikke om det er ekte.|진짜인지 몰라요.|진위를 확인할 때|om det er ekte
+Det må vi kunne belegge.|그걸 입증할 수 있어야 해요.|보도 기준을 말할 때|kunne belegge
+Det er begynnelsen på nok.|충분함의 시작이에요.|증거가 쌓일 때|begynnelsen på nok
+Vi bestemmer når.|시점은 우리가 정해요.|전략을 말할 때|bestemmer når
+Du noterer ikke. Du ser.|메모하지 않아요. 봐요.|면담 방식을 말할 때|Du ser
+Den eldste metoden i verden.|세상에서 가장 오래된 방법.|전통적 수법을 칭할 때|eldste metoden
+Det ville se skyldig ut.|죄지은 것처럼 보일 거예요.|거절의 효과를 예측할 때|se skyldig ut
+Jeg sov i natt. Første gang på tre år.|어젯밤에 잤어요. 3년 만에 처음이에요.|안도를 말할 때|Første gang på tre år
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det må vi kunne belegge.`
+2. `Du noterer ikke. Du ser.`
+3. `Det er begynnelsen på nok.`
+
+**바꿔 말하기**
+- `Vi publiserer ikke, med mindre …` → 3문장.
+- `Det tyder på at …` → 3문장.
+#NEXT
+3부 9화 「점심」 — 인게르와 마그누스가 프레드리크 린데베르그와 오슬로 중심가 식당에서 점심을 먹는다. 우아한 대화, 한 번도 직접 답하지 않는 답변, 그리고 마지막에 던지는 한마디. 마그누스는 프레젠터 같은 그의 말투에서 어떤 문장을 떠올린다.
