@@ -1,0 +1,193 @@
+#META
+part: 5부 「Spionen」
+num: 1
+title: 속보 (Siste nytt)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 욘 에릭(JON ERIK) · 샌더(SANDER) · 토네(TONE) · UD 대변인 키르스텐 브레케(KIRSTEN) · 기자(JOURNALIST) · 에밀리(EMILIE)
+situation: 이튿날 아침 7시 편집국. UD 기자회견 직전, 편집국은 이미 체포된 사람이 누구인지 추적한다. 노르웨이 정부는 "영사 지원" 외에는 말하지 않는다. 마그누스는 토르 아르네의 이메일(위그→프레드리크→토르 아르네의 지시 증거)을 먼저 확인하고, 인게르는 "스파이 사건의 취재 원칙"을 정한다: 가족 존중, 정부 발표와 구분, 한 번에 한 사실.
+goal: ① 속보 보도 어휘 ② 기자회견 질의응답 ③ `å bekrefte / å ikke kommentere` ④ 편집국 새벽 업무 지시
+phon: 이른 아침, 빠르고 건조한 편집국 말투
+culture: 노르웨이 정부는 해외 체포 사건에서 신원·혐의를 직접 밝히지 않는 것이 일반적이며 **«Vi yter konsulær bistand»**라는 표준 문구를 쓴다(턴 {T:konsulær bistand}). 정보기관 **PST**(국내)와 **E-tjenesten**(해외)이 나뉘어 있다.
+#TURNS
+## 도입 — 새벽
+INGER|God morgen. Vi har sju minutter til pressekonferansen.|좋은 아침. 기자회견까지 7분 남았어요.
+JON ERIK|NTB har oppdatert. «Norsk mann pågrepet i Russland».|NTB가 갱신했어요. "노르웨이 남성, 러시아에서 체포".
+INGER|Navn?|이름은요?
+JON ERIK|Ingen.|없어요.
+INGER|Magnus, hva har du?|마그누스, 뭐 있어요?
+MAGNUS|Seksti-tre år. Tidligere grensekommissær. Bodde i Pasvikdalen.|예순셋. 전직 국경 근무자. 파스비크 계곡에 살았어요.
+INGER|Navn?|이름은요?
+MAGNUS|Jeg har det. Men jeg publiserer ikke før UD bekrefter.|알아요. 하지만 UD가 확인하기 전엔 게재하지 않아요.
+MAGNUS|Tor Arne Rasmussen.|토르 아르네 라스무센요.
+MAGNUS|Han sendte også e-posten.|이메일도 보냈어요.
+INGER|Les.|읽어요.
+MAGNUS|Første linje: «Fra Wiig til Fredrik, 12. desember: Rasmussen kan ‹besøke› Halvorsen. Ikke noe som kan dokumenteres.»|첫 줄: "위그가 프레드리크에게, 12월 12일: 라스무센이 할보르센을 '방문'할 수 있음. 증명 가능한 것은 아무것도 없게."
+INGER|Det er et bevis på at Wiig vet om det.|위그가 알고 있다는 증거네요.
+MAGNUS|Ja.|네.
+INGER|Gi det til Tone. Hun skal vurdere om det er noe for politiet.|토네에게 줘요. 경찰에 넘길 만한지 평가하라고요.
+MAGNUS|Det gjør jeg.|그럴게요.
+INGER|Pressekonferansen starter.|기자회견 시작해요.
+JON ERIK|Jeg setter den på storskjerm.|큰 화면에 띄울게요.
+INGER|Alle sammen. Ti minutter. Ikke ring noen før den er ferdig.|모두요. 10분. 끝나기 전엔 아무에게도 전화하지 마요.
+## 장면 A — 기자회견
+KIRSTEN|God morgen. Jeg er Kirsten Brekke, talsperson for Utenriksdepartementet.|좋은 아침입니다. 외교부 대변인 키르스텐 브레케입니다.
+KIRSTEN|Jeg skal lese en kort uttalelse. Deretter tar jeg ikke spørsmål om identitet.|짧은 성명을 읽겠습니다. 이후 신원 관련 질문은 받지 않겠습니다.
+KIRSTEN|«En norsk statsborger er pågrepet av russiske myndigheter. Vi yter konsulær bistand.»|"노르웨이 국적자 한 명이 러시아 당국에 체포되었습니다. 우리는 영사 지원을 제공하고 있습니다."
+KIRSTEN|«Av hensyn til personen og dennes familie kommenterer vi ikke ytterligere.»|"당사자와 가족을 고려하여 더 이상 논평하지 않습니다."
+JOURNALIST|Er det en spionsak?|간첩 사건입니까?
+KIRSTEN|Vi kommenterer ikke siktelser.|혐의에 대해서는 논평하지 않습니다.
+KIRSTEN|Det kommenterer vi ikke.|그건 논평하지 않습니다.
+JOURNALIST|Er personen ansatt i en norsk etat?|해당 인물이 노르웨이 기관의 직원입니까?
+KIRSTEN|Personen er ikke ansatt i noen norsk etat.|해당 인물은 노르웨이의 어떤 기관에도 소속되어 있지 않습니다.
+JOURNALIST|Har personen vært det?|그전에는요?
+KIRSTEN|Det kommenterer vi ikke.|그건 논평하지 않습니다.
+JOURNALIST|Det var ikke et nei.|부인이 아니었네요.
+KIRSTEN|Det var heller ikke et ja.|긍정도 아니었습니다.
+INGER|Hun svarte på spørsmålet.|그녀는 질문에 답했어요.
+MAGNUS|Ikke ansatt. Ikke «aldri ansatt».|"소속 아님". "소속된 적 없음"이 아니라요.
+INGER|Nettopp.|맞아요.
+JOURNALIST|Hvor lenge har han vært pågrepet?|얼마나 구금되어 있습니까?
+KIRSTEN|Fra i går tidlig.|어제 이른 아침부터입니다.
+JON ERIK|Hun sa «han».|"그"라고 했어요.
+INGER|Ja. Hun sa «han».|네. "그"라고 했죠.
+MAGNUS|Det bekrefter kjønn. Og det bekrefter at hun ikke vil tåle å stå i en løgn.|성별을 확인해 줬어요. 거짓말 위에 서지 않으려는 거죠.
+INGER|Neste.|다음요.
+JOURNALIST|Vil statsråden uttale seg?|장관이 입장을 밝힙니까?
+KIRSTEN|Statsråden vil uttale seg når det er hensiktsmessig.|장관은 적절한 때에 입장을 밝힐 것입니다.
+INGER|«Når det er hensiktsmessig.»|"적절한 때에".
+MAGNUS|Det betyr «vi vet ikke hva vi skal si».|"뭘 말해야 할지 모른다"는 뜻이죠.
+KIRSTEN|Takk. Det var alt.|감사합니다. 이상입니다.
+## 장면 B — 원칙
+INGER|La oss sette tre regler.|세 가지 규칙을 정해요.
+INGER|Én: Vi bruker ikke navnet før UD eller familien bekrefter.|하나. UD나 가족이 확인하기 전엔 이름을 쓰지 않아요.
+INGER|To: Vi skiller strengt mellom det UD sier og det våre kilder sier.|둘. UD가 말하는 것과 우리 취재원이 말하는 것을 엄격히 구분해요.
+INGER|Tre: Vi ringer ikke familien i dag. De må få ro.|셋. 오늘은 가족에게 전화하지 않아요. 평온이 필요해요.
+TONE|Jeg vil legge til en fjerde.|네 번째를 더하고 싶어요.
+INGER|Hva?|뭐죠?
+TONE|Vi bruker ikke ordet «spion» før noen har bevist det.|누가 증명하기 전엔 "스파이"라는 단어를 쓰지 않아요.
+INGER|Enig.|동의해요.
+JON ERIK|Men det er det alle andre skriver.|하지만 다른 모두가 쓰는 말이에요.
+TONE|Og alle andre kan ta feil.|그리고 다른 모두가 틀릴 수 있어요.
+SANDER|Jeg kan lage en tidslinje.|타임라인을 만들 수 있어요.
+INGER|Gjør det. Fra første melding i går.|해요. 어제 첫 보도부터요.
+SANDER|Skal jeg lage et kart også?|지도도 만들까요?
+INGER|Hva slags kart?|어떤 지도요?
+SANDER|Grensen. Pasvikdalen. Storskog. Kirkenes.|국경. 파스비크 계곡. 스토르스코그. 키르케네스.
+INGER|Ja.|네.
+MAGNUS|Jeg tar Tor Arne.|제가 토르 아르네를 맡을게요.
+INGER|Tror du på ham nå?|이제 그를 믿어요?
+MAGNUS|Jeg tror på e-posten. Ikke på ham.|이메일은 믿어요. 그는 아니고요.
+INGER|Jon Erik, du ringer Forsvarsdepartementet. Spør om generell informasjon.|욘 에릭, 국방부에 전화해요. 일반 정보를 물어보세요.
+JON ERIK|Skal gjøre.|그럴게요.
+INGER|Sander, tidslinje og kart.|샌더, 타임라인과 지도요.
+SANDER|Skal gjøre.|그럴게요.
+INGER|Tone, juridisk. Hva kan vi skrive, og hva kan vi ikke?|토네, 법률 쪽요. 뭘 쓸 수 있고 뭘 못 쓰죠?
+TONE|Jeg leser straffeloven kapittel 17.|형법 17장을 읽을게요.
+## 장면 C — 토르 아르네
+MAGNUS|Rasmussen.|라스무센 씨.
+TOR ARNE|Halvorsen.|할보르센.
+MAGNUS|Jeg fikk e-posten.|이메일 받았어요.
+TOR ARNE|Og?|그래서요?
+MAGNUS|Den holder. Takk.|충분해요. 고마워요.
+TOR ARNE|Det var det minste jeg kunne gjøre.|제가 할 수 있는 최소한이었어요.
+MAGNUS|Navnet. Er det Kvam?|이름. 크밤인가요?
+TOR ARNE|Odd Reidar Kvam. Seksti-tre.|오드 레이다르 크밤. 63세요.
+MAGNUS|Fra Pasvikdalen.|파스비크 계곡 출신이고요.
+TOR ARNE|Han var grensekommissær i tjue år. Pensjonist siden 2021.|20년간 국경 근무자였어요. 2021년부터 연금 생활이에요.
+MAGNUS|Hvem er han for deg?|당신에게 그는 누구죠?
+TOR ARNE|En som jeg skrev om for ti år siden.|10년 전에 제가 쓴 사람이에요.
+MAGNUS|Hva skrev du?|뭘 썼죠?
+TOR ARNE|En reportasje om grensen. Han var mannen ved bommen.|국경에 대한 르포요. 그는 차단기 옆에 있던 사람이었어요.
+MAGNUS|Du kjenner ham godt.|잘 아는군요.
+TOR ARNE|Jeg kjenner ham litt. Nok til å vite at han ikke er en spion.|조금요. 스파이가 아니라는 걸 알 만큼은요.
+MAGNUS|Folk sier det om alle.|사람들은 누구에게나 그렇게 말하죠.
+TOR ARNE|Ja. Det er det som er problemet med å si det.|네. 그게 그렇게 말할 때의 문제죠.
+MAGNUS|Hva vil du?|뭘 원해요?
+TOR ARNE|Jeg vil ha kona hans på telefonen. Hun heter Helle.|그의 아내와 통화하고 싶어요. 이름은 헬레예요.
+MAGNUS|Inger sa vi ikke skal ringe familien i dag.|인게르가 오늘은 가족에게 전화하지 말라고 했어요.
+TOR ARNE|Jeg ringer ikke i dag.|오늘은 안 걸어요.
+MAGNUS|Når?|언제요?
+TOR ARNE|I morgen. Etter at hun har sovet.|내일요. 그녀가 잔 다음에요.
+MAGNUS|Du vet hvor hun er?|그녀가 어디 있는지 알아요?
+TOR ARNE|Hun er i Kirkenes. Hos en søster.|키르케네스에요. 언니 집에요.
+MAGNUS|Fortell Inger det.|인게르에게 말해요.
+TOR ARNE|Jeg har ikke lov til å snakke med henne.|저는 그녀와 이야기할 자격이 없어요.
+MAGNUS|Jeg skal ordne det.|제가 정리할게요.
+TOR ARNE|Takk.|고마워요.
+MAGNUS|Du må forstå noe.|이해해야 할 게 있어요.
+TOR ARNE|Hva?|뭐죠?
+MAGNUS|Vi samarbeider ikke. Vi utveksler.|우린 협력하지 않아요. 교환해요.
+TOR ARNE|Det er mer enn jeg hadde håpet.|제가 바랐던 것보다 많아요.
+## 장면 D — 집
+EMILIE|Pappa, jeg så det på TV.|아빠, TV에서 봤어.
+MAGNUS|Hva?|뭘?
+EMILIE|At en norsk mann er arrestert i Russland.|러시아에서 노르웨이 남자가 체포됐다고.
+MAGNUS|Ja.|응.
+EMILIE|Er det din sak nå?|이제 아빠 사건이야?
+MAGNUS|Ikke ennå. Men kanskje.|아직은. 하지만 아마도.
+EMILIE|Kommer du til å reise?|출장 가?
+MAGNUS|Kanskje til Kirkenes.|아마 키르케네스.
+EMILIE|Det er langt.|멀다.
+MAGNUS|Det er det.|그렇지.
+EMILIE|Kald?|추워?
+MAGNUS|Veldig.|아주.
+EMILIE|Da må du ta ullundertøy.|그럼 울 속옷 챙겨야겠네.
+MAGNUS|Jeg skal ta tre lag.|세 겹 입을게.
+EMILIE|Fire.|네 겹.
+MAGNUS|Fire.|네 겹.
+EMILIE|Pappa, hva er en spion egentlig?|아빠, 스파이가 정확히 뭐야?
+MAGNUS|Det er et godt spørsmål.|좋은 질문이야.
+EMILIE|Du må svare.|답해야지.
+MAGNUS|Det er en som får informasjon som ikke skal deles. Og gir den til noen som ikke skal ha den.|공유되면 안 되는 정보를 얻어서, 가지면 안 되는 사람에게 주는 사람.
+EMILIE|Da er du litt det også.|그럼 아빠도 조금은 그렇네.
+MAGNUS|Nei. Jeg gir den til leserne.|아니. 난 독자에게 줘.
+EMILIE|Er det forskjell?|차이가 있어?
+MAGNUS|Det er hele forskjellen.|그게 전부 차이야.
+EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
+#WORDS
+pågripe|체포하다|pågrepet
+grensekommissær (en)|국경 근무자|grensekommissær
+talsperson (en)|대변인|talsperson
+uttalelse (en)|성명|uttalelse
+statsborger (en)|국적자|statsborger
+myndighet (en)|당국|myndigheter
+hensiktsmessig|적절한|hensiktsmessig
+tidslinje (en)|타임라인|tidslinje
+pensjonist (en)|연금 생활자|Pensjonist
+reportasje (en)|르포|reportasje
+spion (en)|스파이|spion
+#GRAMMAR
+### 1. 정부 대변 어법
+- `Vi kommenterer ikke …` (턴 {T:Vi kommenterer ikke siktelser}) — ~에 대해 논평하지 않는다.
+- `Vi yter konsulær bistand.` — 영사 지원을 제공한다.
+- `når det er hensiktsmessig` — 적절한 때에(=오늘은 아님).
+
+### 2. 부정의 정확한 범위
+- `ikke ansatt` vs `aldri ansatt` (턴 {T:ikke ansatt i noen norsk etat}) — 현재형 부정과 전칭 부정의 차이.
+- `Det var heller ikke et ja.` — 긍정도 아니었다.
+
+### 3. `Nok til å vite at …`
+- `Nok til å vite at han ikke er en spion.` (턴 {T:Nok til å vite}) — ~을 알 만큼은.
+#EXPR
+Vi kommenterer ikke siktelser.|혐의에 대해서는 논평하지 않습니다.|공식 거부 문구|kommenterer ikke
+Når det er hensiktsmessig.|적절한 때에.|입장을 미룰 때|hensiktsmessig
+Det var heller ikke et ja.|긍정도 아니었어요.|애매한 답을 해석할 때|heller ikke et ja
+Ikke ansatt. Ikke «aldri ansatt».|소속 아님. "소속된 적 없음"이 아님.|정확한 문구를 분석할 때|Ikke «aldri ansatt»
+Vi skiller mellom det UD sier og det kildene sier.|UD가 말하는 것과 취재원이 말하는 것을 구분해요.|보도 원칙을 정할 때|skiller strengt
+Jeg tror på e-posten. Ikke på ham.|이메일은 믿지만 그는 아니에요.|부분적으로 신뢰할 때|Ikke på ham
+Vi samarbeider ikke. Vi utveksler.|협력하지 않아요. 교환해요.|관계의 선을 그을 때|Vi utveksler
+Det er det som er problemet.|그게 문제예요.|씁쓸히 동의할 때|det som er problemet
+Det er en start.|시작은 되네요.|작은 진전을 인정할 때|en start
+Det er hele forskjellen.|그게 전부 차이예요.|핵심을 강조할 때|hele forskjellen
+Jeg har det fra deg.|당신한테서 배웠어요.|영향을 인정할 때|fra deg
+Skal gjøre.|그럴게요.|지시를 받을 때|Skal gjøre
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Vi kommenterer ikke siktelser.`
+2. `Vi samarbeider ikke. Vi utveksler.`
+3. `Det er hele forskjellen.`
+
+**바꿔 말하기**
+- `Det var heller ikke et ja.` → 3문장.
+- `Nok til å …` → 3문장.
+#NEXT
+5부 2화 「가족」 — 아내 헬레 크밤과의 첫 인터뷰. 인게르는 "묻지 말아야 할 질문"을 정한다. 헬레는 남편이 "사진을 찍으러 갔다"고만 말한다.

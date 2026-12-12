@@ -1,0 +1,193 @@
+#META
+part: 5부 「Spionen」
+num: 4
+title: 합류 (Ny i teamet)
+cast: 마그누스(MAGNUS) · 토르 아르네(TOR ARNE) · 인게르(INGER) · 욘 에릭(JON ERIK) · 토네(TONE) · 바텐더(BARTENDER)
+situation: 토르 아르네가 계약서에 서명하는 날. 인게르는 일곱 가지 조건을 붙이고, 욘 에릭은 불편해한다. 저녁에 마그누스와 토르 아르네는 첫 술자리를 갖는다. 토르 아르네는 린데베르그의 돈을 받아들였던 이유와 오래전 취재원을 잃었던 일을 털어놓고, 마그누스는 해리 홀레의 한 문장을 인용한다.
+goal: ① 계약·조건 어휘 ② 고백과 위로 어법 ③ `å angre` 구문 ④ 술집 대화의 짧은 호흡
+phon: 아침 회의실의 사무적 어조 → 저녁 바의 낮고 느린 어조
+culture: 노르웨이의 **fast ansatt / frilans(프리랜서) / oppdragstaker** 구분. 편집국은 프리랜서에게도 **redaktørplakaten**과 **Vær Varsom-plakaten**을 따르게 한다(턴 {T:Vær Varsom}).
+#TURNS
+## 도입 — 회의실
+INGER|Sett deg, Tor Arne.|앉아요, 토르 아르네.
+TOR ARNE|Takk.|고마워요.
+INGER|Jeg skal være tydelig. Du er ikke ansatt. Du er oppdragstaker.|분명히 할게요. 당신은 직원이 아니에요. 계약직이에요.
+TOR ARNE|Det er greit.|괜찮아요.
+INGER|Du får et skrivebord. Og en e-postadresse. Ikke nøkkelkort.|책상과 이메일 주소를 받아요. 출입 카드는 아니고요.
+TOR ARNE|Fornuftig.|합리적이네요.
+INGER|Jeg har sju vilkår. Skal jeg lese dem?|조건이 일곱 개예요. 읽을까요?
+TOR ARNE|Vær så snill.|부탁해요.
+INGER|Ett: Du følger Vær Varsom-plakaten. Uten unntak.|하나. Vær Varsom 헌장을 따릅니다. 예외 없이.
+INGER|To: Du forteller oss om alle tidligere oppdrag og bindinger.|둘. 과거의 모든 일과 얽힘을 우리에게 말합니다.
+INGER|Tre: Du bruker ikke kilder fra Sentrum Konsult uten at jeg vet det.|셋. 센트룸 컨설트 출신 취재원을 내가 모르게 쓰지 않아요.
+INGER|Fire: Du publiserer ikke noe annet sted om saker vi jobber med.|넷. 우리가 다루는 사건에 대해 다른 곳에 발표하지 않아요.
+INGER|Fem: Du varsler oss hvis du blir kontaktet av noen fra Lindeberg.|다섯. 린데베르그 쪽 사람에게서 연락이 오면 알립니다.
+INGER|Seks: Du signerer en taushetserklæring.|여섯. 비밀 유지 서약서에 서명합니다.
+INGER|Sju: Du får ikke bruke tittelen «journalist i Hovedstadsposten» før etter tre måneder.|일곱. 석 달 후에야 "수도신문 기자"라는 직함을 쓸 수 있어요.
+TOR ARNE|Jeg godtar alle.|전부 받아들일게요.
+INGER|Du skal ikke svare nå. Du skal sove på det.|지금 답할 필요 없어요. 하룻밤 자고 생각해요.
+TOR ARNE|Jeg har sovet på det i tre dager.|사흘 밤을 생각했어요.
+INGER|Det hører jeg.|그렇게 들리네요.
+TOR ARNE|Skal jeg signere?|서명할까요?
+INGER|Signer.|서명해요.
+TOR ARNE|Her.|여기요.
+INGER|Velkommen.|환영해요.
+## 장면 A — 욘 에릭
+JON ERIK|Jeg har et spørsmål.|질문이 있어요.
+INGER|Spør.|물어요.
+JON ERIK|Hvorfor ham?|왜 그죠?
+INGER|Fordi han kan noe vi ikke kan.|우리가 못 하는 걸 하니까요.
+JON ERIK|Han var med dem.|그는 그들과 함께였어요.
+INGER|Han var det. Ikke nå.|그랬죠. 지금은 아니에요.
+JON ERIK|Hvordan vet du?|어떻게 알아요?
+INGER|Fordi han leverte ni dokumenter i fjor kveld. Som ingen ba om.|어제 저녁 아무도 요청하지 않은 문서 아홉 개를 줬으니까요.
+JON ERIK|Kanskje det er en prøve.|시험일 수도 있죠.
+INGER|Kanskje. Men jeg tar sjansen.|그럴 수도요. 하지만 감수할 거예요.
+JON ERIK|Hvis han lyver, kommer jeg til å si «jeg sa det».|거짓말이면 "내가 그랬죠"라고 할 거예요.
+INGER|Det har du lov til.|그래도 돼요.
+JON ERIK|Hei, Tor Arne.|안녕, 토르 아르네.
+TOR ARNE|Hei, Jon Erik.|안녕, 욘 에릭.
+JON ERIK|Jeg har lest deg.|당신 글 읽었어요.
+TOR ARNE|Takk. Jeg har lest deg også.|고마워요. 나도 읽었어요.
+JON ERIK|Jeg stoler ikke på deg.|전 당신을 믿지 않아요.
+TOR ARNE|Det er helt rimelig.|아주 합리적이네요.
+JON ERIK|Det er ikke personlig.|개인적인 건 아니에요.
+TOR ARNE|Jeg vet. Det er et fag.|알아요. 직업이죠.
+JON ERIK|Nettopp.|바로 그거예요.
+TOR ARNE|Kan jeg få kaffe?|커피 한 잔 받을 수 있을까요?
+JON ERIK|Den er der borte. Den er dårlig.|저기 있어요. 맛없어요.
+TOR ARNE|Det er kaffe på alle redaksjoner.|모든 편집국 커피가 다 그래요.
+## 장면 B — 바
+BARTENDER|Hva skal det være?|뭘로 드릴까요?
+MAGNUS|En øl. Og han?|맥주요. 그쪽은요?
+TOR ARNE|Det samme.|같은 걸로요.
+BARTENDER|Kommer straks.|곧 나옵니다.
+MAGNUS|Skål.|건배.
+TOR ARNE|Skål. For nye begynnelser.|건배. 새 출발을 위해.
+MAGNUS|Det er litt høytidelig.|좀 거창하네요.
+TOR ARNE|Jeg er en høytidelig mann.|전 거창한 사람이에요.
+MAGNUS|Du sa at du har en historie.|할 이야기가 있다고 했죠.
+TOR ARNE|Jeg har flere.|여러 개 있어요.
+MAGNUS|Begynn med den verste.|가장 나쁜 것부터요.
+TOR ARNE|I 2019 hadde jeg en kilde. Hun var analytiker i PST.|2019년에 취재원이 있었어요. PST 분석관이었어요.
+MAGNUS|Navn?|이름은요?
+TOR ARNE|Kommer ikke. Hun lever.|말 안 해요. 살아 있으니까요.
+MAGNUS|Ok.|알겠어요.
+TOR ARNE|Hun ga meg et dokument om en overvåkingssak. Jeg brukte det.|그녀가 감시 사건에 관한 문서를 줬어요. 제가 썼어요.
+MAGNUS|Og?|그래서요?
+TOR ARNE|Jeg gjorde en feil. En liten detalj. En dato.|실수를 했어요. 사소한 세부요. 날짜 하나요.
+MAGNUS|Som pekte på henne.|그게 그녀를 가리켰군요.
+TOR ARNE|Ja.|네.
+MAGNUS|Hva skjedde?|어떻게 됐나요?
+TOR ARNE|Hun mistet jobben. Hun mistet sikkerhetsklareringen. Mannen forlot henne.|직장을 잃었어요. 보안 인가도요. 남편은 그녀를 떠났어요.
+MAGNUS|Det er alvorlig.|심각하네요.
+TOR ARNE|Det er det verste jeg har gjort.|제가 한 가장 나쁜 짓이에요.
+MAGNUS|Du tok ansvar.|책임졌나요?
+TOR ARNE|Jeg sluttet i NRK. Jeg sa at det var min feil.|공영방송을 그만뒀어요. 제 잘못이라고 말했어요.
+MAGNUS|Men det hjalp ikke henne.|하지만 그녀에겐 도움이 안 됐죠.
+TOR ARNE|Nei.|네.
+MAGNUS|Så du tok jobben hos Lindeberg for pengene.|그래서 린데베르그의 일을 돈 때문에 받았군요.
+TOR ARNE|For pengene. Og fordi jeg ville hjelpe henne.|돈 때문에요. 그리고 그녀를 돕고 싶어서요.
+MAGNUS|Hjelpe?|돕는다고요?
+TOR ARNE|Jeg ga henne en del av lønnen. Hver måned.|월급 일부를 그녀에게 줬어요. 매달.
+MAGNUS|Og nå?|지금은요?
+TOR ARNE|Jeg har ingen lønn. Så jeg har ingen å gi.|월급이 없어요. 줄 게 없죠.
+MAGNUS|Jeg skal snakke med Inger om det.|인게르와 이야기해 볼게요.
+TOR ARNE|Det ber jeg deg ikke om.|부탁하는 게 아니에요.
+MAGNUS|Jeg vet. Jeg gjør det likevel.|알아요. 그래도 할게요.
+## 장면 C — 해리
+TOR ARNE|Jeg angrer ikke på at jeg sluttet.|그만둔 건 후회 안 해요.
+MAGNUS|Men på at du begynte.|하지만 시작한 건 후회하죠.
+TOR ARNE|Ja.|네.
+MAGNUS|Det er et vanlig spor.|흔한 궤적이죠.
+TOR ARNE|Du sier det som om du kjenner det.|겪어 본 사람처럼 말하네요.
+MAGNUS|Jeg har lest om det.|읽은 적 있어요.
+TOR ARNE|Hvor?|어디서요?
+MAGNUS|I en bok om en politimann som drikker.|술 마시는 경찰에 관한 책에서요.
+TOR ARNE|Hole.|홀레.
+MAGNUS|Du kjenner ham.|아시는군요.
+TOR ARNE|Jeg leser alt av Nesbø. På flyturer.|네스뵈는 다 읽어요. 비행기 안에서요.
+MAGNUS|Jeg har aldri møtt noen som har lest alle.|다 읽은 사람은 처음 만나요.
+TOR ARNE|Jeg har lest åtte. Jeg liker ikke den siste.|여덟 권 읽었어요. 마지막 건 별로예요.
+MAGNUS|Hva sier Harry om penger?|해리는 돈에 대해 뭐라고 하죠?
+TOR ARNE|Jeg husker ikke.|기억 안 나요.
+MAGNUS|«Vi er alle bestikkelige,» sier han. Panserhjerte.|"우린 모두 매수될 수 있다"고 하죠. 《판저하르테》에서요.
+TOR ARNE|«Vi forlanger bare ulik pris.»|"단지 요구하는 값이 다를 뿐이다."
+MAGNUS|Du husker.|기억하네요.
+TOR ARNE|Jeg husket det nå.|방금 떠올랐어요.
+MAGNUS|Min pris var ikke penger.|제 값은 돈이 아니었어요.
+TOR ARNE|Hva var den?|뭐였죠?
+MAGNUS|Å bli sett. Å være den som har rett.|인정받는 것. 옳은 사람이 되는 것.
+TOR ARNE|Det er den farligste prisen.|그게 가장 위험한 값이죠.
+MAGNUS|Jeg vet. Jeg jobber med det.|알아요. 노력하는 중이에요.
+TOR ARNE|Hvordan?|어떻게요?
+MAGNUS|Ved å ha et team. Ved å ha Inger. Ved å ha en datter som sier «ikke tenk deg i hjel».|팀이 있는 걸로요. 인게르가 있는 걸로요. "생각하다 죽진 마"라고 말하는 딸이 있는 걸로요.
+TOR ARNE|Det høres sunt ut.|건강하게 들리네요.
+MAGNUS|Det er sunt. Og det er vanskelig.|건강해요. 그리고 어려워요.
+TOR ARNE|Skål.|건배.
+MAGNUS|Skål.|건배.
+## 장면 D — 귀가
+EMILIE|Pappa, du lukter øl.|아빠, 맥주 냄새 나.
+MAGNUS|Jeg tok én.|한 잔 했어.
+EMILIE|Med hvem?|누구랑?
+MAGNUS|Med en ny kollega.|새 동료랑.
+EMILIE|Han fra bildet?|사진 속 그 사람?
+MAGNUS|Ja.|응.
+EMILIE|Er han grei?|괜찮은 사람이야?
+MAGNUS|Jeg vet ikke ennå.|아직 몰라.
+EMILIE|Hva tenker du?|어떻게 생각해?
+MAGNUS|At han har gjort en stor feil. Og at han vet det.|큰 실수를 했다고. 그리고 그걸 안다고.
+EMILIE|Det er en god start.|좋은 시작이네.
+MAGNUS|Du har blitt klok.|똑똑해졌구나.
+EMILIE|Jeg har lært av deg. Og av Inger.|아빠한테 배웠어. 인게르한테도.
+MAGNUS|Det er bra.|좋아.
+EMILIE|God natt.|잘 자.
+MAGNUS|God natt.|잘 자.
+#WORDS
+oppdragstaker (en)|계약직|oppdragstaker
+vilkår (et)|조건|vilkår
+binding (en)|얽힘, 결속|bindinger
+taushetserklæring (en)|비밀 유지 서약서|taushetserklæring
+nøkkelkort (et)|출입 카드|nøkkelkort
+fornuftig|합리적인|Fornuftig
+sikkerhetsklarering (en)|보안 인가|sikkerhetsklareringen
+overvåkingssak (en)|감시 사건|overvåkingssak
+angre|후회하다|angrer
+bestikkelig|매수될 수 있는|bestikkelige
+valuta (en)|통화|pris
+høytidelig|거창한|høytidelig
+analytiker (en)|분석관|analytiker
+begynnelse (en)|시작|begynnelser
+#GRAMMAR
+### 1. 조건 나열
+- `Ett: …`, `To: …` 구조 (턴 {T:Du følger Vær Varsom-plakaten}) — 조건·원칙을 번호로 제시하는 공문 어법.
+
+### 2. `å angre på`
+- `Jeg angrer ikke på at jeg sluttet.` (턴 {T:Jeg angrer ikke på}) — `angre på + at절`: ~한 것을 후회하다.
+
+### 3. 인용 소개
+- `«Vi er alle bestikkelige,» sier han.` (턴 {T:Vi er alle bestikkelige}) — 인용 + `sier han` 도치.
+#EXPR
+Jeg skal være tydelig.|분명히 말할게요.|규칙을 선언할 때|være tydelig
+Du skal sove på det.|하룻밤 자고 생각해요.|서두르지 말라고 할 때|sove på det
+Jeg tar sjansen.|위험을 감수할게요.|결단을 내릴 때|tar sjansen
+Det er ikke personlig.|개인적인 건 아니에요.|불신을 완화할 때|ikke personlig
+Det er helt rimelig.|아주 합리적이에요.|불신을 수용할 때|helt rimelig
+Skål for nye begynnelser.|새 출발을 위해 건배.|건배할 때|nye begynnelser
+Begynn med den verste.|가장 나쁜 것부터 시작해요.|고백을 청할 때|den verste
+Det er det verste jeg har gjort.|제가 한 가장 나쁜 짓이에요.|죄책감을 고백할 때|det verste jeg har gjort
+Jeg gjør det likevel.|그래도 할게요.|상대의 사양을 넘길 때|gjør det likevel
+Det høres sunt ut.|건강하게 들리네요.|좋은 방식을 인정할 때|høres sunt ut
+Du har blitt klok.|똑똑해졌구나.|성장을 칭찬할 때|blitt klok
+Jeg vet ikke ennå.|아직 모르겠어요.|판단을 보류할 때|ikke ennå
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg tar sjansen.`
+2. `Det er det verste jeg har gjort.`
+3. `Jeg angrer ikke på at jeg sluttet.`
+
+**바꿔 말하기**
+- `Jeg angrer (ikke) på at …` → 3문장.
+- `Ett: … To: … Tre: …` → 규칙 3개.
+#NEXT
+5부 5화 「단서」 — 오슬로의 한 연구소에 신분이 이상한 연구원이 있다. 샌더가 기록 불일치를 발견하고, 마그누스와 토르 아르네가 처음으로 함께 현장으로 간다.
