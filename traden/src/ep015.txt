@@ -1,0 +1,217 @@
+#META
+part: 1부 「Feilen」
+num: 15
+title: 두 번째 보도 (Andre artikkel)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 샌더(SANDER) · 아니타(ANITA, 청 내부 직원) · 안네리세 달(ANNE-LISE) · 아우네(AUNE) · 솔베이(SOLVEIG) · 아르네(ARNE) · 외부 자문사 홍보 담당(RÅDGIVERENS TALSPERSON)
+situation: 화요일. 아니타가 월요일 밤 전화로 법무팀 의견서의 진위를 확인했고, 두 번째 기사가 새벽에 게재된다. 외부 자문사에는 반론 기회를 주었으나 "고객 관계에 대해서는 논평하지 않는다"는 짧은 답이 왔다. 의회에서는 조사 위원회 요구가 터지고, 장관은 "독립적 검토"를 약속한다. 저녁에 에이데 집에서 소식을 나누던 중 아우네가 전화해 아이들이 걸린 사건 이야기를 꺼내며 2부의 문이 열린다.
+goal: ① `skulle`의 용법(과거 속 미래·소문·의무) ② `ifølge`와 간접 인용 ③ 존재문 `Det er mange som …` ④ 양보·대조 `likevel`, `derimot`, `imidlertid`
+phon: 새벽 편집국은 숨죽여 낮게, 의회 장면은 격식 있게, 에이데 집 장면은 따뜻하게. 아니타는 전화에서 떨리지만 정확하게 말한다
+culture: 노르웨이 정부는 큰 사건 뒤 **독립 조사위원회(granskingsutvalg)**를 두는 전통이 있다. 외부 자문사에 대한 **반론권(tilsvarsrett)**은 기사에서 이름을 언급하기 전에 준다. 의회 **질의시간(spørretime)**은 매주 수요일 정부에 직접 묻는 자리다(턴 {T:Spørretimen i morgen}).
+#TURNS
+## 도입 — 월요일 밤에서 화요일 새벽으로
+INGER|Det er fem på seks. Har vi bekreftelsen?|6시 5분 전이에요. 확인은 받았나요?
+MAGNUS|Anita ringte i går kveld. Hun bekreftet at notatet er ekte.|아니타가 어젯밤 전화했어요. 메모가 진짜라고 확인했어요.
+INGER|Hvordan bekreftet hun det?|어떻게 확인했죠?
+MAGNUS|Hun beskrev det uten å se det. Dato, avsender, formuleringen «ingen hjemmel».|보지도 않고 묘사했어요. 날짜, 발신 부서, "근거 조항 없음"이라는 표현까지요.
+INGER|Er hun villig til å stå frem?|본인이 나서 줄 의향이 있나요?
+MAGNUS|Nei. Hun vil være anonym i denne saken. Jeg skal respektere det.|아니요. 이번엔 익명으로 남고 싶대요. 존중할 겁니다.
+TONE|Da stoler vi på notatet, og på at to kilder peker i samme retning.|그럼 우리는 메모와, 두 취재원이 같은 방향을 가리킨다는 사실에 근거하는 거죠.
+INGER|Er rådgiveren varslet?|자문사에는 알렸나요?
+SANDER|Ja. Vi ba om en kommentar fredag. Svaret kom i går.|네. 금요일에 논평을 요청했고 어제 답이 왔어요.
+INGER|Hva står det?|뭐라고 왔어요?
+SANDER|«Vi kommenterer ikke kundeforhold.» Ingenting mer.|"고객 관계에 대해서는 논평하지 않습니다." 그게 다예요.
+INGER|Kort og kald.|짧고 차갑네요.
+MAGNUS|Det er et svar. Vi skriver at de ikke ville kommentere.|그것도 답이에요. 논평을 거부했다고 쓸 거예요.
+INGER|Da er vi klare. Publiser.|그럼 준비됐네요. 게재해요.
+SANDER|Publisert.|게재됐어요.
+## 장면 A — 아니타의 전화
+ANITA|Er det Magnus Halvorsen?|마그누스 할보르센 씨인가요?
+MAGNUS|Ja. Er det Anita?|네. 아니타 씨인가요?
+ANITA|Ja. Jeg ringer fra en telefon jeg kjøpte i går.|네. 어제 산 전화기로 걸고 있어요.
+MAGNUS|Det er klokt. Er du på et trygt sted?|현명하시네요. 안전한 곳이에요?
+ANITA|Jeg står i en park. Ingen går forbi.|공원에 서 있어요. 지나가는 사람은 없어요.
+MAGNUS|Randi sa at du kunne bekrefte et dokument.|란디가 문서를 확인해 줄 수 있다고 했어요.
+ANITA|Ja. Notatet fra juridisk avdeling, 22. august.|네. 법무팀의 8월 22일자 메모요.
+MAGNUS|Jeg skal ikke lese det opp for deg. Jeg vil bare at du beskriver det.|읽어 드리지는 않을 거예요. 직접 묘사해 주세요.
+ANITA|Det er fire sider, ikke fjorten. Tre avsnitt om vilkåret, to om dommer.|열네 쪽이 아니라 네 쪽이에요. 요건에 관한 세 단락과 판결에 관한 두 단락이요.
+MAGNUS|Og konklusjonen?|결론은요?
+ANITA|At det ikke finnes hjemmel for å bruke seks måneder som fast grense.|6개월을 고정 기준으로 쓸 근거 조항이 없다는 거예요.
+MAGNUS|Hvem skrev det?|누가 썼어요?
+ANITA|Det kan jeg ikke si. Men hun er ikke lenger i etaten.|말할 수 없어요. 하지만 지금은 청에 없어요.
+MAGNUS|Hvorfor ble det ikke brukt?|왜 쓰이지 않았나요?
+ANITA|Fordi ledelsen hadde bestemt seg. Det kom en kvalitetssikrer som sa at risikoen var for stor.|경영진이 이미 결정했으니까요. 품질 관리자가 와서 위험이 너무 크다고 했어요.
+MAGNUS|Husker du hva han het?|이름이 기억나세요?
+ANITA|Fredrik. Jeg vet ikke etternavnet. Det var aldri sagt.|프레드릭이요. 성은 몰라요. 한 번도 말한 적이 없어요.
+MAGNUS|Hvem betalte ham?|누가 그에게 돈을 줬죠?
+ANITA|Jeg vet ikke. Men jeg så fakturaer som gikk til en adresse i Oslo vest.|몰라요. 하지만 오슬로 서쪽 주소로 가는 청구서를 봤어요.
+MAGNUS|Husker du adressen?|주소가 기억나세요?
+ANITA|Nei. Men jeg husker at det var et kontorlokale med lav husleie og høy status. Det virket underlig.|아니요. 하지만 임대료는 낮은데 지위는 높은 사무실이었다는 건 기억나요. 이상했어요.
+MAGNUS|Takk, Anita. Du har hjulpet mer enn du tror.|고마워요, 아니타. 생각보다 큰 도움이 됐어요.
+ANITA|Jeg skulle ha gjort dette for fire år siden.|4년 전에 했어야 했어요.
+MAGNUS|Du gjør det nå. Det er det som teller.|지금 하고 있잖아요. 그게 중요해요.
+ANITA|Magnus, hvis du blir spurt, kan jeg være «en nåværende ansatt»?|마그누스 씨, 누가 물으면 저를 "현직 직원"이라고 해도 되나요?
+MAGNUS|Ja. Ikke mer enn det. Ingen avdeling, ingen alder.|네. 그 이상은 안 써요. 부서도 나이도요.
+ANITA|Takk. Jeg må legge på.|고마워요. 끊어야겠어요.
+MAGNUS|Pass på deg selv.|몸조심하세요.
+ANITA|Du også.|마그누스 씨도요.
+## 장면 B — 반응
+SANDER|Over femti tusen lesere på to timer. Det er det høyeste vi har hatt.|두 시간에 5만 명이 넘었어요. 우리 최고 기록이에요.
+MAGNUS|Og reaksjonene?|반응은요?
+SANDER|Politikerne har skrevet innlegg. Ifølge NTB er det ni stortingsrepresentanter som krever en gransking.|정치인들이 글을 올렸어요. 통신사에 따르면 의원 아홉 명이 조사를 요구해요.
+INGER|Det er flere enn forrige gang.|지난번보다 많네요.
+SANDER|Direktoratet har sendt en pressemelding. Den er på tre linjer.|청이 보도자료를 보냈어요. 세 줄이에요.
+INGER|Les den.|읽어 봐요.
+SANDER|«Direktoratet har registrert dagens oppslag. Vi vil svare i komiteen. Vi har ingen ytterligere kommentarer.»|"청은 오늘 기사를 확인했습니다. 위원회에서 답하겠습니다. 추가 논평은 없습니다."
+INGER|Det er nesten ingenting. Det er interessant.|거의 아무것도 아니네요. 흥미로운 일이에요.
+MAGNUS|De har fått beskjed om å si mindre.|말을 줄이라는 지시를 받은 거예요.
+SANDER|Fra hvem?|누구한테서요?
+MAGNUS|Det vet vi ikke. Men det er ikke Hege Moland som har skrevet den.|몰라요. 하지만 헤게 몰란이 쓴 건 아니에요.
+TONE|Hvordan kan du vite det?|어떻게 알죠?
+MAGNUS|Hun skriver aldri «registrert». Hun skriver «tatt til etterretning».|그녀는 "확인했다"라고 쓰지 않아요. "참고했다"라고 쓰죠.
+TONE|Du er farlig til å lese tekst.|텍스트 읽는 능력이 위험할 정도네요.
+JON ERIK|Det er ikke bare tekst. Se på TV-en.|텍스트만이 아니에요. TV를 봐요.
+INGER|Skru opp.|소리 키워요.
+ANNE-LISE|Spørretimen i morgen kommer til å handle om dette. Jeg vil spørre statsråden direkte.|내일 질의시간은 이 문제를 다룰 겁니다. 장관에게 직접 묻겠습니다.
+REPORTER|Hva vil du spørre om?|무엇을 물으실 건가요?
+ANNE-LISE|Om hun kjente til juridisk avdelings vurdering fra august 2019.|장관이 2019년 8월 법무팀 판단을 알고 있었는지요.
+REPORTER|Mener du at regjeringen har skjult noe?|정부가 뭔가를 숨겼다고 보시나요?
+ANNE-LISE|Jeg mener ikke noe ennå. Jeg stiller spørsmål. Men spørsmålene er alvorlige.|아직은 아무 말도 안 합니다. 질문을 할 뿐이에요. 하지만 질문은 중대합니다.
+REPORTER|Og granskingen?|조사는요?
+ANNE-LISE|Det må være uavhengig. Ikke en gransking der departementet velger granskere.|독립적이어야 해요. 부처가 조사자를 고르는 방식은 안 됩니다.
+INGER|Hun er god.|저 사람 훌륭하네요.
+MAGNUS|Hun er jurist. Hun vet at ord blir saker.|법률가니까요. 말이 사건이 된다는 걸 알아요.
+SANDER|Se her. Statsråden kommer.|여기 봐요. 장관이 나와요.
+STATSRÅD|Dette er alvorlig. Regjeringen vil sette ned et uavhengig utvalg.|심각한 사안입니다. 정부는 독립 위원회를 설치하겠습니다.
+REPORTER|Hvem skal sitte i utvalget?|누가 위원이 되나요?
+STATSRÅD|Det kommer vi tilbake til. Vi har en prosess.|그건 추후에 말씀드리겠습니다. 절차가 있어요.
+MAGNUS|«Vi har en prosess.» Det er den tryggeste setningen i norsk politikk.|"절차가 있다." 노르웨이 정치에서 가장 안전한 문장이에요.
+INGER|Det er et skritt.|한 걸음이긴 하죠.
+MAGNUS|Det er et skritt i riktig retning. Men likevel ikke langt nok.|올바른 방향이긴 하지만 그래도 충분히 멀리 가진 않았어요.
+TONE|Imidlertid er det mer enn det som var mulig i forrige uke.|하지만 지난주에는 불가능했던 일보다는 많죠.
+MAGNUS|Det er sant.|맞아요.
+INGER|La oss ta en pause. Alle har fortjent kaffe.|잠깐 쉬어요. 다들 커피 마실 자격이 있어요.
+## 장면 C — 가르는 질문
+SANDER|Magnus, jeg har tenkt på noe. Hvordan fikk direktoratet tak i en konsulent som «kvalitetssikrer»?|마그누스, 생각한 게 있어요. 청이 어떻게 컨설턴트를 "품질 관리자"로 구했을까요?
+MAGNUS|Anskaffelse. Det må ha vært en avtale.|조달이죠. 계약이 있었을 거예요.
+SANDER|Det er en offentlig innkjøpsavtale. Den bør ligge i Doffin.|공공 조달 계약이에요. 공시 시스템에 있어야 해요.
+MAGNUS|Skal vi se?|볼까요?
+SANDER|Jeg har allerede søkt. Det er en direkte tildeling uten konkurranse.|이미 검색했어요. 경쟁 없는 수의계약이에요.
+MAGNUS|Det er lovlig under en viss grense.|일정 금액 이하에서는 합법이에요.
+SANDER|Ja. Og beløpet er akkurat under grensen. Hver gang.|네. 그런데 금액이 매번 기준선 바로 아래예요.
+MAGNUS|Hver gang?|매번이요?
+SANDER|Tre avtaler på to år. Alle med samme leverandør. Alle like under terskelen.|2년에 세 건. 전부 같은 납품업체. 전부 기준선 바로 아래.
+MAGNUS|Det er en klassisk teknikk. Man deler opp.|전형적인 수법이에요. 쪼개는 거죠.
+SANDER|Det kan være tilfeldig.|우연일 수도 있어요.
+MAGNUS|Det kan det. «Det er tilfeldigheter og nyanser som skiller helten fra forbryteren.»|그럴 수 있죠. "영웅과 범죄자를 가르는 것은 우연과 미묘한 차이다."
+SANDER|Er det et sitat?|인용인가요?
+MAGNUS|Det er Møller til Harry i Frelseren. Jeg har sjekket det.|『구원자』에서 묄레르가 해리에게 하는 말이에요. 확인했어요.
+SANDER|«Tilfeldigheter og nyanser.» Du har et system.|"우연과 뉘앙스." 체계가 있으시네요.
+MAGNUS|Jeg har en hukommelse og et bibliotekskort.|기억력과 도서관 카드가 있죠.
+SANDER|Hva gjør vi med anskaffelsene?|조달 건은 어떻게 하죠?
+MAGNUS|Vi tar det i neste del. Det er ikke noe for denne uken.|다음 파트에서 다뤄요. 이번 주 일은 아니에요.
+SANDER|Neste del? Er det en ny serie?|다음 파트요? 새 연재예요?
+MAGNUS|Det ser slik ut. Jeg tror det kommer mer enn vi vil.|그렇게 보여요. 우리가 원하는 것보다 더 많은 게 나올 것 같아요.
+SANDER|Det er det jeg er redd for.|그게 걱정이에요.
+MAGNUS|Det er greit å være redd. Det er verre å ikke være det.|겁내도 괜찮아요. 겁내지 않는 게 더 나빠요.
+SANDER|Sier du det fra erfaring?|경험에서 하는 말이에요?
+MAGNUS|Jeg sier det fra en bok.|책에서 하는 말이에요.
+SANDER|Fra Nesbø?|네스뵈요?
+MAGNUS|Nei. Fra pappa.|아니요. 아버지한테서요.
+## 장면 D — 에이데 집, 저녁
+SOLVEIG|Kom inn. Det er vafler i dag. Jeg har lært av Aunes mor.|들어오세요. 오늘은 와플이에요. 아우네 어머님께 배웠어요.
+KARI|Pappa, du skulle si noe til Magnus.|아빠, 마그누스 씨한테 할 말 있다고 했잖아.
+ARNE|Jeg har lest den nye saken. Jeg forsto ikke alt.|새 기사를 읽었어. 다 이해하진 못했지.
+MAGNUS|Det er jeg som har skrevet for tungt.|제가 너무 어렵게 썼어요.
+ARNE|Nei. Det er jeg som er for gammel. Men én ting forsto jeg.|아니, 내가 너무 늙은 거지. 하지만 한 가지는 이해했어.
+MAGNUS|Hva?|뭔데요?
+ARNE|At noen skrev at det var galt, og noen andre ikke ville høre.|누군가 잘못됐다고 썼는데 다른 누군가가 듣고 싶어 하지 않았다는 거.
+MAGNUS|Det er riktig.|맞아요.
+ARNE|Det har jeg opplevd på verkstedet. Man sier fra, og så sier sjefen «vi skal se på det».|공장에서 겪었지. 말을 하면 상사가 "검토해 보겠다"고 해.
+SOLVEIG|Og så gjør de ikke det.|그리고 안 하지.
+ARNE|Jo, de ser på det. Men de gjør ikke noe.|아니, 검토는 하지. 하지만 아무것도 안 해.
+KARI|Jeg har noe jeg vil si også. Takk.|저도 할 말이 있어요. 고마워요.
+MAGNUS|Det trengs ikke.|그러실 필요 없어요.
+KARI|Det trengs. Pappa sover bedre. Han spiser. Han går tur.|필요해요. 아빠가 더 잘 주무세요. 드시고, 산책도 하세요.
+MAGNUS|Det er det beste jeg har hørt i dag.|오늘 들은 말 중 최고예요.
+SOLVEIG|Magnus, telefonen din.|마그누스 씨, 전화예요.
+MAGNUS|Unnskyld. Det er Aune.|실례합니다. 아우네예요.
+AUNE|Magnus, jeg har en klient jeg vil at du skal møte. Men dette er annerledes.|마그누스, 만나 줬으면 하는 의뢰인이 있어요. 하지만 이번엔 달라요.
+MAGNUS|Hvordan annerledes?|어떻게 다르죠?
+AUNE|Det handler ikke om en pensjonist. Det handler om to barn.|연금 수급자 이야기가 아니에요. 아이 둘에 관한 거예요.
+MAGNUS|Barn?|아이요?
+AUNE|Familien har blitt rammet av tilbakekrevingen. Og så kom barnevernet.|그 가족이 환수 때문에 타격을 입었어요. 그리고 아동보호서비스가 왔죠.
+MAGNUS|Hva sier du?|무슨 말씀이세요?
+AUNE|Vi ses i morgen. Jeg skal fortelle det ansikt til ansikt.|내일 봅시다. 얼굴을 보고 말씀드릴게요.
+MAGNUS|Jeg kommer.|가겠습니다.
+#WORDS
+villig|~할 의향이 있는|villig
+formulering (en)|표현, 문구|formuleringen
+stå frem|나서다, 공개적으로 밝히다|stå frem
+anonym|익명의|anonym
+varsle|알리다, 경고하다|varslet
+kundeforhold (et)|고객 관계|kundeforhold
+pressemelding (en)|보도자료|pressemelding
+gransking (en)|조사, 검증|gransking
+utvalg (et)|위원회, 선별|utvalg
+anskaffelse (en)|조달, 구입|Anskaffelse
+tildeling (en)|배정, 수의계약|tildeling
+terskel (en)|기준선, 문턱|terskelen
+leverandør (en)|납품업체|leverandør
+dele opp|쪼개다, 나누다|deler opp
+tilfeldig|우연한|tilfeldig
+verksted (et)|공장, 정비소|verkstedet
+rammet|타격을 입은|rammet
+tilbakekreving (en)|(금액) 환수|tilbakekrevingen
+barnevern (et)|아동보호서비스|barnevernet
+etterretning (en)|참고, 정보|etterretning
+spørretime (en)|(의회) 질의시간|Spørretimen
+husleie (en)|임대료|husleie
+#GRAMMAR
+### 1. `skulle`의 용법
+- `Jeg **skulle** ha gjort dette for fire år siden.` (턴 {T:skulle ha gjort dette}) — 했어야 했는데(후회).
+- `Pappa, du **skulle** si noe.` (턴 {T:du skulle si noe}) — 말할 게 있다고 했잖아(약속·예정).
+- `Hun **skal** være anonym.` 현재의 계획. `skulle`은 과거 속의 계획·의무·후회를 표현한다.
+- `skulle ha + 과거분사` = 했어야 했다.
+
+### 2. `ifølge`와 간접 인용
+- `**Ifølge** NTB er det ni stortingsrepresentanter som krever en gransking.` (턴 {T:Ifølge NTB}) — 통신사에 따르면.
+- `ifølge + 출처`는 문장 앞에 놓이고 동사 도치가 일어난다: `Ifølge avisen **er det** …`.
+- 비슷한 표현: `etter det jeg har hørt`, `det sies at`.
+
+### 3. 존재문 `Det er … som …`
+- `**Det er** ni representanter **som** krever en gransking.` (턴 {T:er det ni stortingsrepresentanter})
+- `Det er jeg som er for gammel.` — 바로 내가 너무 늙은 것이다(강조 분열문).
+- 구조: `Det er` + 명사 + `som` + 동사. 초점을 맞추고 싶은 요소를 앞에 둔다.
+
+### 4. 대조 부사 `likevel / imidlertid / derimot`
+| 부사 | 뜻 | 예 |
+|---|---|---|
+| **likevel** | 그래도 | `Men likevel ikke langt nok.` (턴 {T:likevel ikke langt nok}) |
+| **imidlertid** | 그러나(격식) | `Imidlertid er det mer enn …` (턴 {T:Imidlertid er det mer}) |
+| **derimot** | 이에 반해 | `Han er rolig. Hun derimot er redd.` |
+- 모두 문장 첫머리에 오면 뒤의 주어와 동사가 도치된다.
+#EXPR
+Hun beskrev det uten å se det.|보지 않고 묘사했어요.|취재원의 신빙성을 확인할 때|uten å se det
+Er hun villig til å stå frem?|나서 줄 의향이 있나요?|취재원의 공개 여부를 물을 때|stå frem
+Kort og kald.|짧고 차갑네요.|건조한 답변을 평할 때|Kort og kald
+De har fått beskjed om å si mindre.|말을 줄이라는 지시를 받은 거예요.|침묵을 해석할 때|si mindre
+Du er farlig til å lese tekst.|텍스트를 읽는 능력이 무서울 정도네요.|관찰력을 칭찬할 때|farlig til å lese tekst
+Vi har en prosess.|절차가 있습니다.|공무원 상투어|Vi har en prosess
+Det er et skritt i riktig retning.|올바른 방향의 한 걸음이에요.|부분적 진전을 인정할 때|skritt i riktig retning
+Det kan det.|그럴 수 있죠.|가능성을 인정할 때|Det kan det
+Jeg har en hukommelse og et bibliotekskort.|기억력과 도서관 카드가 있죠.|겸손한 농담|bibliotekskort
+Det er verre å ikke være det.|겁내지 않는 게 더 나빠요.|두려움을 정당화할 때|verre å ikke være det
+Man sier fra, og så sier sjefen «vi skal se på det».|말하면 상사가 "검토해 보겠다"고 해요.|조직의 무반응을 말할 때|vi skal se på det
+Det trengs.|필요해요.|감사를 거절하는 상대에게 답할 때|Det trengs
+Jeg skal fortelle det ansikt til ansikt.|얼굴 보고 말씀드릴게요.|중요한 소식을 직접 전할 때|ansikt til ansikt
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg skulle ha gjort dette for fire år siden.`
+2. `Ifølge NTB er det ni stortingsrepresentanter som krever en gransking.`
+3. `Det er et skritt i riktig retning. Men likevel ikke langt nok.`
+
+**바꿔 말하기**
+- `skulle ha + 과거분사` → 3문장.
+- `Det er … som …` → 3문장.
+#NEXT
+2부 1화 「연결」 — 수요일. 아우네의 사무실에서 한 가족을 만난다. 급여 환수로 빚을 진 부모, 그리고 아이 둘이 이미 개입 결정의 대상이다. 1부의 사건이 아이들의 이야기로 이어진다. (2부 「Barna」 시작)

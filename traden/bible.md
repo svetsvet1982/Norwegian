@@ -46,3 +46,9 @@
 - ep11: Snømannen — «Alle har et mønster,» (Harry)
 - ep12: Frelseren — «Følg pengene,» (Møller → Harry)
 - 후보: Frelseren «Alle har en pris,» (악역 길스트룹 대사) — 3부 로비/컨설팅 장면용.
+
+## 14–16화 추가 연속성
+- 14화(목): 도서관 4번 서가 "버섯 책" 100–101쪽 사이 봉투(14장). 청 법무팀 의견서 2019-08-22: "Det foreligger ingen hjemmel", 헬레센 여백 메모 "Dette kan ikke brukes. T.H.", 란디 첨부 "전달하지 말라는 지시에도 전달함". 헤게의 비공식 점심(단독 인터뷰 제안 → 후속 보도 연기 요구, "L og P" 질문에 답 회피, "Gå sakte"). 편집회의: 외부 자문사 이름 대신 "en ekstern rådgiver", 화요일 게재. 샌더가 L.P. 청구서를 공개. 아니타가 확인 전화 예정.
+- 15화(화, 1부 마지막): 2차 보도. 아니타 확인(법무메모 4쪽·작성자는 퇴직, "Fredrik" 성 미상, 오슬로 서쪽 주소 청구서). 자문사 답: "Vi kommenterer ikke kundeforhold." 청 보도자료 3줄. 의원 9명 조사 요구, 장관 "uavhengig utvalg" 약속. 조달: 같은 업체와 2년 3건 수의계약, 모두 기준선 바로 아래. 인용: Frelseren «Det er tilfeldigheter og nyanser som skiller helten fra forbryteren». 아우네 전화: 아이 둘 사건.
+- 16화(2부 1화, 수): 볼 가족 — 리세(37)·루네(41, 전기기사, AAP, 폴란드 1주 → 38만 환수), 미아(9)·요나스(6) 긴급 보호가정 11일째, 1월 익명 신고, 환수로 급여 0원. 아우네 사무실. 부모가 아이들에게 편지.
+- 진행: 2부 2화 센터 방문(목) → 3화 개입 결정 …
