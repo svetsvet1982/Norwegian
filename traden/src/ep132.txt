@@ -1,0 +1,183 @@
+#META
+part: 9부 「Kjeden」
+num: 12
+title: 노벨 ⑥ (Prisen VI)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 투녜 베르그(TUNJE, 사무국 직원, 30대) · 올라브 셸스타(OLAV) · 인게르(INGER) · 변호사 외위빈(ØYVIND)
+situation: 사무국 내부에서 의심이 투녜에게 쏠린다. 투녜는 새벽 비겔란 공원에서 마그누스를 만나 «수요일에 목록에 접근한 사람은 셋»이라고 말한다. 그중 하나가 외부 자문가 계정 «ext-lp-02»다. 올라브는 마그누스에게 전화해 압박하고, 인게르와 변호사는 취재원 보호의 한계를 설명한다.
+goal: ① 취재원 보호·내부고발 어휘 ② 압박에 대응하는 표현 ③ 약속의 한계 말하기 ④ 두려움 표현
+phon: 이른 아침의 낮은 어조
+culture: 노르웨이 **varslerlov**는 직장 내 우려 제기를 보호한다. 언론에 제보한 경우도 «forsvarlig»하게 했다면 보호받을 수 있다(턴 {T:Hvis hun går til tilsynet først}).
+#TURNS
+## 도입 — 메시지
+SANDER|Hun skrev.|그녀가 썼어요.
+MAGNUS|Hvem?|누가요?
+SANDER|Tunje Berg.|투녜 베르그요.
+MAGNUS|Hva sier hun?|뭐라고요?
+SANDER|«Jeg vil snakke. I morgen tidlig. Vigelandsparken.»|"말하고 싶어요. 내일 아침. 비겔란 공원."
+MAGNUS|Hvem ga henne nummeret?|누가 번호를 줬죠?
+SANDER|Kollegaen. Naboen til tanten min.|동료요. 우리 이모 이웃이요.
+MAGNUS|Er det trygt?|안전한가요?
+SANDER|Ikke helt.|완전히는 아니에요.
+MAGNUS|Jeg går alene.|저 혼자 갈게요.
+SANDER|Nei.|안 돼요.
+MAGNUS|Jo. Hun vil ikke se to.|돼요. 두 명을 보고 싶어 하지 않을 거예요.
+SANDER|Da sitter jeg i bilen.|그럼 전 차 안에 있을게요.
+MAGNUS|Greit.|좋아요.
+## 장면 A — 공원
+TUNJE|Du er Magnus.|마그누스 씨죠.
+MAGNUS|Ja. Takk for at du kom.|네. 와 줘서 고마워요.
+TUNJE|Jeg har ikke sovet.|못 잤어요.
+MAGNUS|Heller ikke jeg.|저도요.
+TUNJE|Jeg har vært i et møte i tre timer. De spurte meg om alt.|세 시간 동안 면담을 받았어요. 모든 걸 물었어요.
+MAGNUS|Hvem?|누가요?
+TUNJE|Olav Skjelstad. Og en mann fra et eksternt firma.|올라브 셸스타요. 그리고 외부 회사 사람이요.
+MAGNUS|Hva spurte de om?|뭘 물었는데요?
+TUNJE|Hvem jeg snakker med. Hva jeg gjorde i helgen.|누구와 얘기하는지, 주말에 뭘 했는지요.
+MAGNUS|Og telefonen din?|전화기는요?
+TUNJE|De ba om å få se den.|보여 달라고 했어요.
+MAGNUS|Og?|그래서요?
+TUNJE|Jeg sa nei.|싫다고 했어요.
+MAGNUS|Det var modig.|용감했네요.
+TUNJE|Jeg har ikke lekket noe.|저는 아무것도 유출하지 않았어요.
+MAGNUS|Jeg tror deg.|믿어요.
+TUNJE|Det er første gang noen har sagt det.|그렇게 말해 준 사람은 처음이에요.
+MAGNUS|Hva vet du?|뭘 알죠?
+TUNJE|Onsdag. Tre personer åpnet dokumentet.|수요일에 세 명이 문서를 열었어요.
+MAGNUS|Hvem?|누구요?
+TUNJE|Sekretariatslederen. Direktøren.|사무국장과 소장이요.
+MAGNUS|Og den tredje?|세 번째는요?
+TUNJE|En konto som heter «ext-lp-02».|«ext-lp-02»라는 계정이요.
+MAGNUS|Ext.|외부요.
+TUNJE|Ja. Ekstern. Sikkerhetsrådgiverens konto.|네. 외부, 보안 자문가의 계정이에요.
+MAGNUS|Hvorfor åpnet den dokumentet?|왜 그 계정이 문서를 열었죠?
+TUNJE|For «sikkerhetskopiering».|"백업" 때문이래요.
+MAGNUS|Skjer det ofte?|자주 있는 일인가요?
+TUNJE|Nei. Første gang med dette dokumentet.|아뇨. 이 문서로는 처음이에요.
+MAGNUS|Hvordan vet du det?|어떻게 알죠?
+TUNJE|Jeg har sett loggen.|로그를 봤어요.
+MAGNUS|Hadde du lov til det?|열람 권한이 있었어요?
+TUNJE|Jeg har tilgang til loggen over mine egne åpninger.|내 열람 기록은 볼 수 있어요.
+MAGNUS|Og de andre?|다른 사람 건요?
+TUNJE|Jeg så dem fordi jeg var logget inn da de ble åpnet.|열릴 때 제가 로그인해 있어서 보였어요.
+MAGNUS|Det må du aldri si til noen.|그건 누구에게도 말하면 안 돼요.
+TUNJE|Jeg sier det til deg.|당신에게만 말해요.
+MAGNUS|Og jeg skal ikke bruke det uten at jeg får det bekreftet et annet sted.|다른 곳에서 확인되기 전엔 쓰지 않을게요.
+TUNJE|Hvor?|어디서요?
+MAGNUS|Jeg vet ikke ennå.|아직 모르겠어요.
+## 장면 B — 압박
+OLAV|Magnus Halvorsen.|마그누스 할보르센.
+MAGNUS|Olav.|올라브.
+OLAV|Jeg har hørt at du snakker med mine ansatte.|내 직원들과 얘기하고 있다고 들었어요.
+MAGNUS|Hvem sier det?|누가 그래요?
+OLAV|Det er ikke så viktig.|그건 중요하지 않죠.
+MAGNUS|Jeg snakker med mange mennesker.|전 많은 사람과 얘기해요.
+OLAV|Ikke i denne institusjonen.|이 기관 사람과는 안 돼요.
+MAGNUS|Er det et forbud?|금지인가요?
+OLAV|Det er en advarsel.|경고예요.
+MAGNUS|Fra hvem?|누구의요?
+OLAV|Fra meg.|저의요.
+MAGNUS|Det er et lite land, Olav.|작은 나라잖아요, 올라브.
+OLAV|Det er ikke morsomt.|재미없어요.
+MAGNUS|Det er ikke ment å være det.|재미있으라고 한 말 아니에요.
+OLAV|Vi vurderer å anmelde en lekkasje.|유출 건으로 고발하는 걸 검토 중이에요.
+MAGNUS|Til politiet?|경찰에요?
+OLAV|Til Økokrim.|경제범죄수사청에요.
+MAGNUS|Det må dere gjøre.|그러셔야죠.
+OLAV|Og da kan det hende at politiet vil spørre hvem som er din kilde.|그럼 경찰이 당신 취재원이 누구냐고 물을 수도 있어요.
+MAGNUS|De kan spørre.|물을 수 있죠.
+OLAV|Og?|그리고요?
+MAGNUS|Jeg svarer ikke.|전 답하지 않아요.
+OLAV|Det kan bli dyrt.|비싸질 수 있어요.
+MAGNUS|Det blir det.|그렇겠죠.
+OLAV|Er det verdt det?|그럴 가치가 있나요?
+MAGNUS|Det er det jeg lever av.|그게 제 생업이에요.
+OLAV|Jeg gir deg et råd.|조언 하나 하죠.
+OLAV|Ikke utsett folk for fare.|사람들을 위험에 빠뜨리지 마요.
+MAGNUS|Det var det jeg tenkte å si til deg.|그건 제가 당신께 하려던 말이에요.
+OLAV|Hva mener du?|무슨 뜻이죠?
+MAGNUS|At den som ikke beskytter loggene, utsetter folk for fare.|로그를 지키지 못하는 쪽이 사람들을 위험에 빠뜨린다는 거죠.
+OLAV|Jeg skal ikke svare på det.|그건 답하지 않겠어요.
+## 장면 C — 편집국
+ØYVIND|Du har gjort noe lurt og noe ulurt.|영리한 것과 어리석은 걸 둘 다 했어요.
+MAGNUS|Begynn med det lurte.|영리한 것부터요.
+ØYVIND|Du lovet henne ingenting du ikke kan holde.|지킬 수 없는 약속은 안 했죠.
+MAGNUS|Og det ulurte?|어리석은 건요?
+ØYVIND|Du fortalte Olav at du var uenig. Han kan bruke det.|올라브에게 동의하지 않는다고 말했죠. 그가 쓸 수 있어요.
+MAGNUS|Det var ærlig.|솔직했는데요.
+ØYVIND|Det var ærlig. Og unødvendig.|솔직했죠. 그리고 불필요했어요.
+INGER|Hva sier loven om Tunje?|투녜에 대해 법은 뭐라고 하죠?
+ØYVIND|Varslerloven beskytter henne hvis hun varsler forsvarlig.|내부고발자보호법은 그녀가 신중하게 알린다면 보호해요.
+INGER|Er dette forsvarlig?|이게 신중한 건가요?
+ØYVIND|Hvis hun går til tilsynet først. Ikke til pressen.|감독 기관에 먼저 간다면요. 언론에 먼저가 아니라.
+MAGNUS|Hun er redd for tilsynet.|그녀는 감독 기관을 무서워해요.
+ØYVIND|Hvorfor?|왜요?
+MAGNUS|Fordi tilsynet snakker med Olav.|감독 기관이 올라브와 얘기하니까요.
+ØYVIND|Det er en bekymring.|걱정거리네요.
+INGER|Vi kan ikke love henne beskyttelse.|그녀에게 보호를 약속할 순 없어요.
+MAGNUS|Nei. Vi kan love at vi ikke skal navngi henne.|네. 이름을 쓰지 않겠다는 건 약속할 수 있죠.
+INGER|Og at vi skal gjøre alt vi kan.|그리고 할 수 있는 건 다 한다는 것도요.
+MAGNUS|Det er ikke så mye.|많진 않죠.
+INGER|Det er alt vi har.|우리가 가진 전부예요.
+MAGNUS|Vi må få en annen bekreftelse. Fra et sted hun ikke er.|다른 확인이 필요해요. 그녀가 없는 곳에서요.
+INGER|Hvor?|어디서요?
+MAGNUS|Fra L.P.|L.P.에서요.
+INGER|De vil ikke snakke.|말 안 할 거예요.
+MAGNUS|Nei. Men noen der inne har en samvittighet.|네. 하지만 거기 누군가는 양심이 있겠죠.
+INGER|Det er et håp. Ikke en plan.|희망이지 계획은 아니에요.
+MAGNUS|Det er alt jeg har i dag.|오늘 제가 가진 건 그게 전부예요.
+## 장면 D — 저녁
+SANDER|Hvordan går det med deg?|괜찮아요?
+MAGNUS|Jeg er sliten.|피곤해요.
+SANDER|Du har snakket med Olav.|올라브랑 얘기했죠.
+MAGNUS|Han truet meg.|협박했어요.
+SANDER|Det er verst.|그게 제일 안 좋죠.
+MAGNUS|Ja.|네.
+SANDER|Skal jeg kjøre deg hjem?|집까지 태워 줄까요?
+MAGNUS|Jeg tar trikken.|트램 탈게요.
+SANDER|Er du sikker?|확실해요?
+MAGNUS|Jeg trenger litt luft.|바람을 좀 쐬어야겠어요.
+SANDER|Magnus.|마그누스.
+MAGNUS|Ja?|네?
+SANDER|Du gjorde det riktig i dag.|오늘 잘 하셨어요.
+MAGNUS|Gjorde jeg?|그랬나요?
+SANDER|Du ba ikke henne gjøre noe hun ikke ville.|그녀가 원치 않는 걸 하라고 하지 않았잖아요.
+MAGNUS|Det er det minste.|그건 최소한이죠.
+SANDER|Det er ikke alltid det minste.|항상 최소한은 아니에요.
+#WORDS
+varsler (en)|내부고발자|varsler
+varsle|알리다·고발하다|varsler
+bekrefte|확인하다|bekreftet
+bekreftelse (en)|확인|bekreftelse
+sikkerhetskopiering (en)|백업|sikkerhetskopiering
+ekstern|외부의|ekstern
+advarsel (en)|경고|advarsel
+anmelde|고발하다|anmelde
+beskyttelse (en)|보호|beskyttelse
+samvittighet (en)|양심|samvittighet
+uenig|동의하지 않는|uenig
+unødvendig|불필요한|unødvendig
+trikk (en)|트램|trikken
+tilgang (en)|접근 권한|tilgang
+#GRAMMAR
+### 1. 조건 `hvis`
+- `Hvis hun går til tilsynet først.` (턴 {T:Hvis hun går til tilsynet først}) — 조건.
+
+### 2. `kan det hende`
+- `Kan det hende at politiet vil spørre.` (턴 {T:kan det hende at}) — 가능성.
+
+### 3. 비교
+- `Det er verst.` — 최상급.
+#EXPR
+Det er ikke ment å være det.|그런 의도는 아니에요.|오해를 바로잡을 때|ikke ment å være det
+Det er det jeg lever av.|그게 제 생업이에요.|직업 정체성|jeg lever av
+Det er et håp. Ikke en plan.|희망이지 계획은 아니에요.|현실을 짚을 때|Ikke en plan
+Det er alt vi har.|그게 우리가 가진 전부예요.|한계를 인정할 때|alt vi har
+Det er verst.|그게 제일 안 좋아요.|정중한 위협을 평가할 때|Det er verst
+Jeg trenger litt luft.|바람을 좀 쐬어야겠어요.|혼자 있고 싶을 때|litt luft
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er ikke ment å være det.`
+2. `Det er et håp. Ikke en plan.`
+3. `Jeg trenger litt luft.`
+#NEXT
+9부 13화 「고리 완성」 — 모든 선이 «Lindeberg»에서 만난다. 오래 숨어 있던 «K.M.»의 정체가 한 서류에서 드러난다.

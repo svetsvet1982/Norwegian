@@ -1,0 +1,185 @@
+#META
+part: 9부 「Kjeden」
+num: 15
+title: 결별 (Bruddet)
+cast: 마그누스(MAGNUS) · 욘 에릭(JON ERIK) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 샌더(SANDER) · 에밀리(EMILIE)
+situation: 인게르는 일요일 «사슬» 1차 보도를 결정하고 욘 에릭을 취재에서 제외한다. 욘 에릭은 아버지 이름을 «이사»라고만 쓰자고 요구하지만 마그누스는 거부하고, 두 사람은 결별한다. 보도 직후 린데베르그의 변호사에게서 첫 위협 서한이 온다. 집에서는 에밀리가 『Snømannen』 340쪽에 와 있다.
+goal: ① 결별·갈등 어휘 ② 원칙을 말하는 표현 ③ 법적 서한 어휘 ④ 슬픔과 위로의 표현
+phon: 무겁고 침착한 어조
+culture: 노르웨이 언론에서는 가족 관계가 있는 기자는 해당 사안에서 **inhabil**(제척)이 된다. 편집국장은 취재 배제를 문서로 남긴다(턴 {T:Du er inhabil}).
+#TURNS
+## 도입 — 결정
+INGER|Dere vet hva jeg skal si.|무슨 말 할지 알죠.
+MAGNUS|Ja.|네.
+INGER|Jon Erik, du kan ikke være med på denne saken.|욘 에릭, 당신은 이 건에 참여할 수 없어요.
+JON ERIK|Jeg vet.|알아요.
+INGER|Det er ikke en straff.|벌이 아니에요.
+JON ERIK|Det føles som en.|벌처럼 느껴져요.
+INGER|Det er en regel. Du er inhabil.|규칙이에요. 당신은 제척 대상이에요.
+JON ERIK|Jeg vet det.|알아요.
+INGER|Vi publiserer søndag.|일요일에 냅니다.
+MAGNUS|Første del heter «Kjeden».|1부 제목은 «사슬»이에요.
+INGER|Hva står i den?|뭐가 들어가죠?
+MAGNUS|Eierstrukturen. Alarmene. Innsatsen og pengene. Og styret.|소유 구조, 경보, 베팅과 돈, 그리고 이사회요.
+JON ERIK|Og styret.|이사회도.
+MAGNUS|Ja.|네.
+INGER|Er du enig, Jon Erik?|동의해요, 욘 에릭?
+JON ERIK|Jeg er ikke enig.|동의하지 않아요.
+## 장면 A — 결별
+JON ERIK|Jeg vil snakke med deg. Alene.|당신과 얘기하고 싶어요. 단둘이.
+MAGNUS|Gå.|가죠.
+JON ERIK|Du må ikke skrive at pappa satt i styret.|아버지가 이사였다고 쓰면 안 돼요.
+MAGNUS|Han satt i styret. Det er et faktum.|이사였어요. 사실이에요.
+JON ERIK|Skriv «styremedlemmer».|"이사들"이라고 써요.
+MAGNUS|Det er ikke riktig.|그건 옳지 않아요.
+JON ERIK|Det er riktig nok.|충분히 옳아요.
+MAGNUS|Nei.|아니요.
+JON ERIK|Han har samarbeidet med dere.|아버지가 협조했잖아요.
+MAGNUS|Han har gitt oss dokumenter.|문서를 줬죠.
+JON ERIK|Så han fortjener noe.|그러니 뭔가 받을 자격이 있죠.
+MAGNUS|Han fortjener at vi sier det.|우리가 그걸 말해 줄 자격이요.
+JON ERIK|Hva mener du?|무슨 뜻이죠?
+MAGNUS|At han ga oss dokumenter. At han angret.|문서를 줬고 후회했다는 걸요.
+JON ERIK|Det kan du skrive.|그건 써도 돼요.
+MAGNUS|Og at han satt i styret og tok imot fire hundre tusen i året.|그리고 이사였고 해마다 사십만을 받았다는 것도요.
+JON ERIK|Dette er faren min.|제 아버지예요.
+MAGNUS|Jeg vet.|알아요.
+JON ERIK|Gjør du ikke dette for han?|그를 위해서라도 안 하겠어요?
+MAGNUS|Jeg gjør det for leserne.|독자를 위해 하는 거예요.
+JON ERIK|Og for deg selv.|그리고 당신 자신을 위해서죠.
+MAGNUS|Det er ikke rettferdig.|공정하지 않은 말이에요.
+JON ERIK|Det er sant.|사실이에요.
+MAGNUS|Det er også sant at jeg ikke vet hva jeg ville gjort i din sko.|제가 당신 입장이었다면 어떻게 했을지 모르는 것도 사실이에요.
+JON ERIK|Du ville gjort det samme.|당신도 똑같이 했을 거예요.
+MAGNUS|Kanskje. Og da ville jeg ha ventet at noen sa nei.|그럴지도요. 그럼 누군가 안 된다고 하길 기대했겠죠.
+JON ERIK|Du er hard.|당신은 냉정해요.
+MAGNUS|Jeg prøver å være riktig.|옳으려고 애쓰는 거예요.
+JON ERIK|Det er ikke det samme.|같은 게 아니죠.
+MAGNUS|Nei. Men noen ganger er det det.|아니죠. 하지만 가끔은 같아요.
+JON ERIK|Jeg ber deg ikke om å lyve.|거짓말하라는 게 아니에요.
+MAGNUS|Du ber meg utelate.|빼라는 거죠.
+JON ERIK|Det er ikke å lyve.|그건 거짓말이 아니에요.
+MAGNUS|Det er det.|맞아요.
+JON ERIK|Da er det slutt.|그럼 끝이에요.
+MAGNUS|Slutt?|끝이라고요?
+JON ERIK|Mellom oss. På saken.|우리 사이가요. 이 건에서요.
+MAGNUS|Det er vondt å høre.|듣기 아프네요.
+JON ERIK|Det er vondt å si.|말하기도 아프죠.
+## 장면 B — 게재
+INGER|Er alt kontrollert?|전부 확인됐나요?
+ØYVIND|Hvert ledd. Kilde, dokument, uttalelse.|고리마다 출처, 문서, 입장이 있어요.
+INGER|Spørsmål er sendt?|질문은 보냈죠?
+MAGNUS|Til Melbye. Til L.P. Til banken. Til Torget.|멜뷔, L.P., 은행, «토르게»에 보냈어요.
+INGER|Svar?|답은요?
+MAGNUS|Melbye: «Ingen kommentar.»|멜뷔: "논평 없음."
+INGER|L.P.?|L.P.는요?
+MAGNUS|«Vi viser til våre advokater.»|"변호사에게 문의하라."
+INGER|Banken?|은행은요?
+MAGNUS|«Vi tar alle henvendelser på alvor.»|"모든 문의를 진지하게 받아들입니다."
+INGER|Torget?|«토르게»는요?
+MAGNUS|Hanne Torge sier «vi er åpne».|한네 토르게는 "우린 투명하다"고 해요.
+INGER|Og Jon Erik?|욘 에릭은요?
+MAGNUS|Han har skrevet seg ut av saken.|이 건에서 스스로 빠졌어요.
+INGER|Hva betyr det?|무슨 뜻이죠?
+MAGNUS|At han ikke vil lese den.|읽고 싶지 않다는 뜻이죠.
+INGER|Det er forståelig.|이해돼요.
+INGER|Tittel?|제목은요?
+MAGNUS|«Kjeden. Del én.»|"사슬. 1부."
+INGER|Undertittel?|부제는요?
+MAGNUS|«Det som alle skulle vite og ingen ville si.»|"모두가 알아야 했지만 아무도 말하려 하지 않은 것."
+INGER|For lang.|너무 길어요.
+MAGNUS|«Pengene fant veien.»|"돈은 길을 찾았다."
+INGER|Bedre.|더 나아요.
+INGER|Publiser.|내보내요.
+## 장면 C — 서한
+SANDER|Det er kommet et brev.|편지가 왔어요.
+MAGNUS|Fra hvem?|누구한테서요?
+SANDER|Wiig og Strand. På vegne av Fredrik Lindeberg.|«빅 & 스트란». 프레드릭 린데베르그를 대리해서요.
+MAGNUS|Les.|읽어요.
+SANDER|«Deres omtale er ærekrenkende og vil bli møtt med søksmål.»|"귀사의 보도는 명예훼손이며 소송으로 대응하겠습니다."
+MAGNUS|Allerede?|벌써요?
+SANDER|Utsendt i dag klokka fjorten.|오늘 2시에 발송됐어요.
+MAGNUS|Det var raskt.|빠르네요.
+SANDER|De hadde det klart.|준비돼 있었던 거죠.
+ØYVIND|Det er forventet.|예상된 일이에요.
+MAGNUS|Er det farlig?|위험한가요?
+ØYVIND|Det kan bli det. Men vi har dokumentene.|그럴 수 있죠. 하지만 우리에겐 문서가 있어요.
+MAGNUS|Hva krever de?|뭘 요구하죠?
+ØYVIND|Tilbaketrekking. Unnskyldning. Erstatning.|철회, 사과, 배상이요.
+MAGNUS|Det får de ikke.|그건 못 받을 거예요.
+ØYVIND|Nei.|그렇죠.
+MAGNUS|Men de kan prøve.|하지만 시도는 할 수 있죠.
+ØYVIND|Det er det de gjør.|그게 그들이 하는 일이에요.
+## 장면 D — 집
+EMILIE|Pappa, hva er det?|아빠, 무슨 일이야?
+MAGNUS|Det er ingenting.|아무것도 아니야.
+EMILIE|Du sier alltid det når det er noe.|뭔가 있을 때마다 그렇게 말하더라.
+MAGNUS|Jeg har mistet en venn.|친구를 잃었어.
+EMILIE|Jon Erik?|욘 에릭?
+MAGNUS|Du kjenner ham.|너 아는구나.
+EMILIE|Han kom på kontoret en gang. Han var kjip mot deg.|사무실에서 한 번 봤어. 아빠한테 못되게 굴었지.
+MAGNUS|Han var ikke kjip. Han var uenig.|못된 게 아니야. 동의하지 않았을 뿐이야.
+EMILIE|Er det forskjell?|그게 달라?
+MAGNUS|Det er hele forskjellen.|그게 전부 다른 거야.
+EMILIE|Savner du ham?|보고 싶어?
+MAGNUS|Ja.|응.
+EMILIE|Da kan du ringe.|그럼 전화해.
+MAGNUS|Ikke ennå.|아직은 아니야.
+EMILIE|Når?|언제?
+MAGNUS|Når han vil snakke.|그가 말하고 싶을 때.
+EMILIE|Det kan ta lang tid.|오래 걸릴 수도 있어.
+MAGNUS|Jeg har tid.|시간은 있어.
+EMILIE|Du har aldri hatt tid.|아빠는 시간이 있었던 적이 없잖아.
+MAGNUS|Jeg lærer.|배우는 중이야.
+EMILIE|Se.|봐.
+MAGNUS|Hva?|뭘?
+EMILIE|Jeg er på side tre hundre og førti.|나 340쪽이야.
+MAGNUS|Har du kommet så langt?|벌써 거기까지 왔어?
+EMILIE|Jeg kan ikke legge den fra meg.|손을 뗄 수가 없어.
+MAGNUS|Det er det som er problemet.|그게 문제야.
+EMILIE|Er det?|그래?
+MAGNUS|Nei. Det er gaven.|아니, 그게 선물이지.
+EMILIE|Pappa.|아빠.
+MAGNUS|Ja?|응?
+EMILIE|Jeg er stolt av deg.|나 아빠가 자랑스러워.
+MAGNUS|Takk, Emilie. Det trengte jeg.|고마워, 에밀리. 그 말이 필요했어.
+#WORDS
+inhabil|제척된|inhabil
+straff (en)|벌|straff
+faktum (et)|사실|faktum
+fortjene|자격이 있다|fortjener
+utelate|빼다·누락하다|utelate
+ærekrenkende|명예훼손적인|ærekrenkende
+søksmål (et)|소송|søksmål
+tilbaketrekking (en)|철회|Tilbaketrekking
+erstatning (en)|배상|Erstatning
+uttalelse (en)|입장·성명|uttalelse
+uenig|동의하지 않는|uenig
+kjip|못된·재수 없는|kjip
+henvendelse (en)|문의|henvendelser
+forståelig|이해할 만한|forståelig
+#GRAMMAR
+### 1. 현재완료 수동
+- `Er alt kontrollert?` (턴 {T:Er alt kontrollert}) — 상태 수동.
+- `Spørsmål er sendt.` (턴 {T:Spørsmål er sendt}) — 상태.
+
+### 2. 가정
+- `Jeg vet ikke hva jeg ville gjort i din sko.` (턴 {T:ville gjort i din sko}) — 가정.
+
+### 3. 반문
+- `Er det forskjell?` (턴 {T:Er det forskjell}) — 차이를 묻기.
+#EXPR
+Det er ikke en straff. Det er en regel.|벌이 아니라 규칙이에요.|제척을 설명할 때|Det er en regel
+Jeg ber deg ikke om å lyve.|거짓말하라는 게 아니에요.|항변할 때|ikke om å lyve
+Det er hele forskjellen.|그게 전부 다른 거예요.|차이를 강조할 때|hele forskjellen
+Da er det slutt.|그럼 끝이에요.|관계를 끊을 때|det slutt
+Det er forventet.|예상된 일이에요.|위협 서한 반응|forventet
+Det er gaven.|그게 선물이에요.|문제를 재해석할 때|Det er gaven
+Jeg er stolt av deg.|네가 자랑스러워.|가족 사이 칭찬|stolt av deg
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Det er hele forskjellen.`
+2. `Det er forventet.`
+3. `Jeg er stolt av deg.`
+#NEXT
+10부 1화 「Granskingen」 — 청문. 의회 조사위원회가 시작되고, 마그누스는 증인석에 앉는다. 시리즈 마지막 부가 시작된다.

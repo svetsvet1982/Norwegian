@@ -222,3 +222,9 @@
 - 129: Henning Oss(전 Økokrim 6년): 3개 지갑←F4←KryptoNord 계좌←Kyros Holding Ltd(키프로스) 송금; 테스트 송금 화요일 14:07, 베팅 목요일, 수익 350만→믹서. Silje: S.H.=Stian Hagen(팀장, L.P. 시니어컨설턴트 2019–22, 2년 전 은행 입사).
 - 130: 가설 외부/내부; Jon Erik: «Alt peker på samme navn → mistenk deg selv»; 반증 조건 표; 사무국 Tunje Berg 메시지 «Jeg tror jeg vet hvem. Men jeg tør ikke si det.» Emilie가 「Snømannen」 80쪽.
 - 131: Ragnhild Stran: 세 층위(범죄/국가/혼합), «시간표를 봐라», Magnus가 Camila에게 일반폰으로 전화한 건 실수, 새 번호로 사과.
+
+## ep132–135 (9부 12–15화)
+- 132: Tunje Berg(사무국 직원) 비겔란 공원에서: 수요일에 문서를 연 건 사무국장, 소장, 외부계정 «ext-lp-02»(«sikkerhetskopiering», 처음). Olav Skjelstad가 면담·폰 요구, Magnus에게 경고/고발 암시. Øyvind: 보호 한계. 확인 필요(L.P. 내부 양심). 
+- 133: Henning: 룩셈부르크 실소유자 보관본: Nordre Kapital = 저지 재단 + «K. Melbye, 1959년생» = Kjell Melbye(투자자·전 선주). Melbye Invest: Nordhavn Bank 11%, L.P. 49%(Lindeberg 51%), Nordhavn Frakt(키로스 경유), Havnelogistikk(Nordhavn Frakt 소유), Fjellvik은 은행 채무. Jon Erik: devil's advocate; 분류: 아는 것/믿는 것/모르는 것. 마지막: Harald 전화. Emilie 「Snømannen」 200쪽(ep133), 340쪽(ep135).
+- 134: Harald(71, 전 회사법 교수; Lindeberg는 옛 제자): Nordhavn Frakt 이사 8년, 연 40만; 의사록 8년 치 사본 제공; L.P.에 연 약 1,400만 «strategisk rådgivning»(보고서 없음); 이름 비공개 요구. Bjarne(보안책임자)도 이사였음. Magnus 거부(«lyve ved utelatelse»).
+- 135: Jon Erik inhabil로 제외, 결별(«Da er det slutt»). 1부 제목 «Kjeden. Del én.» / «Pengene fant veien.» 일요일 게재. 멜뷔 «ingen kommentar», L.P. «våre advokater». Wiig & Strand 서한(명예훼손·철회·사과·배상). Emilie: «Jeg er stolt av deg.» 10부 1화 청문으로 이어짐.

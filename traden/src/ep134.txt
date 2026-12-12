@@ -1,0 +1,184 @@
+#META
+part: 9부 「Kjeden」
+num: 14
+title: 반전 (Vendepunktet)
+cast: 마그누스(MAGNUS) · 욘 에릭(JON ERIK) · 하랄(HARALD, 71세, 욘 에릭의 아버지) · 인게르(INGER)
+situation: 하랄이 아들과 마그누스를 집으로 부른다. 그는 «노르드하운 프락트» 이사로 8년간 연 40만 크로네를 받았고, 이사회 의사록에 서명한 이유를 털어놓는다. 문서를 건네며 «내 이름은 빼 달라»고 부탁하는 순간, 마그누스와 욘 에릭 사이에 금이 간다.
+goal: ① 가족 갈등·고백 어휘 ② 자기변호와 인정 표현 ③ 조건 달기 ④ 완곡한 거절
+phon: 무겁고 조용한 어조
+culture: 노르웨이 회사법의 **styreansvar**(이사 책임)는 «이름만 올렸다»는 변명을 인정하지 않는다. 이사는 알아야 할 것을 알 의무가 있다(턴 {T:uten å beholde en kopi}).
+#TURNS
+## 도입 — 현관
+JON ERIK|Jeg sa du ikke trengte å komme.|안 와도 된다고 했잖아요.
+MAGNUS|Faren din ba om det.|아버지가 부탁하셨어요.
+MAGNUS|Han ringte meg i går kveld.|어젯밤 제게 전화했어요.
+MAGNUS|Han sa: «Jeg vil at han hører det også.»|"그 사람도 들어야 한다"고 했어요.
+JON ERIK|Det er typisk pappa.|아버지다워요.
+MAGNUS|Skal vi gå inn?|들어갈까요?
+JON ERIK|Ja.|네.
+HARALD|Kom inn.|들어와요.
+JON ERIK|Pappa.|아버지.
+HARALD|Jon Erik.|욘 에릭.
+HARALD|Magnus Halvorsen. Takk for at du kom.|마그누스 할보르센. 와 줘서 고맙소.
+HARALD|Sett dere. Kaffe?|앉아요. 커피?
+## 장면 A — 고백
+HARALD|Jeg skal si det rett ut.|바로 말하겠소.
+HARALD|Jeg satt i styret i Nordhavn Frakt i åtte år.|나는 «노르드하운 프락트» 이사회에 팔 년 있었소.
+JON ERIK|Det visste jeg.|알고 있었어요.
+HARALD|Du visste at jeg satt der. Du visste ikke hva jeg fikk.|내가 거기 있는 건 알았지. 내가 뭘 받았는지는 몰랐고.
+JON ERIK|Hva fikk du?|뭘 받았는데요?
+HARALD|Fire hundre tusen i året.|한 해 사십만이오.
+JON ERIK|Fire hundre tusen?|사십만이요?
+HARALD|For å møte opp fire ganger.|네 번 참석하는 대가로.
+MAGNUS|Hvem ba deg om å sitte der?|누가 거기 앉아 달라 했나요?
+HARALD|Fredrik Lindeberg.|프레드릭 린데베르그요.
+MAGNUS|Hvordan kjenner dere hverandre?|두 분은 어떻게 알죠?
+HARALD|Han var min student. For tretti år siden.|내 학생이었소. 삼십 년 전에.
+JON ERIK|Pappa underviste i selskapsrett.|아버지가 회사법을 가르치셨어요.
+HARALD|Jeg gjorde. Og han var flink.|그랬지. 그리고 그는 뛰어났소.
+MAGNUS|Og så?|그리고요?
+HARALD|Han ringte for ti år siden. Han sa: «Du har et godt navn. Vi trenger et godt navn.»|십 년 전에 전화했소. "당신 이름은 좋은 이름이다. 우리에겐 좋은 이름이 필요하다"고.
+MAGNUS|Et godt navn.|좋은 이름.
+HARALD|Jeg følte meg smigret.|으쓱했소.
+JON ERIK|Pappa.|아버지.
+HARALD|Jeg vet. Jeg har vært en tåpe.|알아. 내가 바보였지.
+MAGNUS|Hva gjorde du i styret?|이사회에서 뭘 했죠?
+HARALD|Jeg leste det jeg fikk. Jeg signerte det jeg fikk.|받은 걸 읽고, 받은 걸 서명했소.
+MAGNUS|Stilte du spørsmål?|질문했나요?
+HARALD|Noen ganger. Jeg fikk svar. Jeg trodde på dem.|가끔. 답을 받았고, 그 답을 믿었소.
+MAGNUS|Hvem svarte?|누가 답했죠?
+HARALD|Bjarne. Og Fredrik.|비야르네와 프레드릭이오.
+MAGNUS|Bjarne. Sikkerhetssjefen.|비야르네. 보안 책임자요.
+HARALD|Han var også i styret den siste tiden. Han hadde «operativt ansvar».|마지막 시기엔 그도 이사회에 있었소. "실무 책임"이 있었지.
+JON ERIK|Hvorfor sier du dette nå?|지금 왜 이걸 말해요?
+HARALD|Fordi jeg leste artiklene i vår.|봄에 낸 기사를 읽었기 때문이오.
+HARALD|Container-saken.|컨테이너 건요.
+HARALD|Og jeg gjenkjente navnene.|그리고 이름들을 알아봤소.
+MAGNUS|Hva gjorde du da?|그때 뭘 했나요?
+HARALD|Ingenting. Jeg var redd.|아무것도. 무서웠소.
+MAGNUS|For hva?|무엇이요?
+HARALD|For deg, Jon Erik.|너 때문이었다, 욘 에릭.
+JON ERIK|For meg?|저 때문에요?
+HARALD|Jeg trodde at hvis dette ble kjent, ville du miste jobben.|이게 알려지면 네가 일자리를 잃을 줄 알았다.
+JON ERIK|Det var ikke din avgjørelse.|그건 아버지 결정할 일이 아니었어요.
+HARALD|Nei. Det var det ikke.|그래. 아니었지.
+## 장면 B — 문서
+HARALD|Jeg har noe til dere.|너희에게 줄 게 있다.
+MAGNUS|Hva?|뭔가요?
+HARALD|Styreprotokoller. Åtte år.|이사회 의사록. 팔 년 치요.
+MAGNUS|Originalene?|원본이요?
+HARALD|Kopier. Originalene er i selskapet.|사본이오. 원본은 회사에 있소.
+MAGNUS|Hvorfor har du kopier?|왜 사본을 갖고 있죠?
+HARALD|Fordi jeg er jurist. Jeg har aldri signert noe uten å beholde en kopi.|법률가니까. 사본을 안 남기고 서명한 적이 없소.
+MAGNUS|Det var klokt.|현명했네요.
+HARALD|Det var ikke klokt nok.|충분히 현명하진 않았지.
+MAGNUS|Hva står i dem?|무슨 내용이 있죠?
+HARALD|Betalinger til Kyros Holding. Låneavtaler. «Rådgivningshonorar» til L.P.|키로스 홀딩에 대한 지급, 대출 계약, L.P.에 대한 "자문 보수"요.
+MAGNUS|Hvor mye?|얼마나요?
+HARALD|Rundt fjorten millioner i året.|연 약 천사백만이오.
+MAGNUS|Og hva var det for?|그건 무엇 때문이었죠?
+HARALD|Det sto «strategisk rådgivning».|"전략 자문"이라고 적혀 있었소.
+MAGNUS|Og i virkeligheten?|실제로는요?
+HARALD|Jeg vet ikke. Men jeg vet at ingen strategiske rapporter fantes.|모르오. 다만 전략 보고서가 존재하지 않았다는 건 아오.
+MAGNUS|Du har aldri sett en?|한 번도 본 적 없다고요?
+HARALD|Aldri. I åtte år.|한 번도. 팔 년 동안.
+MAGNUS|Vil du gå på record?|공개적으로 말해 줄 수 있나요?
+HARALD|Det er det jeg ikke kan.|그건 내가 못 하는 거요.
+JON ERIK|Pappa.|아버지.
+HARALD|Jeg gir dere dokumentene. Men dere må holde navnet mitt utenfor.|문서는 주겠소. 하지만 내 이름은 빼 줘야 하오.
+MAGNUS|Det kan jeg ikke love.|그건 약속 못 해요.
+HARALD|Hvorfor ikke?|왜요?
+MAGNUS|Fordi du var i styret. Det står i Brønnøysund.|이사였으니까요. 브뢴뢰이순드에 나와 있어요.
+HARALD|Da kan dere skrive at «styremedlemmer» ...|그럼 "이사들"이라고 쓰면 되지 않소…
+MAGNUS|Det er ikke riktig. Det er å skjule.|그건 옳지 않아요. 숨기는 거예요.
+HARALD|Det er å skåne.|그건 배려지.
+MAGNUS|Det er å lyve ved utelatelse.|누락으로 거짓말하는 거예요.
+JON ERIK|Magnus.|마그누스.
+MAGNUS|Jeg sier det som det er.|있는 대로 말하는 거예요.
+JON ERIK|Du kunne sagt det snillere.|더 부드럽게 말할 수 있었잖아요.
+MAGNUS|Ville det vært mindre sant?|그럼 덜 사실이 될까요?
+## 장면 C — 부자
+HARALD|Jeg kan ikke være i avisen.|난 신문에 나올 수 없소.
+JON ERIK|Hvorfor ikke?|왜요?
+HARALD|Fordi jeg har ingenting annet.|그게 아니면 내겐 아무것도 없으니까.
+JON ERIK|Du har meg.|아버진 저를 갖고 있잖아요.
+HARALD|Du jobber i avisen.|넌 신문사 사람이지.
+JON ERIK|Og?|그래서요?
+HARALD|Det er ikke det samme som å ha deg.|그건 너를 갖는 거랑 다르다.
+JON ERIK|Pappa, du har meg.|아버지, 저 여기 있어요.
+HARALD|Jeg har sønnen som skriver om faren.|아들이 아버지에 대해 쓰는 거지.
+JON ERIK|Jeg skriver ikke om deg.|제가 아버지에 대해 쓰는 게 아니에요.
+HARALD|Nei. Men noen gjør det.|그래. 하지만 누군가는 쓰겠지.
+JON ERIK|Det er jobben.|그게 일이에요.
+HARALD|Er det hele livet ditt?|그게 네 삶의 전부냐?
+JON ERIK|Nei.|아니요.
+HARALD|Da kan du ta det vekk.|그럼 그걸 치울 수 있겠구나.
+JON ERIK|Jeg kan ikke be Magnus om det.|마그누스에게 그걸 부탁할 수 없어요.
+HARALD|Hvorfor ikke?|왜 못 하니?
+JON ERIK|Fordi det ville vært feil.|그건 잘못이니까요.
+HARALD|Er det feil å beskytte faren sin?|아버지를 보호하는 게 잘못이냐?
+JON ERIK|Det er feil å be andre gjøre det.|남에게 시키는 게 잘못이에요.
+HARALD|Du er blitt sta.|넌 고집이 세졌구나.
+JON ERIK|Jeg har lært av de beste.|최고들에게 배웠으니까요.
+MAGNUS|Det må ha vært noen andre.|그건 다른 누군가였겠죠.
+JON ERIK|Det var deg.|당신이었어요.
+MAGNUS|Å.|아.
+HARALD|Jeg skal tenke på det.|생각해 보겠소.
+MAGNUS|Det er alt jeg ber om.|제가 부탁하는 건 그게 전부예요.
+## 장면 D — 차 안
+INGER|Dere gikk i går.|어제 갔다 왔죠.
+MAGNUS|Ja.|네.
+INGER|Og?|그리고요?
+MAGNUS|Han ga oss alt. Men han vil være anonym.|전부 줬어요. 하지만 익명이길 원해요.
+INGER|Det kan han ikke.|그건 안 돼요.
+MAGNUS|Nei.|네.
+INGER|Hva sier Jon Erik?|욘 에릭은 뭐라고 해요?
+MAGNUS|Ingenting.|아무 말도요.
+INGER|Det er verst.|그게 최악이네요.
+MAGNUS|Ja.|네.
+INGER|Han må ut av saken.|그는 이 건에서 빠져야 해요.
+MAGNUS|Jeg vet.|알아요.
+INGER|Du sier det til ham.|당신이 말해요.
+MAGNUS|Hvorfor jeg?|왜 제가요?
+INGER|Fordi du er vennen hans.|친구니까요.
+MAGNUS|Er jeg det?|제가요?
+INGER|Jeg tror det.|그렇다고 생각해요.
+#WORDS
+styre (et)|이사회|styret
+styreprotokoll (en)|이사회 의사록|Styreprotokoller
+honorar (et)|보수|Rådgivningshonorar
+tåpe (en)|바보|tåpe
+smigre|아첨하다·으쓱하게 하다|smigret
+selskapsrett (en)|회사법|selskapsrett
+utelatelse (en)|누락|utelatelse
+skåne|배려하다·봐주다|skåne
+signere|서명하다|signerte
+kopi (en)|사본|kopier
+jurist (en)|법률가|jurist
+lån (et)|대출|Låneavtaler
+sta|고집 센|sta
+vennen|친구|vennen
+#GRAMMAR
+### 1. 과거완료의 느낌
+- `Jeg har aldri signert noe uten å beholde en kopi.` (턴 {T:uten å beholde en kopi}) — 경험 부정.
+
+### 2. 가정법
+- `Ville det vært mindre sant?` (턴 {T:Ville det vært mindre sant}) — 가정 의문.
+
+### 3. 비교
+- `Du er blitt sta.` (턴 {T:Du er blitt sta}) — 변화.
+#EXPR
+Jeg skal si det rett ut.|바로 말하겠소.|고백을 시작할 때|rett ut
+Jeg har vært en tåpe.|내가 바보였소.|자기 잘못을 인정할 때|en tåpe
+Det er å lyve ved utelatelse.|누락으로 거짓말하는 거예요.|윤리적 원칙|ved utelatelse
+Ville det vært mindre sant?|그럼 덜 사실이 될까요?|말투 지적에 응수|mindre sant
+Det er verst.|그게 최악이에요.|침묵을 평가할 때|Det er verst
+Jeg har lært av de beste.|최고들에게 배웠어요.|농담 섞인 응수|lært av de beste
+Jeg skal tenke på det.|생각해 보겠소.|결론을 미룰 때|tenke på det
+#PRACTICE
+**섀도잉 (큰 소리로 3회)**
+1. `Jeg skal si det rett ut.`
+2. `Det er å lyve ved utelatelse.`
+3. `Jeg skal tenke på det.`
+#NEXT
+9부 15화 「결별」 — 결정적 보도를 두고 마그누스와 욘 에릭이 갈라선다. 이름을 쓸 것인가, 가릴 것인가.
