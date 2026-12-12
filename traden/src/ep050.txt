@@ -1,0 +1,201 @@
+#META
+part: 4부 「Strømmen」
+num: 5
+title: 회상 (Krisevinteren)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 에밀리에(EMILIE) · 당시 데스크 욘(DESK) · 샌더(SANDER)
+situation: 인게르 집 부엌, 밤. 에밀리에가 자고 있다. 마그누스와 인게르는 2년 전 «위기 겨울» 편집국을 회상한다. 그날 밤 마그누스는 에너지 기업이 "수익 3배"라는 기사를 거의 내보낼 뻔했다. 단위가 MWh와 kWh로 혼동돼 숫자가 1,000배 틀렸고, 인게르가 마지막 10분에 막았다. 지금 그때의 교훈이 4부를 어떻게 이끄는지 그려진다.
+goal: ① 과거완료 `hadde nesten + p.p.` ② 회상 `den gangen`, `på den tiden` ③ 오류와 책임 어휘 ④ 사과·정정 표현
+phon: 밤 부엌의 속삭이는 어조. 회상에서는 편집국의 빠르고 긴박한 소음
+culture: 노르웨이 신문의 **retting(정정)**은 같은 지면에 눈에 띄게 싣는 것이 원칙이고, **Vær Varsom-plakaten**은 오류를 "신속히 바로잡을 의무"를 규정한다. 사과와 정정은 기자 경력의 흉터이자 훈장이다(턴 {T:Jeg tok feil}).
+#TURNS
+## 도입 — 부엌
+INGER|Kan du ikke sove?|잠이 안 와요?
+MAGNUS|Jeg tenker på Maibritts kart.|마이브리트의 지도를 생각하고 있었어요.
+INGER|Og?|그래서요?
+MAGNUS|Jeg tenker på at jeg ikke skal få tallene feil. Ikke igjen.|숫자를 틀리면 안 된다고요. 다시는요.
+INGER|Du tenker på den natten.|그날 밤을 생각하는군요.
+MAGNUS|Ja.|네.
+INGER|Jeg lager te.|차를 끓일게요.
+MAGNUS|Har du kamille?|캐모마일 있어요?
+INGER|Jeg har alt. Sett deg.|다 있어요. 앉아요.
+MAGNUS|Det er ti år siden jeg satt i et kjøkken klokka tre om natta.|새벽 3시에 부엌에 앉은 게 10년 만이에요.
+INGER|Det er to år siden vi satt i redaksjonen.|편집국에 앉아 있던 건 2년 전이죠.
+MAGNUS|Jeg husker alt.|전부 기억나요.
+INGER|Fortell. Jeg vil høre hvordan du husker det.|말해요. 당신이 어떻게 기억하는지 듣고 싶어요.
+MAGNUS|Det var en onsdag. Desember. Femten ned.|수요일이었어요. 12월. 영하 15도.
+INGER|Fjorten.|14도요.
+MAGNUS|Du husker bedre.|당신이 더 정확히 기억하네요.
+INGER|Jeg skrev det i dagboka.|일기에 썼으니까요.
+## 장면 A — 편집국, 2년 전
+DESK|Magnus, jeg trenger sluttversjonen.|마그누스, 최종본이 필요해요.
+MAGNUS|Den er ferdig. «Energiselskapene tjente tre ganger så mye».|끝났어요. "에너지 회사들이 세 배를 벌었다".
+DESK|Hvem har sjekket tallene?|누가 숫자를 확인했죠?
+MAGNUS|Jeg.|저요.
+DESK|Bare du?|당신뿐이에요?
+MAGNUS|Det er bare to tall. Inntekt i fjor og i år.|숫자가 둘뿐이에요. 작년과 올해 수입요.
+DESK|Som du har hentet fra?|어디서 가져왔죠?
+MAGNUS|Fra regnskapene. Konsernrapportene.|결산서요. 그룹 보고서에서요.
+DESK|Fra alle selskapene?|모든 회사 것이에요?
+MAGNUS|Fra de ti største.|가장 큰 열 곳이요.
+DESK|Og du har summert?|그리고 합산했죠?
+MAGNUS|Ja. 23 milliarder mot 7,7.|네. 230억 대 77억이에요.
+DESK|Tre ganger så mye. Det stemmer.|세 배네요. 맞아요.
+MAGNUS|Det er det jeg sier.|제가 하는 말이 그거예요.
+DESK|Skal den på forsiden?|1면에 올릴까요?
+MAGNUS|Ja. Jeg har en overskrift.|네. 제목이 있어요.
+INGER|Hva er det du har?|뭘 갖고 있어요?
+MAGNUS|Et tema. Strøm. Jeg kan ha det klart om en time.|주제요. 전기. 한 시간 뒤면 준비돼요.
+INGER|Vis meg tallene.|숫자를 보여 줘요.
+MAGNUS|De er der.|여기 있어요.
+INGER|Ikke tabellen. Kildene.|표 말고요. 출처를요.
+MAGNUS|Jeg har dem i en mappe.|폴더에 있어요.
+INGER|Åpne den.|열어요.
+MAGNUS|Jeg trenger ikke vise deg alt, Inger.|전부 보여 줄 필요는 없잖아요, 인게르.
+INGER|Åpne den.|열어요.
+MAGNUS|Det er bare tre dokumenter.|문서 세 개뿐이에요.
+INGER|Åpne den, Magnus.|열어요, 마그누스.
+MAGNUS|Her.|여기요.
+## 장면 B — 오류
+INGER|Dette er i megawattimer.|이건 메가와트시 단위예요.
+MAGNUS|Ja.|네.
+INGER|Og dette er i kilowattimer.|그리고 이건 킬로와트시 단위고요.
+MAGNUS|Ja.|네.
+INGER|Du har lagt dem sammen.|당신은 그 둘을 더했어요.
+MAGNUS|Nei. Jeg har...|아니요. 저는...
+INGER|Se på rad fire. «Selskap C». 7 800.|네 번째 줄을 봐요. "회사 C". 7,800.
+MAGNUS|Ja.|네.
+INGER|I rapporten er det i megawattimer. Du har satt det inn som kilowattimer.|보고서에선 메가와트시예요. 당신은 킬로와트시로 넣었어요.
+MAGNUS|Hva sier du?|무슨 말이에요?
+INGER|At tallet ditt er tusen ganger for lavt.|당신의 숫자가 천 배 낮다는 거요.
+MAGNUS|Det kan ikke stemme.|그럴 리 없어요.
+INGER|Sjekk selv.|직접 확인해요.
+MAGNUS|Jeg sjekker.|확인할게요.
+INGER|Gjør det. Vi har 38 minutter.|해요. 38분 남았어요.
+MAGNUS|Du har rett.|맞네요.
+INGER|Hvor mange feil er det?|오류가 몇 개죠?
+MAGNUS|Én. Eller to. Eller...|하나요. 아니면 둘이요. 아니면...
+INGER|Tre.|세 개예요.
+MAGNUS|Tre.|세 개요.
+INGER|Og hvilket tall blir det til slutt?|그럼 결국 숫자가 몇 되나요?
+MAGNUS|Det blir to ganger så mye. Ikke tre.|두 배가 돼요. 세 배가 아니고요.
+INGER|Er to ganger så mye en dårligere historie?|두 배면 덜 좋은 이야기인가요?
+MAGNUS|Det er en like god historie. Men den er annerledes.|똑같이 좋은 이야기예요. 하지만 달라요.
+INGER|Er det riktig?|맞나요?
+MAGNUS|Det er riktig.|맞아요.
+INGER|Da bytter vi.|그럼 바꿔요.
+MAGNUS|Jeg hadde nesten sendt den.|거의 보낼 뻔했어요.
+INGER|Du hadde nesten ødelagt avisen.|신문을 거의 망칠 뻔했어요.
+MAGNUS|Det vet jeg.|알아요.
+INGER|Du trenger ikke å si det.|말하지 않아도 돼요.
+MAGNUS|Jeg må.|해야 해요.
+INGER|Da si det en gang. Og så ikke mer.|그럼 한 번만 말해요. 그 이상은 말고요.
+MAGNUS|Jeg tok feil. Jeg beklager.|제가 틀렸어요. 죄송해요.
+## 장면 C — 다시 현재
+MAGNUS|Du var rolig den natten.|그날 밤 당신은 침착했어요.
+INGER|Jeg var ikke rolig. Jeg var redd.|침착하지 않았어요. 무서웠어요.
+MAGNUS|Det så ikke slik ut.|그렇게 안 보였어요.
+INGER|Jeg har lært å se rolig ut. Det er en teknikk.|침착해 보이는 법을 배웠어요. 기술이죠.
+MAGNUS|Hvem lærte deg det?|누가 가르쳐 줬어요?
+INGER|Moren min. Hun var sykepleier.|어머니요. 간호사였어요.
+MAGNUS|Du har aldri sagt det.|한 번도 말한 적 없어요.
+INGER|Du har aldri spurt.|물어본 적 없잖아요.
+INGER|Og min bror? Han er elektriker i Bergen.|그리고 남동생은요? 베르겐에서 전기 기사예요.
+MAGNUS|Kristian.|크리스티안.
+INGER|Han ringte i går. Han har lest «Strømmen».|어제 전화했어요. "Strømmen"을 읽었대요.
+MAGNUS|Hva sa han?|뭐라 했죠?
+INGER|At han har møtt tre familier som bor som Bård og Kjersti.|바르와 킬스티처럼 사는 가정을 세 곳 만났대요.
+MAGNUS|Det er ikke Oslo.|오슬로가 아니네요.
+INGER|Nei. Det er landet.|네. 나라 전체예요.
+MAGNUS|Vi må gjøre dette riktig.|이번엔 제대로 해야 해요.
+INGER|Vi skal gjøre det riktig. Fordi vi gjorde det feil.|제대로 할 거예요. 틀렸었으니까요.
+MAGNUS|Det er en god regel.|좋은 규칙이네요.
+INGER|Det er den eneste jeg har.|제가 가진 유일한 규칙이에요.
+MAGNUS|Nei. Du har fem hundre.|아니요. 오백 개 있잖아요.
+INGER|Du overdriver.|과장하네요.
+MAGNUS|Det er jobben min.|그게 제 일이죠.
+INGER|Din jobb er ikke å overdrive.|당신 일은 과장이 아니에요.
+MAGNUS|Min jobb er å få det riktig. Og å høres interessant ut.|제 일은 올바르게 하는 거예요. 그리고 흥미롭게 들리게 하는 거죠.
+INGER|I den rekkefølgen.|그 순서대로요.
+MAGNUS|I den rekkefølgen.|그 순서대로요.
+## 장면 D — 에밀리에
+EMILIE|Pappa? Er du oppe?|아빠? 안 자?
+MAGNUS|Ja. Hvorfor er du våken?|응. 너는 왜 깼어?
+EMILIE|Jeg hørte stemmer.|목소리가 들렸어.
+INGER|Beklager, Emilie. Vi pratet.|미안해, 에밀리에. 우리가 얘기했어.
+EMILIE|Det går bra. Hva snakket dere om?|괜찮아요. 무슨 얘기였어요?
+MAGNUS|Om feil.|실수에 대해서.
+EMILIE|Hvilke?|어떤 실수요?
+MAGNUS|Min. Den gangen jeg nesten publiserte noe galt.|내 거. 잘못된 걸 거의 낼 뻔했던 때.
+EMILIE|Hva skjedde?|어떻게 됐는데?
+MAGNUS|Inger stoppet meg.|인게르가 막았어.
+EMILIE|Så hun reddet deg?|그럼 인게르가 구해 준 거네?
+MAGNUS|Det kan man si.|그렇게 말할 수 있지.
+EMILIE|Takk, Inger.|고마워요, 인게르.
+INGER|Det var ingenting.|별거 아니었어.
+EMILIE|Det er det alltid, når det betyr noe.|그런 건 늘 중요할 때 별거 아니라고 하죠.
+INGER|Du er for klok for din alder.|네 나이엔 너무 영리하구나.
+EMILIE|Det sier alle.|다들 그렇게 말해요.
+MAGNUS|Gå og legg deg, Emilie.|가서 자, 에밀리에.
+EMILIE|Jeg tar litt te først.|차 좀 마시고요.
+INGER|Det er kamille. Den er ment for de som ikke sover.|캐모마일이야. 못 자는 사람을 위한 거야.
+EMILIE|Da er den perfekt.|그럼 딱이네요.
+MAGNUS|Du har en fin tone med henne.|그 애와 좋은 관계를 맺고 있네요.
+INGER|Hun har en fin tone med meg.|그 애가 저와 좋은 관계를 맺고 있는 거예요.
+MAGNUS|Det er forskjellen.|그게 차이죠.
+INGER|Ja.|네.
+#WORDS
+dagbok (en)|일기|dagboka
+sluttversjon (en)|최종본|sluttversjonen
+konsernrapport (en)|그룹 보고서|Konsernrapportene
+summere|합산하다|summert
+megawattime (en)|메가와트시|megawattimer
+rad (en)|줄, 행|rad
+ødelegge|망치다|ødelagt
+dårlig|나쁜|dårligere
+annerledes|다른|annerledes
+redd|무서운|redd
+rolig|침착한|rolig
+teknikk (en)|기술|teknikk
+overdrive|과장하다|overdriver
+rekkefølge (en)|순서|rekkefølgen
+våken|깨어 있는|våken
+te (en)|차|te
+kilde (en)|출처|Kildene
+mappe (en)|폴더|mappe
+#GRAMMAR
+### 1. `hadde nesten + p.p.` (거의 ~할 뻔했다)
+- `Jeg hadde nesten sendt den.` (턴 {T:Jeg hadde nesten sendt den}) — 거의 보낼 뻔했다.
+- `Du hadde nesten ødelagt avisen.` — 신문을 거의 망칠 뻔했다.
+- 과거완료 `hadde + p.p.` + `nesten`.
+
+### 2. 회상 부사
+- `den natten`, `den gangen`, `for to år siden`.
+- `Det er to år siden vi satt i redaksjonen.` — ~한 지 2년이다 (`Det er … siden …`).
+
+### 3. 조건 해소 `Fordi …`
+- `Vi skal gjøre det riktig. Fordi vi gjorde det feil.` (턴 {T:Fordi vi gjorde det feil}) — 틀렸기 때문에 옳게 한다.
+- 이유를 문장 끝에 던지는 수사 구조.
+#EXPR
+Jeg lager te.|차를 끓일게요.|위로의 행동으로|Jeg lager te
+Jeg skrev det i dagboka.|일기에 썼어요.|기억의 근거를 말할 때|i dagboka
+Jeg har lært å se rolig ut.|침착해 보이는 법을 배웠어요.|감정을 숨길 때|se rolig ut
+Du har aldri spurt.|물어본 적 없잖아요.|관계의 맹점을 짚을 때|aldri spurt
+Åpne den.|열어요.|확인을 요구할 때|Åpne den
+Tusen ganger for lavt.|천 배 낮아요.|단위 오류를 지적할 때|tusen ganger
+Du hadde nesten ødelagt avisen.|신문을 거의 망칠 뻔했어요.|아슬아슬한 실수를 말할 때|nesten ødelagt
+Si det en gang. Og så ikke mer.|한 번만 말해요. 그 이상은 말고요.|사과를 받아들일 때|Og så ikke mer
+Vi skal gjøre det riktig. Fordi vi gjorde det feil.|틀렸기 때문에 제대로 해요.|교훈을 말할 때|gjorde det feil
+I den rekkefølgen.|그 순서대로요.|우선순위를 확인할 때|I den rekkefølgen
+Det er alltid ingenting, når det betyr noe.|중요할 때 늘 별거 아니라고 해요.|겸손한 사람을 놀릴 때|når det betyr noe
+For klok for din alder.|나이에 비해 너무 영리해요.|조숙한 아이에게|for din alder
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg hadde nesten sendt den.`
+2. `Vi skal gjøre det riktig. Fordi vi gjorde det feil.`
+3. `Det er to år siden vi satt i redaksjonen.`
+
+**바꿔 말하기**
+- `hadde nesten + p.p.` → 3문장.
+- `Det er X siden …` → 3문장.
+#NEXT
+4부 6화 「바다의 금」 — 양식업 초과이윤세를 둘러싼 항구 마을의 분열. 마그누스는 새벽 어선과 양식장, 그리고 업계 단체의 이메일 한 통을 따라간다.

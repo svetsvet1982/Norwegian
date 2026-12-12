@@ -1,0 +1,199 @@
+#META
+part: 4부 「Strømmen」
+num: 3
+title: 수익 데이터 (Inntektskurven)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 라그나 비크(RAGNA) · 토네(TONE) · 인게르(INGER)
+situation: 부처 전직 비서 라그나 비크(58)가 마그누스에게 이메일 묶음을 건넨다: 지원금 모델 의뢰서에 «L.P.»가 서명한 날짜가 있다. 샌더는 에너지 기업 수익 곡선을 그리다가, 12월 23일 하루에 노르들뤼스 크라프트가 저수지 수위가 낮은데도 전력을 해외로 팔았음을 발견한다. 토네는 "수익이 늘었다는 건 불법이 아니다"라고 선을 긋는다.
+goal: ① 시간·날짜 읽기 ② 그래프 설명 `stige`, `synke`, `topp` ③ `selv om`/`likevel` 양보 ④ 데이터 서술의 정확성
+phon: 라그나는 정확하고 건조하게, 샌더는 빠르게, 토네는 항상 같은 속도로
+culture: 노르웨이 전력은 지역별 **prisområde(가격 구역)**로 나뉘고 남부는 유럽 시장과 케이블로 연결되어 가격이 유럽 가스 가격을 따라갔다. **magasinfylling(저수지 수위)**은 매주 공개된다(턴 {T:Magasinfyllingen}).
+#TURNS
+## 도입 — 카페
+RAGNA|Du er Magnus.|마그누스시죠.
+MAGNUS|Og du er Ragna.|그리고 당신이 라그나고요.
+RAGNA|Jeg har ikke sagt det til noen. At jeg ringte.|전화한 걸 아무에게도 말하지 않았어요.
+MAGNUS|Jeg heller ikke.|저도 안 했어요.
+RAGNA|Sett deg. Jeg har vært her siden halv ti.|앉으세요. 9시 반부터 와 있었어요.
+MAGNUS|Du var tidlig.|일찍 오셨네요.
+RAGNA|Jeg liker å se hvem som kommer.|누가 오는지 보는 게 좋아서요.
+RAGNA|Jeg jobbet i departementet i tretti år. Sekretær for tre statsråder.|부처에서 30년 일했어요. 장관 세 명의 비서였죠.
+MAGNUS|Hvorfor slutter man?|왜 그만두셨어요?
+RAGNA|Jeg ble sendt til et annet kontor. Uten forklaring.|다른 사무실로 보내졌어요. 설명 없이요.
+MAGNUS|Etter strømstøtten?|지원금 이후요?
+RAGNA|To måneder etter.|두 달 뒤에요.
+MAGNUS|Hva har du med?|뭘 가져오셨어요?
+RAGNA|En mappe. Utskrifter. Jeg tok dem hjem for fem måneder siden, fordi jeg hadde en følelse.|파일이요. 출력본이에요. 다섯 달 전에 느낌이 와서 집에 가져갔어요.
+MAGNUS|Følelser trykkes ikke. Men de leder.|느낌은 인쇄 안 되지만 이끌어 주죠.
+## 장면 A — 서류철
+RAGNA|Her. Første side. Oppdragsbrev, 14. september.|여기요. 첫 장. 위임서, 9월 14일.
+MAGNUS|«Analyse og modellutvikling for midlertidig strømstøtteordning.»|"임시 전기 지원 제도의 분석과 모델 개발."
+RAGNA|Underskriften.|서명이요.
+MAGNUS|«For oppdragsmottaker: L.P. v/ F. Lindeberg.»|"수임자 측: L.P. 대표 F. 린데베르그."
+RAGNA|Og her. Honorar.|그리고 여기. 보수요.
+MAGNUS|Åtte komma fire millioner.|840만이네요.
+RAGNA|For fire uker. Uten anbud.|4주에 840만이에요. 입찰 없이요.
+MAGNUS|Uten anbud?|입찰 없이요?
+RAGNA|De brukte «hastekjøp». Unntaket for nødsituasjon.|"긴급 구매"를 썼어요. 비상 상황 예외요.
+MAGNUS|Var det en nødsituasjon?|비상 상황이었나요?
+RAGNA|Det var en krise. Men det er ikke det samme.|위기였죠. 하지만 같은 건 아니에요.
+MAGNUS|Hvem godkjente hastekjøpet?|누가 긴급 구매를 승인했나요?
+RAGNA|Ekspedisjonssjefen. Og det står at statsråden «ble orientert».|국장이요. 그리고 장관은 "보고받았다"고 적혀 있어요.
+MAGNUS|Orientert.|보고받았다.
+RAGNA|Det er et ord som betyr: «Han visste. Men han signerte ikke.»|"그는 알았다. 하지만 서명하지 않았다"는 뜻의 단어죠.
+MAGNUS|Du kjenner språket.|그 언어를 아시네요.
+RAGNA|Jeg har skrevet det i trettiår.|30년 썼으니까요.
+MAGNUS|Er dette alt?|이게 전부예요?
+RAGNA|Nei. Her er e-poster. Fra Lindeberg til ekspedisjonssjefen.|아니요. 여기 이메일이 있어요. 린데베르그가 국장에게 보낸 거요.
+MAGNUS|«Som avtalt sender jeg modellen. Jeg anbefaler å holde terskelen på nåværende nivå.»|"약속대로 모델을 보냅니다. 기준을 현 수준으로 유지하길 권합니다."
+RAGNA|Terskelen. Det var terskelen som bestemte hvem som fikk mest.|기준이요. 누가 가장 많이 받는지 정한 게 그 기준이었어요.
+MAGNUS|Så han anbefalte det.|그가 권했군요.
+RAGNA|Han anbefalte det. Og så ble det slik.|권했어요. 그리고 그렇게 됐죠.
+MAGNUS|Kan jeg få kopi?|사본을 받을 수 있나요?
+RAGNA|Du kan få originalene. De er mine.|원본을 드릴게요. 제 거예요.
+MAGNUS|Er det lov?|그래도 돼요?
+RAGNA|Jeg har lest taushetsplikten. Jeg har lest varslervernet. Det står mellom linjene.|비밀유지 의무를 읽었어요. 내부고발자 보호도 읽었고요. 행간에 있어요.
+MAGNUS|Vi skal ha en advokat til å lese det først.|변호사가 먼저 읽도록 할게요.
+RAGNA|Gjør det. Jeg skal ikke bli sint.|그렇게 하세요. 화내지 않아요.
+## 장면 B — 그래프
+SANDER|Se på denne kurven.|이 곡선을 봐요.
+MAGNUS|Hva viser den?|뭘 보여 주죠?
+SANDER|Nordlys Kraft. Inntekt per uke. I tre år.|노르들뤼스 크라프트. 주당 수입. 3년치요.
+MAGNUS|Den er flat.|평평하네요.
+SANDER|I to år. Så kommer sommeren. Så stiger den.|2년간은요. 그러다 여름이 와요. 그다음 올라요.
+MAGNUS|Bratt.|가파르네요.
+SANDER|Femten ganger så bratt som året før. Og så, her.|전년의 15배로 가팔라요. 그리고 여기요.
+MAGNUS|Toppen.|정점이네요.
+SANDER|23. desember. Én enkelt dag. 62 millioner kroner. Det er mer enn de tjente hele august.|12월 23일. 단 하루. 6,200만 크로네예요. 8월 한 달 번 것보다 많아요.
+MAGNUS|Hva skjedde den dagen?|그날 무슨 일이 있었죠?
+SANDER|Prisen i Europa steg til 4,80 kroner per kilowattime. Og Nordlys solgte.|유럽 가격이 킬로와트시당 4.80크로네로 올랐어요. 그리고 노르들뤼스가 팔았어요.
+MAGNUS|Solgte hvor?|어디에 팔았죠?
+SANDER|Via kabel til Tyskland. Over kapasitet, nesten.|케이블로 독일에요. 거의 용량 초과로요.
+MAGNUS|Og samtidig?|그리고 동시에요?
+SANDER|Magasinfyllingen i regionen var 38 prosent. Det laveste på ti år.|지역 저수지 수위는 38%였어요. 10년 만에 최저예요.
+MAGNUS|De solgte mens vannet var lavt.|물이 부족한데 판 거네요.
+MAGNUS|Og prisen i Norge?|그리고 노르웨이 가격은요?
+SANDER|Fulgte Europa. Tre og femti.|유럽을 따라갔어요. 3.50이에요.
+MAGNUS|Så hvis du er Bård og bor i et rekkehus, betaler du europeisk pris for norsk vann.|그럼 보르처럼 연립에 살면 노르웨이 물에 유럽 가격을 내는 거네요.
+SANDER|Det er det modellen gjør.|그게 모델이 하는 일이에요.
+MAGNUS|Er det ulovlig?|불법인가요?
+TONE|Nei.|아니요.
+MAGNUS|Tone. Du hørte oss?|토네. 듣고 있었어요?
+TONE|Jeg hører alt som kommer fra dette bordet.|이 테이블에서 나오는 건 전부 들어요.
+MAGNUS|Er det ulovlig?|불법인가요?
+TONE|Selv om det føles urettferdig, er det ikke ulovlig å selge strøm til høyeste pris.|불공정하게 느껴져도 최고가에 전기를 파는 건 불법이 아니에요.
+MAGNUS|Og likevel?|그런데도요?
+TONE|Og likevel kan det være uetisk. Og politisk uforsvarlig. Men det er ikke noe vi kaller «ulovlig».|그런데도 비윤리적일 수 있고 정치적으로 부당할 수 있어요. 하지만 우리가 "불법"이라 부를 건 아니에요.
+SANDER|Så hva skriver vi?|그럼 뭐라고 쓰죠?
+TONE|Tall. Dato. Magasinfylling. Pris. Og la leserne bestemme.|숫자. 날짜. 저수지 수위. 가격. 독자가 판단하게 하고요.
+## 장면 C — 욘 에릭
+JON ERIK|Jeg har eieren av Nordre Kapital.|노르드레 캐피탈의 소유주를 찾았어요.
+MAGNUS|Og?|그리고요?
+JON ERIK|Det er en stiftelse. Samme type som i 2부.|재단이에요. 2부와 같은 유형이요.
+MAGNUS|Samme styre?|같은 이사회요?
+JON ERIK|To av tre er de samme. De profesjonelle.|셋 중 둘은 같아요. 전문직들요.
+MAGNUS|Og den tredje?|세 번째는요?
+JON ERIK|Initialer. «K.M.»|이니셜이요. "K.M."
+MAGNUS|Ikke F.L.|F.L.이 아니고요.
+JON ERIK|Nei. Det er en annen.|아니요. 다른 사람이에요.
+MAGNUS|Hvem er K.M.?|K.M.이 누구죠?
+JON ERIK|Det vet jeg ikke ennå.|아직 몰라요.
+MAGNUS|Si den.|말해 봐요.
+JON ERIK|At vi ser et mønster. Én rådgiver. Mange stiftelser. Ikke nødvendigvis den samme eieren. Men den samme arkitekturen.|패턴이 보인다는 거요. 자문역 하나. 재단 여럿. 소유주가 같지는 않아도 구조는 같아요.
+MAGNUS|Arkitektur.|구조.
+JON ERIK|Som en mal. Han selger en mal.|템플릿처럼요. 그가 템플릿을 파는 거예요.
+MAGNUS|Det er en idé.|좋은 생각이네요.
+JON ERIK|Det er den eneste jeg har.|제가 가진 유일한 생각이에요.
+JON ERIK|Skal jeg skrive det?|쓸까요?
+MAGNUS|Ikke ennå. Det er en hypotese.|아직요. 가설이에요.
+JON ERIK|Jeg vet. Jeg skal ikke bli forelsket i den.|알아요. 사랑에 빠지지 않을게요.
+MAGNUS|Du lærer fort.|빨리 배우네요.
+JON ERIK|Jeg har hatt gode lærere. Tone sa det i går.|좋은 선생님들이 있었죠. 어제 토네가 말했어요.
+JON ERIK|Det er det samme.|같은 말이죠.
+JON ERIK|Beklager.|죄송해요.
+TONE|Det er en god tilstand. Du er åpen.|좋은 상태예요. 열려 있다는 거죠.
+JON ERIK|Eller dum.|아니면 멍청하거나요.
+TONE|Det også.|그것도요.
+## 장면 D — 저녁
+INGER|Magnus, jeg har lest Ragnas dokumenter.|마그누스, 라그나의 서류를 읽었어요.
+MAGNUS|Og?|그래서요?
+INGER|Dette er en artikkel.|이건 기사가 돼요.
+MAGNUS|Det er det jeg tenkte.|저도 그렇게 생각했어요.
+INGER|Men vi må være forsiktige. Hvis vi publiserer for tidlig, mister vi neste tråd.|하지만 조심해야 해요. 너무 일찍 게재하면 다음 실을 잃어요.
+MAGNUS|Hvilken tråd?|무슨 실요?
+INGER|Hvem bestilte modellen. Hvem sa «hasteanskaffelse».|누가 모델을 주문했는지. 누가 "긴급 구매"라고 했는지요.
+MAGNUS|Vi har ekspedisjonssjefen.|국장이 있잖아요.
+INGER|Ja. Men ikke statsråden.|네. 하지만 장관은 아니에요.
+MAGNUS|Og over statsråden?|장관 위는요?
+INGER|Det er det vi må finne ut.|그걸 알아내야 해요.
+MAGNUS|Jeg skal spørre Ragna.|라그나에게 물을게요.
+INGER|Hun sa at hun jobbet for tre statsråder.|그녀는 장관 세 명 밑에서 일했다고 했죠.
+INGER|Spør hvem som ringte, den høsten.|그 가을에 누가 전화했는지 물어요.
+MAGNUS|Det skal jeg.|그럴게요.
+INGER|Og Magnus. Ta det rolig. Vi har nok til én sak nå. Resten kommer.|그리고 마그누스. 천천히 해요. 지금 기사 하나는 충분해요. 나머지는 올 거예요.
+MAGNUS|Det er det du sier hver gang.|매번 하는 말이네요.
+INGER|Og hver gang har jeg rett.|그리고 매번 제가 맞죠.
+MAGNUS|Nesten hver gang.|거의 매번요.
+MAGNUS|Jeg går. Emilie venter.|갈게요. 에밀리에가 기다려요.
+INGER|Hun har laget lasagne.|라자냐를 만들었어요.
+MAGNUS|Hun kan ikke lage lasagne.|그 애는 라자냐를 못 만들어요.
+INGER|Hun har lært. Fra meg.|배웠어요. 저한테서요.
+MAGNUS|Jeg tror jeg er redd.|무서운 것 같아요.
+INGER|Du burde være det.|그래야죠.
+MAGNUS|Takk, Inger.|고마워요, 인게르.
+INGER|For hva?|뭐가요?
+MAGNUS|For lasagnen.|라자냐요.
+INGER|Den er ikke ferdig ennå.|아직 완성 안 됐어요.
+#WORDS
+oppdragsbrev (et)|위임서|Oppdragsbrev
+honorar (et)|보수|Honorar
+anbud (et)|입찰|anbud
+hastekjøp (et)|긴급 구매|hastekjøp
+nødsituasjon (en)|비상 상황|nødsituasjon
+ekspedisjonssjef (en)|국장|Ekspedisjonssjefen
+orientere|보고하다|orientert
+kabel (en)|케이블|kabel
+kapasitet (en)|용량|kapasitet
+magasinfylling (en)|저수지 수위|Magasinfyllingen
+stige|오르다|stiger
+bratt|가파른|bratt
+uetisk|비윤리적인|uetisk
+urettferdig|불공정한|urettferdig
+stiftelse (en)|재단|stiftelse
+arkitektur (en)|구조|arkitekturen
+tilstand (en)|상태|tilstand
+mal (en)|템플릿|mal
+#GRAMMAR
+### 1. 그래프 서술
+- `Kurven stiger bratt.` — 곡선이 가파르게 오른다. `synke` 내리다, `topp` 정점.
+- `Toppen er 23. desember.` — 날짜는 `23. desember`로 쓰고 `tjuetredje desember`로 읽는다.
+- `Femten ganger så bratt som året før.` (턴 {T:Femten ganger så bratt}) — 배수 비교.
+
+### 2. 양보 `selv om` / `likevel`
+- `Selv om det føles urettferdig, er det ikke ulovlig.` (턴 {T:Selv om det føles urettferdig}) — 종속절이 앞이면 주절은 도치.
+- `Og likevel kan det være uetisk.` — 그런데도.
+
+### 3. 완곡한 부정
+- `Det er ikke noe vi kaller «ulovlig».` — 우리가 ~라 부르는 것이 아니다.
+- `Det er ikke det samme.` — 같은 것이 아니다.
+- `Ikke det heller.` — 그것도 아니다.
+#EXPR
+Jeg liker å se hvem som kommer.|누가 오는지 보는 게 좋아요.|일찍 도착한 이유를 말할 때|se hvem som kommer
+Han visste. Men han signerte ikke.|그는 알았지만 서명하지 않았어요.|"보고받았다"를 풀이할 때|Han visste
+Det står mellom linjene.|행간에 있어요.|법 조문을 해석할 때|mellom linjene
+Billig vann, europeisk pris.|노르웨이 물에 유럽 가격.|구조를 비판할 때|europeisk pris
+Han selger en mal.|그는 템플릿을 팔아요.|구조적 패턴을 말할 때|selger en mal
+Jeg skal ikke bli forelsket i den.|그 가설과 사랑에 빠지지 않을게요.|가설을 경계할 때|forelsket i den
+Det er en god tilstand. Du er åpen.|좋은 상태예요. 열려 있어요.|혼란을 긍정할 때|Du er åpen
+Hver gang har jeg rett.|매번 제가 맞아요.|농담으로 우쭐할 때|har jeg rett
+Den er ikke ferdig ennå.|아직 완성 안 됐어요.|농담으로 마무리할 때|ikke ferdig ennå
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Selv om det føles urettferdig, er det ikke ulovlig.`
+2. `Det er ikke ulovlig. Men det kan være uetisk.`
+3. `La leserne bestemme.`
+
+**바꿔 말하기**
+- `Selv om …, + 도치 주절` → 3문장.
+- `Kurven stiger / synker …` → 2문장.
+#NEXT
+4부 4화 「송전선」 — 해외 케이블 연결을 둘러싼 지방 정치. 북부 군(郡)에서 열리는 주민회의, 지역 의원과 업계 로비스트의 대면, 그리고 한 장의 지도.

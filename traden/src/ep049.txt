@@ -1,0 +1,199 @@
+#META
+part: 4부 「Strømmen」
+num: 4
+title: 송전선 (Kraftlinjen)
+cast: 마그누스(MAGNUS) · 시그룬 하우글란(SIGRUN) · 오이빈 토프테(ØYVIND) · 스타인 로아르 비크(VIK) · 마을 주민 마이브리트(MAIBRITT) · 욘 에릭(JON ERIK)
+situation: 북부 가상 지자체 «틴드비크». 새 해외 연결 케이블과 송전선이 마을 협곡을 가로질러 지날 계획이다. 마그누스와 욘 에릭은 주민 회의를 취재한다. 시장 시그룬 하우글란은 "일자리와 수입"을, 주민 마이브리트는 "산과 순록과 내 아버지의 오두막"을 말한다. 회의 끝 무렵, 업계 단체 «Kraftbransjen»의 컨설턴트로 소개된 전 정무차관 스타인 로아르 비크가 모습을 보인다.
+goal: ① 지방 정치 어휘 ② 의견 표현 `etter min mening`, `jeg mener at` ③ 반대·동의 ④ 회의 진행 어휘
+phon: 시골 주민회의의 투박하고 정직한 어조. 북부 억양을 가정한 느린 말투
+culture: 노르웨이 에너지 정책에서 **konsesjon(허가)**은 에너지청이 내주지만 **kommunestyre(시의회)**의 의견이 중요하게 반영된다. 해외 케이블 논쟁은 "전기 수출이 국내 가격을 올린다"는 인식과 연결된다(턴 {T:konsesjonssøknaden}).
+#TURNS
+## 도입 — 도착
+MAGNUS|Er det her?|여기예요?
+JON ERIK|Kulturhuset. Det er lys i vinduene.|문화회관이요. 창에 불이 켜져 있어요.
+MAGNUS|Det er sytti biler.|차가 70대예요.
+JON ERIK|I et sted med tre hundre innbyggere.|주민 300명 마을에요.
+MAGNUS|Det betyr at de bryr seg.|신경 쓴다는 뜻이죠.
+JON ERIK|Det betyr at det finnes ikke noe annet å gjøre på tirsdager.|화요일엔 달리 할 게 없다는 뜻이기도 해요.
+JON ERIK|Skal vi sette oss bakerst?|뒤에 앉을까요?
+MAGNUS|Ja. Jeg vil se ansiktene.|네. 얼굴을 보고 싶어요.
+JON ERIK|Det er tretti graders kulde ute. Og en gammel kar i døra uten jakke.|밖은 영하 30도예요. 그런데 문가에 재킷 없는 할아버지가 있네요.
+MAGNUS|Det er tradisjon.|전통이죠.
+JON ERIK|For hva?|뭐에 대한요?
+MAGNUS|For å vise at man ikke er redd for været.|날씨가 두렵지 않다는 걸 보이는 거요.
+JON ERIK|Jeg er redd for været.|전 날씨가 무서워요.
+MAGNUS|Du er fra Oslo.|오슬로 사람이니까요.
+## 장면 A — 회의
+SIGRUN|Velkommen alle sammen. Dette er et åpent møte i regi av kommunen.|모두 환영합니다. 지자체 주관 공개 회의입니다.
+SIGRUN|Vi skal diskutere konsesjonssøknaden for kraftlinjen gjennom Tindvikdalen.|틴드비크 계곡을 지나는 송전선 허가 신청을 논의합니다.
+MAIBRITT|Kan vi først snakke om hvem som har bedt om dette?|먼저 이걸 누가 요청했는지 이야기할 수 있나요?
+SIGRUN|Konsesjonssøknaden kommer fra Statsnett og et konsortium av kraftselskaper.|허가 신청은 국영 송전회사와 전력회사 컨소시엄에서 나왔어요.
+MAIBRITT|Og hvem er i konsortiet?|컨소시엄에 누가 있죠?
+SIGRUN|Det kan jeg ikke svare på akkurat nå.|지금은 답할 수 없어요.
+MAIBRITT|Du er ordfører. Du skal vite det.|시장이시잖아요. 알아야죠.
+SIGRUN|Jeg vet. Men jeg har fått beskjed om at det ikke er offentlig ennå.|알아요. 하지만 아직 공개가 아니라고 통보받았어요.
+MAIBRITT|Fra hvem?|누구에게요?
+SIGRUN|Fra en rådgiver som bistår kommunen.|지자체를 돕는 자문역에게서요.
+MAIBRITT|Har kommunen betalt en rådgiver?|지자체가 자문역에게 돈을 냈나요?
+SIGRUN|Det er konsortiet som har betalt.|컨소시엄이 냈어요.
+MAIBRITT|Så de som vil bygge linjen, betaler den som forklarer oss hva vi skal mene.|그러니 선을 지으려는 쪽이 우리가 뭘 생각해야 하는지 설명하는 사람에게 돈을 내는군요.
+SIGRUN|Det er ikke slik jeg ville sagt det.|저라면 그렇게 말하지 않겠어요.
+MAIBRITT|Hvordan ville du sagt det?|어떻게 말하겠어요?
+SIGRUN|At vi får faglig bistand.|우리가 전문적 도움을 받는다고요.
+MAIBRITT|Faglig bistand fra de som tjener på det.|이익을 보는 사람들의 전문적 도움이네요.
+SIGRUN|Maibritt, kan vi ta det fra begynnelsen?|마이브리트, 처음부터 하면 안 될까요?
+MAIBRITT|Nei. Jeg har bodd her i seksti år. Jeg vil ha svar nå.|아니요. 60년을 여기 살았어요. 지금 답을 원해요.
+SIGRUN|Ordet er fritt, men la oss ta det i tur og orden.|발언은 자유지만 순서대로 합시다.
+MAIBRITT|Det er det de alltid sier.|항상 그렇게 말하죠.
+ØYVIND|Kan jeg få si noe?|제가 말해도 될까요?
+SIGRUN|Øyvind Tofte. Vær så god.|외이빈 토프테. 말씀하세요.
+ØYVIND|Jeg er kraftverksarbeider. Jeg har jobbet her i tretti år.|전 발전소 노동자예요. 30년 일했어요.
+ØYVIND|Hvis linjen kommer, kommer det femti arbeidsplasser. Det er ikke småtteri.|선이 들어오면 일자리 50개가 생겨요. 작은 게 아니에요.
+MAIBRITT|For tre år. Så reiser de.|3년짜리죠. 그다음엔 떠나요.
+ØYVIND|Det er bedre enn ingenting.|아무것도 없는 것보다 낫죠.
+MAIBRITT|Er det bedre enn dalen?|계곡보다 나은가요?
+ØYVIND|Dalen skal være der. Men vi må også kunne leve.|계곡은 있어야죠. 하지만 우리도 살아야 해요.
+MAIBRITT|Det er det de sa om vannkraften i sekstitallet.|60년대 수력발전에 대해서도 그렇게 말했어요.
+## 장면 B — 로비스트
+VIK|Hvis jeg får ordet.|발언권을 주신다면요.
+SIGRUN|Dette er Stein Roar Vik. Han representerer Kraftbransjen.|스타인 로아르 비크 씨입니다. 전력업계 단체를 대표하세요.
+VIK|Takk, ordfører. Jeg vil først si at jeg har stor respekt for denne salen.|감사합니다, 시장님. 먼저 이 자리에 큰 경의를 표합니다.
+MAIBRITT|Han snakker som en prest.|목사처럼 말하네요.
+VIK|Jeg er ikke prest. Jeg er rådgiver. Og tidligere statssekretær.|저는 목사가 아닙니다. 자문역이에요. 그리고 전 정무차관이고요.
+MAIBRITT|Så du kjenner Oslo.|그러니 오슬로를 아시네요.
+VIK|Jeg kjenner både Oslo og Tindvik. Min mor kom herfra.|오슬로도 틴드비크도 압니다. 어머니가 이곳 출신이에요.
+MAIBRITT|Hvem var hun?|누구셨죠?
+VIK|Gudrun Vik, født Brenne.|구드룬 비크, 결혼 전 이름은 브렌네예요.
+MAIBRITT|Jeg kjente Gudrun. Hun var snill.|구드룬을 알았어요. 착한 분이었죠.
+MAIBRITT|Men hun ville ikke likt dette.|하지만 이런 건 좋아하지 않았을 거예요.
+VIK|Det vet jeg ikke.|그건 모르겠네요.
+VIK|Jeg vil si noe om kostnadene. Hvis linjen ikke bygges, vil strømprisene i nord stige med femten prosent.|비용에 대해 말씀드릴게요. 선이 지어지지 않으면 북부 전기요금이 15% 오를 겁니다.
+ØYVIND|Femten prosent?|15%요?
+VIK|Det er beregnet av en uavhengig analyse.|독립 분석으로 계산된 거예요.
+JON ERIK|Hvem laget analysen?|누가 분석을 했죠?
+VIK|Hvem er du?|누구시죠?
+JON ERIK|Jon Erik Dahl, Hovedstadsposten.|욘 에릭 달, 호베드스타스포스텐이에요.
+VIK|Hyggelig. Analysen er laget av et uavhengig rådgivningsfirma.|반갑습니다. 분석은 독립 자문사가 했어요.
+JON ERIK|Navnet?|이름은요?
+VIK|Det kan jeg ikke gi i dette forum.|이 자리에서는 알려 드릴 수 없습니다.
+JON ERIK|Men det finnes?|하지만 존재하죠?
+VIK|Det finnes.|존재해요.
+JON ERIK|Og det er betalt av konsortiet?|그리고 컨소시엄이 냈죠?
+VIK|Det er ikke uvanlig.|이상한 일은 아니에요.
+JON ERIK|Nei. Men det er verdt å vite.|네. 하지만 알아 둘 가치가 있어요.
+VIK|Jeg er enig. Derfor sa jeg det selv.|동의해요. 그래서 제가 직접 말한 거예요.
+MAGNUS|Han er god.|그 사람 잘하네요.
+JON ERIK|Han er veldig god.|아주 잘해요.
+## 장면 C — 휴식
+MAIBRITT|Dere er fra avisen.|신문사에서 오셨죠.
+MAGNUS|Det stemmer.|맞아요.
+MAIBRITT|Jeg har noe å vise dere. Kom.|보여 드릴 게 있어요. 오세요.
+MAIBRITT|Det er pause. Jeg bor ti minutter herfra.|쉬는 시간이에요. 10분 거리에 살아요.
+MAGNUS|Vi kommer.|갈게요.
+MAIBRITT|Her. Fra stuevinduet.|여기요. 거실 창문에서요.
+MAGNUS|Det er vakkert.|아름답네요.
+MAIBRITT|Der skal masta stå. Hundre og tjue meter høye.|저기 철탑이 서요. 120미터 높이로요.
+MAGNUS|Hundre og tjue.|120미터요.
+MAIBRITT|Femti av dem. En hver halv kilometer.|50개요. 0.5킬로미터마다 하나씩요.
+MAGNUS|Du har tegnet kartet.|지도를 그렸군요.
+MAIBRITT|Jeg har tegnet alt. Se.|전부 그렸어요. 보세요.
+MAGNUS|Her er hytta di.|여기가 당신 오두막이네요.
+MAIBRITT|Min fars hytte. Den ligger rett under.|아버지의 오두막이에요. 바로 아래에 있어요.
+MAGNUS|Kan jeg ta bilde av kartet?|지도를 찍어도 될까요?
+MAIBRITT|Det er ditt. Bare ikke publiser navnet mitt.|가지세요. 제 이름만 내지 마세요.
+MAGNUS|Hvorfor ikke?|왜요?
+MAIBRITT|Fordi jeg bor her. Og de som jobber for linjen, kjenner alle.|여기 사니까요. 선을 위해 일하는 사람들이 모두를 알아요.
+MAGNUS|Er du redd?|무서워요?
+MAIBRITT|Jeg er gammel. Jeg er ikke redd for noe. Men det er andre her.|늙었어요. 아무것도 두렵지 않아요. 하지만 다른 사람들이 있어요.
+MAGNUS|Jeg skriver «en beboer».|"한 주민"이라고 쓸게요.
+MAGNUS|Hvem er bedre å snakke med enn Vik?|비크보다 이야기하기 좋은 사람은 누구예요?
+MAIBRITT|Sigrun. Hun er ærlig. Hun er bare redd.|시그룬요. 정직해요. 그저 겁이 나 있어요.
+MAGNUS|For hva?|뭐가요?
+MAIBRITT|For å bli husket som den som sa nei.|"아니요"라고 한 사람으로 기억될까 봐요.
+## 장면 D — 시장과의 대화
+SIGRUN|Dere kom hit for å snakke med meg.|저와 이야기하러 오셨군요.
+MAGNUS|Ja. Hvis du vil.|네. 괜찮으시다면요.
+SIGRUN|Jeg vil. Men ikke her. I bilen.|좋아요. 하지만 여기 말고 차 안에서요.
+SIGRUN|Jeg vil si noe utenfor referat først.|먼저 기록 밖으로 하나 말할게요.
+MAGNUS|Jeg skriver ikke.|쓰지 않아요.
+SIGRUN|Jeg har fått tre telefoner. Fra Oslo. Fra folk som sa de ville «hjelpe kommunen».|전화를 세 통 받았어요. 오슬로에서요. "지자체를 돕겠다"는 사람들이요.
+MAGNUS|Hvem?|누구요?
+SIGRUN|Rådgivere. Konsulenter. En advokat.|자문역들. 컨설턴트들. 변호사 한 명이요.
+MAGNUS|Alle med samme budskap?|모두 같은 메시지로요?
+SIGRUN|Samme budskap. Forskjellig tonefall.|같은 메시지. 다른 어조로요.
+MAGNUS|Husker du navn?|이름 기억나세요?
+SIGRUN|Ett. Fra et firma. Det begynner på L.|하나요. 회사에서요. L로 시작해요.
+MAGNUS|L.|L이요.
+SIGRUN|Jeg skrev det ned. Men det var ikke noe etternavn. Bare «L og partnere».|적어 뒀어요. 하지만 성은 없었어요. 그냥 "L과 파트너"였어요.
+MAGNUS|«L og partnere.»|"L과 파트너."
+SIGRUN|De ringte meg i desember. Sa at de «ville ha dialog».|12월에 전화했어요. "대화를 원한다"고 했어요.
+MAGNUS|Hva sa du?|뭐라고 하셨죠?
+SIGRUN|At jeg skulle tenke på det.|생각해 보겠다고요.
+MAGNUS|Og har du?|그래서 생각해 봤나요?
+SIGRUN|Hver dag.|매일요.
+MAGNUS|Hva har du kommet til?|결론은요?
+SIGRUN|At jeg ikke vil bli en som blir fortalt hva hun mener.|누가 뭘 생각하라고 알려 주는 사람이 되고 싶지 않다는 거요.
+MAGNUS|Det er en god konklusjon.|좋은 결론이네요.
+SIGRUN|Den er ikke ferdig.|아직 끝나지 않았어요.
+MAGNUS|Ingen er det.|아무도 안 그렇죠.
+SIGRUN|Skriv noe fint om Tindvik.|틴드비크에 대해 좋은 글을 써 주세요.
+MAGNUS|Det skal jeg.|그럴게요.
+SIGRUN|Og ikke skriv at jeg er redd.|그리고 제가 겁낸다고 쓰지 마세요.
+MAGNUS|Jeg skriver at du er varsom.|신중하다고 쓸게요.
+SIGRUN|Det er mer pent.|더 예쁜 말이네요.
+MAGNUS|Det er det samme.|같은 말이에요.
+SIGRUN|Ikke helt.|꼭 그렇진 않아요.
+#WORDS
+konsesjon (en)|허가|konsesjonssøknaden
+søknad (en)|신청|søknaden
+ordfører (en)|시장|ordfører
+beboer (en)|주민|beboer
+kraftverksarbeider (en)|발전소 노동자|kraftverksarbeider
+mast (en)|철탑|masta
+statssekretær (en)|정무차관|statssekretær
+uavhengig|독립된|uavhengig
+beregne|계산하다|beregnet
+bistå|돕다|bistår
+tonefall (et)|어조|tonefall
+budskap (et)|메시지|budskap
+varsom|신중한|varsom
+dalen|계곡|dalen
+arbeidsplass (en)|일자리|arbeidsplasser
+kulde (en)|추위|kulde
+hytte (en)|오두막|hytte
+#GRAMMAR
+### 1. 의견 표현
+- `Etter min mening …` — 내 생각엔. `Jeg mener at …` — ~라고 생각한다.
+- `Jeg er enig.` — 동의한다. `Jeg er uenig.` — 반대한다.
+- `Det er ikke slik jeg ville sagt det.` (턴 {T:Det er ikke slik jeg ville sagt det}) — 저라면 그렇게 말하지 않겠다.
+
+### 2. 회의 진행
+- `Ordet er fritt.` — 발언은 자유. `i tur og orden` — 순서대로 (턴 {T:i tur og orden}).
+- `Kan jeg få ordet?` — 발언권을 주시겠어요?
+
+### 3. 양보·대조 `bare … ikke`
+- `Hun er ærlig. Hun er bare redd.` — 그녀는 정직하다. 다만 겁이 날 뿐이다.
+- `Det er mer pent.` — 더 예쁘다 (구어에서 `mer + 형용사`).
+#EXPR
+Det betyr at de bryr seg.|신경 쓴다는 뜻이에요.|많은 사람이 모였을 때|bryr seg
+Faglig bistand fra de som tjener på det.|이익을 보는 사람들의 전문적 도움.|이해충돌을 지적할 때|tjener på det
+Det er det de alltid sier.|항상 그렇게 말하죠.|상투적인 말에 반응할 때|alltid sier
+Jeg skriver «en beboer».|"한 주민"이라고 쓸게요.|취재원 익명을 약속할 때|en beboer
+Samme budskap. Forskjellig tonefall.|같은 메시지, 다른 어조.|로비 패턴을 말할 때|Forskjellig tonefall
+Å bli fortalt hva hun mener.|뭘 생각하라고 듣는 사람.|자율성을 말할 때|hva hun mener
+Jeg skriver at du er varsom.|신중하다고 쓸게요.|표현을 순화할 때|er varsom
+Den er ikke ferdig.|아직 끝나지 않았어요.|미완의 결론을 말할 때|ikke ferdig
+Ikke helt.|꼭 그렇진 않아요.|부분 반박할 때|Ikke helt
+Ordet er fritt.|발언은 자유예요.|회의를 진행할 때|Ordet er fritt
+Bare ikke publiser navnet mitt.|제 이름만 내지 마세요.|제보자가 조건을 달 때|publiser navnet mitt
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Samme budskap. Forskjellig tonefall.`
+2. `Jeg vil ikke bli en som blir fortalt hva hun mener.`
+3. `Hun er ærlig. Hun er bare redd.`
+
+**바꿔 말하기**
+- `Etter min mening …` → 3문장.
+- `Jeg er enig / uenig fordi …` → 각 2문장.
+#NEXT
+4부 5화 「회상」 — 위기 겨울의 편집국. 2년 전, 전기요금이 처음 폭등했을 때 마그누스가 썼던 기사와 오보 직전까지 갔던 밤. 인게르와의 오래된 긴장이 그려진다.

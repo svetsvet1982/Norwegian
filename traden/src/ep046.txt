@@ -1,0 +1,201 @@
+#META
+part: 4부 「Strømmen」
+num: 1
+title: 겨울 고지서 (Vinterregningen)
+cast: 마그누스(MAGNUS) · 욘 에릭(JON ERIK) · 킬스티 룬데(KJERSTI) · 보르 룬데(BÅRD) · 인게르(INGER) · 에밀리에(EMILIE)
+situation: 1월 초, 영하 14도. 3부 소송 서한 이후 3주. 인게르가 새 연재 「Strømmen」을 시작한다. 마그누스와 욘 에릭은 전기요금 폭등으로 고지서를 받아 든 가정을 찾아간다. 룬데 부부(교사와 배관공)는 지난달 요금이 4,100크로네에서 19,800크로네로 뛰었다. 한편 마그누스는 인게르 집 손님방에서 아침을 맞는다.
+goal: ① 숫자·금액·퍼센트 읽기 ② 비교급·최상급 ③ `bli` 상태 변화 ④ 가정·가계 어휘
+phon: 추운 겨울 아침의 낮은 말투. 룬데 부부는 서로 말을 끊고 이어 간다
+culture: 노르웨이는 수력발전 덕분에 전기가 싸다는 이미지가 있으나 2021~22년 겨울 유럽 가스 가격과 연결되며 **strømpris(전기요금)**가 폭등했다. 정부는 **strømstøtte(전기 지원금)**를 도입했다. 한도를 넘는 금액의 일정 비율만 보전한다는 점이 논쟁이었다(턴 {T:strømstøtte}).
+#TURNS
+## 도입 — 아침
+INGER|God morgen. Sov dere godt?|좋은 아침이에요. 잘 잤어요?
+MAGNUS|Bedre enn på lenge. Takk for rommet.|오랜만에 가장 잘 잤어요. 방 고마워요.
+INGER|Emilie har laget kaffe. Hun er oppe før deg.|에밀리에가 커피를 끓였어요. 당신보다 먼저 일어났네요.
+EMILIE|Pappa, det er fjorten minus ute.|아빠, 밖이 영하 14도야.
+MAGNUS|Da tar jeg lue.|그럼 모자 쓸게.
+EMILIE|Og votter. Og to par sokker.|장갑도. 양말도 두 켤레.
+MAGNUS|Du høres ut som mormor.|할머니처럼 말하네.
+EMILIE|Mormor har rett.|할머니가 맞아.
+INGER|Vi starter en ny serie i dag. «Strømmen».|오늘 새 연재를 시작해요. "전기".
+MAGNUS|Hvorfor strøm?|왜 전기죠?
+INGER|Fordi alle har en regning. Og alle åpner den med hjertet i halsen.|누구에게나 고지서가 있으니까요. 그리고 다들 가슴이 두근거리며 열죠.
+MAGNUS|Det er et godt utgangspunkt.|좋은 출발점이네요.
+INGER|Jon Erik venter nede.|욘 에릭이 아래서 기다려요.
+MAGNUS|Jeg kommer.|갈게요.
+INGER|Og Magnus. Ta med telefonen. Jeg vil vite hvor dere er.|그리고 마그누스. 전화기 가져가요. 어디 있는지 알고 싶어요.
+## 장면 A — 차 안
+JON ERIK|Du ser sliten ut.|피곤해 보여요.
+MAGNUS|Takk. Du ser pen ut.|고마워요. 당신은 멋져 보이네요.
+JON ERIK|Jeg sov hjemme. I min egen seng.|집에서 잤어요. 제 침대에서요.
+MAGNUS|Nytelse.|호사네요.
+JON ERIK|Har du hørt noe fra politiet?|경찰에서 연락 있었어요?
+MAGNUS|De sier at mannen ikke har gjort noe straffbart. «Ingen konkret trussel.»|그 남자가 처벌할 만한 일은 하지 않았다고 해요. "구체적 위협 없음."
+JON ERIK|«Hils datteren din.»|"따님에게 안부 전해 주세요."
+MAGNUS|Ikke straffbart. Det vet jeg.|처벌 대상 아니죠. 알아요.
+JON ERIK|Det er irriterende.|짜증 나네요.
+MAGNUS|Det er normalt. Vi lever med det.|정상이에요. 그렇게 살아요.
+JON ERIK|Skal jeg si noe ærlig?|솔직히 말해도 돼요?
+MAGNUS|Gjør det.|그러세요.
+JON ERIK|Jeg er redd. Litt.|좀 무서워요.
+MAGNUS|Det er sunt.|건강한 거예요.
+JON ERIK|Og du?|당신은요?
+MAGNUS|Jeg er redd for Emilie. Ikke for meg.|에밀리에가 걱정돼요. 제가 아니고요.
+JON ERIK|Det er også sunt.|그것도 건강해요.
+MAGNUS|Vi er en sunn gjeng.|우린 건강한 무리네요.
+JON ERIK|Her er det. Rekkehus. Nummer fjorten.|여기예요. 연립주택. 14번.
+MAGNUS|Parker her.|여기 대요.
+JON ERIK|Det er ti centimeter snø.|눈이 10센티미터예요.
+MAGNUS|Vi tråkker.|밟고 가죠.
+JON ERIK|Jeg har feil sko.|신발을 잘못 신었어요.
+MAGNUS|Du har alltid feil sko.|늘 잘못된 신발이죠.
+## 장면 B — 룬데 부부
+KJERSTI|Kom inn før dere fryser. Jeg tar jakkene.|얼기 전에 들어와요. 재킷은 제가 받을게요.
+BÅRD|Bård. Hyggelig.|보르예요. 반가워요.
+MAGNUS|Magnus. Og dette er Jon Erik.|마그누스예요. 이쪽은 욘 에릭이고요.
+KJERSTI|Sett dere ved kjøkkenbordet. Vi har kaffe. Og regningen.|부엌 식탁에 앉으세요. 커피가 있어요. 그리고 고지서도요.
+MAGNUS|Kan vi se den?|볼 수 있을까요?
+BÅRD|Her. Desember. Nitten tusen åtte hundre kroner.|여기요. 12월분. 19,800크로네요.
+MAGNUS|Og i november?|11월은요?
+KJERSTI|Fire tusen og hundre.|4,100이었어요.
+JON ERIK|Det er nesten fem ganger så mye.|거의 다섯 배네요.
+BÅRD|Fire komma åtte, for å være nøyaktig.|정확히는 4.8배예요.
+KJERSTI|Han teller alltid.|이이는 항상 세요.
+BÅRD|Det er jobben. Jeg er rørlegger. Alt handler om tall.|일이니까요. 전 배관공이에요. 모든 게 숫자예요.
+MAGNUS|Hvor stort er huset?|집은 얼마나 커요?
+KJERSTI|Hundre og tjue kvadratmeter. Tre barn. Gammel varmepumpe.|120제곱미터요. 아이 셋. 오래된 히트펌프요.
+BÅRD|Pumpa gikk i stykker i november. Vi byttet til panelovner midlertidig.|히트펌프가 11월에 고장 났어요. 임시로 전기 패널 히터로 바꿨어요.
+MAGNUS|Det forklarer en del.|꽤 설명이 되네요.
+KJERSTI|Ikke alt. Prisen per kilowattime var også tre ganger høyere.|전부는 아니에요. 킬로와트시당 가격도 세 배 높았어요.
+JON ERIK|Hvor mye var det?|얼마였죠?
+BÅRD|Over tre kroner. Vanligvis er den under femti øre.|3크로네 넘었어요. 보통은 50외레 아래예요.
+MAGNUS|Seks ganger så høyt.|여섯 배 높네요.
+BÅRD|Prisen svinger. Men dette var ekstremt.|가격이 오르내리긴 해도 이건 극단적이었어요.
+KJERSTI|Vi har strømstøtte. Men det dekker bare en liten del.|전기 지원금을 받아요. 하지만 작은 부분만 보전해요.
+MAGNUS|Hvor mye?|얼마나요?
+KJERSTI|Ni tusen. Resten må vi ta selv.|9천이에요. 나머지는 직접 내야 해요.
+BÅRD|Vi har ti tusen igjen. På kontoen. Til alt.|통장에 만 크로네 남았어요. 모든 것에 쓸.
+JON ERIK|Til alt?|모든 것에요?
+KJERSTI|Mat. Bensin. Skolesaker. Julegaver.|식비, 휘발유, 학용품, 크리스마스 선물이요.
+MAGNUS|Hvordan takler barna det?|아이들은 어떻게 받아들여요?
+KJERSTI|De er små. Men den eldste, Mari, tretten, skrur av lysene hele tiden.|어려요. 하지만 큰애 마리는 열세 살인데 계속 불을 꺼요.
+BÅRD|Hun sa: «Pappa, jeg skal spare penger for deg.»|"아빠, 내가 아빠 대신 아낄게"라고 했어요.
+KJERSTI|Det er ikke hennes jobb.|그건 그 애 일이 아니에요.
+## 장면 C — 질문
+MAGNUS|Hvem er strømselskapet deres?|전력 회사가 어디예요?
+BÅRD|Nordlys Kraft. Vi har variabel avtale.|노르들뤼스 크라프트요. 변동 요금제예요.
+JON ERIK|Hvorfor ikke fastpris?|고정 요금제는 왜 아니고요?
+KJERSTI|Fordi alle sa at variabel er billigere. I ti år var den det.|다들 변동이 싸다고 했어요. 10년간은 그랬거든요.
+MAGNUS|Hvem sa det?|누가 그랬는데요?
+KJERSTI|Nettsider. Vennene våre. Og selskapet selv.|웹사이트. 친구들. 그리고 회사 자체요.
+JON ERIK|Så selskapet anbefalte variabel?|회사가 변동을 권했다고요?
+BÅRD|De sa «de fleste kunder velger det».|"대부분의 고객이 선택한다"고 했어요.
+JON ERIK|Det er ikke en anbefaling.|그건 권고가 아니에요.
+KJERSTI|Det føltes som en.|그렇게 느껴졌어요.
+MAGNUS|Har dere vært i kontakt med dem nå?|지금은 연락해 봤어요?
+BÅRD|Jeg ringte. Jeg ble satt i kø. Etter førti minutter fikk jeg høre at de ikke kunne «kommentere prisfastsettelsen».|전화했어요. 대기열에 들어갔고요. 40분 뒤에 "가격 결정에 대해 논평할 수 없다"고 들었어요.
+MAGNUS|«Kan ikke kommentere.»|"논평할 수 없다."
+BÅRD|De snakker som politikere.|정치인처럼 말하네요.
+MAGNUS|Det er et godt ord for det.|딱 맞는 말이에요.
+JON ERIK|Hvor mye tjente Nordlys Kraft i fjor?|노르들뤼스 크라프트는 작년에 얼마 벌었죠?
+KJERSTI|Hvorfor spør du oss?|왜 저희한테 물어요?
+JON ERIK|Fordi det ikke står noe sted.|어디에도 안 나와 있어서요.
+MAGNUS|Det tar vi senere. Først vil jeg høre mer om dere.|그건 나중에요. 먼저 두 분 이야기를 더 듣고 싶어요.
+KJERSTI|Hva vil du vite?|뭘 알고 싶어요?
+MAGNUS|Hva gjør dere nå? Hva kutter dere?|지금 뭘 하세요? 뭘 줄여요?
+BÅRD|Vi dusjer kort. Vi lager mat i én gryte. Vi har satt ned varmen til sytten grader.|짧게 샤워해요. 냄비 하나로 요리해요. 난방을 17도로 낮췄어요.
+KJERSTI|Vi sover alle i samme rom. Det er varmest der.|우린 한방에서 자요. 거기가 제일 따뜻해서요.
+MAGNUS|Tre barn og to voksne.|아이 셋과 어른 둘이요.
+KJERSTI|På fire madrasser.|매트리스 네 개에요.
+MAGNUS|Det er en trang plass.|좁겠네요.
+KJERSTI|Det er hyggelig. Men det er ikke slik vi vil ha det.|아늑해요. 하지만 이렇게 지내고 싶진 않아요.
+BÅRD|Jeg har jobbet i tjue år. Jeg skulle aldri trenge å sove i samme rom som ungene fordi det er for kaldt.|20년 일했어요. 너무 추워서 애들과 한방에서 자야 할 줄은 몰랐어요.
+JON ERIK|Det er et sterkt sitat.|강한 인용문이에요.
+BÅRD|Det var ikke ment som et sitat. Det var ment som sannhet.|인용문으로 한 말이 아니에요. 진실로 한 말이에요.
+JON ERIK|Beklager.|죄송해요.
+BÅRD|Det går bra.|괜찮아요.
+## 장면 D — 귀갓길
+JON ERIK|Det var verre enn jeg trodde.|생각보다 힘들었어요.
+MAGNUS|Det er alltid verre enn man tror.|언제나 생각보다 힘들죠.
+JON ERIK|Jeg skal hente regnskapet til Nordlys Kraft. I dag.|오늘 노르들뤼스 크라프트 결산서를 구할게요.
+MAGNUS|Og se på eieren.|그리고 소유주를 살펴봐요.
+JON ERIK|Jeg skal. Hva tror du jeg finner?|그럴게요. 뭘 찾을 것 같아요?
+MAGNUS|Et selskap som tjente mer enn noen gang.|그 어느 때보다 많이 번 회사요.
+JON ERIK|Og så?|그리고요?
+MAGNUS|Og så spørsmålet: Hvem ble rikere av at Bårds datter skrur av lysene?|그리고 질문이죠. 보르의 딸이 불을 끄는 동안 누가 더 부자가 됐나?
+JON ERIK|Det er en bra åpning.|좋은 도입이에요.
+MAGNUS|Det er et stygt spørsmål. Men det er det riktige.|추한 질문이에요. 하지만 옳은 질문이죠.
+JON ERIK|Skal vi be om innsyn i selskapets avtaler?|회사의 계약에 대해 열람을 청구할까요?
+MAGNUS|Private selskaper har ikke innsynsplikt. Men eieren kan være kommunal.|민간 회사엔 열람 의무가 없어요. 하지만 소유주가 지자체일 수 있죠.
+JON ERIK|Jeg sjekker.|확인할게요.
+MAGNUS|Og Jon Erik.|그리고 욘 에릭.
+JON ERIK|Ja?|네?
+MAGNUS|Tusen takk for at du ikke er rart redd.|이상하게 겁먹지 않아 줘서 정말 고마워요.
+JON ERIK|Det er det rareste du har sagt.|당신이 한 말 중 가장 이상해요.
+MAGNUS|Jeg mente det vennlig.|다정하게 한 말이에요.
+JON ERIK|Jeg vet det.|알아요.
+MAGNUS|Ring meg når du vet noe.|뭔가 알면 전화해요.
+JON ERIK|Skal gjøre.|그럴게요.
+INGER|Hvordan var det?|어땠어요?
+MAGNUS|Fire komma åtte ganger så dyrt. Tre barn. Fire madrasser.|4.8배 비쌌어요. 아이 셋. 매트리스 네 개.
+INGER|Da har vi en åpning.|그럼 도입부가 생겼네요.
+MAGNUS|Vi har mer enn det. Vi har en jente som slår av lysene.|그 이상이에요. 불을 끄는 소녀가 있어요.
+INGER|Skriv det.|써요.
+MAGNUS|Jeg skriver det.|쓸게요.
+INGER|Og Magnus. Husk lua.|그리고 마그누스. 모자 챙겨요.
+#WORDS
+regning (en)|고지서|regningen
+strømstøtte (en)|전기 지원금|strømstøtte
+kvadratmeter (en)|제곱미터|kvadratmeter
+varmepumpe (en)|히트펌프|varmepumpe
+panelovn (en)|전기 패널 히터|panelovner
+kilowattime (en)|킬로와트시|kilowattime
+variabel|변동의|variabel
+fastpris (en)|고정 요금|fastpris
+rørlegger (en)|배관공|rørlegger
+madrass (en)|매트리스|madrasser
+trang|좁은|trang
+nøyaktig|정확한|nøyaktig
+svinge|오르내리다|svinger
+dekke|보전하다, 덮다|dekker
+spare|아끼다|spare
+sitat (et)|인용문|sitat
+åpning (en)|도입부, 개시|åpning
+sunn|건강한|sunt
+#GRAMMAR
+### 1. 배수 표현
+- `fire komma åtte` = 4.8 (소수점은 `komma`). `Fire komma åtte ganger så dyrt.` (턴 {T:Fire komma åtte ganger så dyrt})
+- `nesten fem ganger så mye` — 거의 다섯 배.
+- `seks ganger så høyt` — 여섯 배 높게.
+
+### 2. 비교급·최상급
+- `bedre, verre, billigere, dyrere` — 불규칙: `god–bedre–best`, `dårlig–verre–verst`.
+- `Det var verre enn jeg trodde.` (턴 {T:Det var verre enn jeg trodde}) — ~보다 나쁘다.
+- `Det er alltid verre enn man tror.` — 일반 진술에 `man`.
+
+### 3. 부정·완곡 `ikke … men …`
+- `Det var ikke ment som et sitat. Det var ment som sannhet.` — X가 아니라 Y.
+- `Det er ikke en anbefaling.` / `Det føltes som en.` — 'en'이 앞 명사를 대신한다.
+#EXPR
+Hjertet i halsen.|가슴이 두근거려요.|고지서를 열 때의 긴장을 말할 때|hjertet i halsen
+Du høres ut som mormor.|할머니처럼 말하네요.|잔소리를 들을 때|som mormor
+Det er sunt.|건강한 거예요.|두려움을 정상으로 받아들일 때|Det er sunt
+Det er et stygt spørsmål. Men det er det riktige.|추한 질문이지만 옳은 질문이에요.|불편한 질문을 정당화할 때|det riktige
+De snakker som politikere.|정치인처럼 말해요.|회피 화법을 지적할 때|snakker som politikere
+Alt handler om tall.|모든 게 숫자예요.|직업을 설명할 때|handler om tall
+Skal gjøre.|그럴게요.|가볍게 승낙할 때|Skal gjøre
+Det går bra.|괜찮아요.|사과에 답할 때|Det går bra
+Jeg mente det vennlig.|다정하게 한 말이에요.|오해를 풀 때|mente det vennlig
+Hvem ble rikere?|누가 더 부자가 됐죠?|위기에서 이익을 묻는 질문|ble rikere
+Da har vi en åpning.|그럼 도입부가 생겼네요.|기사 구상을 말할 때|en åpning
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Hvem ble rikere av at Bårds datter skrur av lysene?`
+2. `Det er alltid verre enn man tror.`
+3. `Det er et stygt spørsmål. Men det er det riktige.`
+
+**바꿔 말하기**
+- `ganger så + 형용사` → 3문장.
+- `verre / bedre enn …` → 3문장.
+#NEXT
+4부 2화 「지원금」 — 지원금은 누구에게 얼마가 갔을까. 욘 에릭이 노르들뤼스 크라프트의 소유 구조와 지원금 지급 데이터를 대조하고, 마그누스는 에너지부 담당관을 만난다.
