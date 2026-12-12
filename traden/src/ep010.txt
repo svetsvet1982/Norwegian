@@ -1,0 +1,225 @@
+#META
+part: 1부 「Feilen」
+num: 10
+title: 2019 (Tjueniten)
+cast: 마그누스(MAGNUS) · 란디(RANDI) · (회상 속) 트론 헬레센(HELLESEN, 부서 국장) · 아니타(ANITA, 란디의 동료) · 프레드릭(FREDRIK, 외부 "품질 관리자")
+situation: 일요일 아침, 에케베르그 공원. 란디가 열두 쪽짜리 2부 문서를 건네고 2019년 9월 12일의 회의를 이야기한다. 회의실에는 복지청 직원이 아닌 남자 "프레드릭"이 앉아 있었고, 메모 14는 그날 확정되었다. 란디는 이메일 서명에서 "L og P"라는 표기를 찾아냈다고 말한다.
+goal: ① 과거완료 `hadde + 과거분사`(`Jeg hadde skrevet …`) ② 순서를 나타내는 부사(`dagen før`, `dagen etter`, `først`, `etterpå`) ③ 과거 시점에서의 `ville`(`Jeg håpet at noen ville lytte`) ④ 양보절 `selv om`
+phon: 공원 장면은 아침 공기 속에서 낮고 천천히. 회상 속 회의 장면은 빠르고 날카롭게, 프레드릭은 낮고 부드러운 목소리로 `Jeg forstår`를 반복
+culture: **에케베르그 공원(Ekebergparken)**은 오슬로 동쪽 언덕의 조각 공원으로 피오르 전망이 좋다. 노르웨이 관청에서는 회의에서 안건을 먼저 정하고(`dagsorden`) 따르는 것이 중요하게 여겨지며, 외부 컨설턴트가 회의에 참석하는 일도 드물지 않다(턴 {T:holde oss til dagsorden}).
+#TURNS
+## 도입 — 일요일 아침, 에케베르그 공원
+RANDI|Du kom for sent. Jeg har gått rundt skulpturen tre ganger.|늦으셨네요. 조각상 주위를 세 번이나 돌았어요.
+MAGNUS|Det er kvart over ti. Du sa halv elleve.|10시 15분이에요. 10시 30분이라고 하셨는데요.
+RANDI|Gjorde jeg? Da er det jeg som er tidlig. Jeg sov dårlig.|제가요? 그럼 제가 일찍 온 거네요. 잠을 설쳤어요.
+MAGNUS|Det forstår jeg. Leste du artikkelen?|이해해요. 기사 읽으셨어요?
+RANDI|Fire ganger. Første gang gråt jeg. Andre gang ble jeg sint.|네 번요. 처음엔 울었고 두 번째엔 화가 났어요.
+MAGNUS|Og tredje og fjerde?|세 번째와 네 번째는요?
+RANDI|Da leste jeg som en saksbehandler. Jeg lette etter feil.|담당자로서 읽었어요. 오류를 찾았죠.
+MAGNUS|Og fant du noen?|찾으셨어요?
+RANDI|Én. Alderen til Arne Eide. Men den hadde dere rettet.|하나요. 아르네 에이데의 나이요. 하지만 이미 고치셨더군요.
+MAGNUS|Du leser nøye.|꼼꼼히 읽으시네요.
+RANDI|Det er sånn man lærer å lese etter tjuefire år i en etat.|기관에서 24년을 일하면 그렇게 읽게 돼요.
+MAGNUS|Fant du ut noe om den forkortelsen?|그 약자에 대해 알아내셨나요?
+RANDI|Vent litt. Først en kopp te. Jeg har termos.|잠깐만요. 먼저 차 한잔 해요. 보온병 가져왔어요.
+MAGNUS|Takk. Det er kaldt her oppe.|고마워요. 여기는 추워요.
+RANDI|Ekebergparken er alltid kald om morgenen. Det er derfor jeg liker den.|에케베르그 공원은 아침에 항상 춥죠. 그래서 좋아해요.
+## 장면 A — 2부 문서
+RANDI|Her er del to. Det er tolv sider. Jeg har merket det viktigste.|여기 2부예요. 열두 쪽이에요. 중요한 곳은 표시해 뒀어요.
+MAGNUS|Jeg kan ikke lese det her. Men jeg tar det med.|여기서 읽을 순 없지만 가져갈게요.
+RANDI|Les det i kveld, når du er alene.|오늘 밤 혼자 있을 때 읽으세요.
+MAGNUS|Hva er det som står i det?|안에 뭐가 있죠?
+RANDI|Referatet fra et møte i september 2019. Fire personer var til stede.|2019년 9월 회의록이에요. 네 사람이 참석했어요.
+MAGNUS|Hvem?|누구요?
+RANDI|Jeg. Min avdelingsdirektør. En kollega. Og en mann som ikke jobbet hos oss.|저, 제 부서 국장, 동료 한 명, 그리고 우리 직원이 아닌 남자요.
+MAGNUS|En konsulent?|컨설턴트요?
+RANDI|Han kalte seg «kvalitetssikrer». Han kom for å se på det vi gjorde.|본인을 "품질 관리자"라고 불렀어요. 우리가 하는 일을 점검하러 왔죠.
+MAGNUS|Kan du fortelle hvordan møtet var?|회의가 어땠는지 이야기해 주실래요?
+RANDI|Jeg husker det i detalj. Det var den dagen jeg forsto at jeg ikke kunne vinne.|세세하게 기억나요. 제가 이길 수 없다는 걸 깨달은 날이었죠.
+MAGNUS|Skal jeg ta notater?|기록할까요?
+RANDI|Ja. Men uten navn. Og uten tidspunkt.|네. 하지만 이름도 시각도 빼고요.
+MAGNUS|Det skal jeg gjøre. Begynn der du vil.|그렇게 하겠습니다. 편한 곳에서 시작하세요.
+RANDI|Jeg begynner dagen før. Jeg hadde skrevet notatet mitt. Jeg hadde sendt det til lederne.|전날부터 시작할게요. 저는 메모를 써서 상사들에게 보냈어요.
+MAGNUS|Det var tredje september.|9월 3일이었죠.
+RANDI|Ja. Og tolvte september kom svaret. Ikke på e-post. På et møte.|네. 그리고 9월 12일에 답이 왔어요. 이메일이 아니라 회의에서였죠.
+MAGNUS|Samme dato som notat fjorten.|메모 14와 같은 날이네요.
+RANDI|Nettopp. Det var ikke tilfeldig.|바로 그거예요. 우연이 아니었죠.
+MAGNUS|Hva skjedde før møtet?|회의 전에는 무슨 일이 있었나요?
+RANDI|Anita, kollegaen min, kom bort til meg. Hun sa: «Randi, du må ikke gå inn med den holdningen.»|동료 아니타가 제게 와서 말했어요. "란디, 그런 태도로 들어가면 안 돼."
+MAGNUS|Hvilken holdning?|무슨 태도요?
+RANDI|At det er feil. At vi må rette det. Hun mente at det var bedre å være diplomatisk.|이게 잘못이고 바로잡아야 한다는 태도요. 아니타는 외교적인 편이 낫다고 생각했어요.
+MAGNUS|Og var du diplomatisk?|그래서 외교적이셨나요?
+RANDI|Jeg var for høflig. Det er en like stor feil.|너무 정중했어요. 그것도 똑같이 큰 실수예요.
+MAGNUS|Hvor var møtet?|회의는 어디서 열렸나요?
+RANDI|Rom 4.12. Et lite rom med dårlig luft og en ødelagt projektor.|4.12호실이요. 공기도 나쁘고 프로젝터도 고장 난 작은 방이었어요.
+MAGNUS|Det er detaljene som overbeviser.|설득력을 주는 건 그런 세부 사항이죠.
+RANDI|Jeg har aldri glemt projektoren. Den hadde en rød lampe som blinket hele tiden.|프로젝터를 잊은 적이 없어요. 빨간 램프가 내내 깜빡였거든요.
+MAGNUS|Fortell.|이야기해 주세요.
+## 장면 B — 2019년 9월 12일, 4.12호실
+HELLESEN|God morgen, alle sammen. Dette er Fredrik. Han er her for å bistå oss.|좋은 아침입니다. 이분은 프레드릭입니다. 우리를 돕기 위해 오셨어요.
+FREDRIK|God morgen. Det er hyggelig å være her. Jeg skal ikke ta mye av tiden deres.|좋은 아침입니다. 뵙게 되어 반갑습니다. 시간은 많이 뺏지 않겠습니다.
+RANDI|Hva er rollen din, Fredrik?|프레드릭 씨의 역할이 뭔가요?
+FREDRIK|Jeg kvalitetssikrer prosesser. Jeg ser på om det dere gjør, er i tråd med det dere sier at dere gjør.|프로세스의 품질을 점검합니다. 여러분이 하는 일이 하겠다고 말한 것과 일치하는지 보는 거죠.
+RANDI|Og hvem har bedt deg om å gjøre det?|누가 그 일을 요청했나요?
+HELLESEN|Ledelsen. Randi, la oss holde oss til dagsorden.|경영진입니다. 란디, 안건에 집중합시다.
+RANDI|Jeg har et punkt til dagsorden. Mitt notat fra tredje september.|제 안건이 있어요. 9월 3일자 제 메모입니다.
+HELLESEN|Vi kommer til det.|거기까지 가겠습니다.
+RANDI|Jeg vil at det diskuteres først. Det handler om rettssikkerhet.|제일 먼저 논의했으면 해요. 법적 안정성에 관한 문제예요.
+FREDRIK|Kan jeg få spørre hva notatet sier, i korte trekk?|메모의 내용을 간단히 여쭤봐도 될까요?
+RANDI|At seks måneder ikke er en lovfestet grense. At vi anmelder folk for noe som er lovlig.|6개월은 법으로 정한 기준이 아니라고요. 합법적인 일로 사람들을 고발하고 있다고요.
+FREDRIK|Det er alvorlige påstander.|중대한 주장이군요.
+RANDI|Det er derfor jeg skrev dem ned.|그래서 적어서 냈어요.
+FREDRIK|Har dere vurdert risikoen ved å endre praksis nå?|지금 관행을 바꿀 경우의 위험은 검토하셨나요?
+RANDI|Hvilken risiko?|무슨 위험이요?
+FREDRIK|At alle som er dømt, kan kreve erstatning. At det blir en stor sak.|유죄 판결을 받은 모든 사람이 배상을 청구할 수 있다는 점이요. 대형 사건이 될 수 있죠.
+RANDI|Så vi skal fortsette å anmelde folk for å unngå at vi blir erstatningspliktige?|그러니까 우리가 배상 책임을 지지 않으려고 계속 사람들을 고발해야 한다는 건가요?
+HELLESEN|Randi, det er ikke slik.|란디, 그런 게 아닙니다.
+FREDRIK|Det jeg sier, er at en endring må skje på en kontrollert måte. Ikke over natten.|제가 말하는 건 변경이 통제된 방식으로 이뤄져야 한다는 겁니다. 하룻밤에 되는 게 아니라요.
+RANDI|Hvor lang tid er en kontrollert måte?|통제된 방식이 얼마나 걸리는데요?
+FREDRIK|Det kan ta to til tre år.|2~3년이 걸릴 수 있어요.
+RANDI|Og i mellomtiden?|그동안은요?
+HELLESEN|I mellomtiden bruker vi notat fjorten, som er utarbeidet i samråd med eksperter.|그동안은 전문가들과 협의해 작성된 메모 14를 씁니다.
+RANDI|Notat fjorten er skrevet av deg og Fredrik.|메모 14는 당신과 프레드릭이 썼잖아요.
+FREDRIK|Det er ikke riktig. Jeg har gitt innspill.|사실이 아닙니다. 저는 의견을 드렸을 뿐이에요.
+RANDI|Innspill. Det er et pent ord.|의견이라. 점잖은 단어네요.
+ANITA|Randi, la oss roe oss ned.|란디, 진정하자.
+RANDI|Jeg er rolig. Jeg er den roligste i rommet.|저는 침착해요. 이 방에서 제가 제일 침착해요.
+HELLESEN|Da går vi videre. Neste punkt på dagsorden er nye rutiner for saksbehandling.|그럼 넘어갑니다. 다음 안건은 사건 처리의 새로운 절차입니다.
+RANDI|Jeg er ikke ferdig med mitt punkt.|제 안건은 아직 끝나지 않았어요.
+HELLESEN|Jo, du er det.|아니요, 끝났습니다.
+RANDI|Dette er ikke et møte. Det er en avgjørelse som er tatt på forhånd.|이건 회의가 아니에요. 미리 내려진 결정이죠.
+FREDRIK|Jeg forstår at du er frustrert. Vi har alle samme mål: en rettssikker etat.|답답하신 건 이해합니다. 우리 모두 목표는 같아요. 법적으로 안정된 기관이죠.
+RANDI|Det er ikke det samme målet.|같은 목표가 아니에요.
+HELLESEN|Randi, vi tar dette i enerom.|란디, 이건 따로 이야기합시다.
+## 장면 C — 국장실
+HELLESEN|Lukk døra. Sett deg.|문을 닫고 앉아요.
+RANDI|Jeg foretrekker å stå.|서 있는 게 좋습니다.
+HELLESEN|Som du vil. Jeg skal være ærlig. Du har gjort et godt arbeid i tjue år.|원하는 대로 하세요. 솔직히 말하겠습니다. 당신은 20년 동안 훌륭하게 일했어요.
+RANDI|Men?|하지만?
+HELLESEN|Men dette fører ingen vei. Du setter karrieren din på spill.|하지만 이래서는 아무 데도 갈 수 없어요. 경력을 걸고 도박을 하는 겁니다.
+RANDI|Det er ikke karrieren som bekymrer meg. Det er menneskene vi anmelder.|제가 걱정하는 건 경력이 아니에요. 우리가 고발하는 사람들이죠.
+HELLESEN|Du må tenke på deg selv.|본인을 생각해야 해요.
+RANDI|Hvorfor skulle jeg gjøre det?|제가 왜 그래야 하죠?
+HELLESEN|Fordi ingen andre kommer til å gjøre det.|아무도 대신 안 해 줄 테니까요.
+RANDI|Er det en trussel?|위협인가요?
+HELLESEN|Det er et råd.|조언입니다.
+RANDI|Jeg har hørt råd som var trusler før.|위협인 조언을 전에도 들어 봤어요.
+HELLESEN|Jeg anbefaler at du tar noen dager fri.|며칠 쉬시길 권합니다.
+RANDI|Skal jeg «roes ned»?|제가 "진정"해야 하나요?
+HELLESEN|Hvor har du det uttrykket fra?|그 표현은 어디서 들으셨죠?
+RANDI|Fra e-posten som jeg ved et uhell fikk kopi av.|실수로 참조에 들어가 받은 이메일에서요.
+HELLESEN|Det var ikke ment for deg.|당신에게 보내려던 게 아니었어요.
+RANDI|Det er nettopp problemet.|바로 그게 문제죠.
+HELLESEN|Jeg vil at du gir meg den e-posten.|그 이메일을 제게 넘기세요.
+RANDI|Nei.|싫습니다.
+HELLESEN|Da kan jeg ikke hjelpe deg.|그럼 도와줄 수 없습니다.
+ANITA|Randi, jeg hørte gjennom veggen. Er du ok?|란디, 벽 너머로 들렸어. 괜찮아?
+RANDI|Nei. Men jeg skal bli det.|아니. 하지만 괜찮아질 거야.
+ANITA|Vil du ha en kaffe? Jeg har kakao også.|커피 마실래? 코코아도 있어.
+RANDI|Jeg vil ha mitt notat tilbake. Det er det jeg vil.|제 메모를 돌려받고 싶어요. 그게 내가 원하는 거예요.
+## 장면 D — 다시 공원에서
+MAGNUS|Og så sluttet du?|그리고 퇴사하셨나요?
+RANDI|Ikke da. Jeg ble i to år til. Jeg håpet at noen ville lytte.|그때는 아니에요. 2년 더 있었어요. 누군가 귀 기울여 주길 바랐죠.
+MAGNUS|Hva fikk deg til å slutte til slutt?|결국 무엇이 그만두게 했나요?
+RANDI|En pensjonist ringte meg gråtende. Jeg hadde ikke noe å si til ham.|한 연금 수급자가 울면서 전화했어요. 그분께 해 줄 말이 없었어요.
+MAGNUS|Det er hardt.|힘든 일이네요.
+RANDI|Jeg sluttet dagen etter. Jeg tok med notatene mine.|다음 날 그만뒀어요. 제 기록들을 가져왔죠.
+MAGNUS|Det er mange dokumenter.|문서가 많네요.
+RANDI|Jeg var ryddig. Som Solveig Eide.|저는 정리를 잘했어요. 솔베이 에이데처럼요.
+MAGNUS|Du kjenner navnet.|그 이름을 아시네요.
+RANDI|Jeg leste artikkelen. Hun skriver ned alt. Jeg likte henne med en gang.|기사를 읽었어요. 그분은 전부 적어 두시죠. 바로 좋아졌어요.
+MAGNUS|Hun liker deg også, selv om hun ikke vet at du finnes.|그분도 란디 씨를 좋아하실 거예요. 란디 씨가 있는 줄은 모르지만요.
+RANDI|Det er et pent tankespinn.|멋진 상상이네요.
+MAGNUS|Du sa du hadde funnet noe om forkortelsen.|약자에 대해 뭔가 찾았다고 하셨죠.
+RANDI|Ja. Jeg fant e-posten. Avsenderen signerer «L og P».|네. 이메일을 찾았어요. 발신자가 "L 앤드 P"라고 서명해요.
+MAGNUS|L og P.|L 앤드 P라.
+RANDI|Jeg vet ikke hva det står for. Men mannen på møtet het Fredrik.|뭐의 약자인지는 몰라요. 하지만 회의에 있던 남자 이름이 프레드릭이었어요.
+MAGNUS|Fredrik. Mer enn fornavn?|프레드릭이요. 성은요?
+RANDI|Aldri sagt. Han ga ikke visittkort. Han satt der som en mann som alltid vinner.|말한 적이 없어요. 명함도 안 줬고요. 항상 이기는 사람처럼 앉아 있었어요.
+MAGNUS|Takk. Det er første gang jeg har et navn å lete etter.|고마워요. 찾을 이름이 생긴 건 처음이네요.
+RANDI|Ikke gjør noe dumt. Han er ikke alene.|어리석은 짓은 하지 마세요. 그는 혼자가 아니에요.
+MAGNUS|Jeg har hørt den setningen oftere enn du tror.|그 말은 생각보다 자주 들었어요.
+RANDI|Og likevel står du her.|그런데도 여기 서 계시네요.
+MAGNUS|Jeg er fra Oslo. Vi er sta.|저는 오슬로 사람이에요. 고집이 세죠.
+RANDI|Det var ikke det jeg trodde om oslofolk. Jeg trodde dere bare var kalde.|오슬로 사람에 대해 그렇게 생각하진 않았는데요. 그냥 차갑다고만 생각했어요.
+MAGNUS|Det er også sant. Men ikke for alltid.|그것도 맞아요. 하지만 영원히 그런 건 아니에요.
+#WORDS
+skulptur (en)|조각상|skulpturen
+termos (en)|보온병|termos
+referat (et)|회의록, 요약 기록|Referatet
+etat (en)|(정부) 기관|etat
+kvalitetssikrer (en)|품질 관리자|kvalitetssikrer
+holdning (en)|태도|holdningen
+diplomatisk|외교적인, 신중한|diplomatisk
+overbevise|설득하다|overbeviser
+projektor (en)|프로젝터|projektor
+dagsorden (en)|안건, 의제|dagsorden
+bistå|돕다, 지원하다|bistå
+rettssikkerhet (en)|법적 안정성, 권리 보호|rettssikkerhet
+risiko (en)|위험|risikoen
+erstatningspliktig|배상 책임이 있는|erstatningspliktige
+utarbeide (utarbeidet)|작성하다, 만들다|utarbeidet
+innspill (et)|의견, 제안|innspill
+frustrert|답답한, 좌절한|frustrert
+enerom (et)|둘만의 자리|enerom
+foretrekke|선호하다|foretrekker
+karriere (en)|경력|karrieren
+anbefale|권하다|anbefaler
+uttrykk (et)|표현|uttrykket
+visittkort (et)|명함|visittkort
+signere|서명하다|signerer
+tankespinn (et)|공상, 머릿속 이야기|tankespinn
+avgjørelse (en)|결정|avgjørelse
+pensjonist (en)|연금 수급자|pensjonist
+sta|고집 센|Vi er sta
+#GRAMMAR
+### 1. 과거완료 `hadde + 과거분사` — 더 앞선 과거
+- `Jeg **hadde skrevet** notatet mitt. Jeg **hadde sendt** det til lederne.` (턴 {T:Jeg hadde skrevet notatet mitt}) — 나는 메모를 이미 썼고 상사들에게 보낸 뒤였다.
+- 이야기의 기준 시점(회의 날)보다 앞서 일어난 일을 말할 때 쓴다.
+- 구조: `hadde` + 과거분사. 이동 동사 등 일부는 `var` + 과거분사(`Han var kommet`)도 쓰지만, 학습 초기에는 `hadde`로 통일해도 무방하다.
+- 연습: `Da jeg kom, hadde han allerede gått.` / `Hun hadde glemt nøkkelen.`
+
+### 2. 순서를 나타내는 부사
+| 표현 | 뜻 | 이 화의 문장 |
+|---|---|---|
+| **dagen før** | 전날 | `Jeg begynner **dagen før**.` (턴 {T:Jeg begynner dagen før}) |
+| **dagen etter** | 다음 날 | `Jeg sluttet **dagen etter**.` (턴 {T:Jeg sluttet dagen etter}) |
+| **først / så / til slutt** | 먼저 / 그다음 / 마지막에 | `Først en kopp te.` / `Hva fikk deg til å slutte **til slutt**?` |
+| **i mellomtiden** | 그동안 | `Og **i mellomtiden**?` |
+- 이야기를 시간순으로 풀어 줄 때 이 연결어들이 뼈대가 된다.
+
+### 3. 과거 시점의 `ville` — "~해 줄 것이라고"
+- `Jeg håpet at noen **ville** lytte.` (턴 {T:Jeg håpet at noen ville lytte}) — 누군가 귀 기울여 주길 바랐다.
+- 7화의 `skulle`와 같은 용법이다. 과거에 품었던 기대·예상을 말한다.
+- 연습: `Jeg trodde at du ville komme.` / `Hun sa at hun ville ringe.`
+
+### 4. 양보절 `selv om` — "~이긴 하지만"
+- `Hun liker deg også, **selv om** hun ikke vet at du finnes.` (턴 {T:selv om hun ikke vet})
+- `selv om`은 종속절을 이끌므로 `ikke`가 동사 앞에 온다: `selv om hun **ikke** vet`.
+- 같은 뜻의 `men`, `likevel`보다 부드러운 문장을 만든다. 주절이 뒤에 오면 도치가 필요하다: `Selv om hun ikke vet det, liker hun deg.`
+#EXPR
+Du kom for sent.|늦으셨네요.|약속 시간에 늦었을 때|Du kom for sent
+Jeg sov dårlig.|잠을 설쳤어요.|컨디션을 설명할 때|Jeg sov dårlig
+Det er detaljene som overbeviser.|설득력을 만드는 건 세부 사항이에요.|이야기의 신빙성을 말할 때|detaljene som overbeviser
+Begynn der du vil.|편한 곳에서 시작하세요.|이야기를 시작하게 할 때|Begynn der du vil
+Jeg har aldri glemt …|저는 ~을 잊은 적이 없어요.|강한 기억을 말할 때|Jeg har aldri glemt
+La oss holde oss til dagsorden.|안건에 집중합시다.|회의를 진행할 때|holde oss til dagsorden
+Det er ikke slik.|그런 게 아닙니다.|오해를 정정할 때|det er ikke slik
+Jeg er den roligste i rommet.|제가 이 방에서 제일 침착해요.|감정적이라는 지적에 반박할 때|den roligste i rommet
+Det er et råd.|조언입니다.|위협으로 들릴 수 있는 말을 부드럽게 할 때|Det er et råd
+Det er nettopp problemet.|바로 그게 문제예요.|핵심을 짚을 때|Det er nettopp problemet
+Jeg tok med notatene mine.|제 기록을 챙겨 왔어요.|증거를 확보했다고 말할 때|Jeg tok med notatene mine
+Det er et pent tankespinn.|멋진 상상이네요.|위로 섞인 공상에 답할 때|pent tankespinn
+Det var ikke det jeg trodde.|그렇게 생각하진 않았어요.|예상과 다를 때|Det var ikke det jeg trodde
+Det er også sant. Men ikke for alltid.|그것도 맞아요. 하지만 영원하진 않아요.|농담 섞인 반박|ikke for alltid
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Jeg hadde skrevet notatet mitt. Jeg hadde sendt det til lederne.`
+2. `Jeg sluttet dagen etter. Jeg tok med notatene mine.`
+3. `Hun liker deg også, selv om hun ikke vet at du finnes.`
+
+**바꿔 말하기**
+- `Jeg hadde + 과거분사` → 3문장 (spist, lest, ringt).
+- `selv om … ikke …` → 3문장.
+#NEXT
+1부 11화 「부처」 — 월요일. 마그누스가 부처의 고위 공무원을 만난다. 책임은 계속 아래로 흐르고, "2019년의 정무 책임자"라는 이름이 처음으로 나온다.
