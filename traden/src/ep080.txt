@@ -1,0 +1,193 @@
+#META
+part: 6부 「Skuddene」
+num: 5
+title: 이름 (Navnet)
+cast: 마그누스(MAGNUS) · 유족 마리트 비에르케(MARIT) · 유족 스베레 달(SVERRE) · 인게르(INGER) · 토네(TONE) · 에밀리(EMILIE)
+situation: 총격 닷새째. 마그누스에게 두 통의 전화가 걸려 온다. 한 어머니는 아들 이름을 신문에 써 달라고 부탁하고, 한 아버지는 딸의 이름을 쓰지 말라고 부탁한다. 인게르는 «동의가 규칙»이라고 정하고 마그누스는 두 집을 차례로 방문한다. 그는 똑같이 중요한 두 부탁 사이에서 «쓰는 것»과 «쓰지 않는 것» 모두가 존중임을 배운다.
+goal: ① 유족과의 대화에서의 공손한 어법 ② 동의·거절 표현 ③ `å få lov til` 구문 ④ 조의를 표하는 정형 표현
+phon: 낮고 조용한 목소리, 말 사이의 긴 침묵, 천천히
+culture: 노르웨이 언론은 피해자 **navngivning**에서 유족의 의사를 크게 존중한다. 조의 표현으로 **«Jeg kondolerer»**(조의를 표합니다), **«Det gjør meg dypt vondt»**를 쓴다. **gravferd**(장례)는 보통 일주일 내에 치러진다(턴 {T:kondolerer}).
+#TURNS
+## 도입 — 두 전화
+MAGNUS|Halvorsen.|할보르센입니다.
+MARIT|Hei. Jeg heter Marit Bjerke.|안녕하세요. 마리트 비에르케예요.
+MARIT|Jeg ringer fordi jeg har lest det dere skrev.|당신들이 쓴 걸 읽고 전화드려요.
+MAGNUS|Ja.|네.
+MARIT|Dere skriver at dere ikke bruker navn før familien har gitt beskjed.|가족이 알리기 전에는 이름을 쓰지 않는다고 쓰셨죠.
+MARIT|Jeg vil gi beskjed.|제가 알리고 싶어요.
+MARIT|Sønnen min het Kasper. Han var tjuesju.|제 아들은 카스페르였어요. 스물일곱이었어요.
+MAGNUS|Det gjør meg dypt vondt.|가슴이 아픕니다.
+MARIT|Takk.|감사합니다.
+MAGNUS|Jeg kondolerer.|조의를 표합니다.
+MARIT|Jeg vil at dere skal skrive navnet hans.|그의 이름을 써 주셨으면 해요.
+MAGNUS|Har du snakket med resten av familien?|나머지 가족과 이야기하셨나요?
+MARIT|Ja. Faren hans. Brødrene. De er enige.|네. 아버지와 형제들요. 동의했어요.
+MAGNUS|Kan jeg komme og besøke deg?|찾아뵈어도 될까요?
+MARIT|Jeg bor i Hamar. Jeg kan møte deg i morgen.|저는 하마르에 살아요. 내일 만날 수 있어요.
+MAGNUS|Klokka?|몇 시요?
+MARIT|Ti. På menighetshuset.|10시에요. 교회 회관에서요.
+MAGNUS|Jeg kommer.|가겠습니다.
+MAGNUS|Det er det minste jeg kan gjøre.|제가 할 수 있는 최소한이에요.
+## 장면 A — 마리트
+MARIT|Du kom.|오셨네요.
+MARIT|Kasper elsket kaffe. Han drakk ti kopper om dagen.|카스페르는 커피를 좋아했어요. 하루에 열 잔이나요.
+MAGNUS|Hva jobbet han med?|무슨 일을 했나요?
+MARIT|Han var lærer. På en ungdomsskole.|교사였어요. 중학교에서요.
+MAGNUS|Det var noe han likte?|좋아했던 일이었어요?
+MARIT|Han elsket det. Han hadde en klasse som elsket ham.|사랑했어요. 그를 사랑한 반이 있었죠.
+MAGNUS|Har du fortalt dem?|그 아이들에게 말했나요?
+MARIT|Rektor har.|교장이 했어요.
+MARIT|Ja.|네.
+MAGNUS|Hvorfor vil du at vi skal skrive navnet?|왜 이름을 쓰길 원하세요?
+MARIT|Fordi han ikke skal være et nummer.|그가 숫자가 되면 안 되니까요.
+MAGNUS|Et nummer?|숫자요?
+MARIT|Jeg leste «to døde». Det er to. Men han er ikke «en av to».|"사망 둘"이라고 읽었어요. 둘이죠. 하지만 그는 "둘 중 하나"가 아니에요.
+MAGNUS|Jeg forstår.|이해해요.
+MARIT|Han het Kasper. Han likte kaffe. Han hadde en katt.|그의 이름은 카스페르였어요. 커피를 좋아했고요. 고양이가 있었어요.
+MARIT|Jeg har tatt den. Den heter Klokka.|제가 데려왔어요. 이름이 "시계"예요.
+MARIT|Fordi den vekket ham hver morgen klokka seks.|매일 아침 6시에 그를 깨웠으니까요.
+MAGNUS|Det er en fin detalj.|좋은 디테일이네요.
+MARIT|Kan du skrive den?|그걸 써 주실래요?
+MAGNUS|Jeg skal skrive det du vil at jeg skriver.|원하시는 걸 쓸게요.
+MARIT|Takk.|감사합니다.
+MAGNUS|Og bilde?|사진은요?
+MARIT|Jeg har et. Fra sist sommer. Han ler.|하나 있어요. 지난여름 거요. 웃고 있어요.
+MARIT|Her.|여기요.
+MAGNUS|Han har et fint smil.|멋진 미소네요.
+MARIT|Det hadde han.|그랬어요.
+## 장면 B — 스베레
+MAGNUS|Halvorsen.|할보르센입니다.
+SVERRE|Jeg heter Sverre Dahl. Jeg har snakket med politiet.|스베레 달입니다. 경찰과 이야기했어요.
+MAGNUS|God dag, Dahl.|안녕하세요, 달 씨.
+SVERRE|Datteren min var blant dem.|제 딸이 그중에 있었어요.
+MAGNUS|Det gjør meg dypt vondt.|가슴이 아픕니다.
+SVERRE|Jeg har en bønn. Jeg vil be dere om å la være å skrive navnet.|부탁이 있어요. 이름을 쓰지 말아 주세요.
+MAGNUS|Det skal jeg ikke gjøre.|쓰지 않겠습니다.
+SVERRE|Du spør ikke hvorfor?|이유를 묻지 않나요?
+MAGNUS|Du trenger ikke forklare.|설명하지 않으셔도 돼요.
+SVERRE|Jeg vil forklare.|설명하고 싶어요.
+MAGNUS|Da lytter jeg.|그럼 듣겠습니다.
+SVERRE|Hun var ikke åpen. Ikke hjemme. Ikke i bygda.|그 애는 드러내지 않았어요. 집에서도, 고향에서도요.
+MAGNUS|Jeg forstår.|이해합니다.
+SVERRE|Jeg visste. Hun fortalte meg i fjor.|저는 알았어요. 작년에 말해 줬어요.
+MAGNUS|Det er et stort tillitsbevis.|큰 신뢰의 증표네요.
+SVERRE|Ja.|네.
+SVERRE|Men moren hennes vet ikke. Besteforeldrene vet ikke.|하지만 그 애 엄마는 몰라요. 조부모도 몰라요.
+MAGNUS|Og du vil ikke at de skal lese det i avisa.|그리고 신문에서 읽게 되는 걸 원치 않으시고요.
+SVERRE|Jeg vil fortelle dem selv.|제가 직접 말하고 싶어요.
+MAGNUS|Det er riktig.|맞는 일이에요.
+SVERRE|Kan dere vente?|기다려 주실 수 있나요?
+MAGNUS|Vi venter så lenge du vil.|원하시는 만큼 기다리겠습니다.
+SVERRE|Takk.|감사합니다.
+SVERRE|Jeg tror ikke jeg klarer å gjøre det før begravelsen.|장례식 전에는 못 할 것 같아요.
+MAGNUS|Det er greit.|괜찮습니다.
+SVERRE|Men jeg skal si det til dere først.|하지만 먼저 말씀드릴게요.
+MAGNUS|Det setter jeg pris på.|고맙게 생각합니다.
+SVERRE|Hils sjefen din.|편집장에게 안부 전해 주세요.
+MAGNUS|Det skal jeg.|전할게요.
+SVERRE|Jeg har lest det dere skrev. Det var anstendig.|쓰신 글을 읽었어요. 품위 있었어요.
+MAGNUS|Takk.|감사합니다.
+## 장면 C — 편집국
+INGER|Fortell.|말해 봐요.
+MAGNUS|To familier. To ønsker.|두 가족. 두 가지 바람이요.
+INGER|Motsatte.|정반대죠.
+MAGNUS|Ja.|네.
+INGER|Hva sier du?|당신 생각은요?
+MAGNUS|At begge har rett.|둘 다 옳다고요.
+INGER|Du kan ikke si at begge har rett.|둘 다 옳다고 말할 순 없어요.
+MAGNUS|Jo. De har rett til sine egne.|아니, 있어요. 각자의 권리가 있어요.
+INGER|Greit. Hva er regelen?|좋아요. 규칙이 뭐죠?
+MAGNUS|Samtykke. Skriftlig. Fra nærmeste pårørende.|동의. 서면. 가장 가까운 유족에게서요.
+INGER|Hvem er det?|누구죠?
+MAGNUS|I Kaspers tilfelle moren. I den andres tilfelle faren.|카스페르의 경우 어머니. 다른 한 명은 아버지요.
+INGER|Men moren til den andre vet ikke?|하지만 다른 한 명의 어머니는 모르죠?
+MAGNUS|Nei. Og det er ikke vårt å fortelle.|네. 그리고 그건 우리가 말할 게 아니에요.
+INGER|Nei.|네.
+TONE|Jeg skal lage en mal.|양식을 만들게요.
+INGER|Gjør det.|하세요.
+TONE|«Jeg gir samtykke til at navn og bilde publiseres.» Og så en linje: «Jeg kan trekke samtykket tilbake.»|"이름과 사진의 게재에 동의합니다." 그리고 한 줄: "동의를 철회할 수 있습니다."
+INGER|Bra.|좋아요.
+MAGNUS|Og Kasper?|카스페르는요?
+INGER|Vi skriver ham. På forsiden.|그를 써요. 1면에요.
+MAGNUS|Skal jeg gjøre det?|제가 쓸까요?
+INGER|Du har møtt moren. Du gjør det.|어머니를 만났잖아요. 당신이 해요.
+MAGNUS|Overskrift?|제목은요?
+INGER|«Kasper Bjerke (27)».|"카스페르 비에르케(27)".
+MAGNUS|Bare det?|그것만요?
+INGER|Bare det. Og hans navn skal stå alene.|그것만요. 그의 이름이 홀로 서게요.
+MAGNUS|Og så en liten tekst. Om katten.|그리고 작은 글을요. 고양이에 대해서요.
+INGER|Og kaffe.|그리고 커피도요.
+MAGNUS|Og kaffe.|그리고 커피도요.
+INGER|Skriv.|써요.
+## 장면 D — 밤
+EMILIE|Pappa, hvorfor ser du så trist ut?|아빠, 왜 그렇게 슬퍼 보여?
+MAGNUS|Jeg har møtt en mor.|어머니 한 분을 만났어.
+EMILIE|Hvilken?|어떤?
+MAGNUS|En som mistet sønnen sin.|아들을 잃은.
+EMILIE|Å.|아.
+MAGNUS|Hun ville at vi skulle skrive navnet hans.|그분은 아들 이름을 써 주길 원했어.
+EMILIE|Skal du?|쓸 거야?
+MAGNUS|Ja. I morgen.|응. 내일.
+EMILIE|Og den andre?|다른 한 분은?
+MAGNUS|Hvilken andre?|어떤 다른?
+EMILIE|Den som ikke ville.|원하지 않은 분.
+MAGNUS|Hvordan vet du at det finnes en?|어떻게 있는 줄 알아?
+EMILIE|Det er alltid en.|항상 있잖아.
+MAGNUS|Du har rett.|네 말이 맞아.
+EMILIE|Hva gjør du da?|그럼 어떻게 해?
+MAGNUS|Jeg lar være.|쓰지 않아.
+EMILIE|Det er også å skrive, ikke sant?|그것도 쓰는 거지?
+MAGNUS|Hva mener du?|무슨 뜻이야?
+EMILIE|Å la være. Det er en slags setning.|쓰지 않는 것. 그것도 일종의 문장이잖아.
+MAGNUS|Det er en fin tanke.|좋은 생각이네.
+EMILIE|Jeg har det fra bøkene dine.|아빠 책에서 배웠어.
+MAGNUS|Hvilken?|무슨?
+EMILIE|Alle.|전부.
+#WORDS
+navn (et)|이름|navnet
+beskjed (en)|통보|beskjed
+kondolere|조의를 표하다|kondolerer
+menighetshus (et)|교회 회관|menighetshuset
+ungdomsskole (en)|중학교|ungdomsskole
+rektor (en)|교장|Rektor
+bønn (en)|부탁, 기도|bønn
+tillitsbevis (et)|신뢰의 증표|tillitsbevis
+begravelse (en)|장례식|begravelsen
+anstendig|품위 있는|anstendig
+nærmeste pårørende|가장 가까운 유족|nærmeste pårørende
+mal (en)|양식|mal
+trekke tilbake|철회하다|trekke samtykket tilbake
+#GRAMMAR
+### 1. 조의·위로
+- `Det gjør meg dypt vondt.` (턴 {T:Det gjør meg dypt vondt}) — 가슴이 아픕니다.
+- `Jeg kondolerer.` (턴 {T:Jeg kondolerer}) — 조의를 표합니다.
+
+### 2. 동의와 거절
+- `Jeg vil be dere om å la være å skrive navnet.` (턴 {T:la være å skrive}) — `be om å`: ~해 달라고 부탁하다.
+- `Vi venter så lenge du vil.` — 얼마든지 기다린다.
+
+### 3. 숫자가 아닌 사람
+- `Han er ikke «en av to».` (턴 {T:en av to}) — 통계를 사람으로 되돌리는 표현.
+#EXPR
+Det gjør meg dypt vondt.|가슴이 아픕니다.|조의를 표할 때|dypt vondt
+Jeg kondolerer.|조의를 표합니다.|유족에게|kondolerer
+Du trenger ikke forklare.|설명하지 않으셔도 돼요.|상대의 부담을 덜 때|ikke forklare
+Han skal ikke være et nummer.|그는 숫자가 되면 안 돼요.|이름을 쓰길 바랄 때|et nummer
+Vi venter så lenge du vil.|원하시는 만큼 기다릴게요.|상대의 속도를 존중할 때|så lenge du vil
+Det er ikke vårt å fortelle.|그건 우리가 말할 게 아니에요.|비밀을 지킬 때|ikke vårt å fortelle
+Det var anstendig.|품위 있었어요.|글을 평가할 때|anstendig
+Det setter jeg pris på.|고맙게 생각해요.|정중히 감사할 때|setter jeg pris på
+Og hans navn skal stå alene.|그의 이름이 홀로 서게요.|편집 의도를 말할 때|stå alene
+Å la være er også en setning.|쓰지 않는 것도 하나의 문장이에요.|쓰지 않음의 가치를 말할 때|la være
+Det er alltid en.|항상 있잖아요.|예상을 말할 때|alltid en
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Det gjør meg dypt vondt.`
+2. `Han skal ikke være et nummer.`
+3. `Å la være er også en setning.`
+
+**바꿔 말하기**
+- `be (noen) om å + 부정사` → 3문장.
+- `så lenge + 주어 + vil` → 3문장.
+#NEXT
+6부 6화 「범인」 — 이미 정보기관이 알던 인물이었다. 경찰이 용의자 신원을 공개하고, 마그누스는 토르 아르네와 함께 PST의 과거 감시 기록에 대해 묻는다. 5부의 스트란이 다시 떠오른다.

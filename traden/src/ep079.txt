@@ -1,0 +1,194 @@
+#META
+part: 6부 「Skuddene」
+num: 4
+title: 속보 경쟁 (Kappløpet)
+cast: 인게르(INGER) · 토르 아르네(TOR ARNE) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 베르그(BERG) · 토네(TONE) · 샌더(SANDER) · 에밀리(EMILIE)
+situation: 총격 사흘째. 경쟁 매체가 피해자 한 명의 SNS 사진을 올렸고, 한 방송사는 용의자 신상을 암시하는 보도를 내보냈다. 트래픽은 폭증하고, 소유주 대표 베르그는 «우리도 뭔가 해야 하지 않느냐»고 묻는다. 인게르는 속도 대신 확인을 택하고, 토르 아르네는 반대 입장을 정직하게 펼친다. 마그누스는 «우리가 쓰지 않는 것»이라는 박스를 제안한다.
+goal: ① 속보 경쟁의 윤리 어휘 ② 반대 의견을 존중하며 말하는 어법 ③ `å stå på sitt` 구문 ④ 선을 긋는 간결한 문장
+phon: 오전 회의실, 빠르고 단호한 어조, 후반은 차분
+culture: 노르웨이의 **Vær Varsom-plakaten 4.x**는 사건·사고 보도에서 **fotografier av ofre**와 **identifiserbare opplysninger**에 대한 극도의 배려를 요구한다. 언론사는 **PFU**에 제소될 수 있고, 위반 판정은 **brudd**라고 부른다(턴 {T:brudd}).
+#TURNS
+## 도입 — 아침 회의
+JON ERIK|Konkurrentene har lagt ut et bilde.|경쟁사가 사진을 올렸어요.
+INGER|Av hvem?|누구 거죠?
+JON ERIK|Av en av de døde. Fra Instagram.|사망자 중 한 명의 거예요. 인스타그램에서요.
+INGER|Er det bekreftet at personen er død?|그 사람이 사망했다는 게 확인됐나요?
+JON ERIK|Ikke offisielt.|공식적으로는 아니에요.
+INGER|Så de har lagt ut et bilde av en som ikke er bekreftet død?|그럼 사망이 확인되지 않은 사람의 사진을 올린 거네요?
+JON ERIK|Ja.|네.
+INGER|Har familien blitt kontaktet?|가족에게 연락됐나요?
+JON ERIK|Det vet jeg ikke.|모르겠어요.
+INGER|Og TV?|그리고 TV는요?
+JON ERIK|De viste et grafikkbilde. «Mistenkt kjent av politiet». Uten navn.|그래픽을 보여 줬어요. "경찰이 아는 용의자". 이름은 없이요.
+INGER|Uten navn.|이름 없이요.
+JON ERIK|Men med alder. Og bosted.|하지만 나이와 거주지가 있었어요.
+INGER|Det er nok til å identifisere.|특정하기엔 충분하죠.
+JON ERIK|Det er nok.|충분해요.
+BERG|Inger, har du et minutt?|인게르, 잠깐 시간 돼요?
+INGER|Ole Christian.|올레 크리스티안.
+BERG|Tallene våre er nede.|우리 수치가 떨어졌어요.
+INGER|Hvor mye?|얼마나요?
+BERG|Tretti prosent under konkurrentene.|경쟁사보다 30퍼센트 낮아요.
+INGER|Jeg har ikke bedt om tall.|수치를 요청한 적 없어요.
+BERG|Nei. Men jeg har dem.|네. 하지만 제겐 있어요.
+## 장면 A — 반론
+TOR ARNE|Jeg vil spille djevelens advokat.|악마의 변호인을 해 볼게요.
+INGER|Gjør det.|하세요.
+TOR ARNE|Hvis vi ikke publiserer navn og bilder, taper vi lesere. Og lesere betaler lønningene våre.|이름과 사진을 안 내면 독자를 잃어요. 그리고 독자가 우리 월급을 줘요.
+INGER|Det er et reelt argument.|현실적인 논거네요.
+TOR ARNE|Og hvis offentligheten ikke får vite hvem som døde, hvem skal sørge?|그리고 사람들이 누가 죽었는지 모르면 누가 애도하죠?
+INGER|Familien. Og vennene.|가족과 친구들요.
+TOR ARNE|Og resten av oss?|나머지 우리는요?
+INGER|Etter at familien har fått beskjed. Ikke før.|가족이 통보를 받은 후에요. 그 전엔 안 돼요.
+TOR ARNE|Hva hvis det tar en uke?|일주일 걸리면요?
+INGER|Da tar det en uke.|그럼 일주일 걸리죠.
+TOR ARNE|Konkurrentene tar ikke den uken.|경쟁사는 그 일주일을 기다리지 않아요.
+INGER|Nei.|네.
+TOR ARNE|Og vi mister dem.|그럼 우린 독자를 잃어요.
+INGER|Vi mister noen.|일부를 잃죠.
+TOR ARNE|Du er rolig.|침착하시네요.
+INGER|Jeg har gjort denne regningen før.|전에도 이 계산을 해 봤어요.
+TOR ARNE|Og hva ble resultatet?|결과는요?
+INGER|At de som blir, blir for en grunn.|남는 사람은 이유가 있어서 남는다는 거요.
+TOR ARNE|Det er et fint svar.|좋은 답이네요.
+INGER|Det er ikke noe svar. Det er et valg.|답이 아니에요. 선택이에요.
+TOR ARNE|Jeg er enig.|동의해요.
+INGER|Hvorfor spilte du da djevelens advokat?|그럼 왜 악마의 변호인을 했죠?
+TOR ARNE|Fordi noen må si det høyt.|누군가는 크게 말해야 하니까요.
+INGER|Takk.|고마워요.
+## 장면 B — 선
+TONE|Jeg har lest Vær Varsom, punkt 4.|Vær Varsom 4항을 읽었어요.
+INGER|Og?|그리고요?
+TONE|Bildet de la ut er sannsynligvis et brudd.|그들이 올린 사진은 아마 위반일 거예요.
+INGER|Hvorfor?|왜요?
+TONE|Fordi det ikke er samtykke fra pårørende. Og fordi personen ikke er bekreftet død.|유족의 동의가 없고, 사망이 확인되지 않았으니까요.
+INGER|Vil de bli klaget inn?|그들이 제소될까요?
+TONE|Antakelig. Men det er ikke vår sak.|아마도요. 하지만 우리 일이 아니에요.
+INGER|Nei.|네.
+TONE|TV-grafikken er verre.|TV 그래픽은 더 나빠요.
+INGER|Hvorfor?|왜요?
+TONE|Fordi den peker på en mulig person. Alder og bosted gir et lite miljø.|가능한 한 사람을 가리켜요. 나이와 거주지는 좁은 범위를 가리키니까요.
+INGER|Og hvis det er feil person?|그리고 틀린 사람이면요?
+TONE|Da er det ærekrenkelse.|그럼 명예훼손이에요.
+INGER|Kan vi skrive noe om det?|그걸 쓸 수 있나요?
+TONE|Ikke om dem. Det er konkurrentene våre.|그들에 대해선 안 돼요. 경쟁사잖아요.
+INGER|Vi kan skrive en prinsippartikkel.|원칙 기사를 쓸 수 있죠.
+TONE|Ja. Uten navn.|네. 이름 없이요.
+MAGNUS|Jeg vil skrive en ramme.|박스 기사를 쓰고 싶어요.
+INGER|En ramme?|박스요?
+MAGNUS|«Dette publiserer vi ikke.» Og hvorfor.|"우리가 싣지 않는 것." 그리고 이유요.
+INGER|Gi meg et eksempel.|예를 들어요.
+MAGNUS|«Vi publiserer ikke navn på ofre før familien har fått beskjed.»|"우리는 가족이 통보받기 전에 피해자 이름을 싣지 않는다."
+INGER|Mer.|더요.
+MAGNUS|«Vi publiserer ikke bilder fra sosiale medier uten samtykke.»|"우리는 동의 없이 SNS 사진을 싣지 않는다."
+INGER|Mer.|더요.
+MAGNUS|«Vi publiserer ikke spekulasjoner om gjerningsmannens bakgrunn.»|"우리는 범인의 배경에 대한 추측을 싣지 않는다."
+INGER|Det er modig.|용감하네요.
+MAGNUS|Det er enkelt.|간단해요.
+INGER|Det er begge deler.|둘 다죠.
+MAGNUS|Tre punkter. En ramme. Syv linjer.|세 가지. 박스 하나. 일곱 줄.
+INGER|Gjør det.|하세요.
+BERG|Dette kommer til å koste oss lesere.|이건 우리에게 독자 손실을 줄 거예요.
+INGER|Jeg vet.|알아요.
+BERG|Og hva får vi igjen?|그리고 우리가 얻는 건요?
+INGER|Tillit.|신뢰요.
+BERG|Det er ikke en kroner.|그건 크로네가 아니에요.
+INGER|Nei. Det er mer.|네. 그 이상이에요.
+BERG|Det er mer. Men jeg må forklare det for styret.|그 이상이죠. 하지만 이사회에 설명해야 해요.
+INGER|Jeg skal skrive en melding til styret.|이사회에 보낼 메모를 쓸게요.
+BERG|Takk.|고마워요.
+## 장면 C — 발표
+SANDER|Jeg har noe nytt.|새로운 게 있어요.
+INGER|Hva?|뭐죠?
+SANDER|Konkurrenten har fjernet bildet.|경쟁사가 사진을 내렸어요.
+INGER|Hvorfor?|왜요?
+SANDER|Familien kontaktet dem. De var ikke varslet.|가족이 연락했대요. 통보받지 못했었대요.
+INGER|Står det en unnskyldning?|사과문이 있나요?
+SANDER|Ja. Kort. «Vi beklager.»|네. 짧아요. "죄송합니다."
+INGER|Det er mer enn andre gjør.|다른 곳보다 낫네요.
+SANDER|Ja.|네.
+INGER|Vi nevner det ikke.|우린 언급하지 않아요.
+SANDER|Nei.|네.
+JON ERIK|Jeg har lest om dem som døde. Det er nå bekreftet to.|사망한 사람들에 대해 알아봤어요. 이제 두 명이 확인됐어요.
+INGER|Politiet?|경찰이요?
+JON ERIK|Ja. Klokka elleve.|네. 11시에요.
+INGER|Hvem?|누구요?
+JON ERIK|Navnene er ikke offentlig. Familiene er varslet. Men de vil vente med navn til i morgen.|이름은 공개 안 돼요. 가족은 통보됐어요. 하지만 이름은 내일까지 기다려 달래요.
+INGER|Da venter vi.|그럼 기다려요.
+JON ERIK|Skal jeg skrive «to døde»?|"사망 두 명"이라고 쓸까요?
+INGER|Ja. Og ingenting mer.|네. 그리고 더는 안 돼요.
+JON ERIK|Skal gjøre.|그럴게요.
+TOR ARNE|Jeg tar tilbake det jeg sa.|아까 한 말을 거둘게요.
+INGER|Du sa ingenting du må ta tilbake.|거둘 말은 안 했어요.
+TOR ARNE|Jeg sa at vi mister lesere.|독자를 잃는다고 했죠.
+INGER|Det er sant.|사실이에요.
+TOR ARNE|Men jeg tror vi får noen tilbake.|하지만 돌아오는 사람도 있을 것 같아요.
+INGER|Det håper jeg.|그러길 바라요.
+## 장면 D — 집
+EMILIE|Pappa, hvorfor står det ikke navn i avisa di?|아빠, 신문에 왜 이름이 없어?
+MAGNUS|Fordi familiene ikke vil ha det ennå.|가족들이 아직 원하지 않아서.
+EMILIE|Men alle andre har det.|하지만 다른 곳은 다 있어.
+MAGNUS|Ikke alle.|전부는 아니야.
+EMILIE|Sofie sa at hun leste et navn på nettet. Hun kjente personen.|소피가 온라인에서 이름을 봤대. 아는 사람이었대.
+MAGNUS|Hvordan hadde hun det?|어떻게 지냈어?
+EMILIE|Hun gråt i to timer.|두 시간 울었어.
+MAGNUS|Det er det jeg er redd for.|내가 두려운 게 그거야.
+EMILIE|At folk skal lese om dem de kjenner?|아는 사람 이야기를 읽게 되는 거?
+MAGNUS|At de skal lese det før noen har fortalt dem.|누가 알려 주기 전에 읽게 되는 거.
+EMILIE|Så derfor.|그래서구나.
+MAGNUS|Derfor.|그래서야.
+EMILIE|Jeg er stolt av avisa di.|아빠 신문사가 자랑스러워.
+MAGNUS|Takk.|고마워.
+EMILIE|Og av deg.|그리고 아빠도.
+MAGNUS|Det er det fineste jeg har hørt i dag.|오늘 들은 가장 좋은 말이야.
+EMILIE|Jeg mente det.|진심이야.
+MAGNUS|Det vet jeg.|알아.
+#WORDS
+djevelens advokat|악마의 변호인|djevelens advokat
+reell|현실적인|reelt
+beskjed (en)|통보|beskjed
+ramme (en)|박스 기사|ramme
+prinsippartikkel (en)|원칙 기사|prinsippartikkel
+ærekrenkelse (en)|명예훼손|ærekrenkelse
+identifisere|특정하다|identifisere
+miljø (et)|범위, 환경|miljø
+brudd (et)|위반|brudd
+pårørende|유족|pårørende
+styre (et)|이사회|styret
+unnskyldning (en)|사과|unnskyldning
+fjerne|내리다, 삭제하다|fjernet
+#GRAMMAR
+### 1. 반대 입장 소개
+- `Jeg vil spille djevelens advokat.` (턴 {T:djevelens advokat}) — 일부러 반대편 입장을 말하다.
+- `Fordi noen må si det høyt.` — 누군가는 말해야 한다.
+
+### 2. 선 긋기
+- `Dette publiserer vi ikke.` (턴 {T:Dette publiserer vi ikke}) — 어순 도치(목적어 앞).
+- `Vi publiserer ikke X før Y.` — Y 전에는 X를 싣지 않는다.
+
+### 3. 비교와 가치
+- `Det er ikke noe svar. Det er et valg.` (턴 {T:Det er et valg}) — 가치 선택 표현.
+#EXPR
+Jeg vil spille djevelens advokat.|악마의 변호인을 해 볼게요.|반대 입장을 시험할 때|djevelens advokat
+Noen må si det høyt.|누군가는 크게 말해야 해요.|불편한 논점을 낼 때|si det høyt
+Det er ikke noe svar. Det er et valg.|답이 아니에요. 선택이에요.|가치 판단을 말할 때|et valg
+De som blir, blir for en grunn.|남는 사람은 이유가 있어서 남아요.|독자 신뢰를 말할 때|blir for en grunn
+Dette publiserer vi ikke.|이건 싣지 않아요.|선을 그을 때|publiserer vi ikke
+Det er modig. / Det er enkelt. / Det er begge deler.|용감하죠. / 간단해요. / 둘 다예요.|평가를 주고받을 때|begge deler
+Dette kommer til å koste oss lesere.|독자 손실을 줄 거예요.|결과를 경고할 때|koste oss
+Hva får vi igjen?|우리가 얻는 건 뭐죠?|대가를 따질 때|får vi igjen
+Tillit.|신뢰요.|핵심을 말할 때|Tillit
+Jeg tar tilbake det jeg sa.|아까 한 말을 거둘게요.|입장을 철회할 때|tar tilbake
+Jeg er stolt av avisa di.|아빠 신문사가 자랑스러워요.|인정할 때|stolt av
+Jeg mente det.|진심이에요.|진심을 확인할 때|mente det
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Noen må si det høyt.`
+2. `Det er ikke noe svar. Det er et valg.`
+3. `Dette publiserer vi ikke.`
+
+**바꿔 말하기**
+- `Dette + 동사 + vi ikke.` → 3문장.
+- `Vi publiserer ikke X før Y.` → 3문장.
+#NEXT
+6부 5화 「이름」 — 피해자 가족과 이름 공개 문제. 한 유족이 마그누스에게 연락해 «이름을 써 달라»고 부탁한다. 반대로 다른 유족은 쓰지 말라고 한다. 같은 날, 같은 편집국에서.
