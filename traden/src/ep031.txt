@@ -1,0 +1,211 @@
+#META
+part: 3부 「Systemet」
+num: 1
+title: 의사의 제보 (Legens tips)
+cast: 마그누스(MAGNUS) · 크리스티네 세테르(KRISTINE) · 인게르(INGER) · 샌더(SANDER) · 토네(TONE) · 엠릴리에(EMILIE)
+situation: 「Tråden」 1부가 발행된 지 열흘 뒤. 외상 병동 과장 크리스티네 세테르(44)가 마그누스에게 연락해 온다. 병원 통합 환자 플랫폼 «PasientLinje»가 알레르기 정보를 다른 병동으로 넘길 때 누락한다는 것. 그녀는 이미 내부 보고를 세 번 했다. 마그누스는 카페에서 만나고, 편집국에서 첫 회의를 연다.
+goal: ① 수동태 `bli + p.p.` 와 `-s` 수동 ② `å ha lov til` 대신 쓰는 `kunne`와 `få` ③ 의료 어휘 ④ 숫자·빈도 표현 `hver gang`, `av og til`, `i snitt`
+phon: 의사의 조심스럽고 정확한 말투. 마그누스는 짧게 묻는다. 편집국은 가볍게 시작해 진지해진다
+culture: 노르웨이 의료 정보는 **Helsenorge**, **kjernejournal(핵심 의무기록)** 등으로 흩어져 있어, 병원 간 정보 공유 문제가 반복 보도됐다. 의료진이 **varsling(내부고발)**을 할 땐 **varslingsplikt**와 **taushetsplikt(비밀유지 의무)**가 동시에 걸린다(턴 {T:taushetsplikt}).
+#TURNS
+## 도입 — 전화
+MAGNUS|Magnus Halvorsen.|마그누스 할보르센입니다.
+KRISTINE|God dag. Jeg heter Kristine Sæther. Jeg er overlege ved traumeavdelingen.|안녕하세요. 크리스티네 세테르입니다. 외상 병동 과장이에요.
+MAGNUS|Hva kan jeg hjelpe med?|무엇을 도와드릴까요?
+KRISTINE|Jeg har lest «Tråden». Den første delen.|"Tråden"을 읽었어요. 1부요.
+KRISTINE|Jeg tror jeg har noe av samme type. Men i sykehus.|같은 종류의 이야기가 있는 것 같아요. 병원에서요.
+MAGNUS|Kan du si litt mer?|조금 더 말씀해 주시겠어요?
+KRISTINE|Ikke på telefon. Kan vi møtes?|전화로는 안 돼요. 만날 수 있을까요?
+MAGNUS|Når passer det?|언제가 좋으세요?
+KRISTINE|Etter vakt. I morgen kveld. Klokka åtte.|근무 후요. 내일 저녁 8시요.
+MAGNUS|Hvor?|어디서요?
+KRISTINE|Et kafé ved Majorstuen. Jeg sender adressen. Ikke på mail, på melding.|마요르스투엔의 카페예요. 주소는 메일 말고 문자로 보낼게요.
+MAGNUS|Det er greit.|좋습니다.
+KRISTINE|Og, Magnus. Jeg har ikke fortalt noen at jeg ringer.|그리고 마그누스. 제가 전화한 걸 아무에게도 말하지 않았어요.
+MAGNUS|Da gjør jeg det heller ikke.|그럼 저도 하지 않겠습니다.
+## 장면 A — 카페
+KRISTINE|Takk for at du kom.|와 주셔서 감사해요.
+MAGNUS|Takk for at du ba meg. Vil du ha te?|불러 주셔서 감사해요. 차 드실래요?
+KRISTINE|Kamille. Det er alt jeg orker etter tolv timer.|캐모마일이요. 12시간 일하고 나면 그것밖에 못 마셔요.
+KRISTINE|Jeg begynner fra begynnelsen. Sykehuset fikk et nytt journalsystem for to år siden.|처음부터 말씀드릴게요. 병원은 2년 전에 새 진료기록 시스템을 도입했어요.
+MAGNUS|PasientLinje.|PasientLinje요.
+KRISTINE|Du har lest om det?|읽어 보셨어요?
+MAGNUS|Bare i pressemeldinger. «Ett system, én pasient.»|보도자료에서만요. "하나의 시스템, 한 명의 환자."
+KRISTINE|Det er slagordet. Det virker ikke alltid.|구호죠. 항상 작동하는 건 아니에요.
+MAGNUS|Hva gjør det ikke?|뭐가 안 되나요?
+KRISTINE|Når en pasient flyttes fra akuttmottaket til en annen avdeling, blir ikke alle opplysninger med.|환자가 응급실에서 다른 병동으로 옮겨질 때 모든 정보가 따라가지 않아요.
+MAGNUS|Hvilke opplysninger?|어떤 정보요?
+KRISTINE|Allergier, for eksempel. Eller en medisin pasienten ikke tåler.|알레르기 같은 거요. 아니면 환자가 못 견디는 약이요.
+MAGNUS|Hvor ofte?|얼마나 자주요?
+KRISTINE|Jeg har telt. I snitt to ganger i uka på min avdeling.|제가 세어 봤어요. 우리 병동에서 평균 일주일에 두 번이요.
+MAGNUS|To ganger i uka?|일주일에 두 번이요?
+KRISTINE|Som regel oppdager vi det før noe skjer. Av og til ikke.|대개는 일이 생기기 전에 알아채요. 가끔은 아니고요.
+MAGNUS|Hva skjedde sist gang?|최근엔 어땠어요?
+KRISTINE|En mann på 71 ble innlagt etter fall. Han hadde penicillinallergi. Det sto i den gamle journalen, men ikke i den nye.|71세 남성이 낙상으로 입원했어요. 페니실린 알레르기가 있었는데 옛 기록에는 있고 새 기록에는 없었어요.
+MAGNUS|Og?|그래서요?
+KRISTINE|En sykepleier spurte ham selv. Heldigvis. Han husket det.|간호사가 환자에게 직접 물었어요. 다행히요. 그분이 기억하셨죠.
+MAGNUS|Hadde han ikke husket?|기억 못 했다면요?
+KRISTINE|Da hadde jeg skrevet en annen type rapport.|그랬다면 다른 종류의 보고서를 썼겠죠.
+MAGNUS|Har du meldt fra?|보고하셨나요?
+KRISTINE|Tre ganger. Til avdelingsledelsen, til kvalitetsavdelingen, og til sykehusets IT.|세 번이요. 병동 관리진, 품질 부서, 병원 IT에요.
+MAGNUS|Hva svarte de?|뭐라고 답했어요?
+KRISTINE|Første gang: «Vi tar det med i neste oppdatering.» Andre gang: «Det er under utredning.» Tredje gang kom det ikke noe svar.|첫 번째는 "다음 업데이트에 반영하겠다." 두 번째는 "검토 중이다." 세 번째는 답이 없었어요.
+MAGNUS|Det er mønsteret vi kjenner.|우리가 아는 패턴이네요.
+KRISTINE|Jeg vet. Jeg leste din første artikkel to ganger.|알아요. 당신의 첫 기사를 두 번 읽었어요.
+MAGNUS|Hvorfor kontakter du meg og ikke Legeforeningen?|왜 의사협회가 아니라 저에게 연락하셨어요?
+KRISTINE|Fordi foreningen skriver brev. Du skriver artikler.|협회는 편지를 쓰고, 당신은 기사를 쓰니까요.
+KRISTINE|Og fordi jeg er redd.|그리고 제가 두려워서요.
+MAGNUS|For hva?|뭐가요?
+KRISTINE|At det skjer noe, og at det er min feil at jeg ikke sa det høyt nok.|무슨 일이 생기고, 충분히 크게 말하지 않은 게 제 잘못이 될까 봐요.
+MAGNUS|Du har sagt det tre ganger.|세 번 말씀하셨잖아요.
+KRISTINE|Til de som ikke hører etter.|듣지 않는 사람들에게요.
+## 장면 B — 구체적 자료
+MAGNUS|Hva har du med deg?|가져오신 게 뭐죠?
+KRISTINE|Ikke pasientdata. Det kan jeg ikke ta ut. Men jeg har min egen logg. Dato, avdeling, hva som manglet. Ingen navn.|환자 데이터는 아니에요. 반출할 수 없으니까요. 제 개인 기록이에요. 날짜, 병동, 누락된 항목. 이름은 없어요.
+MAGNUS|Hvor mange rader?|몇 줄이에요?
+KRISTINE|Hundre og seksten. Over fjorten måneder.|116줄이에요. 14개월 동안요.
+KRISTINE|Det er bare min avdeling. Jeg har snakket med to andre overleger som har sett det samme.|우리 병동뿐이에요. 같은 걸 본 다른 과장 두 분과 얘기했어요.
+MAGNUS|Er de villige til å snakke?|그분들도 말해 줄 의향이 있나요?
+KRISTINE|Den ene, kanskje. Den andre er redd for karrieren.|한 분은 아마요. 다른 분은 경력이 걱정돼요.
+MAGNUS|Har du taushetsplikt?|비밀유지 의무가 있죠?
+KRISTINE|Ja. Det er det som er det vanskelige. Jeg kan ikke fortelle noe om pasienter. Men jeg kan fortelle noe om systemet.|네. 그게 어려운 부분이에요. 환자에 대해선 말 못 해요. 하지만 시스템에 대해선 말할 수 있어요.
+MAGNUS|Det er en linje vi skal respektere.|우리가 지켜야 할 선이네요.
+KRISTINE|Hvis dere skriver at pasienter blir feilbehandlet, må dere ha noe annet enn meg.|환자들이 잘못 치료받는다고 쓰려면 저 말고 다른 근거가 필요해요.
+MAGNUS|Vi har tenkt på det. Vi trenger en hendelse som er dokumentert i et offisielt system.|생각했어요. 공식 시스템에 기록된 사건이 필요해요.
+KRISTINE|Avvikssystemet. Alle avvik blir registrert.|이상 사례 시스템이요. 모든 이상은 기록돼요.
+MAGNUS|Kan vi få innsyn?|열람할 수 있나요?
+KRISTINE|Ikke direkte. Men helseforetaket må publisere en årlig oversikt. Der står antallet.|직접은 안 돼요. 하지만 보건 법인은 해마다 요약을 공개해야 해요. 거기에 건수가 나와요.
+MAGNUS|Hvor mange?|몇 건이죠?
+KRISTINE|I fjor 214 meldte avvik «relatert til informasjon». Året før, 62.|작년에 "정보 관련" 이상 보고가 214건이었어요. 그 전해엔 62건이고요.
+MAGNUS|Tre og en halv gang så mange.|3.5배네요.
+KRISTINE|Og året før det, 59.|그 전해엔 59건이고요.
+MAGNUS|Det er en brå endring. Dette skjer samtidig med innføringen.|급격한 변화네요. 도입 시점과 일치해요.
+MAGNUS|Hvem har laget systemet?|누가 이 시스템을 만들었어요?
+KRISTINE|Et konsortium. Jeg vet ikke navnene. Sykehuset sier «leverandøren».|컨소시엄이요. 이름은 몰라요. 병원은 "공급업체"라고만 말해요.
+MAGNUS|Og hvem designet kravene?|그리고 요건은 누가 설계했나요?
+KRISTINE|Det vet jeg ikke. En konsulent, tror jeg. Det var et stort møte. Vi fikk en presentasjon.|모르겠어요. 컨설턴트인 것 같아요. 큰 회의가 있었고 프레젠테이션을 받았어요.
+MAGNUS|Husker du navnet?|이름 기억나세요?
+KRISTINE|Nei. Men jeg husker at han hadde en veldig fin dress.|아니요. 하지만 아주 멋진 양복을 입고 있던 건 기억나요.
+MAGNUS|Det er et spor.|단서네요.
+KRISTINE|Er det?|그런가요?
+MAGNUS|Alt er et spor til det blir et dårlig spor.|모든 게 단서예요, 나쁜 단서가 될 때까지는요.
+KRISTINE|Det var en god setning.|좋은 문장이네요.
+MAGNUS|Den er ikke min. Eller den er delvis min.|제 건 아니에요. 아니, 반쯤은 제 거죠.
+## 장면 C — 편집국
+INGER|Magnus. Hvordan gikk det?|마그누스. 어땠어요?
+MAGNUS|Hun er seriøs. Hun har en logg. Hun har tall fra avvikssystemet. Og hun er redd.|진지한 사람이에요. 기록이 있고 이상 보고 수치도 있어요. 그리고 두려워해요.
+INGER|Hvor redd?|얼마나요?
+MAGNUS|Nok til å ikke bruke telefonen. Ikke nok til å la være.|전화를 안 쓸 만큼은요. 포기할 만큼은 아니고요.
+SANDER|Så hva er saken?|그래서 사건이 뭔가요?
+MAGNUS|Et nytt journalsystem som mister opplysninger. Antall avvik har tredoblet seg siden innføringen.|정보를 놓치는 새 진료기록 시스템. 도입 이후 이상 보고가 세 배가 됐어요.
+SANDER|Det er et tall jeg kan jobbe med.|제가 다룰 수 있는 숫자네요.
+TONE|Hva er risikoen for oss?|우리 쪽 위험은요?
+MAGNUS|At vi påstår noe om pasientsikkerhet uten dokumentasjon. Vi må ha en hendelse.|문서 없이 환자 안전을 주장하는 것요. 사건 하나가 필요해요.
+TONE|Og taushetsplikt?|비밀유지 의무는요?
+MAGNUS|Hun har gitt oss et mønster. Ikke en pasient.|패턴을 줬지 환자를 준 게 아니에요.
+TONE|Bra. Det er den samme linjen som i Voldene-saken.|좋아요. 폴드 사건과 같은 선이네요.
+INGER|Hva vet vi om leverandøren?|공급업체에 대해선 뭘 알죠?
+MAGNUS|Ingenting. Bare at det er et konsortium.|전혀요. 컨소시엄이라는 것만요.
+SANDER|Det kan jeg finne ut.|제가 알아볼 수 있어요.
+MAGNUS|Begynn med kunngjøringen. Tredje parts innkjøp skal være offentlig.|공고부터 보세요. 공공 조달은 공개돼야 해요.
+SANDER|Jeg ser på det i kveld.|오늘 밤 볼게요.
+INGER|Og tidsplanen?|일정은요?
+MAGNUS|Vi går sakte. Jeg vil ikke bli ferdig før jeg har to leger, én hendelse, og ett tall som stemmer.|천천히 가죠. 의사 둘, 사건 하나, 맞아떨어지는 숫자 하나가 생기기 전엔 끝내지 않을 거예요.
+INGER|Det er to uker, minst.|최소 2주네요.
+INGER|Greit. Men jeg vil ha en liten sak på lørdag. Én side.|좋아요. 하지만 토요일엔 짧은 기사 하나 원해요. 한 페이지로요.
+MAGNUS|Om hva?|무엇에 대해서요?
+INGER|Om at vi har begynt å lytte til helsevesenet. Uten å påstå noe. Jeg vil at folk skal skrive til oss.|우리가 의료계의 말을 듣기 시작했다는 거요. 아무것도 주장하지 않고요. 사람들이 우리에게 쓰게 하고 싶어요.
+MAGNUS|Et oppslag med e-postadresse.|이메일 주소가 있는 공고요.
+INGER|Nettopp. Og en sikker kanal.|맞아요. 안전한 채널도요.
+SANDER|Jeg setter opp en kryptert innboks.|암호화된 수신함을 만들게요.
+## 장면 D — 집
+EMILIE|Pappa, kom du sent?|아빠, 늦게 왔어?
+MAGNUS|Litt. Hvorfor er du oppe?|조금. 왜 안 자고 있어?
+EMILIE|Jeg hadde en prøve i morgen. Jeg måtte øve.|내일 시험이 있어서 연습해야 했어.
+MAGNUS|I hva?|무슨 과목?
+EMILIE|Biologi. Det handler om immunforsvaret.|생물. 면역에 대한 거야.
+MAGNUS|Da er du klar til å høre noe.|그럼 들을 준비가 됐네.
+EMILIE|Hva?|뭔데?
+MAGNUS|Jeg møtte en lege i dag. Hun fortalte at systemet på sykehuset noen ganger glemmer at en pasient har allergi.|오늘 의사를 만났어. 병원 시스템이 가끔 환자의 알레르기를 잊어버린대.
+EMILIE|Glemmer?|잊는다고?
+MAGNUS|Den flytter ikke informasjonen fra ett sted til et annet.|정보를 한 곳에서 다른 곳으로 옮기지 않는 거야.
+EMILIE|Men det er jo det som er poenget med et system.|그게 시스템의 존재 이유잖아.
+MAGNUS|Ja. Det er nettopp det.|응. 바로 그거야.
+EMILIE|Hva skjer hvis ingen merker det?|아무도 눈치 못 채면 어떻게 돼?
+MAGNUS|Da er det noen som får noe de ikke tåler.|그럼 누군가 견딜 수 없는 걸 받게 되겠지.
+EMILIE|Det er skummelt.|무섭다.
+MAGNUS|Ja. Derfor skriver vi om det.|응. 그래서 쓰는 거야.
+EMILIE|Skriver du nå?|지금 쓰는 거야?
+MAGNUS|Ikke ennå. Jeg samler.|아직. 모으는 중이야.
+EMILIE|Det er det du alltid sier.|항상 하는 말이네.
+MAGNUS|Fordi det alltid stemmer.|항상 맞으니까.
+EMILIE|Pappa? Du lyder trøtt. Men også litt glad.|아빠? 피곤해 보이는데 조금 기쁘기도 한 것 같아.
+MAGNUS|Jeg tror jeg er begge deler.|둘 다인 것 같아.
+EMILIE|Da går jeg og legger meg. God natt.|그럼 자러 갈게. 잘 자.
+MAGNUS|God natt, vennen. Lykke til med immunforsvaret.|잘 자, 우리 딸. 면역 시험 잘 봐.
+#WORDS
+overlege (en)|과장 의사|overlege
+traumeavdeling (en)|외상 병동|traumeavdelingen
+journalsystem (et)|진료기록 시스템|journalsystem
+akuttmottak (et)|응급실|akuttmottaket
+opplysning (en)|정보|opplysninger
+tåle|견디다|tåler
+innlagt|입원한|innlagt
+sykepleier (en)|간호사|sykepleier
+avvik (et)|이상 사례, 편차|avvik
+helseforetak (et)|보건 법인|helseforetaket
+innføring (en)|도입|innføringen
+konsortium (et)|컨소시엄|konsortium
+leverandør (en)|공급업체|leverandøren
+dress (en)|양복|dress
+taushetsplikt (en)|비밀유지 의무|taushetsplikt
+pasientsikkerhet (en)|환자 안전|pasientsikkerhet
+kryptert|암호화된|kryptert
+immunforsvar (et)|면역 체계|immunforsvaret
+#GRAMMAR
+### 1. 수동태
+- `bli + 과거분사`: `Alle avvik blir registrert.` (턴 {T:Alle avvik blir registrert}) — 모든 이상이 기록된다.
+- `-s` 수동: `Det sies at …`, `Det finnes`. 문어체에 많다.
+- 행위자는 `av`: `Systemet er laget av et konsortium.`
+
+### 2. `kunne` / `få` 허가·가능
+- `Kan vi få innsyn?` (턴 {T:Kan vi få innsyn}) — 열람 허가를 요청할 때.
+- `Jeg kan ikke ta ut` — 능력·허락 둘 다 가능.
+
+### 3. 빈도 표현
+| 표현 | 뜻 |
+|---|---|
+| **hver gang** | 매번 |
+| **av og til** | 가끔 |
+| **i snitt** | 평균적으로 (턴 {T:I snitt to ganger i uka}) |
+| **som regel** | 대개 |
+- `to ganger i uka` — 일주일에 두 번.
+
+### 4. 배수 표현
+- `tre og en halv gang så mange` — 3.5배.
+- `tredoblet` — 세 배가 되다 (턴 {T:tredoblet seg}).
+- `dobbelt så mange` — 두 배.
+#EXPR
+Et system, én pasient.|하나의 시스템, 한 명의 환자.|슬로건을 인용할 때|én pasient
+Det virker ikke alltid.|항상 작동하는 건 아니에요.|제도 결함을 완곡히 말할 때|virker ikke alltid
+Det er under utredning.|검토 중입니다.|관료의 답변을 흉내 낼 때|under utredning
+Vi tar det med i neste oppdatering.|다음 업데이트에 반영하겠습니다.|미루는 답변일 때|neste oppdatering
+Foreningen skriver brev. Du skriver artikler.|협회는 편지를 쓰고 당신은 기사를 씁니다.|기자를 찾아온 이유를 말할 때|skriver artikler
+Ikke pasientdata. Et mønster.|환자 데이터가 아니라 패턴.|비밀유지 선을 지킬 때|et mønster
+Det er et spor.|단서예요.|작은 실마리를 평가할 때|et spor
+Alt er et spor til det blir et dårlig spor.|모든 게 단서예요, 나쁜 단서가 될 때까지는.|취재 조언을 줄 때|dårlig spor
+Nok til å ikke bruke telefonen.|전화를 안 쓸 만큼은.|두려움의 정도를 표현할 때|Nok til å
+Vi går sakte.|천천히 가요.|신중함을 말할 때|Vi går sakte
+Jeg samler.|모으는 중이에요.|아직 쓰지 않을 때|Jeg samler
+Trøtt, men også litt glad.|피곤하지만 약간 기쁘기도 해요.|복합적 감정을 말할 때|litt glad
+#PRACTICE
+**섀도잉 연습 (큰 소리로 3회)**
+1. `Alt er et spor til det blir et dårlig spor.`
+2. `Jeg har ikke pasientdata. Jeg har et mønster.`
+3. `Foreningen skriver brev. Du skriver artikler.`
+
+**바꿔 말하기**
+- `bli + 과거분사` → 3문장.
+- `i snitt / av og til / som regel` → 각 1문장.
+#NEXT
+3부 2화 「계약 규모」 — 샌더가 공공 조달 데이터베이스에서 PasientLinje 계약을 찾아낸다. 공고된 금액과 실제 지급된 금액이 어긋난다. 마그누스와 조달 서류를 한 줄씩 대조하며 숫자가 어떻게 커졌는지 추적한다.
