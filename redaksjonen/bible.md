@@ -77,3 +77,18 @@ Ingrid는 시즌 사이에 Skolegata의 Unni 집 방으로 이사함(월 6,000 k
 일상: 1 hurtigbåt 터미널 길 안내, 2 식당 예약, 3 fastlege 진료 예약, 4 택배 픽업, 5 이웃 소음 항의·dugnad, 6 이삿짐 업체 견적(Tor의 이사 또는 Ingrid의 남은 짐), 7 변호사 상담 예약, 8 집 보러 가기·입찰 라운드, 9 legevakt 대기실, 10 카페 약속 조정, 11 주택 대출 상담(egenkapital), 12 숲길 산책.
 
 화자 표기는 대문자(`**INGRID**`, `**RUNE**`, `**BJØRN**`). 파일을 sed/awk로 일괄 치환하지 말 것(UTF-8 손상 사례).
+
+## 시즌 3 연속성 (Debatten · 코뮌 선거 · B2, `s3/epNN.md`, `@season 3`, `# S3E01 · …`)
+시즌 2 이후 늦여름. 선거일은 9월 둘째 주 월요일(연도·실제 날짜 언급 금지). 시간 순서: 1~3화 8월 초중순, 4~9화 8월 말, 10화 9월 초, 11화 선거 전날, 12화 선거일 밤.
+**선거 구조**: kommunestyre 35석(과반 18), 비례 명부, ordfører는 선거 뒤 10월에 의회가 선출(직접선거 아님).
+**명부**: 현직 ordfører Torill Myhre(58)=«regjeringspartiet» 지역 지부. Håkon Berge(44)=«opposisjonen» 지역 지부(ordførerkandidat). Vegard Ness(46)=Kystlista(풍력·개발 반대, «folk som bor her først»). 그 밖의 소형 명부 두 개(이름 없이 «de små listene»). 실존 정당명·강령 금지.
+**현 의석**: Torill 쪽 15, Håkon 쪽 12, Kystlista 없음(이번이 첫 출마), 소형 8.
+**여론조사(10화, 800명, 오차 ±3,5 %포인트)**: Torill 34 %, Håkon 36 %, Kystlista 14 %, 소형 16 %. 직전 조사 Torill 38, Håkon 31, Kystlista 15, 소형 16. 그 사이 «opposisjonen»이 중앙당 대표 교체.
+**개표(12화)**: 초반(사전투표분) Torill 앞섬 → 최종 Torill 33,1 % 12석 / Håkon 35,4 % 13석 / Kystlista 14,8 % 5석 / 소형 16,7 % 3석+2석. 누구도 과반 없음, ordfører 미정.
+**방송 토론**: 1화 규칙 협의(발언 시간 90초, 반박 30초, 국정 사안은 Kvalvik에 영향 있을 때만) · 7화 Torill 대 Håkon 일대일(진행 Jan-Erik+Ingrid) · 8화 세 후보(Vegard 포함). 4화에서 Kystlista 초청 결정: 일대일은 안 되고 3자 토론에 조건부(같은 규칙, 집단 비하 금지) 참여.
+**쟁점**: Fjellhamn — Havbris Energi AS의 부유식 해상풍력, 부유식 데이터센터 실증, 해저 전력 케이블 접속점. 회사 주장 일자리 120개(상시직은 약 40개, 검증 대상). 국정: 소수 정부의 추경·본예산 협상. 전기차 부가세 면제 상한이 50만 → 30만 크로네로 낮아짐(허구). Fellesfondet 사상 최대 수익, 비석유 성장률 전망 하향(1,8 → 1,1 %, 허구). 전쟁 피해국 지원 확대 vs 지방 의료 예산(분만실은 1년 유예 중, 검토 보고서는 가을 예정).
+**인물 태도**: Jan-Erik은 Håkon과 어린 시절 친구라 6화에서 편을 드는 듯한 행동 → Knut 제동. Ingrid는 7·8화 공동 진행, 12화 개표 현장 연결. 9화 Vegard가 방송에서 hytte 주인·tilflyttere를 깎아내리는 발언: **대사에 직접 옮기지 말고** 지문·간접 요약(«Han sier i praksis at …»)만, Ingrid/Wenche가 선을 긋고 사실로 반박. Vegard의 거친 말은 비하어 없이.
+Nordhav 보도(S2)는 지난봄에 나갔고 여기서는 스치듯 언급만. Ingrid는 Unni 집에 계속 거주(고양이 Sjefen).
+일상: 1 슈퍼 계산대(멤버 포인트), 2 카페 점심, 3 택시 승차·전기차 구입 상담, 4 고객센터 전화, 5 서점, 6 헬스장 등록(binding), 7 innflyttingsfest, 8 우체국 소포, 9 미용실, 10 공동 세탁실, 11 약국, 12 밤 택시·피자.
+
+화자 표기는 대문자. sed/awk 일괄 치환 금지.
