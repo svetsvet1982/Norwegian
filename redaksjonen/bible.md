@@ -60,3 +60,20 @@ Radio Fyrlykt, FM 94,2, Stiftelsen Fyrlykt 소유. Kvalvik(인구 약 3만 5천)
 - 12화: 방송. 이사회가 결정을 1년 유예(utsatt, ikke avlyst). 금요일 Havnekafeen.
 - 일상 연속: Ingrid는 임시 hybel(집주인 Arne)에 살며 2화에 새 방 구하는 문자, 4화 visning, 8화 온수 고장 신고. matpakke, pant, fredagskake.
 - 말투 전환: 1화 끝에 Knut과 Ingrid가 한국어 번역상 반말로.
+
+## 시즌 2 연속성 (Kildene · 취재원 · B1→B2, `s2/epNN.md`, `@season 2`, `# S2E01 · …`)
+시즌 1 결과: 분만실 폐쇄는 1년 유예(utsatt, ikke avlyst). 시즌 2는 몇 주 뒤 늦겨울~봄.
+Ingrid는 시즌 사이에 Skolegata의 Unni 집 방으로 이사함(월 6,000 kr + 전기, 고양이 Sjefen, 주택협동조합 borettslag). 말투는 Knut과 반말.
+
+**사건(전부 허구)**: Nordhav Laks AS(대표 Trond Mathisen, 홍보 책임자 Silje Aune)의 양식장 어류 탈출 축소 신고와 약품 사용 기록 누락.
+- 제보자: Rune Kolstad(45, 어류보건 기술자, 아내와 아이 둘). 신원 보호가 조건. 방송·문서에서 실명 금지. 팀 안에서 실명을 아는 사람: Ingrid, Knut (Nora는 3화부터). 팀은 평소 «kilden»이라 부름.
+- 양식장: Hamnevik 앞바다의 Skarvholmen 양식장. 지난해 10월 14일 폭풍 뒤 탈출. 회사 신고 800마리, 내부 기록 약 11,000마리.
+- 약품: 이(lus) 치료제 처리 3회(9/3, 9/21, 10/12) 중 10/12 건이 기록에 없음. 폭풍 10/14, 손상 발견 10/15 07:00, Havsula 14일 23:40~15일 05:15. 문서 3종: 탈출 내부 보고서, 처리 기록표, 현장 책임자 e-post. Rune이 2화에서 일부, 4화 전에 전부 전달.
+- 선박 기록(8화): 작업선 «Havsula»의 10월 14~15일 항해 기록이 내부 보고서 시각과 일치. 동맹 본부 특파원 Henrik Tangen(38)이 불량 회선으로 북방 해역 하이브리드·사보타주 경고 속보를 전함. 그 경고와 양식장 선박은 연결 근거 없음(사실/추정 구분).
+- 5화: Silje Aune 판에 박힌 답변(«Vi følger alle gjeldende rutiner»). 6화: 익명 전화, Bjørn의 신중론(Nordhav는 광고주는 아니지만 재단 후원 기업의 거래처). 7화: Nordhav 측이 취재원 공개 요구(서면), 변호사 Marit Tveit(57)와 kildevern 대응, 정중한 거절.
+- 9화: Rune의 설명에 빈틈 — 처리 날짜 하나가 틀림, 그리고 Rune이 승진에서 밀린 적이 있음을 말하지 않았음. 10화: 합의 회의, 결론 «문서로 확인되는 것만, 다음 주 방송». 
+- 11화: 상대 변호사(advokat Lunde) 경고 서한, 격식체 답장. 방송은 11화 시점 아직 전. 12화: Rune이 철회하려 함 → 설득·공감, 문서만으로 가는 방안. 결말: 보도는 방송되고(12화 끝 장면에서 예고/송출) Rune의 인용은 빼며 신원 유지. Mathisen의 소송은 시즌 6 몫(여기서는 암시만).
+- 약품 기록·탈출에 대해 확인 안 된 것은 단정하지 않음. 법 조항 번호 금지.
+일상: 1 hurtigbåt 터미널 길 안내, 2 식당 예약, 3 fastlege 진료 예약, 4 택배 픽업, 5 이웃 소음 항의·dugnad, 6 이삿짐 업체 견적(Tor의 이사 또는 Ingrid의 남은 짐), 7 변호사 상담 예약, 8 집 보러 가기·입찰 라운드, 9 legevakt 대기실, 10 카페 약속 조정, 11 주택 대출 상담(egenkapital), 12 숲길 산책.
+
+화자 표기는 대문자(`**INGRID**`, `**RUNE**`, `**BJØRN**`). 파일을 sed/awk로 일괄 치환하지 말 것(UTF-8 손상 사례).
