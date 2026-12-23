@@ -123,3 +123,17 @@ Nordhav의 소송은 아직 제기되지 않음(S6). Ingrid는 Unni 집 거주, 
 일상: 1 출근길 카페, 2 임대 계약 갱신, 3 레스토랑, 4 가구 매장, 5 세금 환급 신청, 6 투표소 견학, 7 온라인 중고 거래, 8 병원 진료, 9 이웃 dugnad, 10 카페, 11 이사 상담, 12 파티·응원.
 
 화자 표기는 대문자. sed/awk 일괄 치환 금지. 날짜·시각·금액·인원 등 뒤 화에 영향을 주는 수치는 위 설정을 그대로 사용.
+
+## 시즌 6 연속성 (Rettssaken · 재판 · C1, `s6/epNN.md`, `@season 6`, `# S6E01 · …`)
+S5 다음(여름~다음 해 1월, 연도 언급 금지). 1~2화 8월(그 전에 조정위원회 forliksråd 불성립) · 3~5화 9~10월 · 6~8화 11월(공판) · 9화 12월 초(시상 주간) · 10화 12월 중순(판결) · 11화 12월 말 · 12화 1월 말.
+**원고**: Nordhav Laks AS / 대표 Trond Mathisen(52). 원고 변호사 advokat Lunde. **피고**: Radio Fyrlykt(재단), redaktør Knut Bakken. 피고 변호사 advokat Marit Tveit. Nordvest가 49 % 보유하지만 편집 독립 조항에 따라 소송 대응은 redaktør가 결정. Henrik은 Radio Lyngvik과 분담(60 %).
+**문제 삼은 방송**(S2E12, 지지난 봄 3월 아침, `s2/ep12.md` 참조): ① «Et internt dokument fra Nordhav Laks nevner rundt elleve tusen rømte fisk etter en storm i oktober.» ② «Ifølge dokumentene finnes en behandling mot lus i oktober ikke i behandlingsjournalen.» ③ 방송 전체가 회사가 일부러 숨겼다는 인상을 준다는 주장. 회사 신고는 800마리, 회사는 «foreløpig anslag»이라고만 답했고 처리 기록 질문에는 답하지 않음. 요구: 해당 발언의 무효 선언, 배상 50만 크로네, 소송비용.
+**법정**: tingretten, 전문 판사 1명(«retten», 이름 언급 최소, 여성 dommer) + meddommere 2명. 법정에서는 du를 쓰지 않음(retten, vitnet, motparten, «Jeg vil gjerne få spørre…»). 법 조항 번호 금지.
+**증거**: 내부 보고서(10/16, 손상 발견 10/15 07:00, 약 11 000), 처리 기록표(9/3·9/21만, 10/12 없음), 현장 책임자 e-post, Havsula 운항 기록(10/14 23:40 출항, 10/15 05:15 입항), 서면 반론 요청과 회사 답변, 취재 노트, Ingrid의 원본 폴더 «A».
+**Rune Kolstad**: 4화에서 증언을 고민, 5화 이후 스스로 결정해 증언(그는 이미 회사를 떠나 다른 지역 양식 컨설팅 회사에서 일함). 7화 Ingrid가 증인석에서 취재원 질문에 답변을 거부(kildevern), 그 뒤 Rune이 스스로 요청해 비공개(lukkede dører)로 증언. 방송·기사에서는 끝까지 실명 금지. 처리 날짜 착오(10/2→10/12)는 반대신문에서 다뤄지고 문서로 정정.
+**판결**(10화): 세 청구 모두 frifinnes(방송국 승소). 이유: 문서에 근거해 조심스럽게 표현했고, 반론 기회를 줬고, 모르는 것을 모른다고 말했음. Nordhav는 방송국 소송비용 38만 크로네 부담. 항소 기한 1개월 — 12화 시점에 항소 없이 지나 확정.
+**9화**: 허구 평화상 «Fyrfredsprisen», 수상자·위원 전부 허구(이름 없이 «prisvinneren», «komiteen» 정도), 선정 위원회 중립성 논란을 양쪽 의견으로, 여러 나라 기자에게 쉬운 노르웨이어로 되묻기. 특정 국가·민족 언급 금지.
+**11화**: 판결 후 Ingrid에게 온라인 위협(폭력 묘사·비하어 없이 «협박 메시지»로만 요약), 경찰 신고, 동료 저녁. **12화**: Ingrid가 처음으로 아침 메인 진행, 마지막 장면은 S1E01 버스 장면과 호응(같은 노선 버스, 비슷한 질문 «går denne bussen til torget?»를 이번엔 새로 온 승객이 Ingrid에게 함). S1E01 `s1/ep01.md`의 첫 장면을 읽고 맞출 것.
+일상: 1 우편함 앞 이웃, 2 식당 점심, 3 도서관 복사, 4 카페, 5 택시, 6 법원 구내식당, 7 버스, 8 약국, 9 기차표·부모님 전화, 10 카페, 11 경찰서 접수·동료 저녁, 12 새벽 출근길 버스.
+
+화자 표기는 대문자. sed/awk 일괄 치환 금지. 수치·날짜는 위 설정을 그대로 사용.
