@@ -22,7 +22,7 @@ MAGNUS|En kjede. Fra et brev til et barn.|사슬이요. 서신 한 통에서 아
 EMILIE|Kan jeg se?|봐도 돼요?
 MAGNUS|Ja. Men du får ikke ta bilde, og du må ikke si til noen.|그래. 하지만 사진은 안 되고, 누구한테도 말하면 안 돼.
 ## 장면 A — 화이트보드
-SANDER|Vi starter med et brev fra direktoratet. Tilbakekreving.|직업 사무소 서신부터 시작해요. 환수.
+SANDER|Vi starter med et brev fra direktoratet. Tilbakekreving.|청에서 온 서신부터 시작해요. 환수.
 MAGNUS|Under det en pil. «Ytelsen stoppes.»|그 아래 화살표. "급여 중단."
 MAGNUS|Pengene man får fra staten hvis man ikke kan jobbe. Eller er gammel. Eller syk.|일할 수 없거나 늙었거나 아플 때 국가에서 받는 돈이야.
 EMILIE|Og hvis de stopper?|그걸 끊으면?
@@ -112,7 +112,7 @@ MAGNUS|Nei. Det er derfor jeg er her.|아니요. 그래서 제가 여기 있는 
 EMILIE|Pappa, du var borte i fire timer.|아빠, 네 시간이나 안 계셨어.
 MAGNUS|Beklager. Det tok lengre tid enn jeg trodde.|미안해. 생각보다 오래 걸렸어.
 EMILIE|Jeg tenkte på noe. Du sa at ingen har hørt hverandre. Hvem skulle ha snakket sammen?|생각해 봤어. 아빠가 서로 듣지 못했다고 했잖아. 누가 서로 이야기했어야 해?
-MAGNUS|Direktoratet og barnevernet.|직업 사무소와 아동보호서비스.
+MAGNUS|Direktoratet og barnevernet.|청과 아동보호서비스.
 EMILIE|Hvorfor gjorde de ikke det?|왜 안 했어?
 MAGNUS|Fordi ingen hadde fått i oppgave å gjøre det.|아무도 그 일을 맡지 않았기 때문이야.
 EMILIE|Jeg skal være lege. Eller jurist. Så kan jeg ordne slikt.|나는 의사나 변호사가 될래. 그러면 이런 걸 고칠 수 있어.

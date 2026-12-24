@@ -3,7 +3,7 @@ part: 10부 「Granskingen」
 num: 5
 title: 증언 (Forklaringen)
 cast: 샌더(SANDER) · 변호사 비르기트(BIRGIT, 형사 변호인) · 수사관 비에른(BJØRN) · 마그누스(MAGNUS) · 올레아(OLEA, 샌더의 누나)
-situation: 하운로지스티크(Havnelogistikk)가 «시몬 룬데»의 위조 이력서를 고발해 샌더가 경찰 조사를 받는다. 변호인과 사전 상담을 한 뒤 샌더는 경위를 솔직히 진술한다. 수사관은 «왜 이 방법이었나»를 묻고, 샌더는 책임을 피하지 않는다. 밤에 누나 올레아가 전화한다.
+situation: 하운로지스틱(Havnelogistikk)가 «시몬 룬데»의 위조 이력서를 고발해 샌더가 경찰 조사를 받는다. 변호인과 사전 상담을 한 뒤 샌더는 경위를 솔직히 진술한다. 수사관은 «왜 이 방법이었나»를 묻고, 샌더는 책임을 피하지 않는다. 밤에 누나 올레아가 전화한다.
 goal: ① 법적 절차 어휘 ② 진술하는 표현 ③ 조건과 가능성 ④ 책임·결과 말하기
 phon: 차분한 진술 어조
 culture: 노르웨이에서 용의자는 **진술을 거부할 권리**가 있다. 그러나 언론은 «공익을 위한 취재»라도 문서위조는 별개로 처벌될 수 있다(턴 {T:forklare deg}).
@@ -38,7 +38,7 @@ SANDER|Sander Moe.|샌더 모에입니다.
 BJØRN|Har du brukt et annet navn?|다른 이름을 쓴 적이 있습니까?
 SANDER|Ja. Simen Lunde.|네. 시몬 룬데요.
 BJØRN|Når?|언제요?
-SANDER|Da jeg søkte jobb hos Havnelogistikk. I februar.|하운로지스티크에 지원할 때요. 2월에요.
+SANDER|Da jeg søkte jobb hos Havnelogistikk. I februar.|하운로지스틱에 지원할 때요. 2월에요.
 BJØRN|Du leverte en CV.|이력서를 제출했죠.
 SANDER|Ja.|네.
 BJØRN|Var den sann?|사실이었습니까?
@@ -64,7 +64,7 @@ SANDER|Redaktøren godkjente. Jeg meldte meg.|편집국장이 승인했고, 제�
 SANDER|Jeg vet. Jeg sier det som det er.|알아요. 있는 대로 말하는 거예요.
 BIRGIT|Min klient forklarer seg fritt og uten press.|제 의뢰인은 자유롭게, 압박 없이 진술합니다.
 ## 장면 B — 질문
-BJØRN|Hva gjorde du hos Havnelogistikk?|하운로지스티크에서 뭘 했습니까?
+BJØRN|Hva gjorde du hos Havnelogistikk?|하운로지스틱에서 뭘 했습니까?
 SANDER|Jeg jobbet som lagermedarbeider. Natt.|창고 직원으로 일했어요. 야간에요.
 BJØRN|Hvor lenge?|얼마나요?
 SANDER|Åtte uker.|팔 주요.

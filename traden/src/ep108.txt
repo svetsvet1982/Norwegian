@@ -62,7 +62,7 @@ ELLE RISTEN|Mange ganger.|여러 번요.
 MAGNUS|Hva stoppet deg?|뭐가 막았죠?
 ELLE RISTEN|Ante.|안테요.
 MAGNUS|Han vi møtte.|우리가 만난 그분요.
-ELLE RISTEN|Han ringte meg for to år siden. Etter en dårlig dag.|2년 전에 나쁜 날 전화했어요.
+ELLE RISTEN|Han ringte meg for to år siden. Etter en dårlig dag.|2년 전에 전화했어요. 힘든 하루를 보낸 뒤였죠.
 MAGNUS|Hva sa han?|뭐라고 했죠?
 ELLE RISTEN|«Du kan ikke gi opp. Det er ikke opp til deg.»|"포기하면 안 돼요. 그건 당신 마음대로 할 수 없어요."
 MAGNUS|Det er sterkt.|강한 말이네요.

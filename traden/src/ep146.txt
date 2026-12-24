@@ -139,7 +139,7 @@ MAGNUS|Ja.|네.
 BJARNE|Vi ses.|또 봅시다.
 MAGNUS|Ja. Vi ses.|네. 또 봐요.
 MAGNUS|(i telefonen) Inger. Bjarne er her.|(전화로) 인게르. 비야르네가 여기 있어요.
-INGER|Fra Havnelogistikk?|하운로지스티크의요?
+INGER|Fra Havnelogistikk?|하운로지스틱의요?
 MAGNUS|I vest. Fra «ekstern sikkerhet».|조끼 차림으로요. «외부 보안» 소속이에요.
 INGER|Hvem leier ham inn?|누가 고용했죠?
 MAGNUS|Jeg tipper det samme firma.|같은 회사일 거예요.

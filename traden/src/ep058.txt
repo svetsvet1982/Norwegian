@@ -3,7 +3,7 @@ part: 4부 「Strømmen」
 num: 13
 title: 압박 (Press)
 cast: 마그누스(MAGNUS) · 인게르(INGER) · 올레 크리스티안 베르그(BERG) · 시그룬 하우글란(SIGRUN) · 토네(TONE) · 욘 에릭(JON ERIK) · 에밀리에(EMILIE)
-situation: 부분 보도가 나간 다음 날 아침. 틴드빅 시장 시그룬이 항의 전화를 걸고, 노르뤼스 크라프트가 "명예훼손 검토"를 통보하며, 위그 변호사가 2차 서한을 보낸다. 소유주 대표 베르그가 인게르를 불러 "뭔가 줄 수 있느냐"고 묻는다. 인게르는 거부하지만 마그누스는 보복성 압력이 어디서 오는지를 더듬는다.
+situation: 부분 보도가 나간 다음 날 아침. 틴드빅 시장 시그룬이 항의 전화를 걸고, 노르들뤼스 크라프트가 "명예훼손 검토"를 통보하며, 위그 변호사가 2차 서한을 보낸다. 소유주 대표 베르그가 인게르를 불러 "뭔가 줄 수 있느냐"고 묻는다. 인게르는 거부하지만 마그누스는 보복성 압력이 어디서 오는지를 더듬는다.
 goal: ① 항의/위협 어법 ② `å ta avstand fra` 등 거리두기 표현 ③ 법적 위협 어휘 ④ 지도자 앞의 버티기 화법
 phon: 전화벨과 메일 알림이 겹치는 아침, 인게르는 침착하게 낮게 말한다
 culture: **injuriesøksmål**(명예훼손 소송)과 **SLAPP**은 노르웨이에서도 논의된다. 언론사는 **redaktørplakaten**으로 편집권 독립을 보장받는다(턴 {T:Redaktørplakaten}).
@@ -11,8 +11,8 @@ culture: **injuriesøksmål**(명예훼손 소송)과 **SLAPP**은 노르웨이�
 ## 도입 — 아침
 JON ERIK|Det har kommet tolv e-poster siden klokka seks.|6시 이후 이메일이 열두 통 왔어요.
 INGER|Fra hvem?|누구한테서요?
-JON ERIK|Fem lesere. Tre som er sinte. Én fra Nordlys Kraft. Én fra Wiig. To fra kommunikasjonssjefer.|독자 다섯. 화난 사람 셋. 노르뤼스 크라프트 하나. 위그 하나. 홍보 책임자 둘이요.
-INGER|Les Nordlys først.|노르뤼스부터 읽어요.
+JON ERIK|Fem lesere. Tre som er sinte. Én fra Nordlys Kraft. Én fra Wiig. To fra kommunikasjonssjefer.|독자 다섯. 화난 사람 셋. 노르들뤼스 크라프트 하나. 위그 하나. 홍보 책임자 둘이요.
+INGER|Les Nordlys først.|노르들뤼스부터 읽어요.
 JON ERIK|«Vi ser alvorlig på påstandene og vurderer rettslige skritt.»|"우리는 주장들을 심각하게 보고 있으며 법적 조치를 검토 중입니다."
 INGER|Vurderer.|검토 중이래요.
 INGER|Så lenge de vurderer, har de ikke stevnet.|검토하는 동안엔 소송을 안 건 거예요.

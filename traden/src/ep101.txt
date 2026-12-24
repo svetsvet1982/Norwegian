@@ -105,7 +105,7 @@ MAGNUS|Den er gammel. Og den stemmer fortsatt.|오래됐어요. 그런데 여전
 LARS|Det er den triste delen.|그게 슬픈 부분이죠.
 MAGNUS|Hvor mange døde sist år?|작년에 몇 명이 죽었죠?
 LARS|Over to hundre. Bare i Oslo-området.|2백 명이 넘어요. 오슬로 지역에서만요.
-MAGNUS|Og vi har ikke ropt høyere?|그런데 우리는 더 크게 외치지 않았군요.
+MAGNUS|Og vi har ikke ropt høyere?|그런데 우리는 더 크게 외치지 않았나요?
 LARS|Dere har ropt. Men det er vanskelig å høre når det ikke er ens egne.|외치셨죠. 하지만 자기 일이 아니면 듣기 어려워요.
 MAGNUS|Det er riktig.|맞아요.
 LARS|Nå er det din.|이제는 당신 일이죠.

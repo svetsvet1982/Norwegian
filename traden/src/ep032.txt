@@ -75,7 +75,7 @@ JON ERIK|Nei. Men det er begynnelsen.|네. 하지만 시작이에요.
 TONE|Vær forsiktig med ordene. «Arkitektur og faglig styring» kan være et legitimt arbeid.|표현에 조심하세요. "아키텍처와 전문 관리"는 정당한 업무일 수도 있어요.
 MAGNUS|Det er det. Men tolv prosent er mye.|그렇죠. 하지만 12%는 많아요.
 TONE|Mye er ikke ulovlig.|많다고 불법은 아니에요.
-MAGNUS|Nei. Vi skriver «mye». Vi skriver ikke «ulovlig».|네. "많다"고 쓰지, "불법"이라고는 안 써요.
+MAGNUS|Nei. Vi skriver «mye». Vi skriver ikke «ulovlig».|맞아요. "많다"고 쓰지, "불법"이라고는 안 써요.
 ## 장면 C2 — 크리스티네의 전화
 KRISTINE|Hei, det er Kristine. Kan du snakke?|안녕하세요, 크리스티네예요. 통화 가능해요?
 MAGNUS|Ja. Vent litt, jeg går ut på gangen.|네. 잠깐만요, 복도로 나갈게요.

@@ -108,7 +108,7 @@ MAGNUS|At han kjente igjen Sander. At han ikke har sagt det til noen.|샌더를 
 MAGNUS|Jeg tror det. Men han kan ombestemme seg.|믿어요. 하지만 마음을 바꿀 수 있어요.
 MAGNUS|Han sa: «Følg beslutningen, ikke strømmen.» Mars. Et rom uten protokoll.|"결정을 따라가요, 전기가 아니라." 3월. 회의록 없는 방이래요.
 INGER|Hedda!|헤다!
-INGER|Hva skjedde i mars? Nordlys, kabelen, noe.|3월에 무슨 일이 있었죠? 노르뤼스, 케이블, 뭐든요.
+INGER|Hva skjedde i mars? Nordlys, kabelen, noe.|3월에 무슨 일이 있었죠? 노르들뤼스, 케이블, 뭐든요.
 HEDDA|Konsesjonsbehandlingen ble flyttet fra direktoratet til departementet.|인허가 심사가 청에서 부처로 옮겨졌어요.
 INGER|Av hvem?|누가요?
 HEDDA|Det står «etter politisk avklaring».|"정치적 정리 후"라고 되어 있어요.

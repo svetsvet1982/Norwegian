@@ -38,7 +38,7 @@ MAGNUS|Så Fredrik er ikke alene.|그러니 프레드리크은 혼자가 아니�
 TRINE|Han har aldri vært alene.|혼자였던 적이 없죠.
 SANDER|Og Nordhavn Frakt?|«노르드하운 프락트»는요?
 TRINE|Via Kyros Holding. Kypros.|키로스 홀딩을 통해서요. 키프로스.
-MAGNUS|Og Havnelogistikk?|«하운로지스티크»는요?
+MAGNUS|Og Havnelogistikk?|«하운로지스틱»는요?
 TRINE|Eid av Nordhavn Frakt.|«노르드하운 프락트» 소유예요.
 SANDER|Så havnen, banken og rådgiveren har samme eier.|그러니 항구, 은행, 자문사가 같은 소유주네요.
 TRINE|Ikke samme. Men samme eier bak.|똑같진 않아요. 뒤에 같은 소유자가 있는 거죠.

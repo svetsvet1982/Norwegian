@@ -114,7 +114,7 @@ MARIUS|Er det mulig?|가능한가요?
 MAGNUS|Ofte. Ikke alltid.|자주요. 항상은 아니고요.
 MARIUS|Det er ærlig.|솔직하네요.
 MAGNUS|Det er hele jobben.|그게 이 일의 전부예요.
-MARIUS|Takk. Jeg må gå. Nå kommer noen og skal vaske.|고마워요. 가야겠어요. 빨래하러 누가 와요.
+MARIUS|Takk. Jeg må gå. Nå kommer noen og skal vaske.|고마워요. 가야겠어요. 청소하러 누가 와요.
 MAGNUS|Marius. Gjør ingenting. Vent på meg.|마리우스. 아무것도 하지 마요. 저를 기다려요.
 MARIUS|Jeg skal ikke. Hvis jeg gjør noe, vil jeg si fra til deg først.|안 할게요. 뭘 하게 되면 먼저 말씀드릴게요.
 MAGNUS|Det er alt jeg ber om.|그게 제가 바라는 전부예요.
