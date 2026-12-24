@@ -2,7 +2,7 @@
 part: 6부 「Skuddene」
 num: 4
 title: 속보 경쟁 (Kappløpet)
-cast: 인게르(INGER) · 토르 아르네(TOR ARNE) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 베르그(BERG) · 토네(TONE) · 샌더(SANDER) · 에밀리(EMILIE)
+cast: 인게르(INGER) · 토르 아르네(TOR ARNE) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 베르그(BERG) · 토네(TONE) · 샌더(SANDER) · 에밀리에(EMILIE)
 situation: 총격 사흘째. 경쟁 매체가 피해자 한 명의 SNS 사진을 올렸고, 한 방송사는 용의자 신상을 암시하는 보도를 내보냈다. 트래픽은 폭증하고, 소유주 대표 베르그는 «우리도 뭔가 해야 하지 않느냐»고 묻는다. 인게르는 속도 대신 확인을 택하고, 토르 아르네는 반대 입장을 정직하게 펼친다. 마그누스는 «우리가 쓰지 않는 것»이라는 박스를 제안한다.
 goal: ① 속보 경쟁의 윤리 어휘 ② 반대 의견을 존중하며 말하는 어법 ③ `å stå på sitt` 구문 ④ 선을 긋는 간결한 문장
 phon: 오전 회의실, 빠르고 단호한 어조, 후반은 차분

@@ -2,7 +2,7 @@
 part: 6부 「Skuddene」
 num: 11
 title: 법안 (Lovforslaget)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 법무부 국가비서관 올라 베르그(OLA) · 시민자유 단체 변호사 카리 소르(KARI) · 노라(NORA, 마그누스의 전처) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 법무부 국가비서관 올라 베르그(OLA) · 시민자유 단체 변호사 카리 소르(KARI) · 노라(NORA, 마그누스의 전처) · 에밀리에(EMILIE)
 situation: 총격 3주 뒤, 정부가 «감시 권한 확대 법안»을 공청회 없이 단축 의견수렴으로 내놓는다. 마그누스는 안전과 자유의 오래된 논쟁을 취재한다. 법무부 국가비서관은 «다시는 일어나지 않게 하려면»이라고 말하고, 변호사 카리는 «공포 속에서 만든 법은 오래 남는다»고 반박한다. 마그누스는 2014년 자신의 기사가 낳은 인상과 지금의 분위기를 연결해 생각한다. 이번 화는 Hole 인용 없음.
 goal: ① 법안·의견수렴 어휘 ② 반대 논거 표현 ③ 조건문 `hvis/dersom` ④ 안전과 자유 균형 논의
 phon: 토론하는 어조
@@ -110,13 +110,13 @@ INGER|Lang er ofte løgn.|긴 건 종종 거짓이에요.
 ## 장면 D — 노라와
 NORA|Hei, Magnus.|안녕, 마그누스.
 MAGNUS|Hei, Nora.|안녕, 노라.
-NORA|Emilie sier du jobber med lovforslaget.|에밀리가 그러던데, 법안 취재하고 있다고.
+NORA|Emilie sier du jobber med lovforslaget.|에밀리에가 그러던데, 법안 취재하고 있다고.
 NORA|Hva synes du, egentlig?|진짜로는 어떻게 생각해?
 MAGNUS|Jeg synes det er et vanskelig spørsmål.|어려운 문제라고 생각해.
 NORA|Det er ikke et svar.|그건 대답이 아니야.
 MAGNUS|Nei. Men det er ærlig.|아니지. 하지만 솔직해.
 NORA|Du har aldri vært bekymret for overvåking før.|넌 감시를 걱정한 적이 없었잖아.
-MAGNUS|Jeg har aldri vært redd for at noen leser Emilies meldinger.|에밀리의 메시지를 누가 읽을까 봐 겁낸 적은 없었지.
+MAGNUS|Jeg har aldri vært redd for at noen leser Emilies meldinger.|에밀리에의 메시지를 누가 읽을까 봐 겁낸 적은 없었지.
 NORA|Det er personlig nå.|이제 개인적인 문제네.
 MAGNUS|Det har alltid vært personlig. Jeg har bare ikke merket det.|늘 개인적이었어. 알아채지 못했을 뿐이야.
 NORA|Hvordan har hun det?|그 애는 어때?

@@ -57,7 +57,7 @@ THEA|Ingen hører oss her.|여기선 아무도 못 들어요.
 TOR ARNE|Det er klokt.|현명하네요.
 THEA|Jeg har hørt at de skal ringe deg.|당신이 소환된다고 들었어요.
 TOR ARNE|Hvem sa det?|누가 그래요?
-THEA|Fredrik.|프레드릭요.
+THEA|Fredrik.|프레드리크요.
 TOR ARNE|Hva sa han?|뭐라고 했죠?
 THEA|«Tor Arne vil få problemer.»|"토르 아르네가 곤란해질 거야."
 TOR ARNE|Han sa ikke mer?|더는 안 했나요?
@@ -83,11 +83,11 @@ TOR ARNE|Du risikerer jobben din.|일자리를 잃을 수 있어요.
 THEA|Jeg har sagt opp.|이미 사표 냈어요.
 TOR ARNE|Når?|언제요?
 THEA|I går.|어제요.
-TOR ARNE|Hva sa Fredrik?|프레드릭이 뭐라던가요?
+TOR ARNE|Hva sa Fredrik?|프레드리크이 뭐라던가요?
 THEA|«Du gjør en feil.»|"실수하는 거야."
 TOR ARNE|Det sier han alltid.|그는 늘 그렇게 말하죠.
 TOR ARNE|Hva vil du si til komiteen?|위원회에 뭘 말할 거예요?
-THEA|At jeg ble bedt om å lukke dem. Av Fredrik. Pr. e-post.|프레드릭이 닫으라고 했다고요. 이메일로요.
+THEA|At jeg ble bedt om å lukke dem. Av Fredrik. Pr. e-post.|프레드리크이 닫으라고 했다고요. 이메일로요.
 TOR ARNE|Har du e-posten?|이메일 갖고 있어요?
 THEA|Jeg har en kopi.|사본이 있어요.
 TOR ARNE|Hva står det i den?|거기 뭐라고 쓰여 있죠?

@@ -2,8 +2,8 @@
 part: 10부 「Granskingen」
 num: 1
 title: 청문 (Høringen)
-cast: 마그누스(MAGNUS) · 위원장 잉비 오스(INGVILD) · 위원 페르 올라브(PER OLAV) · 위원 시리(SIRI) · 프레드릭 린데베르그(FREDRIK) · 인게르(INGER) · 에밀리(EMILIE)
-situation: 복지급여 사태와 «사슬» 보도를 다룰 의회 조사위원회의 공개 청문이 시작된다. 마그누스는 증인으로 불려 취재 경위와 취재원 보호의 한계를 설명하고, 이어 프레드릭 린데베르그가 증언대에 선다. 복도에서 두 사람이 짧게 마주친다.
+cast: 마그누스(MAGNUS) · 위원장 잉비 오스(INGVILD) · 위원 페르 올라브(PER OLAV) · 위원 시리(SIRI) · 프레드리크 린데베르그(FREDRIK) · 인게르(INGER) · 에밀리에(EMILIE)
+situation: 복지급여 사태와 «사슬» 보도를 다룰 의회 조사위원회의 공개 청문이 시작된다. 마그누스는 증인으로 불려 취재 경위와 취재원 보호의 한계를 설명하고, 이어 프레드리크 린데베르그가 증언대에 선다. 복도에서 두 사람이 짧게 마주친다.
 goal: ① 청문·증언 어휘 ② 격식 있는 질문과 답변 ③ 정중한 방어 ④ 증거 vs 의견 구분
 phon: 격식 있는 공적 어조
 culture: 노르웨이 의회의 **공개 청문**은 생중계되고, 증인은 «진실을 말할 의무»가 있다. 취재원 보호는 언론에 인정된 권리지만 법정에서는 한계가 있다(턴 {T:Kildevernet}).
@@ -72,7 +72,7 @@ MAGNUS|Det er for mye. Men det er ikke ingenting.|너무 많죠. 하지만 없�
 INGVILD|Da har vi en kort pause.|짧은 휴정합니다.
 ## 장면 B — 린데베르그
 INGVILD|Høringen gjenopptas.|청문을 재개합니다.
-INGVILD|Vi hører Fredrik Lindeberg.|프레드릭 린데베르그의 증언을 듣겠습니다.
+INGVILD|Vi hører Fredrik Lindeberg.|프레드리크 린데베르그의 증언을 듣겠습니다.
 INGVILD|Du er innkalt som vitne.|증인으로 소환됐습니다.
 FREDRIK|Jeg er glad for å bidra.|기여하게 돼 기쁩니다.
 FREDRIK|Jeg vil gjerne si noe først.|먼저 말씀드리고 싶은 게 있습니다.
@@ -118,7 +118,7 @@ FREDRIK|Hils datteren din.|따님에게 안부 전해 주세요.
 MAGNUS|Hva sa du?|뭐라고 했죠?
 FREDRIK|Jeg hilser. Det er høflig.|안부를 전하는 겁니다. 예의 아닙니까.
 MAGNUS|Hvordan vet du at jeg har en datter?|제게 딸이 있는 걸 어떻게 알죠?
-FREDRIK|Det står i profilen din. «Far til Emilie.»|프로필에 나옵니다. "에밀리의 아버지."
+FREDRIK|Det står i profilen din. «Far til Emilie.»|프로필에 나옵니다. "에밀리에의 아버지."
 MAGNUS|Jeg skrev ikke den.|제가 쓴 게 아닌데요.
 FREDRIK|Noen gjorde.|누군가 썼겠죠.
 MAGNUS|Jeg skal ikke svare på det.|거기엔 답하지 않겠습니다.

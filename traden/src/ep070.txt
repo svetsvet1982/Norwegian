@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 10
 title: 내부인가 외부인가 (Innenfra eller utenfra)
-cast: 욘 에릭(JON ERIK) · 토르 아르네(TOR ARNE) · 샌더(SANDER) · 인게르(INGER) · 마그누스(MAGNUS) · 토네(TONE) · 에밀리(EMILIE)
+cast: 욘 에릭(JON ERIK) · 토르 아르네(TOR ARNE) · 샌더(SANDER) · 인게르(INGER) · 마그누스(MAGNUS) · 토네(TONE) · 에밀리에(EMILIE)
 situation: 지하실 회의. 욘 에릭은 "새는 곳은 안쪽"이라며 토르 아르네를 의심한다. 샌더가 로그를 다시 훑어 로그인 시도가 «Hellevik» 이메일이 나가기 사흘 전에 이미 시작됐음을 찾는다. 토르 아르네의 옛 센트룸 계정에 전달 규칙이 남아 있었다는 사실도 밝혀진다. 인게르는 사람에 대한 의심과 시스템에 대한 점검을 분리한다. 욘 에릭과 토르 아르네의 첫 충돌과 어색한 정리.
 goal: ① 의심과 반박의 어법 ② `å anklage / å bli anklaget` ③ 사실 확인 뒤 사과 표현 ④ 팀 갈등 중재 어휘
 phon: 지하실의 건조한 긴장, 낮은 목소리가 점점 올라가다 가라앉는다

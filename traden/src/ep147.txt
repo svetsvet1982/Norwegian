@@ -2,14 +2,14 @@
 part: 10부 「Granskingen」
 num: 12
 title: 입장 (Inntoget)
-cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 비야르네(BJARNE) · 루시아(LUCÍA) · 위원장(FORMANN) · 인게르(INGER)
-situation: 12월 10일 아침. 마그누스는 «묻고 나서 결정한다»는 약속을 지켜 에밀리에게 시청에 갈 의향을 다시 묻는다. 시청 앞에서 비야르네가 에밀리를 향해 속삭이는 말에 마그누스는 침착함을 유지한다. 위원장이 이사벨의 불참을 알리고, 루시아가 홀로 입장한다.
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE) · 노라(NORA) · 비야르네(BJARNE) · 루시아(LUCÍA) · 위원장(FORMANN) · 인게르(INGER)
+situation: 12월 10일 아침. 마그누스는 «묻고 나서 결정한다»는 약속을 지켜 에밀리에게 시청에 갈 의향을 다시 묻는다. 시청 앞에서 비야르네가 에밀리에를 향해 속삭이는 말에 마그누스는 침착함을 유지한다. 위원장이 이사벨의 불참을 알리고, 루시아가 홀로 입장한다.
 goal: ① 의식·행사 어휘 ② 약속을 지키는 대화 ③ 협박에 침착히 대응 ④ 공적 발언의 형식
 phon: 아침의 낮은 어조 → 의식의 격식 어조
 culture: 평화상 시상식은 오슬로 시청 홀에서 12월 10일 오후에 열리며, 수상자가 불참하면 대리인이 상을 받을 수 있다. 본문의 위원회와 인물은 허구다(턴 {T:Prisen mottas}).
 #TURNS
 ## 도입 — 아침
-MAGNUS|Emilie.|에밀리.
+MAGNUS|Emilie.|에밀리에.
 EMILIE|Mm.|응.
 MAGNUS|Jeg skal spørre deg om noe.|물어볼 게 있어.
 EMILIE|Jeg vet. Du lovet.|알아. 약속했잖아.
@@ -50,14 +50,14 @@ BJARNE|Dette er datteren din.|이쪽이 따님이군요.
 MAGNUS|Ja.|네.
 BJARNE|Hun ligner på deg.|당신을 닮았네요.
 MAGNUS|Hun ligner på moren sin.|엄마를 닮았어요.
-BJARNE|Hyggelig å treffe deg, Emilie.|만나서 반가워요, 에밀리.
+BJARNE|Hyggelig å treffe deg, Emilie.|만나서 반가워요, 에밀리에.
 EMILIE|Hvorfor vet du hva jeg heter?|내 이름을 어떻게 알아요?
 BJARNE|Din far sa det.|아버지가 말했죠.
 EMILIE|Det gjorde han ikke.|아닌데요.
 BJARNE|Da må jeg ha lest det.|그럼 읽었나 보네요.
 EMILIE|Hvor?|어디서요?
 BJARNE|Det har jeg glemt.|잊었어요.
-NORA|Gå, Emilie.|가자, 에밀리.
+NORA|Gå, Emilie.|가자, 에밀리에.
 EMILIE|Jeg vil bare—|난 그냥—
 NORA|Nå.|지금.
 MAGNUS|Bjarne.|비야르네.

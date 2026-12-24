@@ -31,7 +31,7 @@ HARALD|Fire hundre tusen i året.|한 해 사십만이오.
 JON ERIK|Fire hundre tusen?|사십만이요?
 HARALD|For å møte opp fire ganger.|네 번 참석하는 대가로.
 MAGNUS|Hvem ba deg om å sitte der?|누가 거기 앉아 달라 했나요?
-HARALD|Fredrik Lindeberg.|프레드릭 린데베르그요.
+HARALD|Fredrik Lindeberg.|프레드리크 린데베르그요.
 MAGNUS|Hvordan kjenner dere hverandre?|두 분은 어떻게 알죠?
 HARALD|Han var min student. For tretti år siden.|내 학생이었소. 삼십 년 전에.
 JON ERIK|Pappa underviste i selskapsrett.|아버지가 회사법을 가르치셨어요.
@@ -47,7 +47,7 @@ HARALD|Jeg leste det jeg fikk. Jeg signerte det jeg fikk.|받은 걸 읽고, 받
 MAGNUS|Stilte du spørsmål?|질문했나요?
 HARALD|Noen ganger. Jeg fikk svar. Jeg trodde på dem.|가끔. 답을 받았고, 그 답을 믿었소.
 MAGNUS|Hvem svarte?|누가 답했죠?
-HARALD|Bjarne. Og Fredrik.|비야르네와 프레드릭이오.
+HARALD|Bjarne. Og Fredrik.|비야르네와 프레드리크이오.
 MAGNUS|Bjarne. Sikkerhetssjefen.|비야르네. 보안 책임자요.
 HARALD|Han var også i styret den siste tiden. Han hadde «operativt ansvar».|마지막 시기엔 그도 이사회에 있었소. "실무 책임"이 있었지.
 JON ERIK|Hvorfor sier du dette nå?|지금 왜 이걸 말해요?

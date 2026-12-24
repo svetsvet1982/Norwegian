@@ -2,7 +2,7 @@
 part: 6부 「Skuddene」
 num: 12
 title: 공동체 (Fellesskapet)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 모스크 공동체 대변인 대신 «문화센터 대표» 시리 몰란(SIRI) · 인게르(INGER) · 토네(TONE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 모스크 공동체 대변인 대신 «문화센터 대표» 시리 몰란(SIRI) · 인게르(INGER) · 토네(TONE) · 에밀리에(EMILIE)
 situation: 총격 후 특정 소수자 공동체에 대한 온라인 혐오 댓글이 폭증한다. 용의자는 노르웨이인 41세이며 어느 공동체와도 연결되지 않았지만, 첫 48시간 동안 잘못된 소문이 번졌다. 마그누스와 샌더는 문화센터 대표 시리를 만나 «가장 먼저 의심받은 사람들»의 이야기를 듣는다. 편집국은 댓글란 운영 규칙을 정한다.
 goal: ① 혐오·소문 어휘 ② 정정·사과 표현 ③ 수동태 `blir + p.p.` ④ 책임 있는 댓글 관리
 phon: 차분하지만 단호한 어조
@@ -122,7 +122,7 @@ MAGNUS|Det er det samme noen ganger.|가끔은 같아.
 EMILIE|Du sier det samme som Kenneth.|케네스랑 같은 말 하네.
 MAGNUS|Hvem?|누구?
 EMILIE|Ingenting. Jeg leste notatene dine.|아무것도 아냐. 아빠 메모를 읽었어.
-MAGNUS|Emilie.|에밀리.
+MAGNUS|Emilie.|에밀리에.
 EMILIE|Jeg la dem tilbake.|제자리에 놨어.
 MAGNUS|Det er et brudd på kildevernet.|그건 취재원 보호 위반이야.
 EMILIE|Jeg skal ikke fortelle det videre.|누구한테도 말 안 할게.

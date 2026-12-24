@@ -106,7 +106,7 @@ SANDER|Takk.|고마워요.
 MAGNUS|Det er ikke noe å takke for.|감사할 일이 아니에요.
 ## 장면 D — 노라
 NORA|Magnus. Har du et øyeblikk?|마그누스. 잠깐 시간 돼?
-MAGNUS|Ja. Er det Emilie?|응. 에밀리 일이야?
+MAGNUS|Ja. Er det Emilie?|응. 에밀리에 일이야?
 NORA|Nei. Det er jul.|아니. 크리스마스 얘기야.
 MAGNUS|Allerede?|벌써?
 NORA|Det er om seks uker.|육 주 뒤야.
@@ -137,7 +137,7 @@ MAGNUS|Jeg vet. Jeg har ikke sagt noe.|알아. 아무 말 안 했어.
 NORA|Det var klokt.|현명했네.
 MAGNUS|Jeg lærer.|배우는 중이야.
 NORA|Sent. Men du lærer.|늦게지만, 배우긴 하네.
-MAGNUS|Det sa Emilie også.|에밀리도 그렇게 말했어.
+MAGNUS|Det sa Emilie også.|에밀리에도 그렇게 말했어.
 NORA|Hun er smartere enn oss begge.|걔는 우리 둘보다 똑똑해.
 MAGNUS|Det har jeg også sagt.|나도 그렇게 말한 적 있어.
 NORA|Godnatt, Magnus.|잘 자, 마그누스.

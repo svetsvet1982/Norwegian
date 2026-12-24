@@ -2,7 +2,7 @@
 part: 9부 「Kjeden」
 num: 10
 title: 노벨 ④ (Prisen IV)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 토르 아르네(TOR ARNE) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 토르 아르네(TOR ARNE) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 유출이 내부 소행인지 외부 해킹인지를 두고 팀이 갈린다. 샌더는 5부에서 본 칼리닌그라드 IP가 «공개 보안 보고서»에 있었다는 점이 오히려 이상하다고 말한다. 욘 에릭은 «모든 게 같은 이름을 가리킬 때는 우리 자신을 의심해야 한다»고 맞선다. 팀은 가설 두 개의 반증 조건을 정한다.
 goal: ① 가설·반증 어휘 ② 반론하기와 양보하기 ③ 원인·결과 표현 ④ 비교와 가능성
 phon: 토론하는 어조

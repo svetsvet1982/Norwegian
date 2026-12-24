@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 15
 title: 사과 (Unnskyldningen)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 안테(ANTE) · 비르가(BIRGA, 82세) · 인가(INGA) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 안테(ANTE) · 비르가(BIRGA, 82세) · 인가(INGA) · 에밀리에(EMILIE)
 situation: 정부가 기사 이후 공식 사과문을 발표한다. 그러나 철거 일정은 그대로다. 마그누스는 취재차 찾아간 마을에서 비르가 할머니와 차를 마시며 «사과란 무엇인가»를 듣는다. 8부가 닫히고, 샌더가 다음 단서(자금의 사슬)를 꺼낸다.
 goal: ① 사과 관련 표현 ② 조건·양보 ③ 연장자와의 대화체 ④ 결말 정리
 phon: 천천히, 낮은 어조
@@ -141,7 +141,7 @@ MAGNUS|Følg pengene.|돈을 따라가요.
 SANDER|Skal vi begynne?|시작할까요?
 MAGNUS|Gi meg en natt.|하룻밤만 줘요.
 SANDER|Hvorfor?|왜요?
-MAGNUS|Jeg skal hjem til Emilie.|에밀리한테 가야 해요.
+MAGNUS|Jeg skal hjem til Emilie.|에밀리에한테 가야 해요.
 SANDER|Det er riktig.|맞는 선택이에요.
 #WORDS
 beklage|유감을 표하다|beklager

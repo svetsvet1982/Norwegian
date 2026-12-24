@@ -1,9 +1,9 @@
 #META
 part: 8부 「Vindmøllene」
 num: 9
-title: 에밀리 (Emilie)
-cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 인게르(INGER) · 소피(SOFIE) · 마티아스(MATHIAS)
-situation: 에밀리는 토요일 오슬로의 «평화 행진»에 가고 싶다고 한다. 마그누스는 «기자의 딸이 시위에 서면 이해충돌»이라는 점과 안전 문제로 반대한다. 첫 진짜 충돌. 노라가 중재하고, 인게르는 «당신이 그 행진을 취재하지 않으면 된다»고 정리한다. 마그누스는 «딸이 옳은 일을 하려 하는 것»을 받아들이는 법을 배운다.
+title: 에밀리에 (Emilie)
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE) · 노라(NORA) · 인게르(INGER) · 소피(SOFIE) · 마티아스(MATHIAS)
+situation: 에밀리에는 토요일 오슬로의 «평화 행진»에 가고 싶다고 한다. 마그누스는 «기자의 딸이 시위에 서면 이해충돌»이라는 점과 안전 문제로 반대한다. 첫 진짜 충돌. 노라가 중재하고, 인게르는 «당신이 그 행진을 취재하지 않으면 된다»고 정리한다. 마그누스는 «딸이 옳은 일을 하려 하는 것»을 받아들이는 법을 배운다.
 goal: ① 가족 갈등·화해 어휘 ② 허락과 거절 표현 ③ 가정·허용 ④ 이해충돌의 처리
 phon: 감정이 섞이는 어조
 culture: 노르웨이 청소년은 **ungdomspolitikk**와 학교 파업(klimastreik)에 익숙하며, 부모가 허락 여부로 갈등하는 일이 흔하다. 기자 가족의 시위 참여는 **habilitet**(이해충돌) 논의를 낳는다(턴 {T:ikke habil}).
@@ -58,7 +58,7 @@ MAGNUS|Det er sant.|사실이야.
 ## 장면 B — 노라
 NORA|Jeg hørte at dere har kranglet.|둘이 다퉜다고 들었어.
 MAGNUS|Hvem sa det?|누가 그래?
-NORA|Emilie ringte.|에밀리가 전화했어.
+NORA|Emilie ringte.|에밀리에가 전화했어.
 MAGNUS|Hun ringte deg.|너한테 전화했구나.
 NORA|Ja. Er det et problem?|응. 문제야?
 MAGNUS|Nei.|아니.
@@ -119,7 +119,7 @@ INGER|Nei. Det er ikke din sak.|네. 당신 일이 아니에요.
 MAGNUS|Det gjør vondt.|마음이 아프네요.
 INGER|Det er foreldreskapet.|그게 부모 노릇이에요.
 ## 장면 D — 밤
-MAGNUS|Emilie.|에밀리.
+MAGNUS|Emilie.|에밀리에.
 EMILIE|Ja.|응.
 MAGNUS|Du får gå.|가도 돼.
 EMILIE|Hva?|뭐?

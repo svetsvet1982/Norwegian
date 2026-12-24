@@ -2,7 +2,7 @@
 part: 1부 「Feilen」
 num: 3
 title: 제보자 (Tipseren)
-cast: 마그누스(MAGNUS) · 에밀리(EMILIE, 16, 딸) · 샌더(SANDER) · 란디(RANDI, 50대, 전직 복지청 직원, 처음에는 'R')
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE, 16, 딸) · 샌더(SANDER) · 란디(RANDI, 50대, 전직 복지청 직원, 처음에는 'R')
 situation: 수요일 저녁. 딸이 차려 준 저녁을 먹고 나온 마그누스가 샌더에게 안전 확인을 부탁한 뒤, 비겔란 공원에서 익명의 제보자 R을 만난다. R은 2019년에 쓴 메모가 사라진 이야기와 "해석 메모 14번"이라는 숫자를 알려 준다.
 goal: ① 시간 표현 전치사(`om / for … siden / i / innen / på`) ② 조언·의무의 `burde`와 `skal` ③ 명령형과 부정 명령(`Ikke + 동사`) ④ 비교·최상급(`bedre … enn`, `det beste`)
 phon: 저녁 공원 장면이라 목소리를 낮추고 천천히. `Monolitten`은 [모노리텐], 강세는 -li-에. `forsiktig`의 sj 소리와 `-ig`는 [이]로 약하게

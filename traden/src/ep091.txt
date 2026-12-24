@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 1
 title: 로트 번호 (Partinummeret)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 욘 에릭(JON ERIK) · 해운·금융 기자 트리네 솔하임(TRINE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 욘 에릭(JON ERIK) · 해운·금융 기자 트리네 솔하임(TRINE) · 에밀리에(EMILIE)
 situation: 7부 시작. 8주의 취재 계획. 팀이 모인다: 마그누스, 샌더, 욘 에릭(재무 서류), 새로 합류한 해운·금융 기자 트리네. 모두 «Fjellvik Ammunisjon»의 공개 서류를 처음부터 다시 읽는다. 가설: 서류상 중동으로 수출된 로트가 다른 경로로 노르웨이에 돌아왔다. 마그누스는 «가설을 사실처럼 말하지 않는다»는 규칙을 팀 벽에 붙인다.
 goal: ① 취재 계획·역할 분담 어휘 ② 계획 표현 ③ 미래 표현 `skal / kommer til å` ④ 서류 읽기 방법
 phon: 계획 회의의 또렷한 어조

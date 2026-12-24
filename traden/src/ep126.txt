@@ -65,8 +65,8 @@ HANNE|De har ikke spurt.|묻지 않았어요.
 KRISTIN|Og de kommer ikke til å spørre?|묻지도 않을 거고요?
 HANNE|Ikke så lenge den gjennomgangen er ferdig.|그 검토가 끝나 있는 한은요.
 KRISTIN|Når er den ferdig?|언제 끝나죠?
-HANNE|Fredrik sier før jul.|프레드릭이 말하길 연말 전이래요.
-SANDER|Fredrik?|프레드릭요?
+HANNE|Fredrik sier før jul.|프레드리크이 말하길 연말 전이래요.
+SANDER|Fredrik?|프레드리크요?
 HANNE|En kollega.|동료예요.
 SANDER|Av banken?|은행 쪽이요?
 HANNE|Av en annen.|다른 쪽이에요.

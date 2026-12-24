@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 13
 title: 부실 (Svikten)
-cast: 샌더(SANDER) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 항해사 카리 오센(KARI) · 인게르(INGER) · 토네(TONE) · 에밀리(EMILIE)
+cast: 샌더(SANDER) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · 항해사 카리 오센(KARI) · 인게르(INGER) · 토네(TONE) · 에밀리에(EMILIE)
 situation: 충돌 사흘 뒤. 샌더와 욘 에릭이 조달·훈련 문서를 파고든다. 항해 시스템 입찰은 최저가를 고른 결과 훈련 시간이 40% 줄었고, 시뮬레이터 교육은 «나중에»로 밀렸다. 항해사 카리 오센은 익명으로 "그날 밤 교대는 일정표에 이미 있었다"고 증언한다. 인게르는 «사람 탓»이 아니라 «시스템 탓»으로 가는 기사 구조를 정한다.
 goal: ① 조달·훈련 어휘 ② 구조적 책임 어법 ③ `å spare inn / å kutte` 절약 동사 ④ 익명 취재원 대화 매너
 phon: 서류와 숫자를 읽는 건조한 편집국, 마지막은 부드러운 집

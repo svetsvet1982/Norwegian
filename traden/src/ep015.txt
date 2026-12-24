@@ -41,7 +41,7 @@ ANITA|Det kan jeg ikke si. Men hun er ikke lenger i etaten.|말할 수 없어요
 MAGNUS|Hvorfor ble det ikke brukt?|왜 쓰이지 않았나요?
 ANITA|Fordi ledelsen hadde bestemt seg. Det kom en kvalitetssikrer som sa at risikoen var for stor.|경영진이 이미 결정했으니까요. 품질 관리자가 와서 위험이 너무 크다고 했어요.
 MAGNUS|Husker du hva han het?|이름이 기억나세요?
-ANITA|Fredrik. Jeg vet ikke etternavnet. Det var aldri sagt.|프레드릭이요. 성은 몰라요. 한 번도 말한 적이 없어요.
+ANITA|Fredrik. Jeg vet ikke etternavnet. Det var aldri sagt.|프레드리크이요. 성은 몰라요. 한 번도 말한 적이 없어요.
 MAGNUS|Hvem betalte ham?|누가 그에게 돈을 줬죠?
 ANITA|Jeg vet ikke. Men jeg så fakturaer som gikk til en adresse i Oslo vest.|몰라요. 하지만 오슬로 서쪽 주소로 가는 청구서를 봤어요.
 MAGNUS|Husker du adressen?|주소가 기억나세요?

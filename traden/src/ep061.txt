@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 1
 title: 속보 (Siste nytt)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 욘 에릭(JON ERIK) · 샌더(SANDER) · 토네(TONE) · UD 대변인 키르스텐 브레케(KIRSTEN) · 기자(JOURNALIST) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 욘 에릭(JON ERIK) · 샌더(SANDER) · 토네(TONE) · UD 대변인 키르스텐 브레케(KIRSTEN) · 기자(JOURNALIST) · 에밀리에(EMILIE)
 situation: 이튿날 아침 7시 편집국. UD 기자회견 직전, 편집국은 이미 체포된 사람이 누구인지 추적한다. 노르웨이 정부는 "영사 지원" 외에는 말하지 않는다. 마그누스는 토르 아르네의 이메일(위그→프레드리크→토르 아르네의 지시 증거)을 먼저 확인하고, 인게르는 "스파이 사건의 취재 원칙"을 정한다: 가족 존중, 정부 발표와 구분, 한 번에 한 사실.
 goal: ① 속보 보도 어휘 ② 기자회견 질의응답 ③ `å bekrefte / å ikke kommentere` ④ 편집국 새벽 업무 지시
 phon: 이른 아침, 빠르고 건조한 편집국 말투

@@ -2,7 +2,7 @@
 part: 9부 「Kjeden」
 num: 8
 title: 노벨 ② (Prisen II)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 인게르(INGER) · 변호사 카밀라(CAMILA, 망명 변호사) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 인게르(INGER) · 변호사 카밀라(CAMILA, 망명 변호사) · 에밀리에(EMILIE)
 situation: 발표 전날 오후, 베팅 사이트에서 한 이름의 배당이 갑자기 40배에서 2배로 떨어진다. 샌더와 트리네는 이상 징후를 포착하고, 마그누스는 이사벨 나바로라는 이름을 처음 듣는다. 인게르는 «이름은 쓰지 않는다»고 못 박고, 다음 날 오전 11시 실제 발표가 그 이름과 일치한다.
 goal: ① 배당·베팅 어휘 ② 윤리적 판단 표현 ③ 시간 표현 ④ 안전·위협 어휘
 phon: 긴장된 어조

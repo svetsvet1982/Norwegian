@@ -2,10 +2,10 @@
 part: 1부 「Feilen」
 num: 10
 title: 2019 (Tjueniten)
-cast: 마그누스(MAGNUS) · 란디(RANDI) · (회상 속) 트론 헬레센(HELLESEN, 부서 국장) · 아니타(ANITA, 란디의 동료) · 프레드릭(FREDRIK, 외부 "품질 관리자")
-situation: 일요일 아침, 에케베르그 공원. 란디가 열두 쪽짜리 2부 문서를 건네고 2019년 9월 12일의 회의를 이야기한다. 회의실에는 복지청 직원이 아닌 남자 "프레드릭"이 앉아 있었고, 메모 14는 그날 확정되었다. 란디는 이메일 서명에서 "L og P"라는 표기를 찾아냈다고 말한다.
+cast: 마그누스(MAGNUS) · 란디(RANDI) · (회상 속) 트론 헬레센(HELLESEN, 부서 국장) · 아니타(ANITA, 란디의 동료) · 프레드리크(FREDRIK, 외부 "품질 관리자")
+situation: 일요일 아침, 에케베르그 공원. 란디가 열두 쪽짜리 2부 문서를 건네고 2019년 9월 12일의 회의를 이야기한다. 회의실에는 복지청 직원이 아닌 남자 "프레드리크"이 앉아 있었고, 메모 14는 그날 확정되었다. 란디는 이메일 서명에서 "L og P"라는 표기를 찾아냈다고 말한다.
 goal: ① 과거완료 `hadde + 과거분사`(`Jeg hadde skrevet …`) ② 순서를 나타내는 부사(`dagen før`, `dagen etter`, `først`, `etterpå`) ③ 과거 시점에서의 `ville`(`Jeg håpet at noen ville lytte`) ④ 양보절 `selv om`
-phon: 공원 장면은 아침 공기 속에서 낮고 천천히. 회상 속 회의 장면은 빠르고 날카롭게, 프레드릭은 낮고 부드러운 목소리로 `Jeg forstår`를 반복
+phon: 공원 장면은 아침 공기 속에서 낮고 천천히. 회상 속 회의 장면은 빠르고 날카롭게, 프레드리크은 낮고 부드러운 목소리로 `Jeg forstår`를 반복
 culture: **에케베르그 공원(Ekebergparken)**은 오슬로 동쪽 언덕의 조각 공원으로 피오르 전망이 좋다. 노르웨이 관청에서는 회의에서 안건을 먼저 정하고(`dagsorden`) 따르는 것이 중요하게 여겨지며, 외부 컨설턴트가 회의에 참석하는 일도 드물지 않다(턴 {T:holde oss til dagsorden}).
 #TURNS
 ## 도입 — 일요일 아침, 에케베르그 공원
@@ -56,9 +56,9 @@ MAGNUS|Det er detaljene som overbeviser.|설득력을 주는 건 그런 세부 �
 RANDI|Jeg har aldri glemt projektoren. Den hadde en rød lampe som blinket hele tiden.|프로젝터를 잊은 적이 없어요. 빨간 램프가 내내 깜빡였거든요.
 MAGNUS|Fortell.|이야기해 주세요.
 ## 장면 B — 2019년 9월 12일, 4.12호실
-HELLESEN|God morgen, alle sammen. Dette er Fredrik. Han er her for å bistå oss.|좋은 아침입니다. 이분은 프레드릭입니다. 우리를 돕기 위해 오셨어요.
+HELLESEN|God morgen, alle sammen. Dette er Fredrik. Han er her for å bistå oss.|좋은 아침입니다. 이분은 프레드리크입니다. 우리를 돕기 위해 오셨어요.
 FREDRIK|God morgen. Det er hyggelig å være her. Jeg skal ikke ta mye av tiden deres.|좋은 아침입니다. 뵙게 되어 반갑습니다. 시간은 많이 뺏지 않겠습니다.
-RANDI|Hva er rollen din, Fredrik?|프레드릭 씨의 역할이 뭔가요?
+RANDI|Hva er rollen din, Fredrik?|프레드리크 씨의 역할이 뭔가요?
 FREDRIK|Jeg kvalitetssikrer prosesser. Jeg ser på om det dere gjør, er i tråd med det dere sier at dere gjør.|프로세스의 품질을 점검합니다. 여러분이 하는 일이 하겠다고 말한 것과 일치하는지 보는 거죠.
 RANDI|Og hvem har bedt deg om å gjøre det?|누가 그 일을 요청했나요?
 HELLESEN|Ledelsen. Randi, la oss holde oss til dagsorden.|경영진입니다. 란디, 안건에 집중합시다.
@@ -79,7 +79,7 @@ RANDI|Hvor lang tid er en kontrollert måte?|통제된 방식이 얼마나 걸�
 FREDRIK|Det kan ta to til tre år.|2~3년이 걸릴 수 있어요.
 RANDI|Og i mellomtiden?|그동안은요?
 HELLESEN|I mellomtiden bruker vi notat fjorten, som er utarbeidet i samråd med eksperter.|그동안은 전문가들과 협의해 작성된 메모 14를 씁니다.
-RANDI|Notat fjorten er skrevet av deg og Fredrik.|메모 14는 당신과 프레드릭이 썼잖아요.
+RANDI|Notat fjorten er skrevet av deg og Fredrik.|메모 14는 당신과 프레드리크이 썼잖아요.
 FREDRIK|Det er ikke riktig. Jeg har gitt innspill.|사실이 아닙니다. 저는 의견을 드렸을 뿐이에요.
 RANDI|Innspill. Det er et pent ord.|의견이라. 점잖은 단어네요.
 ANITA|Randi, la oss roe oss ned.|란디, 진정하자.
@@ -133,8 +133,8 @@ RANDI|Det er et pent tankespinn.|멋진 상상이네요.
 MAGNUS|Du sa du hadde funnet noe om forkortelsen.|약자에 대해 뭔가 찾았다고 하셨죠.
 RANDI|Ja. Jeg fant e-posten. Avsenderen signerer «L og P».|네. 이메일을 찾았어요. 발신자가 "L 앤드 P"라고 서명해요.
 MAGNUS|L og P.|L 앤드 P라.
-RANDI|Jeg vet ikke hva det står for. Men mannen på møtet het Fredrik.|뭐의 약자인지는 몰라요. 하지만 회의에 있던 남자 이름이 프레드릭이었어요.
-MAGNUS|Fredrik. Mer enn fornavn?|프레드릭이요. 성은요?
+RANDI|Jeg vet ikke hva det står for. Men mannen på møtet het Fredrik.|뭐의 약자인지는 몰라요. 하지만 회의에 있던 남자 이름이 프레드리크이었어요.
+MAGNUS|Fredrik. Mer enn fornavn?|프레드리크이요. 성은요?
 RANDI|Aldri sagt. Han ga ikke visittkort. Han satt der som en mann som alltid vinner.|말한 적이 없어요. 명함도 안 줬고요. 항상 이기는 사람처럼 앉아 있었어요.
 MAGNUS|Takk. Det er første gang jeg har et navn å lete etter.|고마워요. 찾을 이름이 생긴 건 처음이네요.
 RANDI|Ikke gjør noe dumt. Han er ikke alene.|어리석은 짓은 하지 마세요. 그는 혼자가 아니에요.

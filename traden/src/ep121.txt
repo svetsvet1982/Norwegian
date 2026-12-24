@@ -2,7 +2,7 @@
 part: 9부 「Kjeden」
 num: 1
 title: 내부고발 재개 (Varsleren som snakker igjen)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 실리에 브레케(SILJE, 은행 준법감시 직원, 38세) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 실리에 브레케(SILJE, 은행 준법감시 직원, 38세) · 에밀리에(EMILIE)
 situation: 8부가 끝난 직후, 샌더가 룩셈부르크 펀드를 추적하던 중 «Nordhavn Bank»의 준법감시 직원 실리에가 메시지를 보낸다. 3년 전 내부 보고가 묵살된 뒤 침묵했던 그녀가 다시 입을 연다. 첫 만남에서 마그누스는 신중하게 약속의 범위를 정하고, 실리에는 «경보 214건이 닫혔다»는 사실을 꺼낸다.
 goal: ① 은행·금융 어휘 ② 비밀 취재원과의 첫 만남 표현 ③ 약속과 한계 말하기 ④ 과거형·완료형
 phon: 조용한 카페 어조

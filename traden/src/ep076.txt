@@ -2,8 +2,8 @@
 part: 6부 「Skuddene」
 num: 1
 title: 6월의 밤 (Natt til lørdag)
-cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 욘 에릭(JON ERIK) · 인게르(INGER) · 샌더(SANDER) · 토네(TONE) · 경찰 대변인(POLITI) · 토르 아르네(TOR ARNE)
-situation: 6월의 토요일 새벽 0시 40분. 도심 광장 주변 바에서 총성이 났다는 첫 알림이 뜬다. 마그누스는 집에 있고 에밀리의 친구가 그 광장에 있었다. 마그누스는 딸에게 문단속을 시키고 편집국으로 달린다. 인게르는 속보의 첫 원칙을 정한다: 확인된 것만, 피해자 사진 없음, 범인에 대한 추측 없음. 새벽 3시 경찰 브리핑에서 숫자가 처음 공개된다.
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE) · 욘 에릭(JON ERIK) · 인게르(INGER) · 샌더(SANDER) · 토네(TONE) · 경찰 대변인(POLITI) · 토르 아르네(TOR ARNE)
+situation: 6월의 토요일 새벽 0시 40분. 도심 광장 주변 바에서 총성이 났다는 첫 알림이 뜬다. 마그누스는 집에 있고 에밀리에의 친구가 그 광장에 있었다. 마그누스는 딸에게 문단속을 시키고 편집국으로 달린다. 인게르는 속보의 첫 원칙을 정한다: 확인된 것만, 피해자 사진 없음, 범인에 대한 추측 없음. 새벽 3시 경찰 브리핑에서 숫자가 처음 공개된다.
 goal: ① 긴급 속보 어휘 ② 침착한 지시 어법 ③ `å bekrefte / å ikke bekrefte` 확인 구문 ④ 비상 상황에서의 가족 통화
 phon: 숨 가쁜 밤, 짧고 낮은 문장. 앞부분은 빠르고 뒷부분은 차분하다
 culture: 노르웨이에서 대형 사고·테러 보도는 **Vær Varsom-plakaten** 4장(**Hensynet til enkeltpersoner**)을 특히 엄격히 따른다. 경찰은 **politiets operasjonssentral**을 통해 첫 공지를 내며 보통 **«Vi har ingen opplysninger om …»**로 시작한다(턴 {T:operasjonssentral}).
@@ -28,7 +28,7 @@ EMILIE|Nei. Hun svarer ikke.|아니. 답이 없어.
 MAGNUS|Ring foreldrene hennes.|그 애 부모님께 전화해 봐.
 EMILIE|Jeg har ikke nummeret.|번호가 없어.
 MAGNUS|Send melding til Sofies søster. Du har henne.|소피 언니에게 메시지 보내. 번호 있잖아.
-MAGNUS|Og Emilie. Lås døra. Sett på kjede.|그리고 에밀리. 문 잠가. 체인 걸어.
+MAGNUS|Og Emilie. Lås døra. Sett på kjede.|그리고 에밀리에. 문 잠가. 체인 걸어.
 EMILIE|Hvorfor? Er det farlig her?|왜? 여기도 위험해?
 MAGNUS|Nei. Men jeg vil det.|아니. 하지만 그러길 바라.
 EMILIE|Du høres ut som Harry.|아빠 해리처럼 말한다.
@@ -118,7 +118,7 @@ MAGNUS|Vi er bare i begynnelsen.|이제 시작이잖아요.
 INGER|Gå ut og få luft. Fem minutter.|나가서 바람 쐬어요. 5분요.
 MAGNUS|Jeg skal ringe Emilie.|에밀리에게 전화할게요.
 ## 장면 D — 전화
-MAGNUS|Emilie?|에밀리?
+MAGNUS|Emilie?|에밀리에?
 EMILIE|Pappa.|아빠.
 MAGNUS|Har du fått tak i Sofie?|소피 연락됐어?
 EMILIE|Ja. Hun er trygg. Hun var inne på en kafé. De ble låst inne.|응. 안전해. 카페 안에 있었대. 문을 잠그고 숨었대.

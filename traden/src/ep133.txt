@@ -2,7 +2,7 @@
 part: 9부 「Kjeden」
 num: 13
 title: 고리 완성 (Siste lenke)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 헨닝(HENNING) · 욘 에릭(JON ERIK) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 헨닝(HENNING) · 욘 에릭(JON ERIK) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 헨닝이 룩셈부르크 «실소유자 등록부»의 보관본에서 «K. Melbye»라는 이름을 찾는다. 팀은 벽 위의 모든 선을 정리하고, «소유는 범죄가 아니다»라는 욘 에릭의 반론에 따라 «아는 것/믿는 것/모르는 것»으로 분류한다. 마지막에 욘 에릭의 전화가 울린다.
 goal: ① 소유 구조와 지분 어휘 ② 증거의 층위를 나누는 표현 ③ 반론 수용 ④ 정리·요약 표현
 phon: 정리하는 차분한 어조
@@ -34,7 +34,7 @@ MAGNUS|Og?|그리고요?
 TRINE|Lindeberg og Partnere. Førtini prosent. Samme selskap.|린데베르그 & 파트너. 49%요. 같은 회사로요.
 SANDER|Førtini prosent av L.P.|L.P.의 49%요.
 TRINE|Lindeberg eier femtien.|린데베르그가 51%를 가졌고요.
-MAGNUS|Så Fredrik er ikke alene.|그러니 프레드릭은 혼자가 아니군요.
+MAGNUS|Så Fredrik er ikke alene.|그러니 프레드리크은 혼자가 아니군요.
 TRINE|Han har aldri vært alene.|혼자였던 적이 없죠.
 SANDER|Og Nordhavn Frakt?|«노르드하운 프락트»는요?
 TRINE|Via Kyros Holding. Kypros.|키로스 홀딩을 통해서요. 키프로스.

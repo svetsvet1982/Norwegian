@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 2
 title: 판결 이후 (Etter dommen)
-cast: 마그누스(MAGNUS) · 안테(ANTE) · 안테의 사촌 미켈(MIKKEL, 24) · 부처 국장 트론 호브데(TROND) · 마티아스(MATHIAS) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 안테(ANTE) · 안테의 사촌 미켈(MIKKEL, 24) · 부처 국장 트론 호브데(TROND) · 마티아스(MATHIAS) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 마그누스는 대법원 판결문을 안테의 감마에서 소리 내어 읽는다. 판결은 «허가는 무효»라 했지만 터빈은 «새 허가 심사 중»이라는 이유로 계속 돈다. 젊은 목동 미켈은 분노하고, 부처 국장 트론은 «대화가 진행 중»이라고만 말한다. 마그누스는 3년 2개월의 시간표를 만든다.
 goal: ① 법원·행정 어휘 ② 판결 인용과 행정 답변 비교 ③ 수동태·현재완료 ④ 시간표 정리
 phon: 법률 문서를 천천히 읽는 어조

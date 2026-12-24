@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 9
 title: 탈출 (Tilfluktsstedet)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 에밀리에(EMILIE)
 situation: 심문 다음 날 새벽. 샌더는 트리네가 구해 둔 임시 은신처에서 쉬며 지하실에서 본 것을 적는다. 화이트보드에 «NF 4/12, NF 9/12»라는 약어와 날짜가 적혀 있었다. 마그누스는 «내가 만들어 낸 위험»이라는 죄책감에 빠지고, 인게르는 «위장 전화는 마지막»이라고 새 규칙을 세운다. 샌더는 복귀하기로 하고, 팀은 «나갈 수 있는 길»을 다시 정한다.
 goal: ① 죄책감·책임 표현 ② 새 규칙 정하기 ③ 현재완료와 과거 ④ 팀 지원 표현
 phon: 피곤하지만 단단한 어조

@@ -2,8 +2,8 @@
 part: 1부 「Feilen」
 num: 11
 title: 부처 (Departementet)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 실리에(SILJE, 부처 공보 담당) · 올라 브란트(BRANDT, 부처 국장급 공무원 ekspedisjonssjef, 50대) · 에밀리(EMILIE)
-situation: 월요일. 마그누스는 부처에서 고위 공무원 브란트와 인터뷰한다. 브란트는 "청은 독립적으로 판단한다"며 책임을 아래로 돌리고, 메모 14에 대해 부처는 "당시 사정을 알지 못한다"고 답한다. 점심에 욘 에릭이 2019년 당시 정무 책임자였던 슈타인 로아르 비크가 지금은 로비 회사에서 일한다는 사실을 알려 준다. 저녁에 에밀리와 짧게 통화한다.
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 실리에(SILJE, 부처 공보 담당) · 올라 브란트(BRANDT, 부처 국장급 공무원 ekspedisjonssjef, 50대) · 에밀리에(EMILIE)
+situation: 월요일. 마그누스는 부처에서 고위 공무원 브란트와 인터뷰한다. 브란트는 "청은 독립적으로 판단한다"며 책임을 아래로 돌리고, 메모 14에 대해 부처는 "당시 사정을 알지 못한다"고 답한다. 점심에 욘 에릭이 2019년 당시 정무 책임자였던 슈타인 로아르 비크가 지금은 로비 회사에서 일한다는 사실을 알려 준다. 저녁에 에밀리에와 짧게 통화한다.
 goal: ① 수동 `-s` 형(`Det sies at`, `Dette må gjøres`)과 `blir + 과거분사` ② 관계절 `som` / `hvor` ③ 간접화법 `at`절 어순(`Han sa at han ikke visste`) ④ `ikke bare … men også`
 phon: 부처의 복도는 조용하고 공손하게. 브란트는 느리고 정리된 어조, 마그누스는 질문을 끝까지 올리지 않고 단정하게
 culture: 노르웨이 부처의 **ekspedisjonssjef**은 장관 바로 아래 행정 최고위 공무원이다. 정부 관청의 **innsyn(정보공개)** 권리는 공개법(offentleglova)에 근거한다. 정무 임명직인 **statssekretær**는 장관을 보좌하다 임기가 끝나면 민간으로 이직하는 경우가 많고, 이를 두고 **냉각기간(karantene)** 논의가 꾸준히 나온다(턴 {T:karantene}).

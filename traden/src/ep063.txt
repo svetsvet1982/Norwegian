@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 3
 title: 외교 (Diplomati)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 전직 대사 군나르 하우그(GUNNAR) · UD 정보국장 마리안네 스콜(MARIANNE) · 토네(TONE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 전직 대사 군나르 하우그(GUNNAR) · UD 정보국장 마리안네 스콜(MARIANNE) · 토네(TONE) · 에밀리에(EMILIE)
 situation: 키르케네스에서 돌아온 이튿날. 마그누스는 은퇴한 전직 대사 군나르 하우그를 만나 "침묵의 외교"가 어떻게 작동하는지 듣는다. 오후에는 UD 정보국장 마리안네 스콜이 «bakgrunn(배경 설명)» 조건으로 기자 몇 명을 부른다. 마그누스는 인용 가능·불가의 규칙을 확인하고, 말하지 않는 것에서 정보를 읽는 법을 배운다.
 goal: ① 취재 조건 어휘(på bakgrunn / off the record / kan siteres) ② 외교 완곡어 ③ `å lese mellom linjene` ④ 정중한 거절 화법
 phon: 호텔 카페와 정부청사 회의실, 말을 고르는 느린 어조

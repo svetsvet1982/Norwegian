@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 14
 title: 보호 (Beskyttelsen)
-cast: 마그누스(MAGNUS) · 토르모드(TORMOD) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 로아르(ROAR) · 샌더(SANDER) · 비에른(BJARNE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 토르모드(TORMOD) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 로아르(ROAR) · 샌더(SANDER) · 비에른(BJARNE) · 에밀리에(EMILIE)
 situation: 12월 5일 새벽, 토르모드가 공황 상태로 전화한다. 경찰청 내부 감찰이 «언론 접촉자 색출»을 시작했다. 마그누스는 취재원 보호의 실제 한계를 편집국, 변호사와 점검한다. 샌더는 비에른이 «기자 마그누스 할보르센을 아는가»라고 흘리듯 묻는 것을 겪는다. 팀은 샌더의 철수를 검토하지만 샌더는 마지막 열흘의 규칙을 지킨다.
 goal: ① 취재원 보호 법·실무 어휘 ② 위기 상황의 단호한 표현 ③ 조건·양보 접속사 ④ 보호 vs 보도의 균형
 phon: 낮은 목소리, 숨 가쁨

@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 2
 title: 허가 서류 (Tillatelsen)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 외무부 허가과 공무원 카트리네 홀름(KATRINE) · 전직 세관원 로아르(ROAR) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 트리네(TRINE) · 외무부 허가과 공무원 카트리네 홀름(KATRINE) · 전직 세관원 로아르(ROAR) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 열람 청구로 받은 수출 허가 서류 묶음. 최종 사용자 증명서(sluttbrukererklæring)의 서명란이 같은 필체로 반복되고, 날짜는 모두 같은 주에 몰려 있다. 샌더와 트리네는 형식은 완벽하지만 내용이 비어 있다고 판단한다. 외무부 공무원은 «절차는 따랐다»고만 말한다. 마그누스는 «서류는 항상 맞다»는 로아르의 말을 떠올린다.
 goal: ① 서류·허가 어휘 ② 이상 패턴을 가리키는 표현 ③ 비교급·최상급 ④ 형식과 실질의 구분
 phon: 서류를 한 장씩 넘기는 신중한 어조

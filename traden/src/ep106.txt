@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 1
 title: 북쪽 (Nordover)
-cast: 마그누스(MAGNUS) · 사진기자 마티아스(MATHIAS) · 순록 목동 안테(ANTE) · 안테의 아내 잉가(INGA) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 사진기자 마티아스(MATHIAS) · 순록 목동 안테(ANTE) · 안테의 아내 잉가(INGA) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 8부 시작. 7부 보도 직후 인게르는 마그누스를 북쪽으로 보낸다. 대법원이 «풍력 발전 허가는 사미 순록 목동의 문화적 권리를 침해해 무효»라고 판결한 지 3년이 지났지만 터빈은 여전히 돌고 있다. 마그누스는 사진기자 마티아스와 함께 겨울 방목지를 찾아 목동 가족을 만난다. 이야기는 서둘러 쓰지 않고 «먼저 듣는» 것으로 시작한다.
 goal: ① 북쪽·순록·풍력 어휘 ② 낯선 곳에서 듣는 태도 ③ 현재완료·과거 서술 ④ 판결과 현실의 틈
 phon: 눈 위의 바람, 낮고 느린 어조
@@ -114,7 +114,7 @@ ANTE|Vi får se.|두고 보죠.
 INGA|Du har barn?|아이가 있나요?
 MAGNUS|En datter. Seksten.|딸이요. 열여섯이에요.
 INGA|Hva heter hun?|이름이 뭐죠?
-MAGNUS|Emilie.|에밀리요.
+MAGNUS|Emilie.|에밀리에요.
 MAGNUS|Takk.|고마워요.
 INGA|Savner du henne?|보고 싶어요?
 MAGNUS|Allerede.|벌써요.

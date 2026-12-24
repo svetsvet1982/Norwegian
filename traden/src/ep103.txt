@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 13
 title: 합류 (Sammenfallet)
-cast: 마그누스(MAGNUS) · 트리네(TRINE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 인게르(INGER) · 보안 책임자 비에른(BJARNE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 트리네(TRINE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 인게르(INGER) · 보안 책임자 비에른(BJARNE) · 에밀리에(EMILIE)
 situation: 12월 4일 밤. 샌더는 «아프다»며 화재 안전 교육을 빠지고, 트리네는 부두 바깥 공공 보도에서 카메라를 들고 서 있다. 마그누스와 욘 에릭은 차에서 대기한다. 트리네의 사진에는 «NORDHAVN TRADER»호와 컨테이너 번호가 선명히 찍힌다. 번호는 96화에서 서류와 한 자리 달랐던 번호와 같다. 무기와 마약이 같은 포워딩사의 컨테이너 번호로 이어진다.
 goal: ① 야간 관찰·감시 어휘 ② 실시간 보고 표현 ③ 진행형·현재분사 ④ 합법적 관찰의 선
 phon: 숨죽인 어조, 무전·문자 소리

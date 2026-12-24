@@ -2,15 +2,15 @@
 part: 7부 「Smuglerne」
 num: 11
 title: 거리 (Gata)
-cast: 마그누스(MAGNUS) · 에밀리(EMILIE) · 에밀리의 친구 미아(MIA, 16) · 미아의 엄마 헤게 스트란(HEGE) · 노라(NORA) · 구급대원(AMBULANSE) · 거리 아웃리치 활동가 라르스(LARS)
-situation: 12월 초의 밤. 에밀리의 친구 미아가 파티에서 약물 과다복용으로 쓰러지고, 에밀리가 구급차를 부른다. 병원 대기실에서 마그누스와 노라, 미아의 엄마가 만난다. 다음 날 마그누스는 아웃리치 활동가와 «개방 마약 현장»을 걷는다. 취재가 처음으로 «가족의 문제»가 되고, 마그누스는 해리 홀레의 한 문장을 떠올린다.
+cast: 마그누스(MAGNUS) · 에밀리에(EMILIE) · 에밀리에의 친구 미아(MIA, 16) · 미아의 엄마 헤게 스트란(HEGE) · 노라(NORA) · 구급대원(AMBULANSE) · 거리 아웃리치 활동가 라르스(LARS)
+situation: 12월 초의 밤. 에밀리에의 친구 미아가 파티에서 약물 과다복용으로 쓰러지고, 에밀리에가 구급차를 부른다. 병원 대기실에서 마그누스와 노라, 미아의 엄마가 만난다. 다음 날 마그누스는 아웃리치 활동가와 «개방 마약 현장»을 걷는다. 취재가 처음으로 «가족의 문제»가 되고, 마그누스는 해리 홀레의 한 문장을 떠올린다.
 goal: ① 응급·약물 관련 어휘 ② 걱정·위로 표현 ③ 전치사 `på/til/fra` ④ 직업과 가정의 경계
 phon: 급박하고 억눌린 어조
 culture: 노르웨이는 **overdose**(과다복용) 사망이 인구 대비 높은 편이며, 2022년 이후 **nesespray**(나록손 비강 스프레이) 보급과 **avkriminalisering**(비범죄화) 논의가 이어졌다(턴 {T:nesespray}).
 #TURNS
 ## 도입 — 전화
 EMILIE|Pappa! Pappa, du må komme!|아빠! 아빠, 와야 해!
-MAGNUS|Emilie? Hvor er du?|에밀리? 어디야?
+MAGNUS|Emilie? Hvor er du?|에밀리에? 어디야?
 EMILIE|Hos Sofie. Eller... hos en venn av Sofie.|소피네. 아니, 소피 친구네.
 MAGNUS|Hva har skjedd?|무슨 일이야?
 EMILIE|Mia. Hun puster nesten ikke.|미아가. 거의 숨을 못 쉬어.
@@ -36,10 +36,10 @@ AMBULANSE|Som regel.|대개는요.
 EMILIE|Hun beveger seg!|움직여요!
 AMBULANSE|Bra. Hold henne her.|좋아요. 잡고 있어요.
 EMILIE|Jeg holder.|잡고 있어요.
-AMBULANSE|Du har gjort alt riktig, Emilie.|전부 제대로 했어요, 에밀리.
+AMBULANSE|Du har gjort alt riktig, Emilie.|전부 제대로 했어요, 에밀리에.
 EMILIE|Er hun i fare?|위험한가요?
 AMBULANSE|Hun puster nå. Det er det viktigste.|지금 숨 쉬어요. 그게 가장 중요해요.
-MAGNUS|Emilie!|에밀리!
+MAGNUS|Emilie!|에밀리에!
 EMILIE|Pappa!|아빠!
 MAGNUS|Jeg ser. De tar henne med.|알아. 병원으로 데려가네.
 AMBULANSE|Kan dere følge etter?|따라오실 수 있나요?
@@ -53,7 +53,7 @@ HEGE|Er hun våken?|의식은 있나요?
 MAGNUS|Hun var det da vi gikk.|우리가 나올 땐 있었어요.
 HEGE|Hva har hun tatt?|뭘 먹었나요?
 MAGNUS|Jeg vet ikke.|모르겠어요.
-MAGNUS|Emilie ringte. Hun gjorde det rette.|에밀리가 신고했어요. 올바르게 했어요.
+MAGNUS|Emilie ringte. Hun gjorde det rette.|에밀리에가 신고했어요. 올바르게 했어요.
 HEGE|Jeg vet. Beklager. Jeg er ikke sint på dere.|알아요. 죄송해요. 당신들한테 화난 게 아니에요.
 MAGNUS|Det er greit.|괜찮아요.
 HEGE|Jeg er sint på meg selv.|저 자신한테 화난 거예요.
@@ -70,13 +70,13 @@ MAGNUS|Jeg skriver om mye. Ikke om i kveld.|많은 걸 써요. 오늘 밤 일은
 HEGE|Lover du?|약속해요?
 MAGNUS|Jeg lover.|약속합니다.
 NORA|Magnus.|마그누스.
-MAGNUS|Nora. Hun er helt uskadd.|노라. 에밀리는 전혀 다치지 않았어.
+MAGNUS|Nora. Hun er helt uskadd.|노라. 에밀리에는 전혀 다치지 않았어.
 NORA|Hvor er hun?|어디 있어?
 MAGNUS|Der borte. Hos Sofie.|저쪽에. 소피랑 있어.
 NORA|Hun ringte ikke meg først.|나한테 먼저 전화 안 했네.
 MAGNUS|Hun ringte meg.|나한테 했어.
 MAGNUS|Jeg vet.|알아.
-NORA|Men det er viktigere at hun gjorde det rette.|하지만 에밀리가 올바르게 한 게 더 중요하지.
+NORA|Men det er viktigere at hun gjorde det rette.|하지만 에밀리에가 올바르게 한 게 더 중요하지.
 MAGNUS|Ja.|응.
 NORA|Takk for at du var der.|거기 있어 줘서 고마워.
 MAGNUS|Alltid.|언제든.
@@ -116,7 +116,7 @@ LARS|Og forandre noe?|그리고 뭔가를 바꿔요?
 MAGNUS|Jeg vet ikke.|모르겠어요.
 LARS|Ærlig.|솔직하네요.
 MAGNUS|Jeg prøver.|노력 중이에요.
-## 장면 D — 에밀리
+## 장면 D — 에밀리에
 EMILIE|Mia er våken.|미아가 깼어.
 MAGNUS|Det er godt.|다행이다.
 EMILIE|Hun skal være på sykehuset en dag til.|하루 더 병원에 있어야 해.

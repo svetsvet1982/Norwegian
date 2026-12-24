@@ -2,7 +2,7 @@
 part: 6부 「Skuddene」
 num: 13
 title: 청문 (Høringen)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 국회 위원장 에이빈 달(EIVIND) · PST 청장 마리안 크로그(MARIANNE) · 경찰청장 라르스 올센(LARS) · 위원 투릴(TURID) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 국회 위원장 에이빈 달(EIVIND) · PST 청장 마리안 크로그(MARIANNE) · 경찰청장 라르스 올센(LARS) · 위원 투릴(TURID) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 국회 공개 청문회. PST, 경찰, 법무부가 총격 대응 실패에 대해 증언한다. 모두 «체계의 문제»를 말하지만 아무도 «내 책임»이라고 하지 않는다. 마그누스는 방청석에서 «책임의 분산»이 어떻게 말로 만들어지는지 기록한다.
 goal: ① 청문회 어휘 ② 책임 회피/수용 표현 ③ 수동·비인칭 문장 ④ 간접화법
 phon: 형식적이고 느린 어조

@@ -134,7 +134,7 @@ INGER|Dere er barnslige.|둘 다 애들 같아요.
 MAGNUS|Det er også en kvalitet.|그것도 장점이죠.
 JON ERIK|Magnus, én ting.|마그누스, 한 가지만요.
 MAGNUS|Ja?|네?
-JON ERIK|Pappa vil møte Emilie. En gang.|아버지가 에밀리를 한 번 만나고 싶대요.
+JON ERIK|Pappa vil møte Emilie. En gang.|아버지가 에밀리에를 한 번 만나고 싶대요.
 MAGNUS|Hvorfor?|왜요?
 JON ERIK|Han vil si unnskyld for noe jeg ikke forsto.|제가 이해 못 한 일에 대해 사과하고 싶대요.
 MAGNUS|Hva da?|무슨 일요?

@@ -2,8 +2,8 @@
 part: 10부 「Granskingen」
 num: 6
 title: 반소 (Stevningen)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 소유주 대표 올레 크리스티안 베르그(OLE CHRISTIAN) · 광고국장 시니 로스(SINI) · 에밀리(EMILIE)
-situation: 린데베르그 측이 마그누스와 인게르, 신문사를 상대로 명예훼손 소장을 제출한다. 청구액은 800만 크로네. 소유주 베르그와 광고국장 시니는 합의를 권하지만 인게르는 거부한다. 저녁에 마그누스의 현관에 출력된 «에밀리의 아버지» 프로필이 꽂혀 있고, 그는 딸에게 사실을 말한다.
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 소유주 대표 올레 크리스티안 베르그(OLE CHRISTIAN) · 광고국장 시니 로스(SINI) · 에밀리에(EMILIE)
+situation: 린데베르그 측이 마그누스와 인게르, 신문사를 상대로 명예훼손 소장을 제출한다. 청구액은 800만 크로네. 소유주 베르그와 광고국장 시니는 합의를 권하지만 인게르는 거부한다. 저녁에 마그누스의 현관에 출력된 «에밀리에의 아버지» 프로필이 꽂혀 있고, 그는 딸에게 사실을 말한다.
 goal: ① 소송·청구 어휘 ② 합의 vs 원칙 논쟁 ③ 협박과 불안 표현 ④ 가족에게 사실 말하기
 phon: 무거운 어조 → 가까운 어조
 culture: 노르웨이의 **ærekrenkelse** 소송에서 기자는 «사실의 증명»과 «정당한 공익 보도»를 근거로 방어한다. 언론사는 흔히 **책임보험**과 변호사 비용 지원을 둔다(턴 {T:erstatning}).
@@ -100,13 +100,13 @@ MAGNUS|Det blir en vanskelig samtale.|어려운 대화가 되겠어요.
 ## 장면 C — 현관
 MAGNUS|Hva er dette?|이게 뭐지?
 MAGNUS|Et ark. I postkassen.|종이 한 장. 우편함에.
-MAGNUS|«Magnus Halvorsen. Far til Emilie.»|"마그누스 할보르센. 에밀리의 아버지."
+MAGNUS|«Magnus Halvorsen. Far til Emilie.»|"마그누스 할보르센. 에밀리에의 아버지."
 MAGNUS|En utskrift fra en nettside.|웹사이트 출력물이야.
 MAGNUS|Og en linje med kulepenn: «Bli hjemme.»|그리고 볼펜으로 한 줄: "집에 있어."
 MAGNUS|Hvem la den her?|누가 넣었지?
 MAGNUS|Det er ikke noe stempel.|소인도 없어.
 MAGNUS|Det er levert for hånd.|직접 가져다 놨어.
-## 장면 D — 에밀리
+## 장면 D — 에밀리에
 EMILIE|Hva er det?|그게 뭐야?
 MAGNUS|Ingenting.|아무것도 아냐.
 EMILIE|Pappa.|아빠.

@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 4
 title: 회상 (Dagen i retten)
-cast: 마그누스(MAGNUS) · 엘레 리스텐(ELLE RISTEN) · 안테(ANTE) · 잉가(INGA) · 마티아스(MATHIAS) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 엘레 리스텐(ELLE RISTEN) · 안테(ANTE) · 잉가(INGA) · 마티아스(MATHIAS) · 에밀리에(EMILIE)
 situation: 마그누스는 판결 당일의 대법정 장면을 엘레와 안테, 잉가의 기억으로 재구성한다. 방청석의 침묵, 재판관이 읽은 한 문장, 복도에서 서로 안은 순간. 마그누스는 «기억은 증거가 아니다»라는 원칙으로 기록과 대조한다. 그는 자신에게 «판결의 날»이 있었던 날, 노라가 짐을 쌌던 저녁을 떠올린다.
 goal: ① 회상·과거 서술 어휘 ② 기억 검증 표현 ③ 과거완료 ④ 사적 기억과 취재의 경계
 phon: 천천히 되짚는 어조

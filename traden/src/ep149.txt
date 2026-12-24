@@ -2,7 +2,7 @@
 part: 10부 「Granskingen」
 num: 14
 title: 침묵 (Stillheten)
-cast: 루시아(LUCÍA) · 마그누스(MAGNUS) · 에밀리(EMILIE) · 노라(NORA) · 카밀라(CAMILA) · 인게르(INGER) · 샌더(SANDER)
+cast: 루시아(LUCÍA) · 마그누스(MAGNUS) · 에밀리에(EMILIE) · 노라(NORA) · 카밀라(CAMILA) · 인게르(INGER) · 샌더(SANDER)
 situation: 루시아가 어머니의 편지를 읽고 1분간의 침묵을 청한다. 홀 전체가 조용해진다. 마그누스는 «우리가 쓰는 이유»를 다시 생각한다. 시상식 후 루시아가 «그녀를 교사라고 써 달라»고 부탁하고, 자정 직전 편집국에서 기사를 확정한다.
 goal: ① 연설·낭독 어휘 ② 침묵과 존엄 표현 ③ 부탁과 약속 ④ 마무리 확인 표현
 phon: 낮고 천천히, 의식의 격식
@@ -109,7 +109,7 @@ INGER|Bra.|좋아요.
 INGER|Bjarne er hentet inn til politiet.|비야르네는 경찰에 연행됐어요.
 MAGNUS|For hva?|무슨 이유로요?
 INGER|Trusler. Mot en mindreårig.|미성년자에 대한 협박이요.
-MAGNUS|Emilie.|에밀리.
+MAGNUS|Emilie.|에밀리에.
 INGER|De har det på opptak.|녹음이 있어요.
 MAGNUS|Politiet?|경찰요?
 INGER|Jeg ba dem om å ta vare på det.|제가 보관하라고 부탁했어요.

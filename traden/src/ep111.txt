@@ -2,8 +2,8 @@
 part: 8부 「Vindmøllene」
 num: 6
 title: 시위 (Demonstrasjonen)
-cast: 마그누스(MAGNUS) · 마티아스(MATHIAS) · 청년 활동가 순니바(SUNNIVA, 22) · 청년 닐스(NILS, 19) · 경찰 현장 지휘관 에이릭(EIRIK) · 터빈 건설 노동자 한스(HANS) · 에밀리(EMILIE)
-situation: 오슬로 정부청사 앞. 사미 청년들이 판결 이행을 요구하며 사흘째 앉아 있다. 마그누스와 마티아스는 현장을 취재한다. 경찰은 «퇴거 명령»을 내릴지 고민하고, 반대편에서는 터빈 건설 노동자들이 «일자리»를 외친다. 마그누스는 양쪽 말을 모두 듣고 사실만 기록한다. 밤에 에밀리가 시위 얘기를 꺼낸다.
+cast: 마그누스(MAGNUS) · 마티아스(MATHIAS) · 청년 활동가 순니바(SUNNIVA, 22) · 청년 닐스(NILS, 19) · 경찰 현장 지휘관 에이릭(EIRIK) · 터빈 건설 노동자 한스(HANS) · 에밀리에(EMILIE)
+situation: 오슬로 정부청사 앞. 사미 청년들이 판결 이행을 요구하며 사흘째 앉아 있다. 마그누스와 마티아스는 현장을 취재한다. 경찰은 «퇴거 명령»을 내릴지 고민하고, 반대편에서는 터빈 건설 노동자들이 «일자리»를 외친다. 마그누스는 양쪽 말을 모두 듣고 사실만 기록한다. 밤에 에밀리에가 시위 얘기를 꺼낸다.
 goal: ① 시위·경찰 어휘 ② 현장 인터뷰 표현 ③ 대비 접속사 ④ 양측 청취
 phon: 구호와 바람 소리가 섞인 어조
 culture: 노르웨이에서 **demonstrasjonsfrihet**(집회의 자유)는 헌법상 보장되지만, 도로 점거와 건물 출입 방해에는 경찰의 **pålegg**(명령)가 따른다(턴 {T:forlate stedet}).
@@ -136,7 +136,7 @@ MAGNUS|Hva?|뭔데?
 EMILIE|Jeg kunne vært der.|나도 거기 있을 수 있었어.
 MAGNUS|Hva sier du?|무슨 소리야?
 EMILIE|Jeg vil bare si at det kunne vært meg.|그냥 나일 수도 있었다고.
-MAGNUS|Emilie.|에밀리.
+MAGNUS|Emilie.|에밀리에.
 EMILIE|Det er ikke noe. Jeg tenker bare.|아무것도 아냐. 그냥 생각하는 거야.
 MAGNUS|Du kan snakke med meg.|나한테 말해도 돼.
 EMILIE|Jeg vet.|알아.

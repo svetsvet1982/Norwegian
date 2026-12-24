@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 14
 title: 합의 공개 (Avtalen offentliggjort)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 안테(ANTE) · 요한 헨리크(JOHAN HENRIK) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 안테(ANTE) · 요한 헨리크(JOHAN HENRIK) · 에밀리에(EMILIE)
 situation: 정보공개 이의 제기가 부분 인용되어 합의안의 일부가 공개된다. 마그누스와 샌더는 «비밀유지 조항»과 «자문 계약» 조항을 확인하고, 당사자 전원에게 사전 설명을 한 뒤 기사를 낸다. 안테는 «처음 읽는다»고 말하고, 요한 헨리크는 «우리 선택이었다»고 방어한다. 기사 공개 직후 정부는 «검토하겠다»는 입장을 낸다.
 goal: ① 공개·비공개 서류 어휘 ② 반론 요청과 인용 표현 ③ 조건절·수동 ④ 사전 설명과 공개
 phon: 정돈된 어조

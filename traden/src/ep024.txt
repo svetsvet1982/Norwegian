@@ -2,8 +2,8 @@
 part: 2부 「Barna」
 num: 9
 title: 연결 (Kjeden)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 에밀리(EMILIE) · 아우네(AUNE) · 마르테(MARTE) · 리세(LISE) · 페르 올라브(PER OLAV) · 잉그리드(INGRID, 38세, 페르 올라브의 딸) · 카밀라(CAMILLA, 34세, 어머니) · 솔베이(SOLVEIG) · 욘 에릭(JON ERIK)
-situation: 토요일. 마그누스는 에밀리를 데리고 편집국에 와서 샌더와 화이트보드에 "고리"를 그린다. 오후에는 아우네의 사무실에서 세 가정이 처음 한 자리에 모인다. 페르 올라브의 딸 잉그리드는 아버지의 환수 때문에 빌려준 돈을 돌려받지 못해 집을 잃고 아들 오스카르를 보호가정에 보냈다. 카밀라의 가정은 AAP 환수로 두 아이가 조사 대상이 됐다. 마그누스가 환수→소득 상실→빨간 점수→분리의 고리를 그리고, 저녁에 욘 에릭이 스쾨위엔 소유 구조를 알려 온다.
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 에밀리에(EMILIE) · 아우네(AUNE) · 마르테(MARTE) · 리세(LISE) · 페르 올라브(PER OLAV) · 잉그리드(INGRID, 38세, 페르 올라브의 딸) · 카밀라(CAMILLA, 34세, 어머니) · 솔베이(SOLVEIG) · 욘 에릭(JON ERIK)
+situation: 토요일. 마그누스는 에밀리에를 데리고 편집국에 와서 샌더와 화이트보드에 "고리"를 그린다. 오후에는 아우네의 사무실에서 세 가정이 처음 한 자리에 모인다. 페르 올라브의 딸 잉그리드는 아버지의 환수 때문에 빌려준 돈을 돌려받지 못해 집을 잃고 아들 오스카르를 보호가정에 보냈다. 카밀라의 가정은 AAP 환수로 두 아이가 조사 대상이 됐다. 마그누스가 환수→소득 상실→빨간 점수→분리의 고리를 그리고, 저녁에 욘 에릭이 스쾨위엔 소유 구조를 알려 온다.
 goal: ① 시간 접속사 `når / da / mens`의 구별 ② 상호 대명사 `hverandre` ③ `sammen med / felles` ④ `gjøre vondt / gjøre noe med`
 phon: 토요일의 편집국은 느슨하고 가벼운 톤, 아우네 사무실은 낮고 조용하게. 솔베이는 천천히 또박또박 위로하는 말투
 culture: 노르웨이에서는 **dugnad(공동 작업)**, **støttegruppe(지지 모임)** 같은 연대 문화가 강하다. 가족 간 금전 대여는 흔하지만, 공공 환수가 개인 대출·보증으로 이어질 때 **연쇄 피해**가 생기기도 한다. **whiteboard(화이트보드)**에 사건의 연결을 그리는 건 편집국의 흔한 작업 방식이다.
@@ -14,7 +14,7 @@ MAGNUS|Fordi det er min uke, og jeg ikke har noen å la deg være hos.|이번 �
 EMILIE|Jeg er seksten. Jeg kan være hjemme alene.|난 열여섯이야. 집에 혼자 있어도 돼.
 MAGNUS|Det kan du. Men jeg vil at du skal se hva jeg holder på med.|할 수 있지. 하지만 아빠가 뭘 하는지 네가 봤으면 해.
 EMILIE|Det er litt rart å se deg på jobb.|아빠가 일하는 모습을 보는 건 좀 이상해.
-SANDER|God morgen, Emilie. Du har pappas øyne.|좋은 아침, 에밀리. 아빠 눈을 닮았네.
+SANDER|God morgen, Emilie. Du har pappas øyne.|좋은 아침, 에밀리에. 아빠 눈을 닮았네.
 EMILIE|Det sier alle. Men jeg har mammas humor.|다들 그래요. 하지만 유머는 엄마를 닮았어요.
 MAGNUS|Sander, kan du hente tuschene til tavla?|샌더, 화이트보드 마커 좀 가져다줄래요?
 SANDER|Ja. Hva skal vi tegne?|네. 뭘 그릴 거예요?
@@ -47,7 +47,7 @@ MAGNUS|Da skriver vi det. Og så får noen forklare det til barna.|그러면 쓰
 EMILIE|Hvem?|누가?
 MAGNUS|Det vet jeg ikke ennå.|아직 몰라.
 SANDER|Skal vi dra til Aune?|아우네 사무실로 갈까요?
-MAGNUS|Ja. Emilie, vil du være med?|응. 에밀리, 같이 갈래?
+MAGNUS|Ja. Emilie, vil du være med?|응. 에밀리에, 같이 갈래?
 EMILIE|Skal jeg?|내가 가도 돼?
 MAGNUS|Du kan sitte i bilen. Eller i kafeen på hjørnet.|차에 앉아 있어도 되고 모퉁이 카페에 있어도 돼.
 EMILIE|Jeg tar kafeen. Jeg kan lese.|카페에 있을게. 책 읽을 수 있어.

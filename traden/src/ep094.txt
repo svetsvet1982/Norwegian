@@ -2,7 +2,7 @@
 part: 7부 「Smuglerne」
 num: 4
 title: 위장 준비 (Forberedelsene)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈 스토르(ØYVIND) · 샌더의 누나 올레아(OLEA) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 인게르(INGER) · 변호사 외위빈 스토르(ØYVIND) · 샌더의 누나 올레아(OLEA) · 에밀리에(EMILIE)
 situation: 취재의 한 갈래로 샌더가 항만 포워딩사 Havnelogistikk에 위장 입사하기로 한다. 인게르는 «세 번째 잠입»이라는 사실과 마지막 경고를 전하고, 외위빈은 위장 취재의 법적 한계(범죄 가담 금지, 함정 금지, 공익 비례)를 정리한다. 샌더는 가명·이력·«나가는 신호»를 연습하고, 마그누스는 샌더의 가족에게 어떻게 말할지 고민한다.
 goal: ① 위장 취재 어휘 ② 규칙·경계 표현 ③ 조동사 `måtte/kunne` ④ 안전 신호와 철수 기준
 phon: 낮고 신중한 어조

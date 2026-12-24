@@ -2,7 +2,7 @@
 part: 4부 「Strømmen」
 num: 12
 title: 부분 보도 (Delvis publisering)
-cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 헤다 모(HEDDA) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 인게르(INGER) · 토네(TONE) · 헤다 모(HEDDA) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 에밀리에(EMILIE)
 situation: 헤다가 청구한 장관 일정표가 부분 공개된다. 3월 11일 «정치적 조율 회의»에 «F.L.»이라는 약어가 있고 나머지는 검게 칠해져 있다. 인게르는 지금 쓰자고, 토네는 확인된 것만 쓰자고, 마그누스는 "쓰지 않은 부분도 독자에게 말하자"고 한다. 결국 세 문장의 «확인된 것/확인되지 않은 것» 구조로 부분 보도를 결정한다.
 goal: ① 부분 공개 문서 읽기 어휘 ② 확인/비확인 구분 어법 ③ `så langt` 구문 ④ 편집 회의의 합의 표현
 phon: 오후 편집 회의, 짧고 분명한 어조
@@ -140,7 +140,7 @@ EMILIE|Men du vet ikke alt.|하지만 아빠가 다 아는 건 아니잖아.
 EMILIE|Det er greit.|괜찮아.
 MAGNUS|Er det?|그래?
 EMILIE|Ja. Det er menneskelig.|응. 인간적이잖아.
-MAGNUS|Takk, Emilie.|고마워, 에밀리.
+MAGNUS|Takk, Emilie.|고마워, 에밀리에.
 EMILIE|Skriv ferdig. Så går vi tur i morgen.|다 쓰고 와. 내일 산책 가자.
 MAGNUS|Det er en avtale.|약속이야.
 #WORDS

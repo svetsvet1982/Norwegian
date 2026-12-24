@@ -26,7 +26,7 @@ MAGNUS|Jeg skrev fort.|빨리 썼으니까.
 EMILIE|Du skriver fortsatt fort.|지금도 빨리 쓰잖아.
 MAGNUS|Ja. Det er en av tingene som ikke har endret seg.|응. 안 변한 것들 중 하나지.
 ## 장면 A — 노트
-EMILIE|«Fredag 14. september. NyYtelse lansering. Fredrikstad? Nei, Oslo.» Hva er NyYtelse?|"9월 14일 금요일. NyYtelse 출범. 프레드릭스타? 아니, 오슬로." NyYtelse가 뭐야?
+EMILIE|«Fredag 14. september. NyYtelse lansering. Fredrikstad? Nei, Oslo.» Hva er NyYtelse?|"9월 14일 금요일. NyYtelse 출범. 프레드리크스타드? 아니, 오슬로." NyYtelse가 뭐야?
 MAGNUS|Et nytt system for utbetaling av trygdeytelser. Det skulle erstatte tre gamle.|사회보험 급여 지급 신규 시스템이야. 낡은 세 개를 대체하는 거였어.
 EMILIE|Og det gikk bra?|그래서 잘 됐어?
 MAGNUS|Det gikk i produksjon i 2018. Og siden har det vært mer og mer feil.|2018년에 가동됐어. 그 뒤로 오류가 점점 늘었지.

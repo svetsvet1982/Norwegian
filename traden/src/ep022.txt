@@ -137,7 +137,7 @@ MAGNUS|Hva?|뭔데요?
 SANDER|En månedlig «kvalitetsgjennomgang» med en ekstern. Det står i møteplanen.|외부 인사와 하는 월간 "품질 검토"요. 회의 일정표에 나와요.
 MAGNUS|Hvem er den eksterne?|그 외부 인사가 누구죠?
 SANDER|Det står bare «F.»|그냥 "F."라고만 써 있어요.
-MAGNUS|«F.» Fredrik?|"F." 프레드릭이요?
+MAGNUS|«F.» Fredrik?|"F." 프레드리크이요?
 SANDER|Jeg vet ikke. Men jeg ville ikke tippet mot det.|모르죠. 하지만 아니라고 내기하진 않겠어요.
 MAGNUS|Nei.|저도요.
 INGER|Dere ser blek ut, begge to.|두 분 다 창백해 보여요.

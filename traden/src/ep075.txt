@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 15
 title: 노출 (Avslørt)
-cast: 토르 아르네(TOR ARNE) · 마그누스(MAGNUS) · 인게르(INGER) · 헬레(HELLE) · 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 에밀리(EMILIE)
+cast: 토르 아르네(TOR ARNE) · 마그누스(MAGNUS) · 인게르(INGER) · 헬레(HELLE) · 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 에밀리에(EMILIE)
 situation: 라그닐 스트란이 이틀째 연락이 없다. 토르 아르네는 초조하다. PST가 내부 유출자를 찾고 있다는 소문이 돈다. 팀은 기사 게재(헬레비크의 가짜 이력서, L.P.의 검증 계약, 복구된 사진)와 스트란의 안전 사이에서 선택해야 한다. 헬레의 동의를 구하고, 하루를 연기해 스트란에게 경고하기로 결정한다. 마지막에 짧은 문자가 도착한다.
 goal: ① 취재원 보호 어휘 ② 게재 결정의 근거 설명 ③ `å ta et valg / å veie` ④ 5부 마무리 회고 표현
 phon: 낮고 느린 편집국, 결정의 무게가 실린 짧은 문장들
@@ -191,4 +191,4 @@ Jeg vet ikke.|모르겠어요.|솔직할 때|Jeg vet ikke
 - `risikere at …` → 3문장.
 - `Det er opp til + 대명사` → 3문장.
 #NEXT
-6부 「Skuddene」 1화 「6월의 밤」 — 속보와 편집국의 새벽. 오슬로 도심에서 총성이 울렸다는 첫 알림. 마그누스는 에밀리와 함께 있던 밤에 전화를 받는다.
+6부 「Skuddene」 1화 「6월의 밤」 — 속보와 편집국의 새벽. 오슬로 도심에서 총성이 울렸다는 첫 알림. 마그누스는 에밀리에와 함께 있던 밤에 전화를 받는다.

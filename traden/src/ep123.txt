@@ -93,9 +93,9 @@ MAGNUS|Det skriver jeg også. Som din uttalelse.|그것도 쓸게요. 당신의 
 MARIT|Takk.|고마워요.
 MAGNUS|Én ting til.|한 가지 더요.
 MARIT|Jeg har ikke tid.|시간 없어요.
-MAGNUS|Kjenner du Fredrik Lindeberg?|프레드릭 린데베르그를 아세요?
+MAGNUS|Kjenner du Fredrik Lindeberg?|프레드리크 린데베르그를 아세요?
 MARIT|Hvem?|누구요?
-MAGNUS|Fredrik Lindeberg. Lindeberg og Partnere.|프레드릭 린데베르그. 린데베르그 & 파트너요.
+MAGNUS|Fredrik Lindeberg. Lindeberg og Partnere.|프레드리크 린데베르그. 린데베르그 & 파트너요.
 MARIT|Jeg har møtt mange rådgivere.|나는 많은 자문가를 만났어요.
 MAGNUS|Det var ikke det jeg spurte om.|제가 물은 건 그게 아닌데요.
 MARIT|Jeg har ikke mer å si.|더 할 말 없어요.

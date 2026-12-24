@@ -2,7 +2,7 @@
 part: 8부 「Vindmøllene」
 num: 11
 title: 보상 (Kompensasjonen)
-cast: 마그누스(MAGNUS) · 샌더(SANDER) · 토르 아르네(TOR ARNE) · 안테(ANTE) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 샌더(SANDER) · 토르 아르네(TOR ARNE) · 안테(ANTE) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 샌더는 회사 보고서의 «보상 자문»이 사실상 L.P.의 하청(Torget)을 통한 «영향력 관리» 계약임을 공개 서류에서 확인한다. 4부의 인물 토르 아르네가 «이해관계자 지도»의 작동을 일반론으로 설명한다. 안테는 «개인 보상 제안서»를 보여 준다. 마그누스는 «또 같은 이름»이라는 사실 앞에서 이 시리즈의 패턴을 본다.
 goal: ① 보상·자문·영향력 어휘 ② 내부자의 일반론 설명 표현 ③ 조건·양보 ④ 같은 패턴의 재발견
 phon: 서늘하고 담담한 어조

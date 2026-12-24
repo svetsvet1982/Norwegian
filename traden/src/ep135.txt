@@ -2,8 +2,8 @@
 part: 9부 「Kjeden」
 num: 15
 title: 결별 (Bruddet)
-cast: 마그누스(MAGNUS) · 욘 에릭(JON ERIK) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 샌더(SANDER) · 에밀리(EMILIE)
-situation: 인게르는 일요일 «사슬» 1차 보도를 결정하고 욘 에릭을 취재에서 제외한다. 욘 에릭은 아버지 이름을 «이사»라고만 쓰자고 요구하지만 마그누스는 거부하고, 두 사람은 결별한다. 보도 직후 린데베르그의 변호사에게서 첫 위협 서한이 온다. 집에서는 에밀리가 『Snømannen』 340쪽에 와 있다.
+cast: 마그누스(MAGNUS) · 욘 에릭(JON ERIK) · 인게르(INGER) · 변호사 외위빈(ØYVIND) · 샌더(SANDER) · 에밀리에(EMILIE)
+situation: 인게르는 일요일 «사슬» 1차 보도를 결정하고 욘 에릭을 취재에서 제외한다. 욘 에릭은 아버지 이름을 «이사»라고만 쓰자고 요구하지만 마그누스는 거부하고, 두 사람은 결별한다. 보도 직후 린데베르그의 변호사에게서 첫 위협 서한이 온다. 집에서는 에밀리에가 『Snømannen』 340쪽에 와 있다.
 goal: ① 결별·갈등 어휘 ② 원칙을 말하는 표현 ③ 법적 서한 어휘 ④ 슬픔과 위로의 표현
 phon: 무겁고 침착한 어조
 culture: 노르웨이 언론에서는 가족 관계가 있는 기자는 해당 사안에서 **inhabil**(제척)이 된다. 편집국장은 취재 배제를 문서로 남긴다(턴 {T:Du er inhabil}).
@@ -94,7 +94,7 @@ INGER|Publiser.|내보내요.
 ## 장면 C — 서한
 SANDER|Det er kommet et brev.|편지가 왔어요.
 MAGNUS|Fra hvem?|누구한테서요?
-SANDER|Wiig og Strand. På vegne av Fredrik Lindeberg.|«빅 & 스트란». 프레드릭 린데베르그를 대리해서요.
+SANDER|Wiig og Strand. På vegne av Fredrik Lindeberg.|«빅 & 스트란». 프레드리크 린데베르그를 대리해서요.
 MAGNUS|Les.|읽어요.
 SANDER|«Deres omtale er ærekrenkende og vil bli møtt med søksmål.»|"귀사의 보도는 명예훼손이며 소송으로 대응하겠습니다."
 MAGNUS|Allerede?|벌써요?
@@ -142,7 +142,7 @@ MAGNUS|Nei. Det er gaven.|아니, 그게 선물이지.
 EMILIE|Pappa.|아빠.
 MAGNUS|Ja?|응?
 EMILIE|Jeg er stolt av deg.|나 아빠가 자랑스러워.
-MAGNUS|Takk, Emilie. Det trengte jeg.|고마워, 에밀리. 그 말이 필요했어.
+MAGNUS|Takk, Emilie. Det trengte jeg.|고마워, 에밀리에. 그 말이 필요했어.
 #WORDS
 inhabil|제척된|inhabil
 straff (en)|벌|straff

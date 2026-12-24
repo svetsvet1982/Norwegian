@@ -49,7 +49,7 @@ SOLVEIG|Da gjør vi det. Du kan bruke navnene våre.|그럼 그렇게 하죠. �
 MAGNUS|Takk. Det betyr mye, og jeg skal ta godt vare på det.|고맙습니다. 큰 의미가 있고, 소중히 다루겠습니다.
 SOLVEIG|Men Kari må få vite det. Hun blir redd.|하지만 카리에게는 알려야 해요. 걱정할 거예요.
 MAGNUS|Kari, datteren i Bergen? Vil hun snakke med meg?|베르겐에 있는 따님이요? 저와 이야기해 주실까요?
-SOLVEIG|Hun har fri i dag. Jeg ringer henne nå, så kan vi snakke sammen alle fire.|오늘 쉬는 날이에요. 지금 걸어서 네 명이 같이 이야기해요.
+SOLVEIG|Hun har fri i dag. Jeg ringer henne nå, så kan vi snakke sammen alle fire.|오늘 쉬는 날이에요. 지금 전화를 걸 테니 넷이서 같이 이야기해요.
 MAGNUS|Bra. Jeg blir på linjen.|좋습니다. 끊지 않고 기다릴게요.
 SOLVEIG|Et øyeblikk. Jeg må finne telefonen hennes i adresseboken.|잠깐만요. 주소록에서 딸 번호를 찾아야 해서요.
 ARNE|Den ligger ved siden av brødkassen. Der har du lagt alt siden 1998.|빵통 옆에 있잖소. 1998년부터 거기 다 두었으니까.

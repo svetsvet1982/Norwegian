@@ -2,7 +2,7 @@
 part: 6부 「Skuddene」
 num: 7
 title: 공백 (Gapet)
-cast: 마그누스(MAGNUS) · 경찰관 이다(IDA) · 조직 전문가 에이릭 홀름(EIRIK) · 인게르(INGER) · 샌더(SANDER) · 토네(TONE) · 에밀리(EMILIE)
+cast: 마그누스(MAGNUS) · 경찰관 이다(IDA) · 조직 전문가 에이릭 홀름(EIRIK) · 인게르(INGER) · 샌더(SANDER) · 토네(TONE) · 에밀리에(EMILIE)
 situation: 총격 8일째. 마그누스는 익명의 현직 경찰관 이다와 만난다. 이다는 «PST가 지역 경찰에 보낸 통보 메모가 조직 개편 뒤 옛 주소로 갔다»는 소문을 확인해 준다. 전문가 에이릭은 공유 체계의 구조적 허점을 설명한다. 인게르와 토네는 이 정보를 어떻게 검증해 어디까지 쓸지 정한다.
 goal: ① 기관 간 공유·통보 어휘 ② 책임 회피의 구조 설명 ③ `å falle mellom to stoler` 관용구 ④ 단정을 피하는 보도 어법
 phon: 카페 구석의 낮은 목소리, 건조하고 조심스럽다

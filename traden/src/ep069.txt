@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 9
 title: 해킹 (Innbruddet)
-cast: 샌더(SANDER) · 마그누스(MAGNUS) · 인게르(INGER) · 토르 아르네(TOR ARNE) · IT 담당 오이빈(ØYVIND) · 에밀리(EMILIE)
+cast: 샌더(SANDER) · 마그누스(MAGNUS) · 인게르(INGER) · 토르 아르네(TOR ARNE) · IT 담당 오이빈(ØYVIND) · 에밀리에(EMILIE)
 situation: 텔레그램 채널에 위원회 비서실의 이메일 일부가 올라온다. 샌더가 로그를 비교하다 같은 피싱 서버가 편집국 이메일 계정 세 개에 접속을 시도한 흔적을 찾는다. 인게르의 계정은 이중 인증이 막아 줬지만, 스트란의 경고처럼 «Hellevik»가 포함된 메일은 열람됐을 가능성이 있다. 팀은 통신 방식을 바꾼다.
 goal: ① 보안 사고 어휘 ② 로그·접속 기록 설명 ③ `å bli utsatt for` 수동 구문 ④ 불안 속에서 침착한 지시 표현
 phon: 낮고 빠른 편집국, 기계음 사이로 이어지는 짧은 대화

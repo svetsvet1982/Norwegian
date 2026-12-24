@@ -2,7 +2,7 @@
 part: 5부 「Spionen」
 num: 11
 title: 계약 (Kontrakten)
-cast: 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · NIP 소장 리세 아우네(LISE) · 인게르(INGER) · 에밀리(EMILIE)
+cast: 토네(TONE) · 샌더(SANDER) · 욘 에릭(JON ERIK) · 마그누스(MAGNUS) · NIP 소장 리세 아우네(LISE) · 인게르(INGER) · 에밀리에(EMILIE)
 situation: 욘 에릭이 NIP의 공개 계약 목록에서 «Lindeberg & Partnere»가 2020년에 보안 자문 계약을 맺었음을 찾는다. 계약 범위에는 «인사 신원 검증»이 있다. 헬레비크의 가짜 이력서를 걸러 내야 했던 기관이 바로 L.P.였다. 마그누스가 NIP 소장 리세 아우네와 통화하고, 샌더는 동시에 같은 IP 대역이 한 국제 시상 기관의 사무국 네트워크를 탐색한 흔적을 발견한다.
 goal: ① 계약 문서 읽기 ② 정중한 압박 질문 ③ `å være ansvarlig for` ④ 단서 두 개를 연결하는 말하기
 phon: 서류 넘기는 소리, 전화기 너머의 날카로운 정중함
