@@ -12,7 +12,7 @@ culture: 노르웨이의 **hytte(오두막)** 문화에서 은퇴자는 호숫�
 INGER|Du kjører helt til Mjøsa for dette?|이거 때문에 미외사까지 간다고요?
 MAGNUS|Han vil ikke møte i Oslo. Han sier at han ikke tåler byen lenger.|오슬로에선 안 만나겠대요. 도시를 더는 못 견디겠대요.
 INGER|Pensjonist?|연금 생활자요?
-MAGNUS|Ja. Olav Stein. Femti-åtte. Han var innkjøpssjef på sykehuset til han sa opp for fem år siden.|네. 올라브 스테인. 쉰여덟이요. 병원 구매 책임자였다가 5년 전에 퇴사했어요.
+MAGNUS|Ja. Olav Stein. Femtiåtte. Han var innkjøpssjef på sykehuset til han sa opp for fem år siden.|네. 올라브 스테인. 쉰여덟이요. 병원 구매 책임자였다가 5년 전에 퇴사했어요.
 INGER|Hvorfor sa han opp?|왜 퇴사했대요?
 MAGNUS|Det skal jeg spørre om.|그걸 물어볼 거예요.
 INGER|Ta med noe til ham. En gave.|뭐 좀 가져가요. 선물요.
@@ -99,7 +99,7 @@ OLAV|Det er min Marekors.|제 『마레코르스』예요.
 MAGNUS|Husker du noe ved den konsulenten? Noe om utseendet?|그 컨설턴트에 대해 기억나는 게 있나요? 외모라든가요?
 OLAV|Høy. Grånende. Alltid en kritthvit skjorte.|키가 크고 머리가 세어 가고, 늘 새하얀 셔츠를 입었어요.
 MAGNUS|Klokke?|시계는요?
-OLAV|En gammel Omega. Det husker jeg fordi jeg hadde en lik.|오래된 오메가요. 저도 같은 걸 가졌어서 기억해요.
+OLAV|En gammel Omega. Det husker jeg fordi jeg hadde en lignende.|오래된 오메가요. 저도 같은 걸 가졌어서 기억해요.
 MAGNUS|Stemme?|목소리는요?
 OLAV|Rolig. Varm. Han fikk deg til å føle at du var den eneste i rommet.|차분하고 따뜻했어요. 방에서 당신만 중요한 사람처럼 느끼게 만들었죠.
 MAGNUS|Har du et bilde?|사진 있어요?

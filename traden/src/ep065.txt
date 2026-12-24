@@ -17,7 +17,7 @@ SANDER|Han tok hver dag. Fra 2014.|2014년부터 매일 찍었어요.
 MAGNUS|Og?|그래서요?
 SANDER|Det er én mann som dukker opp i førtito av dem.|그중 마흔두 장에 같은 남자가 나와요.
 MAGNUS|Hvem?|누구요?
-SANDER|Jeg vet ikke. Men han har en felles ting: en blå jakke med logo.|모르겠어요. 하지만 공통점이 있어요. 로고가 박힌 파란 재킷요.
+SANDER|Jeg vet ikke. Men det er én ting de har til felles: en blå jakke med logo.|모르겠어요. 하지만 공통점이 있어요. 로고가 박힌 파란 재킷요.
 MAGNUS|Hvilken logo?|무슨 로고요?
 SANDER|NIP. Nordisk Institutt for Polarteknologi.|NIP요. 북극기술연구소.
 MAGNUS|I Oslo?|오슬로에 있나요?

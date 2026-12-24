@@ -33,7 +33,7 @@ MAGNUS|Når begynte han der?|언제 거기서 시작했죠?
 SANDER|For fire måneder siden.|넉 달 전에요.
 MAGNUS|Og lovendringen?|법 개정은요?
 SANDER|Han jobbet på den i mars. I mai sa han opp.|3월에 그 일을 했어요. 5월에 사직했고요.
-JON ERIK|I juni var han hos en lobbyfirma.|6월엔 로비 회사에 있었네요.
+JON ERIK|I juni var han hos et lobbyfirma.|6월엔 로비 회사에 있었네요.
 SANDER|Ikke «en». Den.|"한" 회사가 아니라 "그" 회사요.
 MAGNUS|Torget har rammeavtale med Kraftbransjen.|«토르게»는 «전력업계»와 기본 계약이 있죠.
 SANDER|Og med Nordhavn Bank.|«노르드하운 은행»과도요.

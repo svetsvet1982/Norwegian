@@ -79,7 +79,7 @@ RUNE|Det er fordi mamma har vasket den.|엄마가 빨아서 그래.
 ## 장면 C — 현관 밖
 MARIUS|Du kom.|오셨군요.
 MAGNUS|Jeg sto her. Hvordan fikk du vite det?|서 있었어요. 어떻게 아셨어요?
-MARIUS|Jeg ringte til Anne Grete i går. Hun sa at du kom.|어제 안네 그레타에게 전화했어요. 오실 거라고 하더군요.
+MARIUS|Jeg ringte Anne Grete i går. Hun sa at du kom.|어제 안네 그레타에게 전화했어요. 오실 거라고 하더군요.
 MAGNUS|Du er ikke her på tjeneste?|근무 중은 아니죠?
 MARIUS|Nei. Jeg har permisjon fra mandag. Jeg sa opp i går.|아니요. 월요일부터 휴직이에요. 어제 사직서를 냈어요.
 MAGNUS|Hva?|뭐라고요?

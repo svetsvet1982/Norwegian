@@ -19,7 +19,7 @@ RAGNHILD|God morgen, Tor Arne.|좋은 아침, 토르 아르네.
 TOR ARNE|Ragnhild.|라그닐.
 RAGNHILD|Og du er Halvorsen.|그리고 당신이 할보르센이군요.
 MAGNUS|Ja.|네.
-RAGNHILD|Jeg har sett deg på TV. Du er lavere enn jeg trodde.|TV에서 봤어요. 생각보다 키가 작네요.
+RAGNHILD|Jeg har sett deg på TV. Du er kortere enn jeg trodde.|TV에서 봤어요. 생각보다 키가 작네요.
 MAGNUS|Det hører jeg ofte.|자주 듣는 말이에요.
 RAGNHILD|Jeg har tjue minutter. Så går jeg.|20분 있어요. 그다음엔 가요.
 TOR ARNE|Takk for at du kom.|와 줘서 고마워요.

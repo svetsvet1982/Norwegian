@@ -19,7 +19,7 @@ JON ERIK|Tre kommuner eier 48 prosent. Et investeringsfond eier 40. Resten er sp
 MAGNUS|Hvilket fond?|어느 펀드요?
 JON ERIK|Nordre Kapital. Registrert i Luxembourg. Igjen.|노르드레 캐피탈. 룩셈부르크 등록이에요. 또요.
 MAGNUS|Igjen.|또네요.
-JON ERIK|Jeg sier ikke at det henger sammen med 3부. Jeg sier at det er Luxembourg.|3부와 연결된다고 안 해요. 룩셈부르크라는 것만 말해요.
+JON ERIK|Jeg sier ikke at det henger sammen med sykehussaken. Jeg sier at det er Luxembourg.|병원 사건과 연결된다고 안 해요. 룩셈부르크라는 것만 말해요.
 MAGNUS|Du lærer.|배우네요.
 JON ERIK|Jeg har en god lærer.|좋은 선생님이 있어서요.
 MAGNUS|Han bor i et gjesterom hos sjefen sin.|상사 집 손님방에 사는 사람이죠.

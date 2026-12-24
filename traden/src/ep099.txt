@@ -24,7 +24,7 @@ MAGNUS|Det var det jeg fant.|찾은 게 그거였어요.
 ## 장면 A — 기록
 SANDER|Jeg har skrevet ned alt jeg husker.|기억하는 걸 다 적었어요.
 MAGNUS|Les.|읽어요.
-SANDER|Rommet var tre ganger fire meter. Ett bord. Fire stoler. Ingen vindu.|방은 3×4미터. 탁자 하나, 의자 넷, 창문 없음.
+SANDER|Rommet var tre ganger fire meter. Ett bord. Fire stoler. Ingen vinduer.|방은 3×4미터. 탁자 하나, 의자 넷, 창문 없음.
 MAGNUS|Det er nok.|그 정도면 충분해요.
 SANDER|På veggen hang en tavle.|벽에 칠판이 걸려 있었어요.
 MAGNUS|Hva sto på den?|뭐라고 쓰여 있었죠?
@@ -50,7 +50,7 @@ MAGNUS|Du har lært.|배웠네요.
 SANDER|Jeg har lært av deg.|당신에게 배웠죠.
 MAGNUS|Det burde du ikke.|그러지 말았어야 해요.
 SANDER|Hvorfor ikke?|왜요?
-MAGNUS|Fordi jeg har ikke vært flink nok.|제가 충분히 훌륭하지 못했으니까요.
+MAGNUS|Fordi jeg ikke har vært flink nok.|제가 충분히 훌륭하지 못했으니까요.
 SANDER|Magnus.|마그누스.
 MAGNUS|Jeg lot deg gå inn.|제가 당신을 들여보냈어요.
 ## 장면 B — 죄책감

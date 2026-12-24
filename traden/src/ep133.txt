@@ -118,7 +118,7 @@ EMILIE|Du ser ut som han der i bøkene.|책에 나오는 그 사람 같아.
 MAGNUS|Hvem?|누구?
 EMILIE|Harry. Han som stirrer på veggen i flere timer.|해리. 몇 시간씩 벽을 쳐다보는 사람.
 MAGNUS|Du har lest.|읽었구나.
-EMILIE|Side tohundre.|200쪽까지.
+EMILIE|Side to hundre.|200쪽까지.
 MAGNUS|Og?|그래서?
 EMILIE|Han er alene. Du er ikke det.|그는 혼자고, 아빠는 아니야.
 MAGNUS|Det er riktig.|맞아.

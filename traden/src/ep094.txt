@@ -13,7 +13,7 @@ INGER|Jeg har lest forslaget ditt.|제안서 읽었어요.
 SANDER|Og?|그래서요?
 INGER|Det er gjennomtenkt.|잘 생각했네요.
 SANDER|Takk.|감사합니다.
-INGER|Det er ikke et kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.
+INGER|Det er ikke en kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.
 SANDER|Jeg skjønner.|알겠습니다.
 INGER|Dette er tredje gang du går undercover.|잠입은 이번이 세 번째예요.
 SANDER|Ja.|네.
@@ -169,7 +169,7 @@ krevende|힘든, 요구가 많은|krevende
 ### 3. Jo mer … jo mindre
 - `Jo mer av deg selv, jo mindre må du huske.` (턴 {T:Jo mer av deg selv}) — 비례 비교.
 #EXPR
-Det er ikke et kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.|단호하게 알릴 때|en advarsel
+Det er ikke en kompliment. Det er en advarsel.|칭찬이 아니라 경고예요.|단호하게 알릴 때|en advarsel
 Tredje er den som går galt.|세 번째가 잘못되는 거예요.|징크스를 말할 때|som går galt
 Du er et øye. Ikke en tyv.|당신은 눈이지 도둑이 아니에요.|위장 취재의 역할을 정의할 때|Ikke en tyv
 Heller ikke «litt».|"조금"도 안 돼요.|예외를 막을 때|Heller ikke «litt»

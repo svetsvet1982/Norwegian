@@ -98,10 +98,10 @@ OLAV|Hva mener du?|무슨 뜻이죠?
 MAGNUS|At den som ikke beskytter loggene, utsetter folk for fare.|로그를 지키지 못하는 쪽이 사람들을 위험에 빠뜨린다는 거죠.
 OLAV|Jeg skal ikke svare på det.|그건 답하지 않겠어요.
 ## 장면 C — 편집국
-ØYVIND|Du har gjort noe lurt og noe ulurt.|영리한 것과 어리석은 걸 둘 다 했어요.
+ØYVIND|Du har gjort noe lurt og noe uklokt.|영리한 것과 어리석은 걸 둘 다 했어요.
 MAGNUS|Begynn med det lurte.|영리한 것부터요.
 ØYVIND|Du lovet henne ingenting du ikke kan holde.|지킬 수 없는 약속은 안 했죠.
-MAGNUS|Og det ulurte?|어리석은 건요?
+MAGNUS|Og det uklokte?|어리석은 건요?
 ØYVIND|Du fortalte Olav at du var uenig. Han kan bruke det.|올라브에게 동의하지 않는다고 말했죠. 그가 쓸 수 있어요.
 MAGNUS|Det var ærlig.|솔직했는데요.
 ØYVIND|Det var ærlig. Og unødvendig.|솔직했죠. 그리고 불필요했어요.

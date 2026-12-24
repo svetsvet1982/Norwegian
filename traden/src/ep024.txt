@@ -78,7 +78,7 @@ CAMILLA|En melding. En undersøkelse. De skal avgjøre om det er «grunnlag for 
 MAGNUS|Er barna hjemme?|아이들은 집에 있나요?
 CAMILLA|Ja. Men jeg våkner hver natt og tror de er borte.|네. 하지만 매일 밤 깨서 아이들이 없어졌을 거라 생각해요.
 LISE|Jeg også.|저도요.
-CAMILLA|Jeg tror at hvis vi sov ordentlig, hadde vi aldri havnet her.|제대로 잤다면 여기까지 오지 않았을 것 같아요.
+CAMILLA|Jeg tror at hvis vi hadde sovet ordentlig, hadde vi aldri havnet her.|제대로 잤다면 여기까지 오지 않았을 것 같아요.
 SOLVEIG|Det er ikke søvnen som er feilen, lille venn. Det er brevene.|잘못은 잠이 아니에요, 아가씨. 서신이에요.
 SOLVEIG|Jeg har lest alle brev jeg har fått de siste tretti årene. Aldri har jeg fått ett som sa «unnskyld».|지난 30년간 받은 서신을 다 읽었어요. "미안합니다"라고 쓴 건 하나도 없었어요.
 AUNE|La oss sette det på vår liste. «Ønske: en unnskyldning.»|우리 목록에 올리죠. "바람: 사과."

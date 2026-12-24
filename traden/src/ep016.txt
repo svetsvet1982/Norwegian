@@ -60,7 +60,7 @@ MAGNUS|Hvem sendte meldingen?|누가 신고했죠?
 LISE|Vi vet ikke. Det er anonymt. Men jeg tror det var naboen, for hun hadde hørt oss krangle.|몰라요. 익명이에요. 하지만 이웃이라고 생각해요. 우리가 싸우는 소리를 들었으니까요.
 MAGNUS|Hva stod det i meldingen?|신고서에는 뭐라고 쓰여 있었나요?
 AUNE|Vi har fått den. Der står det at det er «uro i hjemmet», at barna «virker triste» og at kjøleskapet «var tomt».|받았어요. "집안의 불안", 아이들이 "슬퍼 보인다", 냉장고가 "비어 있었다"고 되어 있어요.
-LISE|Kjøleskapet var tomt fordi vi hadde ikke råd til å handle før utbetalingen.|냉장고가 비어 있었던 건 급여가 들어오기 전엔 장 볼 돈이 없었기 때문이에요.
+LISE|Kjøleskapet var tomt fordi vi ikke hadde råd til å handle før utbetalingen.|냉장고가 비어 있었던 건 급여가 들어오기 전엔 장 볼 돈이 없었기 때문이에요.
 MAGNUS|Fordi dere skyldte penger.|돈을 갚아야 했으니까요.
 LISE|Fordi de holdt tilbake hele ytelsen. Siden desember har vi fått null.|급여 전액을 보류했기 때문이에요. 12월부터는 한 푼도 못 받았어요.
 MAGNUS|Null?|한 푼도요?
@@ -178,11 +178,11 @@ slem|못된|slem
 ### 2. 이유 접속사 `fordi / siden / derfor / på grunn av`
 | 표현 | 쓰임 | 예 |
 |---|---|---|
-| **fordi** | ~이기 때문에(절) | `Kjøleskapet var tomt **fordi** vi hadde ikke råd` (턴 {T:fordi vi hadde ikke råd}) |
+| **fordi** | ~이기 때문에(절) | `Kjøleskapet var tomt **fordi** vi ikke hadde råd` (턴 {T:fordi vi ikke hadde råd}) |
 | **siden** | ~이므로(알려진 이유, 절) | `Siden desember har vi fått null.` — 이 문장은 `siden`이 '이후로'. 이유로는 `Siden du spør, svarer jeg.` |
 | **derfor** | 그래서(부사) | `Det er derfor jeg skriver.` |
 | **på grunn av** | ~ 때문에(명사) | `på grunn av tilbakekrevingen` |
-- 종속절의 `ikke`는 동사 앞이므로 `fordi vi ikke hadde råd`가 정확하다. 구어에서는 `fordi vi hadde ikke råd`도 들리나 시험·글쓰기에서는 피한다.
+- 종속절에서 `ikke`는 동사 앞에 온다: `fordi vi ikke hadde råd`. (구어에서 `fordi vi hadde ikke råd`처럼 어순을 유지하는 말도 들리지만, 글과 시험에서는 피한다.)
 
 ### 3. `uten at + 절` — "~하지 않은 채"
 - `de ville snakke med barna **uten at** vi var til stede.` (턴 {T:uten at vi var til stede})
@@ -210,7 +210,7 @@ Jeg er på vei.|가는 중이에요.|이동 중임을 알릴 때|Jeg er på vei
 #PRACTICE
 **섀도잉 연습 (큰 소리로 3회)**
 1. `Hvor lenge har de vært der? — Elleve dager.`
-2. `Kjøleskapet var tomt fordi vi hadde ikke råd til å handle.`
+2. `Kjøleskapet var tomt fordi vi ikke hadde råd til å handle.`
 3. `Vi mistet søvnen, og så mistet vi roen.`
 
 **바꿔 말하기**

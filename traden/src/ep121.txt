@@ -95,7 +95,7 @@ SILJE|Alle er lukket. Alle med samme begrunnelse.|전부 닫혔어요. 전부 �
 SANDER|Hvilken begrunnelse?|어떤 사유죠?
 SILJE|«Falsk positiv.»|"오탐."
 MAGNUS|Og du tror ikke på det.|그걸 믿지 않는군요.
-SILJE|Ikke når tallet er tohundreogfjorten.|214건이면 안 믿죠.
+SILJE|Ikke når tallet er to hundre og fjorten.|214건이면 안 믿죠.
 MAGNUS|Hvem lukker dem?|누가 닫죠?
 SILJE|En enkelt bruker. En leder.|한 명의 사용자예요. 팀장급이요.
 MAGNUS|Kan du gi oss navnet?|이름 알려 줄 수 있어요?
@@ -172,7 +172,7 @@ Du bestemmer.|결정은 당신이 해요.|취재원을 안심시킬 때|Du beste
 Det vet jeg ikke ennå.|아직은 모르죠.|신뢰를 유보할 때|ikke ennå
 Lover står ikke alltid hjemme.|법이 늘 집에 있는 건 아니죠.|제도의 한계를 말할 때|Lover står ikke alltid hjemme
 Jeg skriver av. For hånd.|손으로 베껴요.|추적을 피할 때|For hånd
-Ikke når tallet er tohundreogfjorten.|214건이면 안 믿죠.|통계로 의심할 때|Ikke når tallet er
+Ikke når tallet er to hundre og fjorten.|214건이면 안 믿죠.|통계로 의심할 때|Ikke når tallet er
 Ikke tenk på det.|생각하지 마.|위로할 때|Ikke tenk på det
 Det er det jeg gjør.|그게 내가 하는 일이야.|자조적으로 답할 때|Det er det jeg gjør
 #PRACTICE

@@ -27,7 +27,7 @@ MAGNUS|Jeg ringer Sander.|샌더에게 전화할게요.
 ## 장면 A — 확인
 SANDER|Jeg har sjekket notatene hennes.|그녀 노트를 확인했어요.
 MAGNUS|Og?|그리고요?
-SANDER|Side fire til ni. Hun skriver «S.H.» på tohundre og ni.|4쪽부터 9쪽까지요. "S.H."는 209건에 적혀 있어요.
+SANDER|Side fire til ni. Hun skriver «S.H.» på to hundre og ni.|4쪽부터 9쪽까지요. "S.H."는 209건에 적혀 있어요.
 MAGNUS|Og de fem andre?|나머지 다섯은요?
 SANDER|Der står «T.L.»|거기엔 "T.L."이라고 있어요.
 MAGNUS|Hvem er T.L.?|T.L.이 누구죠?
@@ -54,10 +54,10 @@ MAGNUS|Du har lært.|배웠네요.
 SANDER|Jeg har lært av deg.|당신에게서 배웠어요.
 ## 장면 B — 결정
 INGER|Hvor stor er feilen?|오류 크기가 어때요?
-MAGNUS|Fem av tohundreogfjorten.|214 중 5건이에요.
+MAGNUS|Fem av to hundre og fjorten.|214 중 5건이에요.
 INGER|To komma tre prosent.|2.3%네요.
 MAGNUS|Ja.|네.
-INGER|Det er liten. Men det er ikke ingenting.|작아요. 하지만 없는 건 아니죠.
+INGER|Det er lite. Men det er ikke ingenting.|작아요. 하지만 없는 건 아니죠.
 MAGNUS|Nei.|네.
 INGER|Endrer det bildet?|전체 그림이 바뀌나요?
 MAGNUS|Nei. Det endrer ikke at to hundre og ni er lukket av én person.|아니요. 한 사람이 209건을 종결했다는 사실은 안 바뀌어요.

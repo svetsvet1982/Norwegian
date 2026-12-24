@@ -43,7 +43,7 @@ SANDER|Jeg ville ikke bli konsulent.|컨설턴트가 되기 싫었어요.
 BJARNE|Hva ville du bli?|뭐가 되고 싶었는데요?
 SANDER|Jeg visste ikke. Det var problemet.|몰랐어요. 그게 문제였죠.
 BJARNE|Og så?|그리고요?
-SANDER|Jeg jobbet litt med dette og hint.|이것저것 일했어요.
+SANDER|Jeg jobbet litt med dit og dat.|이것저것 일했어요.
 BJARNE|Hva?|뭘요?
 SANDER|Butikk. Lager. En liten tid i et kontor.|가게, 창고, 잠깐 사무실요.
 BJARNE|Hvilket kontor?|어느 사무실요?

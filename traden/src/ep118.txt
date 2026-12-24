@@ -85,7 +85,7 @@ SANDER|En fond. Og en anonym giver.|기금 하나와 익명 기부자 하나요.
 MAGNUS|Anonym.|익명이라.
 SANDER|Ja.|네.
 MAGNUS|Hvor mye?|얼마죠?
-SANDER|Totalt fire millioner siste år.|작년에 총 4백만이에요.
+SANDER|Totalt fire millioner i fjor.|작년에 총 4백만이에요.
 MAGNUS|Det er ikke en stor sum.|큰 금액은 아니네요.
 SANDER|Nei. Men det er et verv.|네. 하지만 직책이죠.
 MAGNUS|Er det ulovlig?|불법인가요?

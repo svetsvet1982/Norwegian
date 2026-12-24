@@ -88,7 +88,7 @@ MAGNUS|Har hun noe konkret?|구체적인 게 있나요?
 KRISTINE|Ja. Hun har en e-post fra IT. De skriver at «kjente feil i overføringen vil bli utbedret i versjon 4.2».|네. IT에서 온 이메일이 있어요. "전달 과정의 알려진 오류는 버전 4.2에서 수정된다"고 쓰여 있어요.
 MAGNUS|Kjente feil.|알려진 오류.
 KRISTINE|De vet om det. Skriftlig.|알고 있어요. 서면으로요.
-MAGNUS|Når er datoen på eposten?|메일 날짜가 언제죠?
+MAGNUS|Når er datoen på e-posten?|메일 날짜가 언제죠?
 KRISTINE|For atten måneder siden.|18개월 전이에요.
 MAGNUS|Og 4.2 har ikke kommet?|4.2는 안 나왔고요?
 KRISTINE|Vi er på 3.9.|우린 3.9예요.

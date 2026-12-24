@@ -30,7 +30,7 @@ MAGNUS|Minus tolv.|영하 12도예요.
 MATHIAS|Hvor er vi?|여긴 어디죠?
 MAGNUS|Utenfor Skarvåsen. Se der.|스카르보센 밖이에요. 저기 봐요.
 MATHIAS|Vindmøllene.|풍력 터빈.
-MAGNUS|Femti-fire. På rekke.|쉰네 개요. 일렬로요.
+MAGNUS|Femtifire. På rekke.|쉰네 개요. 일렬로요.
 MATHIAS|De er enorme.|엄청 크네요.
 MAGNUS|Hundre og tretti meter.|130미터예요.
 MATHIAS|Og lyden?|소리는요?

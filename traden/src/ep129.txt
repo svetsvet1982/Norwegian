@@ -26,7 +26,7 @@ INGER|Fortell dem hva du har sett.|본 걸 말해 줘요.
 ## 장면 A — 지갑
 HENNING|De tre innsatsene kom fra tre lommebøker.|세 베팅은 지갑 세 개에서 왔어요.
 SANDER|Tre ulike.|서로 다른 거죠.
-HENNING|Det ser sånn ut. Men de har en ting felles.|그렇게 보여요. 하지만 한 가지 공통점이 있죠.
+HENNING|Det ser sånn ut. Men de har én ting til felles.|그렇게 보여요. 하지만 한 가지 공통점이 있죠.
 MAGNUS|Hva?|뭔데요?
 HENNING|Alle tre ble fylt opp av den samme fjerde lommeboken.|세 개 모두 같은 네 번째 지갑에서 충전됐어요.
 MAGNUS|Hvem eier den?|그건 누구 거죠?
@@ -121,7 +121,7 @@ SILJE|Jeg har navnet.|이름을 알아냈어요.
 MAGNUS|Hvem?|누구예요?
 SILJE|«S.H.» Stian Hagen.|«S.H.»는 스티안 하겐이에요.
 MAGNUS|Teamleder.|팀장이요.
-SILJE|Ja. Han lukket alle tohundreogfjorten.|네. 214건을 전부 종결했어요.
+SILJE|Ja. Han lukket alle to hundre og fjorten.|네. 214건을 전부 종결했어요.
 MAGNUS|Hvor lenge har han jobbet i banken?|은행에 얼마나 있었죠?
 SILJE|To år.|이 년이요.
 MAGNUS|Og før det?|그 전에는요?

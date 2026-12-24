@@ -64,7 +64,7 @@ RAGNHILD|Begge deler.|둘 다요.
 MAGNUS|Gi meg noe.|뭐든 줘 봐요.
 RAGNHILD|Jeg kan si hva jeg ville ha lett etter.|내가 뭘 찾을지는 말할 수 있어요.
 MAGNUS|Gjør det.|말해 줘요.
-RAGNHILD|Hvem tjener på at denne pris blir mistenkt?|누가 이 상이 의심받길 원할까요?
+RAGNHILD|Hvem tjener på at denne prisen blir mistenkt?|누가 이 상이 의심받길 원할까요?
 MAGNUS|Mange.|많죠.
 RAGNHILD|Hvem tjener på at denne personen vinner?|누가 이 사람이 받는 걸로 이득을 볼까요?
 MAGNUS|Færre.|적죠.

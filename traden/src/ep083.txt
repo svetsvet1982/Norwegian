@@ -53,7 +53,7 @@ INGER|Ikke deg. Reportasjesjefen. Jeg var nyhetsredaktør.|당신에게가 아�
 MAGNUS|Hva sa du?|뭐라고 하셨죠?
 INGER|At vi ikke har nok.|우린 충분히 갖고 있지 않다고요.
 ## 장면 B — 고백
-INGER|Vi hadde en kilde. Hun sa at PST hadde fått en tips. Men hun ville ikke gå på record.|취재원이 있었어요. PST가 제보를 받았다고 했죠. 하지만 공식 발언은 거부했어요.
+INGER|Vi hadde en kilde. Hun sa at PST hadde fått et tips. Men hun ville ikke gå på record.|취재원이 있었어요. PST가 제보를 받았다고 했죠. 하지만 공식 발언은 거부했어요.
 MAGNUS|Og du stoppet det.|그래서 막으셨군요.
 INGER|Jeg stoppet det. Fordi vi ikke kunne bekrefte.|막았어요. 확인할 수 없어서요.
 MAGNUS|Det var riktig.|옳은 판단이었어요.
@@ -61,7 +61,7 @@ INGER|Var det?|그랬나요?
 MAGNUS|Etter reglene, ja.|규칙으로는요, 네.
 INGER|Etter reglene.|규칙으로는.
 MAGNUS|Men?|하지만요?
-INGER|Men hvis vi hadde skrevet «PST har fått en tips», kunne noen ha reagert.|하지만 "PST가 제보를 받았다"고 썼다면 누군가 반응했을 수도 있어요.
+INGER|Men hvis vi hadde skrevet «PST har fått et tips», kunne noen ha reagert.|하지만 "PST가 제보를 받았다"고 썼다면 누군가 반응했을 수도 있어요.
 MAGNUS|Kanskje.|아마도요.
 INGER|Kanskje ikke.|아닐 수도 있고요.
 MAGNUS|Du kan ikke vite.|알 수 없죠.

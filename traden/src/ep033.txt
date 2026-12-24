@@ -39,7 +39,7 @@ SANDER|Som tjener tre millioner til sammen.|합쳐서 300만 버는 사람들에
 MAGNUS|Resten er et overskudd.|나머지는 이윤이군요.
 SANDER|Eller en leilighet.|아니면 아파트거나요.
 MAGNUS|Hva sa du?|뭐라고 했어요?
-SANDER|Det er en spøk. Jeg mener at jeg vet ikke hva det går til.|농담이에요. 어디에 쓰이는지 모른다는 뜻이에요.
+SANDER|Det er en spøk. Jeg mener at jeg ikke vet hva det går til.|농담이에요. 어디에 쓰이는지 모른다는 뜻이에요.
 MAGNUS|Vi skriver ikke spøker.|우린 농담을 쓰지 않아요.
 JON ERIK|Jeg har Brønnøy.|브뢰뇌위를 찾았어요.
 MAGNUS|Hva er det?|뭔가요?

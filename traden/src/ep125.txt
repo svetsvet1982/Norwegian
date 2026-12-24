@@ -109,7 +109,7 @@ SANDER|Er jeg for stiv?|너무 뻣뻣한가요?
 TOR ARNE|Du er litt for høflig.|조금 너무 공손해요.
 SANDER|Hva gjør jeg?|어떻게 하죠?
 TOR ARNE|Vær litt mer lat.|좀 더 느슨해 보여요.
-TOR ARNE|Folk stoler på folk som virker lat.|느슨해 보이는 사람을 믿거든요.
+TOR ARNE|Folk stoler på folk som virker late.|느슨해 보이는 사람을 믿거든요.
 SANDER|Det er et merkelig råd.|이상한 조언이네요.
 TOR ARNE|Det er det beste jeg har.|내가 가진 최고의 조언이에요.
 ## 장면 D — 밤

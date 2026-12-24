@@ -13,7 +13,7 @@ ANNE|Elle venter på deg.|엘레가 기다리고 있어요.
 MAGNUS|Takk.|고맙습니다.
 ANNE|Kaffe?|커피요?
 MAGNUS|Gjerne.|좋아요.
-ANNE|Hun er oppe siden fem. Det er det hun valgte.|새벽 5시부터 일어나 있어요. 그녀가 선택한 거예요.
+ANNE|Hun har vært oppe siden fem. Det er det hun valgte.|새벽 5시부터 일어나 있어요. 그녀가 선택한 거예요.
 ELLE RISTEN|Magnus Halvorsen.|마그누스 할보르센.
 MAGNUS|Elle Risten Utsi.|엘레 리스텐 우트시.
 ELLE RISTEN|Bare Elle Risten.|그냥 엘레 리스텐이면 돼요.
@@ -64,7 +64,7 @@ ELLE RISTEN|Ante.|안테요.
 MAGNUS|Han vi møtte.|우리가 만난 그분요.
 ELLE RISTEN|Han ringte meg for to år siden. Etter en dårlig dag.|2년 전에 나쁜 날 전화했어요.
 MAGNUS|Hva sa han?|뭐라고 했죠?
-ELLE RISTEN|«Du kan ikke gi opp. Det er ikke ditt lov.»|"포기하면 안 돼요. 그건 당신 마음대로 할 수 없어요."
+ELLE RISTEN|«Du kan ikke gi opp. Det er ikke opp til deg.»|"포기하면 안 돼요. 그건 당신 마음대로 할 수 없어요."
 MAGNUS|Det er sterkt.|강한 말이네요.
 ELLE RISTEN|Ja. Og det var sant.|네. 그리고 사실이었죠.
 MAGNUS|Hva gjør det med deg?|그게 당신에게 뭘 하죠?

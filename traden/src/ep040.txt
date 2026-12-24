@@ -58,7 +58,7 @@ SANDER|I gjennomsnitt 19 per dag.|하루 평균 19건이에요.
 MAGNUS|Hva er en «partial transfer»?|"partial transfer"가 뭐죠?
 SANDER|En overføring der noen av feltene ikke kom med.|일부 필드가 안 넘어온 이관이에요.
 MAGNUS|Og hvilke felt?|어떤 필드요?
-SANDER|Jeg kan ikke se feltene. Bare at de mangler. Men jeg kan se hvilket felt-kategori. «ALLERGI», «MEDISIN_TIDLIGERE», «KONTAKTINFO».|필드는 못 봐요. 없다는 것만요. 하지만 필드 범주는 보여요. "ALLERGI", "MEDISIN_TIDLIGERE", "KONTAKTINFO".
+SANDER|Jeg kan ikke se feltene. Bare at de mangler. Men jeg kan se hvilken feltkategori. «ALLERGI», «MEDISIN_TIDLIGERE», «KONTAKTINFO».|필드는 못 봐요. 없다는 것만요. 하지만 필드 범주는 보여요. "ALLERGI", "MEDISIN_TIDLIGERE", "KONTAKTINFO".
 MAGNUS|Hvor mange er «ALLERGI»?|"ALLERGI"가 몇 건이죠?
 SANDER|197.|197건요.
 MAGNUS|Det er nesten halvparten.|거의 절반이네요.

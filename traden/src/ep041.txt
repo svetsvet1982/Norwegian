@@ -16,7 +16,7 @@ MAGNUS|Det kan være. Hjelp meg å åpne den.|그럴 수 있어. 열게 도와�
 EMILIE|Her er den.|여기 있어.
 MAGNUS|Takk, vennen.|고마워, 우리 딸.
 EMILIE|Hvorfor tar du alltid vare på alt?|왜 아빠는 항상 다 보관해?
-MAGNUS|Fordi det er ikke alltid man vet hva man kommer til å trenge.|뭐가 필요해질지 항상 알 수는 없으니까.
+MAGNUS|Fordi man ikke alltid vet hva man kommer til å trenge.|뭐가 필요해질지 항상 알 수는 없으니까.
 EMILIE|Du pleide å si at du skulle kaste alt.|아빠는 전부 버릴 거라고 말하곤 했잖아.
 MAGNUS|Det er det jeg sier. Det er ikke det jeg gjør.|말은 그렇게 해. 하는 건 아니고.
 EMILIE|Hva står det i den?|거기 뭐라고 적혀 있어?
@@ -43,7 +43,7 @@ MAGNUS|Du har lyttet.|듣고 있었구나.
 EMILIE|Jeg hører alt når du tror jeg ikke hører.|아빠가 안 듣는다고 생각할 때 다 들어.
 MAGNUS|Det er jeg redd for.|그게 걱정돼.
 EMILIE|Les videre.|계속 읽어.
-MAGNUS|«Etter pressekonferansen, kaffe. Snakket 5 min med F. Hvit skjorte. Omega, gammel. Han sa: "Dette systemet vil leve lenger enn oss alle." Tenkte: arrogant. Eller bare ærlig?»|"기자회견 후 커피. F.와 5분 대화. 흰 셔츠. 낡은 오메가. 그가 말했다: '이 시스템은 우리 모두보다 오래 살 겁니다.' 생각: 오만한가. 아니면 그저 솔직한가?"
+MAGNUS|«Etter pressekonferansen, kaffe. Snakket 5 min med F. Hvit skjorte. Omega, gammel. Han sa: ‘Dette systemet vil leve lenger enn oss alle.’ Tenkte: arrogant. Eller bare ærlig?»|"기자회견 후 커피. F.와 5분 대화. 흰 셔츠. 낡은 오메가. 그가 말했다: '이 시스템은 우리 모두보다 오래 살 겁니다.' 생각: 오만한가. 아니면 그저 솔직한가?"
 EMILIE|Det er litt skummelt.|좀 섬뜩하다.
 MAGNUS|Det er det.|그러네.
 EMILIE|Hvorfor skrev du «ærlig»?|왜 "솔직"이라고 썼어?

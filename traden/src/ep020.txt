@@ -38,7 +38,7 @@ MAGNUS|Hvem holdt kurset?|누가 강의했나요?
 MARIUS|En mann og en kvinne. De var veldig dyktige. De hadde slides, de hadde videoer, de hadde eksempler.|남자와 여자였어요. 아주 능숙했고요. 슬라이드, 영상, 사례까지 갖췄어요.
 MARIUS|De kalte seg «utviklere». Jeg tror de var innleid.|"개발자"라고 했어요. 외부 인력이었을 거예요.
 MAGNUS|Hva lærte dere?|뭘 배웠나요?
-MARIUS|Å bruke et skjema med trettito spørsmål. For hver svar får man poeng. Til slutt får man en farge.|서른두 개 질문의 서식을 쓰는 법이요. 답마다 점수가 붙고 마지막에 색이 나와요.
+MARIUS|Å bruke et skjema med trettito spørsmål. For hvert svar får man poeng. Til slutt får man en farge.|서른두 개 질문의 서식을 쓰는 법이요. 답마다 점수가 붙고 마지막에 색이 나와요.
 MAGNUS|Hvilke farger?|무슨 색이죠?
 MARIUS|Grønn, gul, rød. Grønn er «ingen bekymring». Gul er «oppfølging». Rød er «umiddelbare tiltak».|초록, 노랑, 빨강. 초록은 "우려 없음", 노랑은 "추적 관찰", 빨강은 "즉각 조치"예요.
 MAGNUS|Og hvem avgjør poengene?|점수는 누가 정하죠?
@@ -100,7 +100,7 @@ MARIUS|Bare lederen. Og leverandøren, antar jeg.|팀장뿐이에요. 그리고 
 MAGNUS|Hva vil du at jeg skal gjøre med dette?|이걸로 제가 뭘 하길 원하세요?
 MARIUS|Jeg vet ikke. Jeg vil at noen skal sjekke om skjemaet gjør feil. Jeg vil at det skal komme fra noen andre enn meg.|모르겠어요. 서식이 잘못되는지 누가 점검했으면 해요. 저 말고 다른 사람에게서 나오면 좋겠어요.
 MAGNUS|Hvorfor ikke fra deg?|왜 마리우스 씨 쪽에서는 안 되죠?
-MARIUS|Fordi jeg har ei leilighet og ei lån. Og fordi jeg liker jobben, selv om jeg ikke liker det jeg gjør.|아파트와 대출이 있으니까요. 그리고 하는 일이 마음에 안 들어도 이 직업은 좋아서요.
+MARIUS|Fordi jeg har en leilighet og et lån. Og fordi jeg liker jobben, selv om jeg ikke liker det jeg gjør.|아파트와 대출이 있으니까요. 그리고 하는 일이 마음에 안 들어도 이 직업은 좋아서요.
 MAGNUS|Du kan varsle internt.|내부에 신고할 수 있어요.
 MARIUS|Det har jeg gjort. Jeg skrev til lederen. Hun svarte at jeg «bør delta mer i opplæringen».|그렇게 했어요. 팀장에게 썼고, "교육에 더 참여하라"는 답이 왔어요.
 MAGNUS|Det er ikke et svar.|답이 아니네요.

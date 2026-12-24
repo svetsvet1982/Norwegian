@@ -43,7 +43,7 @@ TONE|Skriv det. «Ifølge hans advokat». Vi skal alltid si hvem som mener hva.|
 INGER|Det er en grunnregel.|기본 원칙이죠.
 TONE|Neste. «Setningen står ord for ord i minst åttisju dommer.»|다음. "그 문장은 최소 여든일곱 건의 판결에 한 글자도 다르지 않게 나온다."
 SANDER|Jeg har telt og kontrollert alle.|제가 전부 세고 대조했어요.
-TONE|Har du en kontroll fra noen andre? Jeg vil at to personer har sjekket tallet.|다른 사람이 검증한 것도 있나요? 두 사람이 숫자를 확인했으면 합니다.
+TONE|Har du en kontroll fra noen andre? Jeg vil at to personer skal ha sjekket tallet.|다른 사람이 검증한 것도 있나요? 두 사람이 숫자를 확인했으면 합니다.
 SANDER|Jeg ber Jon Erik sjekke i ettermiddag.|오늘 오후에 욘 에릭에게 확인을 부탁할게요.
 TONE|Da er det i orden. Neste. «Dommene siterer et internt notat som ikke er offentlig.»|그럼 문제없어요. 다음. "판결문들은 공개되지 않은 내부 메모를 인용한다."
 MAGNUS|Det er sant. Direktoratet har selv bekreftet det.|사실입니다. 청이 직접 확인해 줬어요.

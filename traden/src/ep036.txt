@@ -25,7 +25,7 @@ MAGNUS|Folk skriver slik når de har øvd lenge.|오래 연습한 사람들이 �
 HANNE|Jeg tok toget fra Drammen. Jeg ville ikke at noen kjente igjen meg.|드람멘에서 기차를 타고 왔어요. 누가 알아볼까 싶었어요.
 MAGNUS|Det er forståelig. Takk for at du kom.|이해해요. 와 줘서 고마워요.
 HANNE|Jeg vet ikke hvor jeg skal begynne.|어디서부터 시작해야 할지 모르겠어요.
-MAGNUS|Begynn der du vil. Jeg spør hvis jeg trenger noe.|원하는 곳에서 시작하세요. 필요하면 제가 물을게요.
+MAGNUS|Begynn der du vil. Jeg spør om jeg trenger noe.|원하는 곳에서 시작하세요. 필요하면 제가 물을게요.
 HANNE|Faren min er 78. Han har hatt atrieflimmer i ti år. Han bruker blodfortynnende.|아버지는 78세예요. 10년간 심방세동이 있어요. 항응고제를 드세요.
 MAGNUS|Marevan?|와파린이요?
 HANNE|Ja. Dosen er justert fire ganger i året, basert på blodprøver.|네. 용량은 혈액 검사를 바탕으로 1년에 네 번 조정돼요.

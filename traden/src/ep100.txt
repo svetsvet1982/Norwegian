@@ -96,7 +96,7 @@ JON ERIK|Jeg har noe.|가져온 게 있어요.
 MAGNUS|Fra faren din?|아버지한테서요?
 JON ERIK|Ikke «fra». «Om». Jeg har ikke tatt noe.|"한테서"가 아니라 "관한" 거예요. 가져온 건 없어요.
 MAGNUS|Forklar.|설명해요.
-JON ERIK|Det finnes et styreprotokoll. Offentlig i Brønnøysund.|이사회 의사록이 있어요. 브뢴뇌위순에 공개돼 있어요.
+JON ERIK|Det finnes en styreprotokoll. Offentlig i Brønnøysund.|이사회 의사록이 있어요. 브뢴뇌위순에 공개돼 있어요.
 MAGNUS|Og?|그리고요?
 JON ERIK|Det står at Havnelogistikk har inngått en ny rammeavtale.|하운로지스틱이 새 기본 계약을 맺었다고 적혀 있어요.
 MAGNUS|Med hvem?|누구와요?
@@ -177,7 +177,6 @@ Jeg sier det fordi jeg er redd.|무서워서 말하는 거예요.|위험을 경�
 De som står i veien.|길을 막고 있는 사람들.|위협 대상을 말할 때|står i veien
 Det er én kobling. Ikke en forbrytelse.|연결 하나일 뿐이에요. 범죄는 아니에요.|과대해석을 막을 때|Ikke en forbrytelse
 Det er forsvar.|방어예요.|신중함을 설명할 때|Det er forsvar
-Så ta imot den.|그럼 받아들여요.|칭찬에 답할 때|ta imot den
 #PRACTICE
 **섀도잉 (큰 소리로 3회)**
 1. `Er det hørt eller sett?`

@@ -43,7 +43,7 @@ HILDE|Tre måneder. I særlige tilfeller seks.|3개월이에요. 특별한 경�
 MAGNUS|Og hvor mange saker har hver saksbehandler?|그리고 담당자 한 명당 사건이 몇 건이죠?
 HILDE|Det varierer. Mange har tjuefem til tretti.|다양해요. 많은 사람이 25~30건이에요.
 HILDE|Det er for mye. Men jeg sier det ikke til politikerne, for da lover de penger, og så får vi ikke dem.|너무 많죠. 하지만 정치인한테는 말하지 않아요. 그러면 돈을 약속하고 결국 안 주니까요.
-MAGNUS|Hvor mange av de som har en undersøkelse, ender med tiltak?|조사를 받은 가정 중 몇 건이 조치로 이어지나요?
+MAGNUS|Hvor mange av dem som har en undersøkelse, ender med tiltak?|조사를 받은 가정 중 몇 건이 조치로 이어지나요?
 HILDE|Omtrent femti prosent. De fleste er hjelpetiltak, som økonomisk støtte eller besøksvenn.|약 50퍼센트예요. 대부분이 경제적 지원이나 방문 도우미 같은 지원 조치예요.
 MAGNUS|Og omsorgsovertakelse?|그리고 양육권 인수는요?
 HILDE|Veldig få. Under én prosent. Men det er de sakene som blir synlige.|아주 적어요. 1퍼센트 미만이에요. 하지만 눈에 띄는 건 그런 사건이죠.

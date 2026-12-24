@@ -49,10 +49,10 @@ SANDER|Hva skjedde?|무슨 일이 있었죠?
 KENNETH|Han ble spurt om samme ting som jeg ble.|저한테 한 것과 같은 걸 동생한테 물었어요.
 MAGNUS|Du ville ikke at han skulle gjøre det.|동생이 그러길 원치 않았군요.
 KENNETH|Nei.|네.
-MAGNUS|Hvordan fikk du han ut av det?|어떻게 동생을 빼냈죠?
+MAGNUS|Hvordan fikk du ham ut av det?|어떻게 동생을 빼냈죠?
 KENNETH|Jeg gikk selv. Så ville han ikke.|제가 나갔어요. 그러니 동생도 안 하더라고요.
 MAGNUS|Det var modig.|용감했네요.
-KENNETH|Det var ikke modig. Det var redd.|용감한 게 아니라 무서워서였어요.
+KENNETH|Det var ikke modig. Jeg var redd.|용감한 게 아니라 무서워서였어요.
 ## 장면 B — 시장
 SANDER|Vi vil forstå hvordan et våpen kommer til gata.|무기가 어떻게 거리에 닿는지 이해하고 싶어요.
 KENNETH|Det finnes ikke en butikk.|가게는 없어요.
@@ -178,7 +178,6 @@ Du kan sitere meg på …|…로 인용해도 됩니다.|인용 범위를 정할
 Vi spør generelt.|일반적으로 묻습니다.|사건 언급 불가인 취재원에게|spør generelt
 Det er ikke lovverket som mangler.|부족한 건 법이 아니에요.|문제의 위치를 바로잡을 때|lovverket som mangler
 Jeg har det fra deg.|아빠한테 배웠어.|가족 사이에서|fra deg
-Det er ikke modig. Det var redd.|용감한 게 아니라 무서워서였어요.|겸손하게 정정할 때|Det var redd
 Ingen kjenner alle ledd.|아무도 모든 고리를 알지 못해요.|구조의 복잡함을 말할 때|alle ledd
 #PRACTICE
 **섀도잉 (큰 소리로 3회)**

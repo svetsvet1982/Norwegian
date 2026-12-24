@@ -37,7 +37,7 @@ EMILIE|Hvorfor er Harry alltid alene?|해리는 왜 늘 혼자야?
 MAGNUS|Hva mener du?|무슨 뜻이야?
 EMILIE|Han har venner. Han har noen som er glad i ham.|친구도 있고, 그를 좋아하는 사람도 있잖아.
 MAGNUS|Ja.|응.
-EMILIE|Men han sitter likevel alene på den bar.|그런데도 그 바에 혼자 앉아 있어.
+EMILIE|Men han sitter likevel alene på den baren.|그런데도 그 바에 혼자 앉아 있어.
 MAGNUS|Fordi han tror at det er slik han må være.|그게 자기 모습이어야 한다고 믿으니까.
 EMILIE|Det er dumt.|어리석네.
 MAGNUS|Det er det.|그래.
@@ -89,7 +89,7 @@ MAGNUS|Fordi noen må.|누군가 해야 하니까.
 EMILIE|Det er ikke et svar.|그건 답이 아니야.
 MAGNUS|Nei. Det er en unnskyldning.|그래. 변명이지.
 EMILIE|Hva er sant?|진짜는 뭐야?
-MAGNUS|At jeg vet ikke hvordan jeg ellers skulle leve.|내가 달리 어떻게 살아야 할지 모른다는 거야.
+MAGNUS|At jeg ikke vet hvordan jeg ellers skulle leve.|내가 달리 어떻게 살아야 할지 모른다는 거야.
 EMILIE|Det er sant.|그건 진짜네.
 MAGNUS|Det er det.|그래.
 EMILIE|Det er også litt trist.|조금 슬프기도 해.

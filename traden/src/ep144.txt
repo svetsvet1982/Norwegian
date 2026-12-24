@@ -46,7 +46,7 @@ HARALD|Jeg skal vitne.|증언하겠다.
 JON ERIK|For komiteen?|위원회에서요?
 HARALD|Ja. Med navn.|그래. 이름을 걸고.
 JON ERIK|Pappa.|아버지.
-HARALD|Jeg har tenkt på det. Jeg er sytti-en. Jeg har ikke mye å miste.|생각해 봤다. 난 일흔한 살이다. 잃을 게 많지 않아.
+HARALD|Jeg har tenkt på det. Jeg er syttien. Jeg har ikke mye å miste.|생각해 봤다. 난 일흔한 살이다. 잃을 게 많지 않아.
 JON ERIK|Du har meg.|저를 갖고 있잖아요.
 HARALD|Det er derfor jeg gjør det.|그래서 하는 거다.
 JON ERIK|Jeg forstår ikke.|이해가 안 돼요.

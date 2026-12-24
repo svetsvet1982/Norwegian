@@ -27,7 +27,7 @@ JON ERIK|Det er meningen.|그게 의도예요.
 ## 장면 A — 계산
 JON ERIK|Summen er interessant.|금액이 흥미로워요.
 MAGNUS|Hvor mye?|얼마죠?
-JON ERIK|Fire millioner siste år. Seks året før.|작년 4백만. 그 전해 6백만요.
+JON ERIK|Fire millioner i fjor. Seks året før.|작년 4백만. 그 전해 6백만요.
 MAGNUS|Det er ikke så mye.|그리 많진 않네요.
 JON ERIK|Nei. Det er akkurat nok.|네. 딱 적당한 금액이죠.
 MAGNUS|Nok til hva?|뭘 하기에요?
@@ -42,7 +42,7 @@ JON ERIK|Nordre Kapital.|노르드레 카피탈이에요.
 JON ERIK|Ja. Den vi så i energisaken.|네. 에너지 기사에서 본 거요.
 JON ERIK|Ja.|네.
 MAGNUS|Det kan ikke være tilfeldig.|우연일 수 없네요.
-JON ERIK|Det kan være tilfeldig. Det er et vanlig struktur-navn.|우연일 수도 있어요. 흔한 구조 이름이니까요.
+JON ERIK|Det kan være tilfeldig. Det er et vanlig strukturnavn.|우연일 수도 있어요. 흔한 구조 이름이니까요.
 JON ERIK|Jeg skal snakke med faren min.|아버지와 얘기할게요.
 JON ERIK|I kveld.|오늘 밤에요.
 JON ERIK|Nei. Dette må jeg gjøre alene.|아니요. 혼자 해야 해요.

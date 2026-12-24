@@ -35,7 +35,7 @@ GUNBORG|Ja.|네.
 GUNBORG|Jeg fikk brev i går. «Din mann var uskyldig dømt.»|어제 편지를 받았어요. "당신 남편은 억울하게 유죄가 됐다."
 MAGNUS|Det står i et brev.|편지에 적혀 있군요.
 GUNBORG|Han døde for to år siden.|그이는 이 년 전에 죽었어요.
-GUNBORG|Seksti-fem dager i fengsel. For å ha gått i sola.|육십오 일 감옥에 있었어요. 햇빛 쬐러 갔다는 이유로요.
+GUNBORG|Sekstifem dager i fengsel. For å ha gått i sola.|육십오 일 감옥에 있었어요. 햇빛 쬐러 갔다는 이유로요.
 MAGNUS|Jeg skrev det.|제가 썼죠.
 GUNBORG|Du skrev det. Og nå står det i brevet.|당신이 썼고, 이제는 편지에 있어요.
 MAGNUS|Det var dere som sa det.|그건 당신들이 말한 거예요.

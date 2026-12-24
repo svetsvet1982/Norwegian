@@ -101,7 +101,7 @@ KARI|Han stolte på meg. Og jeg stolte på systemet.|저를 믿었어요. 그리
 MAGNUS|Og systemet?|그리고 시스템은요?
 KARI|Systemet viste en annen farge enn jeg hadde sett før.|시스템이 전에 본 것과 다른 색을 보여 줬어요.
 MAGNUS|Hva betyr det?|그게 무슨 뜻이죠?
-KARI|At tankbåten var rød på skjermen. Og jeg trodde rød betød «i bevegelse».|유조선이 화면에서 빨간색이었어요. 저는 빨강이 "움직이는 중"이라고 생각했어요.
+KARI|At tankbåten var rød på skjermen. Og jeg trodde rød betydde «i bevegelse».|유조선이 화면에서 빨간색이었어요. 저는 빨강이 "움직이는 중"이라고 생각했어요.
 MAGNUS|Og hva betød rød?|빨강은 뭘 뜻했죠?
 KARI|«Ankret».|"닻 내림"요.
 MAGNUS|Så fargen var motsatt.|그러니 색이 정반대였군요.

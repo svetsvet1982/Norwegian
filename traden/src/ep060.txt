@@ -66,7 +66,7 @@ TOR ARNE|En norsk mann er pågrepet. I Russland.|노르웨이 남성이 체포�
 MAGNUS|Hvor?|어디서요?
 TOR ARNE|Det er litt uklart. Et sted nær grensen. Sør for Kirkenes, hører jeg.|좀 불분명해요. 국경 근처. 키르케네스 남쪽이라고 들었어요.
 MAGNUS|Hvem er han?|누구죠?
-TOR ARNE|Seksti-ish. Tidligere grensevakt. Pensjonert.|60대쯤. 전직 국경 근무자. 은퇴했고요.
+TOR ARNE|Sekstiish. Tidligere grensevakt. Pensjonert.|60대쯤. 전직 국경 근무자. 은퇴했고요.
 MAGNUS|Hva er siktelsen?|혐의는요?
 TOR ARNE|Ukjent. Men det FSB har sagt er «ulovlig kontakt med fremmed stat».|불명이에요. 하지만 FSB가 말한 건 "외국과의 불법 접촉"이래요.
 MAGNUS|Det er spionasje.|간첩 혐의네요.

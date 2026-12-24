@@ -134,7 +134,7 @@ MAGNUS|På en pris.|어떤 상.
 EMILIE|Hvilken?|무슨 상?
 MAGNUS|En som mange tror på.|많은 사람이 믿는 상.
 EMILIE|Er det en god ting?|좋은 거야?
-MAGNUS|Det er en god ting. Hvis den er rein.|좋은 거지. 깨끗하다면.
+MAGNUS|Det er en god ting. Hvis den er ren.|좋은 거지. 깨끗하다면.
 EMILIE|Er den ikke rein?|깨끗하지 않아?
 MAGNUS|Jeg vet ikke ennå.|아직 몰라.
 EMILIE|Du sier ikke det om mye.|아빠는 그런 말 잘 안 하잖아.

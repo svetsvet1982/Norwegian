@@ -108,7 +108,7 @@ PETR|Ja. Men de som trenger dem, vet ofte ikke at de finnes.|네. 하지만 필�
 MAGNUS|Og i dag?|지금은요?
 PETR|I dag har dere et annet problem. Dere har systemer som er så godt dokumentert at ingen kan klage.|지금은 다른 문제가 있죠. 시스템이 너무 잘 문서화돼 있어서 아무도 이의를 제기하지 못해요.
 MAGNUS|Du har fulgt med.|계속 지켜보셨군요.
-PETR|Jeg har fulgt Norge i ti år. Jeg er blitt gift med en nordmann.|10년 동안 노르웨이를 지켜봤어요. 노르웨이 사람과 결혼도 했고요.
+PETR|Jeg har fulgt Norge i ti år. Jeg er gift med en nordmann.|10년 동안 노르웨이를 지켜봤어요. 노르웨이 사람과 결혼도 했고요.
 MAGNUS|Du er det?|그러셨어요?
 PETR|Hun er fra Bergen. Hun mener jeg tar for hardt i.|베르겐 출신이에요. 제가 너무 세게 나간다고 해요.
 MAGNUS|Det har hun nok rett i.|맞는 말일 수도 있어요.
@@ -132,7 +132,7 @@ MAGNUS|Takk. Jeg skal ikke be om at den publiseres. Jeg ber om at den er ærlig.
 INGER|Det er en god forskjell.|좋은 구분이에요.
 SANDER|Magnus, jeg har tall på bydel nummer fire.|마그누스, 네 번째 구 숫자가 나왔어요.
 MAGNUS|La høre.|들어 봅시다.
-SANDER|Det er en av de som har dobbelt så mange undersøkelser. Og de har en ekstra ting.|조사가 두 배 많은 구 중 하나예요. 그리고 추가로 하나 더 있어요.
+SANDER|Det er en av dem som har dobbelt så mange undersøkelser. Og de har en ekstra ting.|조사가 두 배 많은 구 중 하나예요. 그리고 추가로 하나 더 있어요.
 MAGNUS|Hva?|뭔데요?
 SANDER|En månedlig «kvalitetsgjennomgang» med en ekstern. Det står i møteplanen.|외부 인사와 하는 월간 "품질 검토"요. 회의 일정표에 나와요.
 MAGNUS|Hvem er den eksterne?|그 외부 인사가 누구죠?

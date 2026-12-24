@@ -87,7 +87,7 @@ MAGNUS|Hvilken?|어떤 거요?
 KARI|At offentligheten gir fra seg frihet uten å vite hva den får.|대중이 무엇을 얻는지도 모르고 자유를 내놓는 거요.
 MAGNUS|Det er en sterk setning.|강한 문장이네요.
 MAGNUS|Tror du noen vil høre?|누가 들을 것 같아요?
-KARI|Hvis ikke dere skriver det, ingen.|당신들이 안 쓰면 아무도요.
+KARI|Hvis dere ikke skriver det, gjør ingen det.|당신들이 안 쓰면 아무도요.
 ## 장면 C — 사설
 INGER|Jeg vil skrive en kommentar.|사설을 쓰고 싶어요.
 MAGNUS|Om lovforslaget?|법안에 대해서요?
@@ -176,7 +176,6 @@ Det er politikk. Ikke ansvar.|정치지 책임이 아니에요.|구호를 정정
 Ikke på langt nær.|한참 멀었어요.|정도를 부정할 때|på langt nær
 Lover laget i frykt blir stående.|두려움 속에서 만든 법은 남아요.|입법 경고|laget i frykt
 Det er ikke feil. Det er bare ikke poenget.|틀린 건 아니에요. 요점이 아닐 뿐이죠.|논점을 바로잡을 때|ikke poenget
-Hvis ikke dere skriver det, ingen.|당신들이 안 쓰면 아무도요.|언론의 책임을 말할 때|Hvis ikke dere skriver det
 Lang er ofte løgn.|긴 건 종종 거짓이에요.|간결함을 옹호할 때|Lang er ofte løgn
 Det har alltid vært personlig.|늘 개인적이었어요.|자각을 고백할 때|alltid vært personlig
 Vi sier ikke nei. Vi sier ikke så fort.|반대하는 게 아니라 이렇게 빨리는 안 돼요.|속도 비판을 할 때|ikke så fort

@@ -18,7 +18,7 @@ MAGNUS|At hun har fått tallene våre. Men ikke navnene. Jeg ga henne mønsteret
 SANDER|Er det lov?|그래도 돼요?
 MAGNUS|Det er lov å dele data om systemet. Det er ikke lov å dele noe om barna.|제도에 대한 데이터는 공유해도 돼요. 아이들에 대한 건 안 되죠.
 SANDER|Og Marius?|마리우스는요?
-MAGNUS|Jeg møtte ham i fredag. Han skrev under på et notat. Det ligger i safen.|금요일에 만났어요. 메모에 서명했어요. 금고에 있어요.
+MAGNUS|Jeg møtte ham på fredag. Han skrev under på et notat. Det ligger i safen.|금요일에 만났어요. 메모에 서명했어요. 금고에 있어요.
 SANDER|Et signert notat?|서명한 메모요?
 MAGNUS|Ja. Uten navn, med et nummer. Aune har den ene kopien, jeg den andre.|네. 이름 없이 번호로요. 아우네가 한 부, 제가 한 부 가지고 있어요.
 SANDER|Det høres seriøst ut.|진지하게 들리네요.
@@ -43,7 +43,7 @@ MAGNUS|Han sa tre ting. Han sa at han ikke kjenner detaljene. Han sa at han skal
 SANDER|Det er en sirkelsetning.|순환 문장이네요.
 MAGNUS|Politikere er flinke til slikt. Men det betyr at han vet at han ikke kan si nei.|정치인들은 그런 걸 잘해요. 하지만 그건 그가 "아니요"라고 말할 수 없다는 걸 안다는 뜻이기도 해요.
 SANDER|Hvordan det?|어떻게요?
-MAGNUS|Fordi om han kunne, hadde han sagt det. Folk som kan si nei, sier nei.|할 수 있었다면 그렇게 말했을 테니까요. "아니요"를 할 수 있는 사람은 "아니요"라고 해요.
+MAGNUS|Hvis han kunne, hadde han sagt det. Folk som kan si nei, sier nei.|할 수 있었다면 그렇게 말했을 테니까요. "아니요"를 할 수 있는 사람은 "아니요"라고 해요.
 SANDER|Det er en tolkning.|해석이네요.
 MAGNUS|Det er en tolkning. Jeg vil ikke skrive det som et faktum.|해석이에요. 사실로 쓰지는 않을 거예요.
 SANDER|Da skriver vi «unnvikende».|그럼 "회피적"이라고 쓰죠.
@@ -64,7 +64,7 @@ SANDER|Det betyr noen. Ikke mange.|몇몇이라는 뜻이에요. 많지 않다�
 MAGNUS|Og hvor mange er det? Vi har funnet fire bydeler med dobbelt så mange undersøkelser.|그럼 몇 명이죠? 우리는 조사가 두 배 많은 구 네 곳을 찾았어요.
 TONE|«Enkelte» er ikke et tall. Det er et rom for å slippe å si tallet.|"일부"는 숫자가 아니에요. 숫자를 말하지 않아도 되는 틈이에요.
 MAGNUS|Neste: «opplevd».|다음: "느낀".
-TONE|Det er det beste ordet. «Opplevd» sier at det er en subjektiv følelse, ikke en fakta.|가장 좋은 단어예요. "느꼈다"는 주관적 감정이지 사실이 아니라는 뜻이죠.
+TONE|Det er det beste ordet. «Opplevd» sier at det er en subjektiv følelse, ikke et faktum.|가장 좋은 단어예요. "느꼈다"는 주관적 감정이지 사실이 아니라는 뜻이죠.
 MAGNUS|Og «belastende».|그리고 "부담스러운".
 TONE|«Belastende» er mildere enn «skadelig». Det beskriver byrde, ikke skade.|"부담스러운"은 "해로운"보다 순해요. 짐을 말하지 피해를 말하지 않죠.
 INGER|Så setningen betyr: «Noen opplevde at vi var litt tunge.»|그러니까 이 문장은 "몇몇이 우리를 좀 무겁게 느꼈다"는 뜻이네요.
@@ -98,7 +98,7 @@ AUNE|Det er jusen. Men det kan ta år.|법리죠. 하지만 몇 년 걸릴 수 �
 MAGNUS|Jeg har ikke år.|저에겐 몇 년이 없어요.
 AUNE|Nei. Men jeg har. Det er min jobb.|네. 하지만 저는 있어요. 그게 제 일이에요.
 MAGNUS|Hvordan går det med Hilde?|힐데는 어떻게 지내요?
-AUNE|Hun har fått et brev fra kommunen. «Frifinnes fra tjeneste med full lønn inntil videre.»|시에서 서신을 받았어요. "추후 통지 시까지 임금 전액 지급하고 직무에서 면제."
+AUNE|Hun har fått et brev fra kommunen. «Fritas fra tjeneste med full lønn inntil videre.»|시에서 서신을 받았어요. "추후 통지 시까지 임금 전액 지급하고 직무에서 면제."
 MAGNUS|Er det en straff?|징벌인가요?
 AUNE|Det er en parkering. Formelt er det omsorg for den ansatte.|보관이죠. 형식상으론 직원에 대한 배려예요.
 MAGNUS|Hun sa at hun ville gå inn hovedinngangen.|그녀는 정문으로 들어가겠다고 했어요.
@@ -167,7 +167,6 @@ vekting (en)|가중치|vekting
 terskelverdi (en)|임계값|terskelverdier
 leverandøravtale (en)|공급 계약|leverandøravtalen
 forretningsinteresse (en)|영업상 이익|forretningsinteresse
-frifinnes|면제되다|Frifinnes
 nøkkelkort (et)|출입 카드|nøkkelkortet
 #GRAMMAR
 ### 1. 간접화법의 시제

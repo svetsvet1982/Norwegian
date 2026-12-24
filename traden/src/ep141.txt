@@ -58,7 +58,7 @@ INGER|At jeg har hatt denne samtalen med meg selv hver gang vi skriver noe som k
 OLE CHRISTIAN|Og svaret?|답은요?
 INGER|Samme hver gang.|매번 같아요.
 OLE CHRISTIAN|Hva da?|뭔데요?
-INGER|At en avis som ikke tåler dette, er ikke en avis.|이걸 견디지 못하는 신문은 신문이 아니라는 거요.
+INGER|At en avis som ikke tåler dette, ikke er en avis.|이걸 견디지 못하는 신문은 신문이 아니라는 거요.
 OLE CHRISTIAN|Det er pent sagt.|듣기 좋은 말이네요.
 INGER|Det er ikke pent. Det er riktig.|듣기 좋은 게 아니에요. 옳은 말이에요.
 OLE CHRISTIAN|Jeg er enig. Men jeg må spørre.|동의해요. 하지만 물어야 해요.
@@ -170,7 +170,6 @@ gratis|공짜의|gratis
 #EXPR
 Dette blir dyrt.|비싸게 먹힐 거예요.|비용을 걱정할 때|blir dyrt
 Det er en vei ut. Det er en vei bak.|빠져나갈 길이죠. 뒷걸음치는 길이죠.|합의를 거절할 때|en vei bak
-En avis som ikke tåler dette, er ikke en avis.|이걸 견디지 못하는 신문은 신문이 아니에요.|원칙을 말할 때|ikke en avis
 Det blir ikke gratis.|공짜가 아니죠.|지지에 대가가 따를 때|ikke gratis
 Jeg tror ikke noe uten bevis.|증거 없이는 아무것도 안 믿어요.|기자의 원칙|uten bevis
 Jeg er seksten, pappa.|나 열여섯이야, 아빠.|존중을 요구할 때|seksten

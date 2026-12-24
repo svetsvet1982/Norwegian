@@ -19,7 +19,7 @@ KRISTINE|Ikke på telefon. Kan vi møtes?|전화로는 안 돼요. 만날 수 �
 MAGNUS|Når passer det?|언제가 좋으세요?
 KRISTINE|Etter vakt. I morgen kveld. Klokka åtte.|근무 후요. 내일 저녁 8시요.
 MAGNUS|Hvor?|어디서요?
-KRISTINE|Et kafé ved Majorstuen. Jeg sender adressen. Ikke på mail, på melding.|마요르스투엔의 카페예요. 주소는 메일 말고 문자로 보낼게요.
+KRISTINE|En kafé ved Majorstuen. Jeg sender adressen. Ikke på mail, på melding.|마요르스투엔의 카페예요. 주소는 메일 말고 문자로 보낼게요.
 MAGNUS|Det er greit.|좋습니다.
 KRISTINE|Og, Magnus. Jeg har ikke fortalt noen at jeg ringer.|그리고 마그누스. 제가 전화한 걸 아무에게도 말하지 않았어요.
 MAGNUS|Da gjør jeg det heller ikke.|그럼 저도 하지 않겠습니다.

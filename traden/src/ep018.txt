@@ -41,7 +41,7 @@ SKOG|Det er et prinsipp. Man kan ikke ta mer enn nødvendig.|원칙이에요. �
 MAGNUS|Når sier dere nei til kommunen?|언제 시에 "아니요"라고 하나요?
 SKOG|Når beviset ikke holder. Når hjelpetiltak ikke er forsøkt. Når vedtaket mangler begrunnelse.|증거가 부족할 때. 지원 조치를 시도하지 않았을 때. 결정에 이유가 없을 때요.
 MAGNUS|Hvor ofte skjer det?|얼마나 자주 있나요?
-SKOG|Jeg vil ikke gi en tall som kan misforstås. Men det skjer.|오해될 수 있는 숫자는 말하고 싶지 않아요. 하지만 일어나는 일이에요.
+SKOG|Jeg vil ikke gi et tall som kan misforstås. Men det skjer.|오해될 수 있는 숫자는 말하고 싶지 않아요. 하지만 일어나는 일이에요.
 MAGNUS|Er det mange saker der familiens økonomi er en del av bildet?|가족의 경제 사정이 배경에 있는 사건이 많은가요?
 SKOG|Det er det. Jeg har sett flere i år enn før. Jeg vet ikke hvorfor.|네. 올해 예전보다 더 많이 봤어요. 이유는 몰라요.
 MAGNUS|Jeg tror jeg vet noe om hvorfor.|저는 이유를 조금 알 것 같아요.

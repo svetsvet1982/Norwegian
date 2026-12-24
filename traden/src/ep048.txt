@@ -88,7 +88,7 @@ TONE|Tall. Dato. Magasinfylling. Pris. Og la leserne bestemme.|숫자. 날짜. �
 ## 장면 C — 욘 에릭
 JON ERIK|Jeg har eieren av Nordre Kapital.|노르드레 캐피탈의 소유주를 찾았어요.
 MAGNUS|Og?|그리고요?
-JON ERIK|Det er en stiftelse. Samme type som i 2부.|재단이에요. 2부와 같은 유형이요.
+JON ERIK|Det er en stiftelse. Samme type som i barnevernssaken.|재단이에요. 아동 보호 사건과 같은 유형이요.
 MAGNUS|Samme styre?|같은 이사회요?
 JON ERIK|To av tre er de samme. De profesjonelle.|셋 중 둘은 같아요. 전문직들요.
 MAGNUS|Og den tredje?|세 번째는요?

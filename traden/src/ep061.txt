@@ -14,7 +14,7 @@ JON ERIK|NTB har oppdatert. «Norsk mann pågrepet i Russland».|NTB가 갱신�
 INGER|Navn?|이름은요?
 JON ERIK|Ingen.|없어요.
 INGER|Magnus, hva har du?|마그누스, 뭐 있어요?
-MAGNUS|Seksti-tre år. Tidligere grensekommissær. Bodde i Pasvikdalen.|예순셋. 전직 국경 근무자. 파스비크 계곡에 살았어요.
+MAGNUS|Sekstitre år. Tidligere grensekommissær. Bodde i Pasvikdalen.|예순셋. 전직 국경 근무자. 파스비크 계곡에 살았어요.
 INGER|Navn?|이름은요?
 MAGNUS|Jeg har det. Men jeg publiserer ikke før UD bekrefter.|알아요. 하지만 UD가 확인하기 전엔 게재하지 않아요.
 MAGNUS|Tor Arne Rasmussen.|토르 아르네 라스무센요.
@@ -90,7 +90,7 @@ TOR ARNE|Og?|그래서요?
 MAGNUS|Den holder. Takk.|충분해요. 고마워요.
 TOR ARNE|Det var det minste jeg kunne gjøre.|제가 할 수 있는 최소한이었어요.
 MAGNUS|Navnet. Er det Kvam?|이름. 크밤인가요?
-TOR ARNE|Odd Reidar Kvam. Seksti-tre.|오드 레이다르 크밤. 63세요.
+TOR ARNE|Odd Reidar Kvam. Sekstitre.|오드 레이다르 크밤. 63세요.
 MAGNUS|Fra Pasvikdalen.|파스비크 계곡 출신이고요.
 TOR ARNE|Han var grensekommissær i tjue år. Pensjonist siden 2021.|20년간 국경 근무자였어요. 2021년부터 연금 생활이에요.
 MAGNUS|Hvem er han for deg?|당신에게 그는 누구죠?

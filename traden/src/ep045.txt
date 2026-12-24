@@ -51,7 +51,7 @@ TONE|Jeg har spurt Berg. Han sa «vi ordner det».|베르그에게 물었어요.
 MAGNUS|Jeg vil si noe.|한 가지 말하고 싶어요.
 MAGNUS|Jeg er ikke redd. Men jeg er sliten.|겁나지 않아요. 하지만 피곤해요.
 INGER|Det er forskjellen mellom dem som holder ut og dem som stopper.|그게 버티는 사람과 멈추는 사람의 차이예요.
-INGER|At de som holder ut, er sliten. De som stopper, er redde.|버티는 사람은 피곤하고, 멈추는 사람은 두려워한다는 뜻이에요.
+INGER|At de som holder ut, er slitne. De som stopper, er redde.|버티는 사람은 피곤하고, 멈추는 사람은 두려워한다는 뜻이에요.
 ## 장면 B — 현관
 MAGNUS|God kveld.|안녕하세요.
 TOR ARNE|God kveld. Magnus Halvorsen?|안녕하세요. 마그누스 할보르센 씨?

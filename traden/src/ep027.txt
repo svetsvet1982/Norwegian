@@ -49,7 +49,7 @@ HILDE|Nettopp. Det var det jeg ikke hørte før nå.|바로 그거예요. 지금
 INGER|Hva ønsker du at vi skal skrive?|저희가 뭘 쓰기를 원하세요?
 HILDE|At verktøyet må åpnes. Og at kommunene må få tillate seg å tenke.|도구가 공개돼야 한다고요. 그리고 지자체가 생각할 수 있어야 한다고요.
 INGER|Er du ikke redd for hva som skjer med deg?|본인에게 일어날 일은 두렵지 않으세요?
-HILDE|Jo. Men jeg er enda redere for hva som har skjedd med barna.|두렵죠. 하지만 아이들에게 일어난 일이 더 두려워요.
+HILDE|Jo. Men jeg er enda mer redd for hva som har skjedd med barna.|두렵죠. 하지만 아이들에게 일어난 일이 더 두려워요.
 HILDE|Jeg vet ikke. Jeg kan ikke telle. Jeg har gjort rundt tre hundre undersøkelser siden 2020. Hvor mange av dem var feil?|몰라요. 셀 수 없어요. 2020년 이후 약 3백 건 조사를 했어요. 그중 몇 건이 틀렸을까요?
 HILDE|Det er det verste. Jeg vet ikke.|그게 제일 괴로워요. 모른다는 거요.
 INGER|Vi skal skrive det slik at du ikke tar mer skyld enn du har.|당신이 짊어진 것 이상의 책임을 지지 않게 쓰겠어요.
@@ -130,7 +130,7 @@ INGER|Jeg hadde en bror. Han het Kristian. Han var seks da han ble plassert.|남
 MAGNUS|Det visste jeg ikke.|몰랐어요.
 INGER|Det er det ingen som vet i avisen. Jeg var tolv.|신문사 사람 누구도 몰라요. 저는 열두 살이었어요.
 MAGNUS|Hva skjedde?|무슨 일이 있었나요?
-INGER|Han bodde hos fire familier. Jeg fikk lov å besøke ham to ganger i året.|그는 네 가정을 거쳤어요. 저는 1년에 두 번만 방문할 수 있었죠.
+INGER|Han bodde hos fire familier. Jeg fikk lov til å besøke ham to ganger i året.|그는 네 가정을 거쳤어요. 저는 1년에 두 번만 방문할 수 있었죠.
 MAGNUS|Er han ...?|지금은…?
 INGER|Han lever. Han er elektriker i Bergen. Han har tre barn. Han snakker ikke så mye om det.|살아 있어요. 베르겐에서 전기 기술자로 일해요. 아이가 셋이고요. 그 얘긴 별로 안 해요.
 INGER|Du skulle ikke vite. Men jeg har aldri sluttet å lete etter ordene som kunne forklare hva som gikk galt for oss.|알 리가 없죠. 하지만 우리에게 무엇이 잘못됐는지 설명해 줄 말을 찾는 일을 멈춘 적이 없어요.
@@ -180,7 +180,7 @@ grundig|철저한|grundig
 | **heller** | 오히려(비교) | `Jeg vil heller bruke grafen.` |
 | **helst** | 가장 원하는 | `Jeg vil helst ikke kommentere.` |
 | **mest** | 가장 | `Mest ikke.` (턴 {T:mest ikke}) |
-| **enda redere** | 더 두려운 | `Jeg er enda redere for hva som har skjedd.` (턴 {T:enda redere}) |
+| **enda mer redd** | 더 두려운 | `Jeg er enda mer redd for hva som har skjedd.` (턴 {T:enda mer redd}) |
 - `heller … enn`: `Jeg vil heller gå enn å ta bilen.`(차보다 걸을래요)
 
 ### 3. 부정 관계절 `ingen som …`
@@ -208,7 +208,7 @@ Gå hjem og spis.|집에 가서 먹어요.|동료를 챙길 때|Gå hjem og spis
 #PRACTICE
 **섀도잉 연습 (큰 소리로 3회)**
 1. `Jeg vil at vi bruker Mias tegning. — Nei. Det tilhører barnet.`
-2. `Jeg er enda redere for hva som har skjedd med barna.`
+2. `Jeg er enda mer redd for hva som har skjedd med barna.`
 3. `Det er det ingen som vet i avisen.`
 
 **바꿔 말하기**
