@@ -16,7 +16,7 @@ JON ERIK|Havnelogistikk betaler Nordhavn Frakt.|하운로지스틱이 노르하�
 MAGNUS|Det er lovlig.|합법이죠.
 JON ERIK|Det er lovlig. Det er en frakttjeneste.|합법이에요. 운송 서비스예요.
 MAGNUS|Og så?|그리고요?
-JON ERIK|Nordhavn Frakt betaler en «konsulenthonorar».|노르하운 프락트가 "컨설팅 수수료"를 지불해요.
+JON ERIK|Nordhavn Frakt betaler et «konsulenthonorar».|노르하운 프락트가 "컨설팅 수수료"를 지불해요.
 MAGNUS|Til hvem?|누구에게요?
 JON ERIK|Til et selskap på Kypros. Med hovedkontor i en postboks.|키프로스 회사요. 본사는 사서함이고요.
 MAGNUS|Navnet?|이름은요?

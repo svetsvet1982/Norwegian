@@ -104,7 +104,7 @@ MARIUS|Fordi jeg har en leilighet og et lån. Og fordi jeg liker jobben, selv om
 MAGNUS|Du kan varsle internt.|내부에 신고할 수 있어요.
 MARIUS|Det har jeg gjort. Jeg skrev til lederen. Hun svarte at jeg «bør delta mer i opplæringen».|그렇게 했어요. 팀장에게 썼고, "교육에 더 참여하라"는 답이 왔어요.
 MAGNUS|Det er ikke et svar.|답이 아니네요.
-MARIUS|Nei. Det er en tilsnikelse.|네. 슬쩍 눌러 두는 거죠.
+MARIUS|Nei. Det er å legge det i en skuff.|네. 서랍에 넣어 두는 거죠.
 MAGNUS|Du har lovfestet varslingsrett. Vet du det?|법으로 보장된 내부고발 권리가 있어요. 아시죠?
 MARIUS|Jeg vet. Men jeg vet også hvor mange varslere som har fått beholde jobben.|알아요. 하지만 일자리를 유지한 내부고발자가 몇이나 되는지도 알아요.
 MAGNUS|Få.|드물죠.
@@ -164,8 +164,6 @@ skjønn (et)|재량, 판단|skjønn
 sykemelding (en)|병가 진단서|sykemelding
 tilstand (en)|상태|tilstand
 andel (en)|비율|andelen
-tilsnikelse (en)|슬쩍 눌러 두는 일|tilsnikelse
-varsler (en)|내부고발자|varslere
 rustning (en)|갑옷|rustning
 fratatt|빼앗긴|fratatt
 systemkritikk (en)|제도 비판|Systemkritikk
@@ -205,7 +203,6 @@ Hun kjente ikke igjen jobben.|그녀는 더 이상 이 일을 알아보지 못�
 Fargen er blitt sannheten.|색이 진실이 됐어요.|지표가 판단을 대체할 때|blitt sannheten
 Det er ikke et felt for årsak.|원인 칸이 없어요.|시스템의 맹점을 짚을 때|felt for årsak
 Det er hele saken i én setning.|사건 전체를 한 문장으로 말한 거예요.|핵심을 정리할 때|hele saken i én setning
-Det er en tilsnikelse.|슬쩍 눌러 두는 거예요.|조용한 억압을 말할 때|tilsnikelse
 Ofte. Ikke alltid.|자주요. 항상은 아니고요.|보장할 수 없음을 솔직히 말할 때|Ikke alltid
 Hold deg til mønstre.|패턴에 머물러요.|개별 사건 대신 구조를 쓰라고 할 때|Hold deg til mønstre
 Du er alltid et steg foran.|늘 한 발 앞서 계시네요.|전문가를 칭찬할 때|et steg foran

@@ -35,7 +35,7 @@ SANDER|Førti prosent.|40퍼센트요.
 ## 장면 A — 훈련
 JON ERIK|Jeg har gått gjennom treningsloggene.|훈련 기록을 훑어봤어요.
 MAGNUS|Er de åpne?|공개돼 있어요?
-JON ERIK|Delvis. Det finnes en sammendrag til Stortinget hvert år.|부분적으로요. 매년 의회에 제출하는 요약본이 있어요.
+JON ERIK|Delvis. Det finnes et sammendrag til Stortinget hvert år.|부분적으로요. 매년 의회에 제출하는 요약본이 있어요.
 MAGNUS|Og hva står der?|거기엔 뭐라고 쓰여 있죠?
 JON ERIK|«Simulatortreningen for navigasjonsoffiserer er utsatt til 2024.»|"항해장교 시뮬레이터 훈련은 2024년으로 연기."
 MAGNUS|Utsatt.|연기됐네요.
@@ -65,7 +65,7 @@ KARI|Du har dårlig humor.|유머 감각이 나쁘네요.
 MAGNUS|Det har jeg hørt.|그런 말 들어요.
 KARI|Jeg kan ikke snakke på telefon.|전화로는 말할 수 없어요.
 MAGNUS|Hvor kan vi møtes?|어디서 만날까요?
-KARI|I Bergen. På en kafé ved Fisketorget. Imorgen klokka ti.|베르겐 어시장 옆 카페요. 내일 10시에요.
+KARI|I Bergen. På en kafé ved Fisketorget. I morgen klokka ti.|베르겐 어시장 옆 카페요. 내일 10시에요.
 MAGNUS|Kommer du alene?|혼자 오세요?
 KARI|Ja. Og du kommer alene.|네. 그리고 당신도 혼자 오세요.
 MAGNUS|Det går.|그러죠.

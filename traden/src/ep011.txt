@@ -39,7 +39,7 @@ SILJE|Det er også greit. Skriv dem her.|그것도 괜찮아요. 여기에 적�
 MAGNUS|Rettssikkerhet, notat fjorten og departementets rolle.|법적 안정성, 메모 14, 그리고 부처의 역할이요.
 SILJE|Takk. Vil du ha kaffe mens du venter?|감사합니다. 기다리는 동안 커피 드시겠어요?
 MAGNUS|Gjerne. Hvor lenge har du jobbet her?|좋아요. 여기서 얼마나 일하셨어요?
-SILJE|Tre år. Før det var jeg i en kommunikasjonsbyrå.|3년이요. 그 전에는 커뮤니케이션 에이전시에 있었어요.
+SILJE|Tre år. Før det var jeg i et kommunikasjonsbyrå.|3년이요. 그 전에는 커뮤니케이션 에이전시에 있었어요.
 MAGNUS|Hvilket byrå?|어느 에이전시요?
 SILJE|Et lite et. Det finnes ikke lenger.|작은 곳이에요. 이제 없어졌어요.
 MAGNUS|Det er hyggelig her. Alt er så ryddig.|여기는 보기 좋네요. 모든 게 정돈돼 있고요.

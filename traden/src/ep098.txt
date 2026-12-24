@@ -65,7 +65,7 @@ SANDER|Er det det?|그런가요?
 BJARNE|Hos oss.|우리 회사에선요.
 SANDER|Jeg har ikke fått beskjed om det.|그런 안내는 못 받았는데요.
 OLAV|Du får det nå.|지금 받는 거예요.
-SANDER|Da vil jeg ha en vitne.|그럼 증인을 두고 싶어요.
+SANDER|Da vil jeg ha et vitne.|그럼 증인을 두고 싶어요.
 OLAV|Vitne?|증인요?
 SANDER|Rogers. Eller Wenche.|로게르나 벤케요.
 BJARNE|Det er ikke nødvendig.|필요 없어요.

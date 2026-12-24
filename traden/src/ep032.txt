@@ -69,7 +69,7 @@ JON ERIK|Ifølge regnskapet har de tre millioner i lønnsutgifter.|회계에 따
 MAGNUS|Hvor går resten?|나머지는 어디로 가죠?
 JON ERIK|Det vet jeg ikke ennå. Men det går til en eier.|아직 몰라요. 하지만 소유자에게 가요.
 MAGNUS|Hvem eier Sentrum Konsult?|센트룸 콘술트의 소유자는요?
-JON ERIK|Det står «Sentrum Holding AS». Og så et brevkasseadresse.|"센트룸 홀딩 AS"라고 나와요. 그리고 사서함 주소요.
+JON ERIK|Det står «Sentrum Holding AS». Og så en brevkasseadresse.|"센트룸 홀딩 AS"라고 나와요. 그리고 사서함 주소요.
 MAGNUS|Ikke nok.|부족하네요.
 JON ERIK|Nei. Men det er begynnelsen.|네. 하지만 시작이에요.
 TONE|Vær forsiktig med ordene. «Arkitektur og faglig styring» kan være et legitimt arbeid.|표현에 조심하세요. "아키텍처와 전문 관리"는 정당한 업무일 수도 있어요.

@@ -52,7 +52,7 @@ TOR ARNE|Jeg har ikke sagt at det er en hun.|제가 여자라고 말한 적 없�
 THEA|Tor Arne.|토르 아르네.
 TOR ARNE|Thea.|테아.
 THEA|Kan vi sitte her?|여기 앉을까요?
-TOR ARNE|Det er et tennishall.|테니스장인데요.
+TOR ARNE|Det er en tennishall.|테니스장인데요.
 THEA|Ingen hører oss her.|여기선 아무도 못 들어요.
 TOR ARNE|Det er klokt.|현명하네요.
 THEA|Jeg har hørt at de skal ringe deg.|당신이 소환된다고 들었어요.

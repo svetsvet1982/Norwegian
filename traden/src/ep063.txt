@@ -62,7 +62,7 @@ MARIANNE|Dere kan si «UD-kilde med god innsikt».|"충분한 정보를 가진 U
 MAGNUS|Takk.|고마워요.
 MARIANNE|Jeg skal si tre ting.|세 가지를 말씀드리죠.
 MARIANNE|Én: Mannen er i god helse.|하나. 그 남성은 건강 상태가 양호해요.
-MARIANNE|To: Han har fått konsulær besøk.|둘. 영사 면회를 받았어요.
+MARIANNE|To: Han har fått konsulært besøk.|둘. 영사 면회를 받았어요.
 MARIANNE|Tre: Vi har ikke bekreftet noen tiltale.|셋. 어떤 기소도 확인한 바 없어요.
 MAGNUS|Han har fått besøk?|면회를 받았다고요?
 MARIANNE|Ja.|네.
@@ -110,10 +110,10 @@ MAGNUS|Det er forskjellen mellom oss og dem.|그게 우리와 그들의 차이�
 TONE|Er det?|그런가요?
 MAGNUS|Det er det jeg tror.|그렇게 믿어요.
 INGER|Hva har dere?|뭘 가지고 있죠?
-MAGNUS|«UD-kilde: Mannen er i god helse. Har fått konsulær besøk.»|"UD 소식통: 남성은 건강하다. 영사 면회를 받았다."
+MAGNUS|«UD-kilde: Mannen er i god helse. Har fått konsulært besøk.»|"UD 소식통: 남성은 건강하다. 영사 면회를 받았다."
 INGER|Greit. Skriv.|좋아요. 쓰세요.
 MAGNUS|Og at UD ikke har bekreftet tiltale.|그리고 UD가 기소를 확인하지 않았다고요.
-INGER|Ja. Det er viktigste. Skriv det først.|네. 가장 중요해요. 먼저 쓰세요.
+INGER|Ja. Det er det viktigste. Skriv det først.|네. 가장 중요해요. 먼저 쓰세요.
 MAGNUS|Hvorfor?|왜요?
 INGER|Fordi det er det som ingen andre skriver.|아무도 안 쓰는 거니까요.
 MAGNUS|«Ingen tiltale.»|"기소 없음."

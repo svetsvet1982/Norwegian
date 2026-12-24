@@ -92,7 +92,7 @@ BERG|Dette kommer til å koste oss lesere.|이건 우리에게 독자 손실을 
 INGER|Jeg vet.|알아요.
 BERG|Og hva får vi igjen?|그리고 우리가 얻는 건요?
 INGER|Tillit.|신뢰요.
-BERG|Det er ikke en kroner.|그건 크로네가 아니에요.
+BERG|Det er ikke snakk om kroner.|그건 크로네가 아니에요.
 INGER|Nei. Det er mer.|네. 그 이상이에요.
 BERG|Det er mer. Men jeg må forklare det for styret.|그 이상이죠. 하지만 이사회에 설명해야 해요.
 INGER|Jeg skal skrive en melding til styret.|이사회에 보낼 메모를 쓸게요.

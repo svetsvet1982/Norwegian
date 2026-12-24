@@ -121,7 +121,7 @@ ELLEN|Det er alltid målet.|언제나 목표죠.
 ## 장면 D — 밤
 MAGNUS|Jeg har det.|확인했어요.
 SANDER|Hva?|뭘요?
-MAGNUS|Eposten fra IT. Avsenderen er «L.P.».|IT의 이메일이요. 발신자가 "L.P."예요.
+MAGNUS|E-posten fra IT. Avsenderen er «L.P.».|IT의 이메일이요. 발신자가 "L.P."예요.
 SANDER|Fra en overlege som ikke svarte?|대답 안 한 과장님한테서요?
 MAGNUS|Hun svarte ved å ikke svare.|대답하지 않음으로써 대답했어요.
 TONE|Det kan du ikke skrive.|그건 쓸 수 없어요.

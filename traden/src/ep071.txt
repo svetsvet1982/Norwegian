@@ -106,7 +106,7 @@ SANDER|Den samme IP-adressen fra Kaliningrad. Jeg fant den i en annen logg.|칼�
 INGER|Hvor?|어디서요?
 SANDER|Et nettverk jeg ikke har lov til å se. Men en åpen sikkerhetsrapport nevner det.|제가 볼 권한이 없는 네트워크요. 하지만 공개된 보안 보고서에 언급돼요.
 INGER|Hvem sitt?|누구의 거죠?
-SANDER|En sekretariat. For en internasjonal pris. Her i Oslo.|사무국이에요. 국제 시상 기관의. 여기 오슬로에 있어요.
+SANDER|Et sekretariat. For en internasjonal pris. Her i Oslo.|사무국이에요. 국제 시상 기관의. 여기 오슬로에 있어요.
 INGER|Hvilken pris?|무슨 상이죠?
 SANDER|Jeg kan ikke si det ennå. Jeg må være sikker først.|아직 말할 수 없어요. 먼저 확실히 해야 해요.
 INGER|Er det Nobel?|노벨인가요?

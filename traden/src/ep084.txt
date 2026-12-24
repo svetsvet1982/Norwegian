@@ -60,7 +60,7 @@ ROAR|Sunde.|순데입니다.
 MAGNUS|God dag. Magnus Halvorsen.|안녕하세요. 마그누스 할보르센입니다.
 ROAR|Jeg ventet deg. Sander ringte i går.|기다렸어요. 샌더가 어제 전화했어요.
 MAGNUS|Du har vært i Tollvesenet i trettifem år.|세관에서 35년 계셨죠.
-ROAR|Trettiseks. Jeg er pensjonert i fire år.|36년요. 은퇴한 지 4년 됐어요.
+ROAR|Trettiseks. Jeg har vært pensjonert i fire år.|36년요. 은퇴한 지 4년 됐어요.
 MAGNUS|Hva kan du si om våpensmugling?|무기 밀수에 대해 뭘 말해 줄 수 있죠?
 ROAR|Mye. Men jeg skal ikke si hvordan.|많지만 방법은 말하지 않을 거예요.
 MAGNUS|Jeg ville aldri spurt.|결코 묻지 않을 거예요.

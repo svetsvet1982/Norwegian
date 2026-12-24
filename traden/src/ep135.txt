@@ -44,7 +44,7 @@ JON ERIK|Det kan du skrive.|그건 써도 돼요.
 MAGNUS|Og at han satt i styret og tok imot fire hundre tusen i året.|그리고 이사였고 해마다 사십만을 받았다는 것도요.
 JON ERIK|Dette er faren min.|제 아버지예요.
 MAGNUS|Jeg vet.|알아요.
-JON ERIK|Gjør du ikke dette for han?|그를 위해서라도 안 하겠어요?
+JON ERIK|Gjør du ikke dette for ham?|그를 위해서라도 안 하겠어요?
 MAGNUS|Jeg gjør det for leserne.|독자를 위해 하는 거예요.
 JON ERIK|Og for deg selv.|그리고 당신 자신을 위해서죠.
 MAGNUS|Det er ikke rettferdig.|공정하지 않은 말이에요.

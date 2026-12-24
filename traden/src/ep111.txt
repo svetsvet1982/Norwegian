@@ -94,7 +94,7 @@ MAGNUS|Vi har alle dem.|다들 그런 날이 있죠.
 ## 장면 C — 반대편
 HANS|Hei! Du der!|이봐요! 거기!
 MAGNUS|Meg?|저요?
-HANS|Er du presse?|언론이에요?
+HANS|Er du fra pressen?|언론이에요?
 MAGNUS|Ja.|네.
 HANS|Skriv om oss også!|우리 얘기도 써요!
 MAGNUS|Hvem er «dere»?|"우리"가 누구죠?

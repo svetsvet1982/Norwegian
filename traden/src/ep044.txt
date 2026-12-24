@@ -99,7 +99,7 @@ MAGNUS|Hei, Solveig.|안녕하세요, 솔베이.
 SOLVEIG|Arne ba meg ringe. Han vil takke selv, men han klarer det ikke.|아르네가 전화하라고 했어요. 직접 감사하고 싶은데 못 하겠대요.
 MAGNUS|Det er greit.|괜찮아요.
 SOLVEIG|Jeg vil bare si at vi leste det sammen. Ved kjøkkenbordet. Og at han gråt.|그냥 함께 읽었다는 말을 하고 싶었어요. 부엌 식탁에서요. 그리고 그가 울었다고요.
-MAGNUS|Det er et stort kompliment.|큰 칭찬이에요.
+MAGNUS|Det er en stor kompliment.|큰 칭찬이에요.
 SOLVEIG|Det var ikke ment som en. Men ta den.|칭찬으로 한 말은 아니에요. 하지만 받아 두세요.
 MAGNUS|Det gjør jeg.|그럴게요.
 LEIDI|Hei. Jeg skriver fra en vaktrom. Vi har lest det. Alle sammen.|안녕하세요. 숙직실에서 써요. 우리 모두 읽었어요.

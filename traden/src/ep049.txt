@@ -94,7 +94,7 @@ MAIBRITT|Her. Fra stuevinduet.|여기요. 거실 창문에서요.
 MAGNUS|Det er vakkert.|아름답네요.
 MAIBRITT|Der skal masta stå. Hundre og tjue meter høye.|저기 철탑이 서요. 120미터 높이로요.
 MAGNUS|Hundre og tjue.|120미터요.
-MAIBRITT|Femti av dem. En hver halv kilometer.|50개요. 0.5킬로미터마다 하나씩요.
+MAIBRITT|Femti av dem. Én for hver halve kilometer.|50개요. 0.5킬로미터마다 하나씩요.
 MAGNUS|Du har tegnet kartet.|지도를 그렸군요.
 MAIBRITT|Jeg har tegnet alt. Se.|전부 그렸어요. 보세요.
 MAGNUS|Her er hytta di.|여기가 당신 오두막이네요.

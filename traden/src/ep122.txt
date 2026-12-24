@@ -52,7 +52,7 @@ MAGNUS|Jeg skal ikke skrive det.|쓰진 않을 거예요.
 TRINE|Her er pilene.|여기는 화살표예요.
 TRINE|Penger inn. Penger ut. Penger videre.|들어오는 돈. 나가는 돈. 이어지는 돈.
 SANDER|Hvor mye?|얼마나요?
-TRINE|Siden januar. Tohundre og tolv millioner.|1월부터요. 2억 1,200만 크로네.
+TRINE|Siden januar. To hundre og tolv millioner.|1월부터요. 2억 1,200만 크로네.
 SANDER|Det er mye.|많네요.
 TRINE|Det er ikke mye for dem. Det er en rute.|그들에겐 많지 않아요. 하나의 경로일 뿐이에요.
 JON ERIK|Hva er det for penger?|무슨 돈인데요?
@@ -141,7 +141,7 @@ MAGNUS|Det gjør jeg ikke.|안 놀려요.
 JON ERIK|Jo.|놀리잖아요.
 MAGNUS|Litt.|조금요.
 JON ERIK|Mye.|많이요.
-MAGNUS|Godnatt, Jon Erik.|잘 자요, 욘 에릭.
+MAGNUS|God natt, Jon Erik.|잘 자요, 욘 에릭.
 JON ERIK|Godnatt, Magnus.|잘 자요, 마그누스.
 #WORDS
 eier (en)|소유자|eier

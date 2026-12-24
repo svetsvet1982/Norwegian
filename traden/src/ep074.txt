@@ -135,7 +135,7 @@ MAGNUS|Du må ikke snakke med noen uten advokat.|변호사 없이 아무와도 �
 KARI|Jeg har allerede en.|이미 있어요.
 MAGNUS|Bra.|좋아요.
 KARI|Hils Inger.|인게르에게 안부 전해 줘요.
-MAGNUS|Du også kjenner henne?|당신도 아는군요?
+MAGNUS|Kjenner du henne også?|당신도 아는군요?
 KARI|Alle kjenner henne.|모두 알죠.
 EMILIE|Pappa, du smiler i telefonen.|아빠, 전화하면서 웃네.
 MAGNUS|Gjør jeg?|그래?

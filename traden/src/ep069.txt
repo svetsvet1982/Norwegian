@@ -83,7 +83,7 @@ TOR ARNE|At PST noen ganger lar en lekkasje skje. For å se hvem som lytter.|PST
 SANDER|Det høres paranoid ut.|편집증처럼 들려요.
 TOR ARNE|Det er fag. Ikke paranoia.|전문이에요. 편집증이 아니고요.
 SANDER|Jeg tror deg. Men jeg liker det ikke.|믿어요. 하지만 마음에 안 들어요.
-TOR ARNE|Jeg også ikke.|저도요.
+TOR ARNE|Jeg heller ikke.|저도요.
 MAGNUS|Hva skjer?|무슨 일이에요?
 SANDER|Magnus, vi har vært utsatt for et innbruddsforsøk.|마그누스, 우리가 침입 시도를 당했어요.
 MAGNUS|Ragnhild hadde rett.|라그닐이 옳았군요.

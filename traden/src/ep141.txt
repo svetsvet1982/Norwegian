@@ -104,7 +104,7 @@ MAGNUS|«Magnus Halvorsen. Far til Emilie.»|"마그누스 할보르센. 에밀�
 MAGNUS|En utskrift fra en nettside.|웹사이트 출력물이야.
 MAGNUS|Og en linje med kulepenn: «Bli hjemme.»|그리고 볼펜으로 한 줄: "집에 있어."
 MAGNUS|Hvem la den her?|누가 넣었지?
-MAGNUS|Det er ingen stempel.|소인도 없어.
+MAGNUS|Det er ikke noe stempel.|소인도 없어.
 MAGNUS|Det er levert for hånd.|직접 가져다 놨어.
 ## 장면 D — 에밀리
 EMILIE|Hva er det?|그게 뭐야?

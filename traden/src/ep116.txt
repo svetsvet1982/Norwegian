@@ -137,7 +137,7 @@ EMILIE|Hva da?|뭔데?
 MAGNUS|Et navn.|이름 하나.
 EMILIE|Hvilket?|어떤?
 MAGNUS|«L.P.»|"L.P."
-EMILIE|Det høres ut som en plateselskap.|음반사 이름 같아.
+EMILIE|Det høres ut som et plateselskap.|음반사 이름 같아.
 MAGNUS|Det kunne vært det.|그럴 수도 있겠네.
 EMILIE|Er de ikke gode?|좋은 곳 아니야?
 MAGNUS|De er flinke.|유능해.

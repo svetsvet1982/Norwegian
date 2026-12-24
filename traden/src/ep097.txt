@@ -22,7 +22,7 @@ ROGER|Han vil ha den.|그가 달래요.
 ## 장면 A — 기본 질문
 BJARNE|Sett deg.|앉아요.
 SANDER|Takk.|고맙습니다.
-BJARNE|Leg telefonen på bordet.|휴대폰은 탁자에 올려 놔요.
+BJARNE|Legg telefonen på bordet.|휴대폰은 탁자에 올려 놔요.
 SANDER|Her.|여기요.
 BJARNE|Du er Simen Lunde.|당신은 시멘 룬데죠.
 SANDER|Ja.|네.
@@ -60,7 +60,7 @@ OLAV|Hvem kjenner du her?|여기서 아는 사람이 누구죠?
 SANDER|Ingen.|없어요.
 OLAV|Ingen?|아무도요?
 SANDER|Jeg fant jobben på nettet.|구인 공고를 인터넷에서 찾았어요.
-SANDER|Jeg er ikke sikker. Linkedin?|잘 모르겠어요. 링크드인이었나요?
+SANDER|Jeg er ikke sikker. LinkedIn?|잘 모르겠어요. 링크드인이었나요?
 OLAV|Der var den heller ikke.|거기도 아니었어요.
 SANDER|Da var det kanskje via bemanningsbyrået.|그럼 인력 회사 통해서였을지도요.
 OLAV|Hvilket?|어디요?

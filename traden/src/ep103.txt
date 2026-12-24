@@ -112,7 +112,7 @@ MAGNUS|Jeg er blitt gammel.|늙어서요.
 JON ERIK|Det er det samme.|같은 거죠.
 MAGNUS|Det sa Inger også.|인게르도 그랬어요.
 TRINE|Magnus, de lukker døren.|마그누스, 문을 닫아요.
-MAGNUS|Er det noen politi?|경찰은 있어요?
+MAGNUS|Er det noe politi?|경찰은 있어요?
 TRINE|Nei.|아뇨.
 MAGNUS|Tollbiler?|세관 차는요?
 TRINE|Én kjører forbi. Sakte. Så kjører den videre.|한 대가 천천히 지나가요. 그리고 계속 가요.

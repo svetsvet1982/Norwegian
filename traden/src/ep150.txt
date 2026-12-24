@@ -15,7 +15,7 @@ INGER|Og under: «Hun er lærer.»|그 아래: "그녀는 교사다."
 MAGNUS|Det var Lucías ønske.|루시아의 부탁이었죠.
 INGER|Jeg vet. Det er det jeg liker best.|알아요. 그게 제일 마음에 들어요.
 MAGNUS|Hvor mange har lest?|몇 명이 읽었죠?
-INGER|Tohundre og femti tusen siden midnatt.|자정 이후 25만 명이요.
+INGER|To hundre og femti tusen siden midnatt.|자정 이후 25만 명이요.
 MAGNUS|Det er mye.|많네요.
 INGER|Det er rekord.|기록이에요.
 MAGNUS|Er det bra?|좋은 건가요?

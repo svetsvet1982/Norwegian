@@ -139,7 +139,7 @@ MAGNUS|Du er sytten snart.|곧 열일곱 살이네.
 EMILIE|Jeg er seksten og tre fjerdedeler.|열여섯 살하고 4분의 3이야.
 MAGNUS|Det er nøyaktig.|정확하네.
 EMILIE|Jeg har det fra deg.|아빠한테 배웠어.
-MAGNUS|Det er det andre gang i dag jeg hører det.|오늘 두 번째로 듣는 말이야.
+MAGNUS|Det er den andre gangen i dag jeg hører det.|오늘 두 번째로 듣는 말이야.
 EMILIE|Hvem sa det første?|첫 번째는 누가 했는데?
 MAGNUS|Jeg.|나.
 EMILIE|Da er det tre.|그럼 세 번이네.

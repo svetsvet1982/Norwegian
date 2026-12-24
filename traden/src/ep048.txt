@@ -41,7 +41,7 @@ RAGNA|Ekspedisjonssjefen. Og det står at statsråden «ble orientert».|국장�
 MAGNUS|Orientert.|보고받았다.
 RAGNA|Det er et ord som betyr: «Han visste. Men han signerte ikke.»|"그는 알았다. 하지만 서명하지 않았다"는 뜻의 단어죠.
 MAGNUS|Du kjenner språket.|그 언어를 아시네요.
-RAGNA|Jeg har skrevet det i trettiår.|30년 썼으니까요.
+RAGNA|Jeg har skrevet det i tretti år.|30년 썼으니까요.
 MAGNUS|Er dette alt?|이게 전부예요?
 RAGNA|Nei. Her er e-poster. Fra Lindeberg til ekspedisjonssjefen.|아니요. 여기 이메일이 있어요. 린데베르그가 국장에게 보낸 거요.
 MAGNUS|«Som avtalt sender jeg modellen. Jeg anbefaler å holde terskelen på nåværende nivå.»|"약속대로 모델을 보냅니다. 기준을 현 수준으로 유지하길 권합니다."

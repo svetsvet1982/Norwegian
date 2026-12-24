@@ -89,7 +89,7 @@ ANTE|Møllene står.|터빈은 서 있어요.
 ## 장면 C — 저녁
 INGA|Spiser dere reinsdyrkjøtt?|순록 고기 드세요?
 MAGNUS|Gjerne.|좋아요.
-INGA|Det er fra vårt flokk.|우리 무리에서 나온 거예요.
+INGA|Det er fra vår flokk.|우리 무리에서 나온 거예요.
 MATHIAS|Det er godt.|맛있네요.
 INGA|Takk.|고마워요.
 MATHIAS|Kan jeg ta et bilde av maten?|음식 사진 찍어도 될까요?

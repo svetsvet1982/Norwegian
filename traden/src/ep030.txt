@@ -36,7 +36,7 @@ SANDER|Så F.L. er både rådgiver for kommunen og styremedlem i stiftelsen som 
 JON ERIK|Eller to personer med de samme initialene.|아니면 같은 이니셜을 가진 두 사람이거나요.
 MAGNUS|Det er det vi ikke kan skrive før vi vet.|알기 전엔 쓸 수 없는 부분이죠.
 TONE|Riktig. Hvis vi skriver at de er én person og tar feil, får vi søksmål.|맞아요. 같은 사람이라고 썼다가 틀리면 소송이에요.
-MAGNUS|Hvis vi hadde bare ett dokument, ville jeg ventet.|문서가 하나뿐이었다면 기다렸을 거예요.
+MAGNUS|Hvis vi bare hadde ett dokument, ville jeg ventet.|문서가 하나뿐이었다면 기다렸을 거예요.
 SANDER|Men vi har to. Og de har noe felles.|하지만 두 개예요. 공통점이 있고요.
 INGER|Hva?|뭔데요?
 SANDER|Begge avtalene bruker uttrykket «systemdesign og faglig rådgivning».|두 계약 모두 "시스템 설계 및 전문 자문"이라는 표현을 써요.
@@ -171,7 +171,7 @@ oversikt (en)|전체 파악|oversikten
 
 ### 2. 가정법 (조건문)
 - `Hvis vi skriver at de er én person og tar feil, får vi søksmål.` — 현실적 조건.
-- `Hvis vi hadde bare ett dokument, ville jeg ventet.` (턴 {T:Hvis vi hadde bare ett dokument}) — 비현실 조건: `hvis + hadde + …, ville + 동사`.
+- `Hvis vi bare hadde ett dokument, ville jeg ventet.` (턴 {T:Hvis vi bare hadde ett dokument}) — 비현실 조건: `hvis + hadde + …, ville + 동사`.
 - 조동사 `ville`은 결과절에 온다.
 
 ### 3. 관계절 `som / der / hvor`
@@ -200,7 +200,7 @@ Lange tråder er vanskelige å kutte.|긴 실은 끊기 어려워요.|오래 이
 Det var bra arbeid.|좋은 작업이었어요.|동료에게 인정을 전할 때|bra arbeid
 #PRACTICE
 **섀도잉 연습 (큰 소리로 3회)**
-1. `Hvis vi hadde bare ett dokument, ville jeg ventet.`
+1. `Hvis vi bare hadde ett dokument, ville jeg ventet.`
 2. `En artikkel påstår. En spørsmålsrekke inviterer.`
 3. `Lange tråder er vanskelige å kutte.`
 

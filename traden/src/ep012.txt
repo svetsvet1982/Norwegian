@@ -62,7 +62,7 @@ MAGNUS|Les det.|읽어 보세요.
 JON ERIK|«Anmodningen om innsyn avslås. Dokumentene er organinterne og unntatt offentlighet.»|"정보공개 청구는 거부합니다. 해당 문서는 기관 내부 문서로 공개 대상에서 제외됩니다."
 MAGNUS|Alle dokumentene?|전부요?
 JON ERIK|Alle. Utkastene, e-postene, møtereferatene. Det er ti dokumenter.|전부요. 초안, 이메일, 회의록. 열 건이에요.
-MAGNUS|Er ikke referatet fra et møte med eksterne ikke «organinternt»?|외부인이 참석한 회의록이 어떻게 "내부 문서"죠?
+MAGNUS|Et referat fra et møte med eksterne er vel ikke «organinternt»?|외부인이 참석한 회의록이 어떻게 "내부 문서"죠?
 JON ERIK|Det er akkurat det jeg skal skrive i klagen.|바로 그걸 이의신청서에 쓸 거예요.
 MAGNUS|Hvor sender vi klagen?|이의신청은 어디로 보내죠?
 JON ERIK|Til departementet. De er klageinstans.|부처로요. 거기가 이의신청 기관이에요.
