@@ -45,7 +45,7 @@ INGER|Og vi skriver ingenting om hans bakgrunn. Ingen tolkning. Ingen psykologi.
 MAGNUS|Det blir mye du ikke vil at vi skal skrive.|쓰지 말라는 게 많네요.
 INGER|Ja. Fordi alt det er enkelt. Og enkelt er det som får folk til å tro at de forstår.|네. 다 쉽잖아요. 그리고 쉬운 건 사람들에게 이해했다고 믿게 해요.
 MAGNUS|Men vi må forstå.|하지만 우린 이해해야 해요.
-INGER|Vi må ikke skrive som om vi forstår. Det er forskjell.|이해한 것처럼 쓸 필욘 없어요. 차이가 있어요.
+INGER|Vi må ikke skrive som om vi forstår. Det er forskjell.|이해한 것처럼 쓸 필요는 없어요. 차이가 있어요.
 MAGNUS|Hva skriver vi da?|그럼 뭘 쓰죠?
 INGER|Vi skriver hva myndighetene visste. Og når.|당국이 무엇을 알았는지, 언제였는지를 써요.
 MAGNUS|Det kommer vi ikke til å få vite.|그건 알아내지 못할 거예요.

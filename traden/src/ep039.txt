@@ -31,7 +31,7 @@ FREDRIK|Jeg leser alt nøye. Det er yrkesskade.|전 뭐든 꼼꼼히 읽어요. 
 INGER|Hva er yrket?|직업이 뭐죠?
 FREDRIK|Rådgivning. Å hjelpe organisasjoner med å se seg selv.|자문이에요. 조직이 스스로를 보도록 돕는 일이요.
 INGER|Og organisasjonene betaler for det?|그리고 그 조직들이 대가를 내나요?
-FREDRIK|De betaler for at jeg ser dem. Ikke for at jeg forteller dem hva de vil høre.|제가 그들을 본다는 데 대해 내요. 듣고 싶은 말을 해 주는 데가 아니라요.
+FREDRIK|De betaler for at jeg ser dem. Ikke for at jeg forteller dem hva de vil høre.|그들은 제가 자기들을 제대로 봐 주는 데 돈을 내요. 듣고 싶은 말을 해 주는 데 내는 게 아니라요.
 FREDRIK|Hva kan jeg hjelpe dere med? Jeg tror dere har spørsmål.|뭘 도와 드릴까요? 질문이 있으시겠죠.
 INGER|Vi har tre. Først: Er du kjent med PasientLinje?|세 가지예요. 먼저: PasientLinje를 아세요?
 FREDRIK|Jeg er kjent med mange systemer.|많은 시스템을 알아요.

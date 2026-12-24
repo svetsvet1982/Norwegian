@@ -31,7 +31,7 @@ INGER|Øyvind.|외위빈.
 ØYVIND|Tre ting.|세 가지예요.
 ØYVIND|Én. Det er lovlig å spille inn en samtale du selv deltar i.|하나. 본인이 참여하는 대화를 녹음하는 건 합법이에요.
 ØYVIND|To. Det er ulovlig å spille inn samtaler du ikke deltar i.|둘. 참여하지 않는 대화를 녹음하는 건 불법이에요.
-ØYVIND|Tre. Pressens regler tillater skjult metode bare når det er nødvendig og i samfunnets interesse.|셋. 언론 규범은 숨은 방법을 필요하고 공익에 부합할 때만 허용해요.
+ØYVIND|Tre. Pressens regler tillater skjult metode bare når det er nødvendig og i samfunnets interesse.|셋. 언론 규범은 숨은 방법이 필요하고 공익에 부합할 때만 허용해요.
 INGER|Er det nødvendig?|필요한가요?
 MAGNUS|Vi kan ikke få dette på noen annen måte.|다른 방법으론 얻을 수 없어요.
 INGER|Du har prøvd?|시도해 봤어요?
