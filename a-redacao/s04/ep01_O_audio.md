@@ -278,7 +278,7 @@
 
 **Geraldo** : Conta, mas sem prometer resultado. A gente não sabe o que vai achar.
 
-**Benedito** : Prometer eu aprendi a não prometer. Aprendi com você e saiu caro.
+**Benedito** : A não prometer eu aprendi. Aprendi com você e saiu caro.
 
 ### 장면 10. 셰어하우스 부엌 — 밤 9시
 
@@ -326,7 +326,7 @@
 | 6 | passar por cima da cláusula | C1 | [비판] 조항을 무시하고 넘어가다 | 장면 4 |
 | 7 | virar alto-falante de | C1 | [비유] ~의 확성기가 되다 | 장면 4 |
 | 8 | Quem repassa também empresta o nome | C1 | [설득] 전달하는 사람도 이름을 빌려주는 것 | 장면 5 |
-| 9 | a nota fala por si | C1 | [공식 답변] 입장문에 다 담겨 있다 | 장면 6 |
+| 9 | a nota fala por si | C1 | [공식 답변] 입장문이 스스로 말해 준다 | 장면 6 |
 | 10 | não reconhece o conteúdo | C1 | [공식 표현] 내용을 인정하지 않는다 | 장면 6 |
 | 11 | Se travar | B1 | [도움] 말이 막히면 | 장면 7 |
 | 12 | atribuído a | B2 | [보도] ~의 것으로 지목된 | 장면 8 |
@@ -506,9 +506,9 @@
 
 **Helena** : "내용을 인정하지 않는다"네요. 자기 목소리가 아니라고는 안 해요.
 
-**Júlio** : 눈치챘죠? 내가 공보 담당에게 그걸 물었더니 입장문에 다 담겨 있다고만 하더라고요.
+**Júlio** : 눈치챘죠? 내가 공보 담당에게 그걸 물었더니 입장문이 스스로 말해 준다고만 하더라고요.
 
-**Helena** : 입장문이 "스스로 말한다"고 할 땐 보통 대신 말해 줄 사람이 없다는 뜻이죠.
+**Helena** : 입장문이 "스스로 말한다"고 할 땐 보통 대신 말해 주려는 사람이 없다는 뜻이죠.
 
 **Júlio** : 하! 그 말 적어 둬야겠네요. 입장문은 통째로 인용해도 되는데 "장관, 본인 목소리 부인"으로 줄이진 마요.
 

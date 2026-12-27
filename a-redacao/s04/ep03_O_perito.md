@@ -200,9 +200,9 @@
 
 **Tomás** : Doutora, subi o áudio no programa. Dá pra ver um buraco estranho acima de sete mil hertz.
 
-**Dra. Lívia** : Vi também. Mas os três trechos autênticos que você mandou por engano têm o mesmo buraco.
+**Dra. Lívia** : Vi também. Mas os três trechos autênticos que você mandou junto têm o mesmo buraco.
 
-**Tomás** : Por engano? Tu me pegou. Eram de teste, vieram pelo mesmo aplicativo.
+**Tomás** : Esses eram de teste. Mandei junto porque vieram pelo mesmo aplicativo.
 
 **Helena** : Espera. Então o buraco é culpa do aplicativo?
 
@@ -401,7 +401,7 @@
 
 **Helena** : 내륙이요, 포우주 다스 아카시아스예요. 거기선 말 없이 커피만 마시면 실례예요.
 
-**Dra. Lívia** : 그럼 여기가 고향이네요. 우리 할머니는 두 번째 잔은 진지한 얘기용이라고 하셨어요.
+**Dra. Lívia** : 그럼 집에 온 거나 같네요. 우리 할머니는 두 번째 잔은 진지한 얘기용이라고 하셨어요.
 
 **Helena** : 그럼 처음부터 두 번째 잔을 시켜야겠어요.
 
@@ -519,9 +519,9 @@
 
 **Tomás** : 박사님, 음성을 프로그램에 올렸는데요, 7천 헤르츠 위에 이상한 빈틈이 보여요.
 
-**Dra. Lívia** : 저도 봤어요. 그런데 실수로 보내 주신 진짜 녹음 세 개에도 같은 빈틈이 있어요.
+**Dra. Lívia** : 저도 봤어요. 그런데 함께 보내 주신 진짜 녹음 세 개에도 같은 빈틈이 있어요.
 
-**Tomás** : 실수라고요? 걸렸네. 테스트용이었는데 같은 앱으로 보냈어요.
+**Tomás** : 그건 테스트용이었어요. 같은 앱을 거쳐 온 거라 함께 보냈고요.
 
 **Helena** : 잠깐. 그럼 빈틈은 앱 탓인 거예요?
 
@@ -553,7 +553,7 @@
 
 **Helena** : 아직 말할 수 없습니다. 리비아 삼파이우 교수는 신중해야 할 징후를 발견했습니다.
 
-**Marco Antônio** : 어떤 징후요? 제가 빵집의 "제 씨"라고 생각하고 설명해 줘요.
+**Marco Antônio** : 어떤 징후요? 제가 빵집의 "제(Zé) 아저씨"라고 생각하고 설명해 줘요.
 
 **Helena** : 숨소리가 서로 매우 비슷하고, 말의 박자가 대화라기엔 지나치게 규칙적입니다.
 
@@ -587,7 +587,7 @@
 
 **Helena** : 착하게요? 전 누구 편도 안 들었어요.
 
-**Seu Jorge** : 그 양반이 할 말을 다 했는데 너는 "신중해야 할 징후"나 읊고 있으니.
+**Seu Jorge** : 그 양반이 한 말은 한 말인데 너는 "신중해야 할 징후"나 읊고 있으니.
 
 **Helena** : 아빠는 그 사람이 말했다고 확신하세요?
 

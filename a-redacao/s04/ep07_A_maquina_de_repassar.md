@@ -108,7 +108,7 @@
 
 **Fausto** : Boa tarde, Helena. Já que é sobre o áudio: o cidadão tem direito de saber o que o governo pensa da mineração.
 
-**Helena** : Concordo que tem direito a saber. O senhor considera esse áudio uma informação sobre o que o governo pensa?
+**Helena** : Concordo que tem direito de saber. O senhor considera esse áudio uma informação sobre o que o governo pensa?
 
 **Fausto** : Se a voz é dele, é. Eu não disse que é.
 
@@ -152,7 +152,7 @@
 
 **Cleusa** : Menina, é aqui que você veio se esconder.
 
-**Helena** : Vim ver como se espalhava antes do telefone. Olha este: "Boato sobre a água faz correria no mercado".
+**Helena** : Vim ver como se espalhava antes do telefone. Olha este: "Boato sobre a água provoca correria no mercado".
 
 **Cleusa** : Eu lembro. A notícia do jornal veio dois dias depois e ainda repetiu o boato no título.
 
@@ -174,7 +174,7 @@
 
 **Helena** : E se um colega disser que isso é medo de audiência?
 
-**Cleusa** : Pergunte se ele quer audiência de agora ou crédito de ano que vem.
+**Cleusa** : Pergunte se ele quer audiência de agora ou crédito no ano que vem.
 
 **Helena** : A senhora fala como quem vai se aposentar.
 
@@ -190,9 +190,9 @@
 
 **Helena** : Eu também não vi. Deve estar preso no trânsito.
 
-**Passageiro** : Então o aplicativo mentiu. Como o do ministro.
+**Passageiro** : Então o aplicativo mentiu. Igual ao áudio do ministro.
 
-**Helena** : O senhor acha que o do ministro mentiu?
+**Helena** : O senhor acha que aquele áudio é mentira?
 
 **Passageiro** : Não sei. O meu vizinho acha que é verdade, a minha filha acha que é montagem. Cansei.
 
@@ -258,7 +258,7 @@
 
 ### 장면 10. 편집실 — 방송 후
 
-**Sônia** : Sessenta ligações no fim do bloco. Metade agradecendo, metade xingando de censura.
+**Sônia** : Sessenta ligações no fim do bloco. Metade agradecendo, metade acusando a gente de censura.
 
 **Helena** : Censura do quê? A gente não apagou nada.
 
@@ -372,7 +372,7 @@
 
 **Cleusa** : 퍼뜨리는 사람은 다 똑같이 말해. "벌써 다 돌았는데 뭐."
 
-**Geraldo** : 엘레나, 자네는 어느 쪽을 방어할 건가?
+**Geraldo** : 엘레나, 자네는 뭘 주장할 건가?
 
 **Helena** : 뉴스는 음성이 아니라 사람들이 그걸 어떻게 쓰고 있느냐라는 거요. 대중이 이해해야 해요.
 

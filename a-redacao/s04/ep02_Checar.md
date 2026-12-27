@@ -112,7 +112,7 @@
 
 **Helena** : Seu Gilmar, o senhor é produtor de leite perto de Santa Rita do Vale, certo?
 
-**Gilmar** : Certo. E estou com a vaca esperando, moça, então vai direto.
+**Gilmar** : Certo. E estou com as vacas esperando a ordenha, moça, então vai direto.
 
 **Helena** : Vou direto: o senhor recebeu o áudio de quem?
 
@@ -158,7 +158,7 @@
 
 **Garçom** : Ih, é mesmo. O pudim é da mesa do senhor de boné.
 
-**Cleusa** : Uai, e ele que fique com a dele. Eu não pago pudim dos outros.
+**Cleusa** : Uai, e ele que fique com o dele. Eu não pago pudim dos outros.
 
 **Garçom** : Desculpem. Vou corrigir e trazer a conta certa.
 
@@ -174,7 +174,7 @@
 
 **Helena** : A senhora ouviu?
 
-**Cleusa** : Ouvi de rabo de ouvido. Pergunta boa começa com "como", "quando", "de quem".
+**Cleusa** : Ouvi com um ouvido só. Pergunta boa começa com "como", "quando", "de quem".
 
 **Helena** : E a pergunta ruim?
 
@@ -323,7 +323,7 @@
 | 7 | A senhora chegou a perguntar | B2 | [정중 질문] 혹시 물어보셨나요 | 장면 3 |
 | 8 | não boto a mão no fogo | C1 | [관용] 장담은 못 한다 | 장면 4 |
 | 9 | Você pode conferir, por favor? | A2 | [식당] 확인해 주시겠어요? | 장면 5 |
-| 10 | de rabo de ouvido | C1 | [구어] 귓등으로, 곁에서 흘려듣기 | 장면 6 |
+| 10 | com um ouvido só | B2 | [구어] 한 귀로만, 흘려듣듯 | 장면 6 |
 | 11 | Gente acuada inventa | C1 | [인터뷰] 몰린 사람은 지어낸다 | 장면 6 |
 | 12 | dá pra ver pela entonação | B2 | [분석] 억양으로 알 수 있다 | 장면 7 |
 | 13 | não assino | C1 | [관용] 내 이름 걸고 장담 안 한다 | 장면 7 |
@@ -432,7 +432,7 @@
 
 **Helena** : 지우마르 씨, 산타 히타 두 발리 근처에서 우유 농사를 하시는 분 맞죠?
 
-**Gilmar** : 맞아요. 그런데 소가 기다리고 있으니 본론만 해요, 아가씨.
+**Gilmar** : 맞아요. 그런데 젖 짤 소들이 기다리니 본론만 해요, 아가씨.
 
 **Helena** : 바로 여쭐게요. 음성을 누구한테 받으셨어요?
 
@@ -494,7 +494,7 @@
 
 **Helena** : 들으셨어요?
 
-**Cleusa** : 귓등으로 들었지. 좋은 질문은 "어떻게", "언제", "누구한테서"로 시작해.
+**Cleusa** : 한 귀로만 들었지. 좋은 질문은 "어떻게", "언제", "누구한테서"로 시작해.
 
 **Helena** : 나쁜 질문은요?
 
@@ -592,7 +592,7 @@
 
 **Geraldo** : 잘됐네. 그럼 아는 척은 안 할 테고, 그분은 설명할 수밖에 없겠지.
 
-**Regina** : 열 세 개를 들고 가요. 그분이 단언하는 것, 추정하는 것, 모른다는 것.
+**Regina** : 칸 세 개를 나눠서 들고 가요. 그분이 단언하는 것, 추정하는 것, 모른다는 것.
 
 **Helena** : 그분이 "경우에 따라 다르다"고만 하면요?
 

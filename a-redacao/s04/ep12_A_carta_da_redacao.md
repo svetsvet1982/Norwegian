@@ -80,7 +80,7 @@
 
 **Regina** : Fonte, hora e o que ainda não confirmamos. Três itens.
 
-**Sílvia** : Todos conseguem viver com essa redação? Repito: "Em emergência, informa-se o que há, com fonte, hora e o que falta confirmar".
+**Sílvia** : Todo mundo topa essa redação? Repito: "Em emergência, informa-se o que há, com fonte, hora e o que falta confirmar".
 
 **Geraldo** : "Há" é vago. "O que já foi checado".
 
@@ -120,7 +120,7 @@
 
 ### 장면 5. 회의실 — 정정
 
-**Sílvia** : Terceiro: correção. Proposta: mesmo horário, mesmo destaque e sem "se alguém se sentiu".
+**Sílvia** : Terceiro: correção. Proposta: mesmo horário, mesmo destaque e sem "se alguém se ofendeu".
 
 **Marco Antônio** : Mesmo horário eu aceito. Mas se o erro foi no meu programa, quem lê sou eu?
 
@@ -166,7 +166,7 @@
 
 **Geraldo** : Essa é a sem cebola. É minha.
 
-**Marco Antônio** : O senhor finge que não liga. Eu ouvi.
+**Marco Antônio** : Você finge que não liga. Eu ouvi.
 
 **Geraldo** : Ouviu de fonte não confirmada.
 
@@ -234,7 +234,7 @@
 
 **Sílvia** : Entrou. Alguém mais? Não? Então, última rodada: Helena, lê o texto inteiro. Quem tiver objeção, levanta a mão.
 
-**Helena** : "Carta da Redação. Não transmitimos aquilo cuja origem não sabemos explicar. Em emergência, dizemos o que sabemos, de quem, a que horas e o que falta."
+**Helena** : "Carta da Redação. Não transmitimos aquilo cuja origem não sabemos explicar. Em emergência, dizemos o que sabemos, de quem veio, a que horas e o que falta confirmar."
 
 **Cleusa** : Segue.
 
@@ -316,7 +316,7 @@
 |---|---|---|---|---|
 | 1 | acaba em guerra | B1 | [농담] 싸움으로 끝난다 | 장면 1 |
 | 2 | Meio a meio | A2 | [주문] 반반 | 장면 1 |
-| 3 | Todos conseguem viver com essa redação? | C1 | [합의] 이 문안 받아들일 수 있나요 | 장면 3 |
+| 3 | Todo mundo topa essa redação? | B2 | [합의] 이 문안 받아들일 수 있나요 | 장면 3 |
 | 4 | Aceito. Melhor que o meu | B2 | [합의] 받아들이지, 내 것보다 낫군 | 장면 3 |
 | 5 | eu cedo | C1 | [양보] 내가 물러설게 | 장면 4 |
 | 6 | Alguém se opõe | C1 | [회의] 반대하는 분 있나요 | 장면 5 |
@@ -440,7 +440,7 @@
 
 ### 장면 5. 회의실 — 정정
 
-**Sílvia** : 세 번째, 정정. 제안은 같은 시간대, 같은 비중, 그리고 "혹시 누군가 느끼셨다면" 금지.
+**Sílvia** : 세 번째, 정정. 제안은 같은 시간대, 같은 비중, 그리고 "혹시 기분 상한 분이 있다면" 금지.
 
 **Marco Antônio** : 같은 시간대는 받아들여. 근데 실수가 내 방송에서 나왔으면 읽는 건 나야?
 
@@ -486,7 +486,7 @@
 
 **Geraldo** : 그게 양파 뺀 거야. 내 거.
 
-**Marco Antônio** : 신경 안 쓰는 척하신다면서요. 다 들었어요.
+**Marco Antônio** : 신경 안 쓰는 척한다며. 다 들었어.
 
 **Geraldo** : 확인되지 않은 소식통에게 들었군.
 

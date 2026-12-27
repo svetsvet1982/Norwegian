@@ -22,7 +22,7 @@
 
 **Porteiro** : Ela pediu pra alguém receber. A senhora pode assinar por ela?
 
-**Helena** : Ela pediu por mim? Não quero receber coisa dos outros sem avisar.
+**Helena** : Ela pediu que fosse eu? Não quero receber coisa dos outros sem avisar.
 
 **Porteiro** : Ela deixou um recado no caderno: "Se vier, entregar pra moça da rádio".
 
@@ -58,7 +58,7 @@
 
 **Helena** : De novo o noventa e oito. A Lívia avisou.
 
-**Yago** : Mas, Helena, se for verdade, eles levam o furo e a gente vira a rádio que chegou atrasada.
+**Yago** : Mas, Helena, se for verdade, eles dão o furo e a gente vira a rádio que chegou atrasada.
 
 **Helena** : Se for verdade, a gente confirma depois e conta com nome e método. Se não for, quem chegou na frente caiu primeiro.
 
@@ -190,7 +190,7 @@
 
 **Geraldo** : Ouvi que você negociou quarenta e oito horas com o Benedito.
 
-**Helena** : Negociei. Desculpa não ter passado pelo senhor antes.
+**Helena** : Negociei. Desculpa não ter passado por você antes.
 
 **Geraldo** : Desculpa aceita. Da próxima vez, me leva junto, que eu gosto de ver.
 
@@ -266,7 +266,7 @@
 
 **Helena** : Mas a rádio perde. E o Benedito vai lembrar quem pediu o prazo.
 
-**Cleusa** : Vai lembrar, sim. Resistir tem conta, menina. Ninguém te contou que era de graça.
+**Cleusa** : Vai lembrar, sim. Resistir tem preço, menina. Ninguém te contou que era de graça.
 
 **Helena** : Como a senhora aguentava, nos seus tempos?
 
@@ -314,7 +314,7 @@
 |---|---|---|---|---|
 | 1 | passa despercebido | B2 | [일상] 눈에 띄지 않고 지나가다 | 장면 1 |
 | 2 | agorinha | B1 | [구어] 방금 전 | 장면 1 |
-| 3 | levam o furo | C1 | [언론] 특종을 가져가다 | 장면 2 |
+| 3 | dão o furo | C1 | [언론] 특종을 터뜨리다 | 장면 2 |
 | 4 | Quem afirma ciência assina | C1 | [원칙] 과학을 주장하면 이름을 걸어야 한다 | 장면 2 |
 | 5 | pois não? | B1 | [전화] 네, 말씀하세요 | 장면 3 |
 | 6 | Entendo a pressão, de verdade | B2 | [공감] 압박은 진심으로 이해해요 | 장면 3 |
@@ -358,7 +358,7 @@
 
 **Helena** : 어디서 떴어요?
 
-**Porteiro** : 헬람파구 포털이요. 방금 제 전화에 빨간 글씨로 떴어요.
+**Porteiro** : Relâmpago 포털이요. 방금 제 전화에 빨간 글씨로 떴어요.
 
 **Helena** : 빨간 글씨에, 손엔 상자, 커피는 아직. 아침 한번 대단하네.
 
@@ -376,7 +376,7 @@
 
 **Helena** : 또 그 98%네. 리비아 박사가 경고했잖아.
 
-**Yago** : 그래도 누나, 진짜면 저쪽이 특종을 가져가고 우린 뒤늦게 온 방송국이 돼.
+**Yago** : 그래도 누나, 진짜면 저쪽은 특종을 터뜨린 게 되고 우린 뒤늦게 온 방송국이 돼.
 
 **Helena** : 진짜면 우리가 나중에 확인해서 이름과 방법을 밝혀 전하면 돼. 아니면 먼저 달려간 쪽이 먼저 넘어지는 거고.
 
@@ -392,11 +392,11 @@
 
 ### 장면 3. 편집실 — 전화 통화
 
-**Editor do portal** : 헬람파구 편집부입니다, 말씀하세요. 장관 건이면 여긴 지금 난리예요.
+**Editor do portal** : Relâmpago 편집부입니다, 말씀하세요. 장관 건이면 여긴 지금 난리예요.
 
 **Helena** : 그럴 것 같네요. 칸데에이루의 엘레나예요. 딱 두 가지만요. 전문가 이름이 뭐고, 서면 감정서가 있나요?
 
-**Editor do portal** : 동료분, 아시잖아요. 그 사람은 나서길 꺼려요.
+**Editor do portal** : 같은 업계끼리 아시잖아요. 그 사람은 나서길 꺼려요.
 
 **Helena** : 나서기는 꺼리면서 나라 전체가 믿어 주길 바라는 건가요?
 

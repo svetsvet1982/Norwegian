@@ -170,7 +170,7 @@
 
 **Helena** : Muito obrigada. Coloque o horário junto.
 
-**Sônia** : Aprenderam contigo em cinco minutos.
+**Sônia** : Aprenderam com você em cinco minutos.
 
 ### 장면 7. 대표실 — 오전 8시 30분
 
@@ -212,13 +212,13 @@
 
 **Atendente** : A senhora é quem decide, mas com essa mochila pode levar na mão.
 
-**Helena** : Tem um gravador e um carregador de bateria. Isso passa?
+**Helena** : Tem um gravador e um carregador portátil. Isso passa?
 
 **Atendente** : A bateria portátil vai na bagagem de mão, nunca despachada.
 
 **Helena** : Então vai comigo. E o portão?
 
-**Atendente** : Portão sete. Embarque às onze e quarenta mais o atraso. Boa viagem!
+**Atendente** : Portão sete. A decolagem agora está prevista pra meio-dia e vinte. Boa viagem!
 
 **Helena** : Obrigada. Espero que o fogo não mande no horário.
 
@@ -228,7 +228,7 @@
 
 **Helena** : Vim ouvir. O que está faltando aqui?
 
-**Márcia** : Água. A seca secou o poço da escola, e o caminhão-pipa vem dia sim, dia não.
+**Márcia** : Água. A estiagem secou o poço da escola, e o caminhão-pipa vem dia sim, dia não.
 
 **Helena** : E a mina? Ouvi dizer que continua usando a nascente.
 
@@ -270,11 +270,11 @@
 
 **Helena** : Nos três parágrafos. Ninguém vai me pegar outra vez.
 
-**Geraldo** : Vão, sim. Outra coisa: errar de novo você vai. A diferença é corrigir rápido.
+**Geraldo** : Vão, sim, porque errar de novo você vai. A diferença é corrigir rápido.
 
 **Helena** : Obrigada, seu Geraldo. Isso ajuda mais do que "não foi nada".
 
-**Geraldo** : Nunca é "nada". Volta amanhã; a Sílvia marcou a carta às sete da noite, com pizza.
+**Geraldo** : Nunca é "nada". Volta amanhã; a Sílvia marcou a reunião da carta pras sete da noite, com pizza.
 
 **Helena** : Com pizza eu chego. Mesmo que o voo atrase.
 
@@ -284,7 +284,7 @@
 
 **Helena** : De vergonha alheia?
 
-**Cleusa** : De orgulho, boba. Eu já li coisa errada no ar e escrevi a correção em letra miúda.
+**Cleusa** : De orgulho, boba. Eu já li coisa errada no ar e li a correção quase cochichando.
 
 **Helena** : A senhora?
 
@@ -538,7 +538,7 @@
 
 **Helena** : 그럼 제가 가지고 탈게요. 탑승구는요?
 
-**Atendente** : 7번 탑승구예요. 11시 40분에 지연 시간을 더한 때에 탑승입니다. 좋은 여행 되세요!
+**Atendente** : 7번 탑승구예요. 이륙은 이제 12시 20분 예정입니다. 좋은 여행 되세요!
 
 **Helena** : 고맙습니다. 불이 시간표를 좌우하지 않길 바라요.
 
@@ -590,7 +590,7 @@
 
 **Helena** : 세 문단 모두에요. 다시는 안 걸릴 거예요.
 
-**Geraldo** : 아니, 또 걸릴 거야. 하나 더. 실수는 또 하게 돼 있어. 차이는 빨리 바로잡느냐지.
+**Geraldo** : 아니, 또 걸릴 거야. 실수는 또 하게 돼 있거든. 차이는 빨리 바로잡느냐지.
 
 **Helena** : 고마워요, 제랄두 씨. "아무것도 아니야"보다 이게 더 도움이 돼요.
 
@@ -604,7 +604,7 @@
 
 **Helena** : 저 대신 창피해서요?
 
-**Cleusa** : 뿌듯해서지, 바보야. 난 방송에서 틀린 걸 읽고 정정은 깨알 글씨로 낸 적도 있어.
+**Cleusa** : 뿌듯해서지, 바보야. 난 방송에서 틀린 걸 읽고 정정은 거의 속삭이듯 읽은 적도 있어.
 
 **Helena** : 선배님이요?
 

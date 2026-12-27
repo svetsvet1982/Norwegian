@@ -36,7 +36,7 @@
 
 **Helena** : Caiu do bolso correndo pro ônibus. A tela liga e apaga sozinha.
 
-**Balconista** : Então vai na loja hoje, antes que morra de vez.
+**Balconista** : Então passa na loja hoje, antes que morra de vez.
 
 **Helena** : Vou. O problema é que o arquivo original está aí dentro.
 
@@ -102,7 +102,7 @@
 
 ### 장면 4. 편집실 — 단체방 지도
 
-**Yago** : Segunda parte: a partir das cinco, o áudio pula em vários grupos quase ao mesmo tempo.
+**Yago** : Segunda parte: a partir das cinco, o áudio pula pra vários grupos quase ao mesmo tempo.
 
 **Helena** : Quantos, e quais tipos?
 
@@ -136,7 +136,7 @@
 
 **Helena** : Meu telefone está morrendo. Preciso de um que ligue, grave bem e não custe um rim.
 
-**Vendedor** : Pra gravação, este aqui tem dois microfones. Sai por doze vezes sem juros.
+**Vendedor** : Pra gravação, este aqui tem dois microfones. Dá pra fazer em doze vezes sem juros.
 
 **Helena** : E à vista, tem desconto?
 
@@ -216,7 +216,7 @@
 
 **Regina** : Ficou um relatório limpo. Só falta a data por extenso, porque "ontem" envelhece.
 
-**Geraldo** : Coloca a data. E amanhã a gente conta o que dá no ar, sem número, sem nome.
+**Geraldo** : Coloca a data. E amanhã a gente conta no ar o que der, sem número, sem nome.
 
 **Helena** : E pedimos que quem tiver versão anterior às duas e quarenta escreva pra gente.
 
@@ -226,7 +226,7 @@
 
 **Helena** : Aí a história é outra, mas o estrago já foi feito.
 
-**Cleusa** : E se for alguém que não tem graça nenhuma, que fez com plano?
+**Cleusa** : E se for alguém que não está de brincadeira, que fez de caso pensado?
 
 **Helena** : Aí a gente precisa de prova, não de imaginação.
 
@@ -318,7 +318,7 @@
 | 6 | com base no material enviado | C1 | [보고] 보내온 자료를 바탕으로 | 장면 4 |
 | 7 | não conseguimos reconstruir | C1 | [보도] 재구성하지 못했다 | 장면 4 |
 | 8 | só dando uma olhada | A2 | [쇼핑] 그냥 둘러보는 중 | 장면 5 |
-| 9 | Sai por doze vezes sem juros | B1 | [구입] 12개월 무이자 | 장면 5 |
+| 9 | em doze vezes sem juros | B1 | [구입] 12개월 무이자 | 장면 5 |
 | 10 | impressão digital | C1 | [기술] 지문(파일 식별값) | 장면 6 |
 | 11 | Me conta uma coisa | B1 | [대화] 하나 물어보자 | 장면 8 |
 | 12 | o estrago já foi feito | B2 | [결과] 피해는 이미 났다 | 장면 8 |

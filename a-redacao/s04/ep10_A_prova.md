@@ -16,7 +16,7 @@
 
 ### 장면 1. 지하 음향실 — 오전 6시 50분
 
-**Tomás** : Guria, vem cá. Passei a noite e achei um negócio que me arrepiou.
+**Tomás** : Guria, vem cá. Passei a noite em claro e achei um negócio que me arrepiou.
 
 **Helena** : Você passou a noite aqui? Pelo amor de Deus, Tomás.
 
@@ -76,7 +76,7 @@
 
 **Geraldo** : Então vocês dizem que é falso. Me convença como se eu fosse o mais teimoso desta casa.
 
-**Helena** : O senhor é o mais teimoso desta casa.
+**Helena** : Você é o mais teimoso desta casa.
 
 **Geraldo** : Então facilitei o exercício. Primeira premissa.
 
@@ -98,7 +98,7 @@
 
 **Helena** : Que o áudio é uma montagem com trechos reais e partes geradas por programa, e que não representa uma conversa que tenha acontecido.
 
-**Geraldo** : "Uma conversa que tenha acontecido" vai contra os limites da doutora?
+**Geraldo** : "Uma conversa que tenha acontecido" não passa do que a doutora afirmou?
 
 **Helena** : Não. A doutora diz que não há indício de conversa real e que o que há é montagem. Posso confirmar a redação com ela.
 
@@ -114,7 +114,7 @@
 
 **Atendente** : Vou verificar. Pode me informar os quatro primeiros dígitos do seu documento?
 
-**Helena** : Antes: a senhora me ligou ou fui eu que liguei? Quero ter certeza de com quem estou falando.
+**Helena** : Antes: essa ligação é mesmo do banco? Quero ter certeza de com quem estou falando.
 
 **Atendente** : A senhora ligou pelo botão do próprio aplicativo. Pode conferir no canto da tela.
 
@@ -184,11 +184,11 @@
 
 **Marco Antônio** : Com a mesma voz. Até com a mesma respiração, se vocês quiserem.
 
-**Tomás** : Por favor, não. Eu passei a noite com a tua respiração no fone.
+**Tomás** : Por favor, não. Eu passei a noite com respiração no fone.
 
-**Marco Antônio** : Você foi privilegiado.
+**Marco Antônio** : Se fosse a minha, tinha sido um privilégio.
 
-**Tomás** : Fui traumatizado.
+**Tomás** : A tua seria um trauma.
 
 **Sônia** : Chega. Entra às sete, e quero o texto na minha mão às seis.
 
@@ -244,7 +244,7 @@
 
 **Cleusa** : Você viu? A menina agora faz o que a gente demorava uma semana pra aprender.
 
-**Sônia** : E a senhora ia estar de repouso.
+**Sônia** : E a senhora não devia estar de repouso?
 
 **Cleusa** : Estou em repouso. Escutando. Isso é trem que não cansa.
 
@@ -276,7 +276,7 @@
 
 **Tomás** : Então hoje é por minha conta.
 
-### 장면 10. 편집실 — 다음 날 아침, 양쪽의 전화
+### 장면 10. 편집실 — 다음 날 아침, 양쪽과의 삼자 통화
 
 **Márcia** : Helena, ouvi ontem. Vou avisar os membros que o áudio é montagem.
 
@@ -370,11 +370,11 @@
 
 **Helena** : 그게 그 대목이 연설에서 왔다는 증거인가요?
 
-**Dra. Lívia** : 강력한 증거예요. 자연스러운 발화 두 개가 이렇게 똑같을 확률은 무시할 정도예요.
+**Dra. Lívia** : 강력한 증거예요. 자연스러운 발화 두 개가 이렇게 똑같을 확률은 무시해도 될 만큼 낮아요.
 
 **Helena** : 녹음에 없는 부분은요?
 
-**Dra. Lívia** : 거기선 입이 만들 수 없는 전환이 나타나요. 음색이 수천분의 1초 만에 건너뛰어요.
+**Dra. Lívia** : 거기선 입이 만들 수 없는 전환이 나타나요. 음색이 몇 밀리초 만에 건너뛰어요.
 
 **Helena** : 그걸 합성 음성이라고 부르시겠어요?
 
@@ -418,7 +418,7 @@
 
 **Helena** : 이 음성은 진짜 조각과 프로그램이 만든 부분을 이어 붙인 것이고, 실제로 있었던 대화를 담은 것이 아니라는 거예요.
 
-**Geraldo** : "실제로 있었던 대화"라는 말, 박사의 선을 넘는 것 아닌가?
+**Geraldo** : "실제로 있었던 대화"라는 말, 박사가 말한 범위를 넘는 것 아닌가?
 
 **Helena** : 아니요. 박사님은 실제 대화의 정황은 없고 있는 건 조립뿐이라고 하세요. 문구를 확인받을게요.
 
@@ -434,7 +434,7 @@
 
 **Atendente** : 확인하겠습니다. 신분증 번호 앞 네 자리를 알려 주시겠어요?
 
-**Helena** : 그 전에요. 전화를 거신 게 그쪽인가요, 제가 건 건가요? 누구랑 통화하는지 확실히 해야 해서요.
+**Helena** : 그 전에요. 이거 정말 은행에 연결된 거 맞죠? 누구랑 통화하는지 확실히 해야 해서요.
 
 **Atendente** : 고객님께서 앱 안의 버튼으로 거셨습니다. 화면 모서리를 확인해 보세요.
 
@@ -504,11 +504,11 @@
 
 **Marco Antônio** : 똑같은 목소리로. 원하면 숨소리까지 똑같이.
 
-**Tomás** : 제발 그만. 밤새 헤드폰으로 네 숨소리를 들었어.
+**Tomás** : 제발 그만. 밤새 헤드폰으로 숨소리만 들었어.
 
-**Marco Antônio** : 영광이었겠군.
+**Marco Antônio** : 내 숨소리였으면 영광이었을 텐데.
 
-**Tomás** : 트라우마였어.
+**Tomás** : 네 거였으면 트라우마였겠지.
 
 **Sônia** : 그만. 7시에 나가. 6시에 원고를 내 손에 줘.
 
@@ -564,7 +564,7 @@
 
 **Cleusa** : 봤니? 우리가 일주일 걸려 배우던 걸 얘는 이제 해.
 
-**Sônia** : 선배님은 쉬고 계셔야 할 텐데요.
+**Sônia** : 선배님은 쉬고 계셔야 하는 거 아니에요?
 
 **Cleusa** : 쉬고 있어. 듣기만 하면서. 이건 피곤하지 않은 일(trem)이거든.
 
@@ -596,7 +596,7 @@
 
 **Tomás** : 그럼 오늘은 내가 살게.
 
-### 장면 10. 편집실 — 다음 날 아침, 양쪽의 전화
+### 장면 10. 편집실 — 다음 날 아침, 양쪽과의 삼자 통화
 
 **Márcia** : 엘레나, 어제 들었어요. 회원들에게 음성이 조립물이라고 알릴게요.
 

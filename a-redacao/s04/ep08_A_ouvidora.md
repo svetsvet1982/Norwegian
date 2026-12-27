@@ -28,13 +28,13 @@
 
 **Helena** : E o que a senhora responde primeiro?
 
-**Sílvia** : Pode me chamar de você. Primeiro, quem está sofrendo alguma consequência agora.
+**Sílvia** : Pode me chamar de você, não precisa de "senhora". Primeiro, quem está sofrendo alguma consequência agora.
 
 **Helena** : Então tem uma mensagem que não me sai da cabeça.
 
 **Sílvia** : Mostra.
 
-**Helena** : "O Marco Antônio me mandou um áudio ensinando a ganhar dinheiro certo. Meu filho perdeu oitocentos reais."
+**Helena** : "Chegou aqui em casa um áudio do Marco Antônio ensinando a ganhar dinheiro certo. Meu filho perdeu oitocentos reais."
 
 **Sílvia** : Esta é a primeira. Quem assina?
 
@@ -142,7 +142,7 @@
 
 **Sílvia** : Quatro confirmados com comprovante, um deles de R$ 2.300. Os outros ainda estou ouvindo.
 
-**Marco Antônio** : Quero entrar no ar agora e xingar esses desgraçados... digo, esses golpistas.
+**Marco Antônio** : Quero entrar no ar agora e xingar esses picaretas... digo, esses golpistas.
 
 **Geraldo** : Vai entrar no ar, mas sem xingar.
 
@@ -184,7 +184,7 @@
 
 **Yago** : Boba não, que a senhora nem terminou a marmita.
 
-**Helena** : Vamos na UPA. Eu levo.
+**Helena** : Vamos pra UPA. Eu levo.
 
 **Cleusa** : E o bloco da ouvidoria?
 
@@ -268,7 +268,7 @@
 
 **Sílvia** : Ainda bem. E ela vai obedecer?
 
-**Helena** : Ela disse que "repouso" é lendo jornal no sofá.
+**Helena** : Ela disse que "repouso" é ler jornal no sofá.
 
 **Sílvia** : A ouvidoria vai abrir um processo contra ela.
 
@@ -354,13 +354,13 @@
 
 **Helena** : 그럼 뭐부터 답하세요?
 
-**Sílvia** : 그냥 "당신"이라고 하세요. 제일 먼저는 지금 실제 피해를 보고 있는 사람이에요.
+**Sílvia** : "a senhora"라고 하지 말고 편하게 "você"라고 해요. 제일 먼저는 지금 실제 피해를 보고 있는 사람이에요.
 
 **Helena** : 그럼 머릿속을 안 떠나는 메시지가 하나 있어요.
 
 **Sílvia** : 보여 줘요.
 
-**Helena** : "마르쿠 안토니우가 확실히 돈 버는 법을 가르쳐 주는 음성을 보냈어요. 우리 아들이 800헤알을 잃었어요."
+**Helena** : "마르쿠 안토니우가 확실히 돈 버는 법을 가르쳐 주는 음성이 우리 집에 왔어요. 우리 아들이 800헤알을 잃었어요."
 
 **Sílvia** : 이게 1순위네요. 보낸 사람이 누구예요?
 
@@ -468,7 +468,7 @@
 
 **Sílvia** : 영수증이 있는 확인 사례가 넷이고, 그중 하나는 2,300헤알이에요. 나머지는 아직 듣는 중이에요.
 
-**Marco Antônio** : 지금 당장 방송 나가서 이 망할 놈들, 아니 사기꾼들을 욕해 주고 싶어.
+**Marco Antônio** : 지금 당장 방송 나가서 이 야바위꾼들, 아니 사기꾼들을 욕해 주고 싶어.
 
 **Geraldo** : 방송에는 나가게 해 주지. 욕은 빼고.
 

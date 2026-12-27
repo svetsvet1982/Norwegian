@@ -30,7 +30,7 @@
 
 **Recepcionista** : Está, a partir de amanhã. Hoje, se quiser tomar, sai por um valor à parte.
 
-**Helena** : E fatura no nome da empresa, dá pra emitir?
+**Helena** : E nota fiscal no nome da empresa, dá pra emitir?
 
 **Recepcionista** : Dá, com o CNPJ. A senhora tem os dados?
 
@@ -48,7 +48,7 @@
 
 **Júlio** : Então a famosa Helena existe fora do fone! Prazer, em carne e osso.
 
-**Helena** : O prazer é meu. O senhor, digo, você é mais alto do que a voz.
+**Helena** : O prazer é meu. Você é mais alto do que a sua voz.
 
 **Júlio** : Voz de linha ruim encolhe a gente. Trouxe as perguntas?
 
@@ -62,7 +62,7 @@
 
 **Helena** : O embaixador deles ainda está esperando a aprovação, né?
 
-**Júlio** : Está. O Senado segurou a indicação depois do atrito das tarifas. Oficialmente, é só uma questão de calendário.
+**Júlio** : Está. O governo daqui segurou o agrément, o sinal verde pro nome dele, depois do atrito das tarifas. Oficialmente, é só uma questão de calendário.
 
 **Helena** : "Questão de calendário" quer dizer o quê?
 
@@ -144,9 +144,9 @@
 
 **Porta-voz** : A senhora pode entender que ela está em aberto, como sempre.
 
-**Helena** : Uma última questão: a aprovação do seu embaixador está parada no Senado. O impasse tarifário pesa nisso?
+**Helena** : Uma última questão: a aprovação do seu embaixador está parada no governo brasileiro. O impasse tarifário pesa nisso?
 
-**Porta-voz** : Respeitamos o calendário do Legislativo e aguardamos com tranquilidade.
+**Porta-voz** : Respeitamos o calendário do governo brasileiro e aguardamos com tranquilidade.
 
 **Helena** : Há preocupação de que a demora prejudique o acordo?
 
@@ -300,7 +300,7 @@
 
 **Helena** : Pior seria achar que eu fui desonesta. Mole, a gente corrige com a próxima pergunta.
 
-**Geraldo** : Gostei. A Lívia mandou o parecer preliminar: chega amanhã.
+**Geraldo** : Gostei. A Lívia avisou: o parecer preliminar chega amanhã.
 
 **Helena** : Então pego o voo das onze e vou direto pra redação.
 
@@ -308,7 +308,7 @@
 
 **Helena** : Tem certeza? A redação sobrevive sem mim e com o Marco solto?
 
-**Geraldo** : Nisso você tem um ponto. Vem direto.
+**Geraldo** : Nisso você tem razão. Vem direto.
 
 ---
 
@@ -370,7 +370,7 @@
 
 **Júlio** : 그 유명한 엘레나가 전화 밖에도 존재하는군요! 실물로 뵈니 반가워요.
 
-**Helena** : 저도 반갑습니다. 선배님, 아니, 당신은 목소리보다 키가 크네요.
+**Helena** : 저도 반가워요. 목소리로 짐작한 것보다 키가 크시네요.
 
 **Júlio** : 통화 품질이 나쁘면 사람이 작아지죠. 질문은 가져왔어요?
 
@@ -384,7 +384,7 @@
 
 **Helena** : 그 나라 대사는 아직 인준을 기다리는 거죠?
 
-**Júlio** : 네. 관세 마찰 이후 상원이 인준을 묶어 뒀어요. 공식적으로는 그냥 일정 문제라고 하죠.
+**Júlio** : 네. 관세 마찰 이후 이 나라 정부가 아그레망, 그러니까 대사 임명 동의를 묶어 뒀어요. 공식적으로는 그냥 일정 문제라고 하죠.
 
 **Helena** : "일정 문제"라는 건 무슨 뜻이에요?
 
@@ -420,7 +420,7 @@
 
 **Helena** : 내용은 장관 발언이 아니라 주장으로 인용할게요.
 
-**Júlio** : 좋아요. "확인되지 않은 음성이 장관에게 조항을 무력화할 의도가 있다고 전가한다."
+**Júlio** : 좋아요. "확인되지 않은 음성이 조항을 무력화할 의도를 장관에게 돌리고 있다."
 
 **Helena** : "장관의 것으로 돌린다"네요. 문장을 장관 입에 넣지 않고요.
 
@@ -466,9 +466,9 @@
 
 **Porta-voz** : 언제나 그렇듯 열려 있다고 이해하시면 됩니다.
 
-**Helena** : 마지막 질문입니다. 귀국 대사 인준이 상원에서 멈춰 있는데요. 관세 갈등이 영향을 미칩니까?
+**Helena** : 마지막 질문입니다. 귀국 대사 인준이 브라질 정부에서 멈춰 있는데요. 관세 갈등이 영향을 미칩니까?
 
-**Porta-voz** : 저희는 입법부의 일정을 존중하며 차분히 기다리고 있습니다.
+**Porta-voz** : 저희는 브라질 정부의 일정을 존중하며 차분히 기다리고 있습니다.
 
 **Helena** : 지연이 협정에 해를 끼칠 거라는 우려가 있습니까?
 
@@ -622,7 +622,7 @@
 
 **Helena** : 정직하지 않았다고 생각하는 게 더 나쁘죠. 물렁한 건 다음 질문으로 고치면 돼요.
 
-**Geraldo** : 마음에 들어. 리비아가 예비 의견서를 보냈다더군. 내일 도착해.
+**Geraldo** : 마음에 들어. 리비아한테서 연락이 왔어. 예비 의견서가 내일 도착한대.
 
 **Helena** : 그럼 11시 비행기를 타고 바로 편집부로 갈게요.
 

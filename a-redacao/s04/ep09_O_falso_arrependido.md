@@ -66,7 +66,7 @@
 
 **Helena** : Anota isso, por favor, Regina. Continua, Davi.
 
-**Davi** : Escrevi a frase "a cláusula é só pra enfeite", o programa falou, eu salvei e mandei no grupo da minha família.
+**Davi** : Escrevi a frase "a cláusula é só de enfeite", o programa falou, eu salvei e mandei no grupo da minha família.
 
 **Helena** : Que horas eram?
 
@@ -94,7 +94,7 @@
 
 **Davi** : Não, desinstalei também.
 
-**Helena** : Então me ajuda com outra: você escreveu "só pra enfeite". No áudio a frase é "só pra constar".
+**Helena** : Então me ajuda com outra: você escreveu "só de enfeite". No áudio a frase é "só pra constar".
 
 **Davi** : É a mesma coisa, ué.
 
@@ -162,7 +162,7 @@
 
 **Geraldo** : E o criminoso? Confessou?
 
-**Helena** : Confessou e desconfessou. O relato não fecha em quatro pontos.
+**Helena** : Confessou, mas o relato não fecha em quatro pontos.
 
 **Geraldo** : Quatro. Liste.
 
@@ -176,9 +176,9 @@
 
 **Geraldo** : Boa autocrítica. A Lívia disse o quê?
 
-**Helena** : Pelo parecer preliminar, o áudio é compatível com síntese, mas não é conclusivo. Ela quer ouvir o Davi ler a frase.
+**Helena** : Pelo parecer preliminar, o áudio é compatível com síntese, mas não é conclusivo. Ela quer perguntar ao Davi como ele fez.
 
-**Geraldo** : Pra quê, se ele diz que o programa falou?
+**Geraldo** : Pra quê, se o relato já não fecha?
 
 **Helena** : Pra ver se ele sabe explicar o que fez. Se não souber, a confissão não se sustenta.
 
@@ -194,7 +194,7 @@
 
 **Davi** : Normal.
 
-**Dra. Lívia** : Os programas que eu conheço não usam essa palavra. Você pode reproduzir agora?
+**Dra. Lívia** : "Normal" qualquer um responde. Você pode reproduzir agora?
 
 **Davi** : Não tenho mais o programa.
 
@@ -484,7 +484,7 @@
 
 **Geraldo** : 그래서 범인은? 자백했나?
 
-**Helena** : 자백했다가 뒤집었어요. 진술이 네 군데에서 안 맞아요.
+**Helena** : 자백은 했는데, 진술이 네 군데에서 안 맞아요.
 
 **Geraldo** : 네 군데라. 말해 봐.
 
@@ -498,9 +498,9 @@
 
 **Geraldo** : 좋은 자기비판이야. 리비아는 뭐래?
 
-**Helena** : 예비 의견서상 음성은 합성과 양립하지만 확정적이진 않아요. 다비가 문장을 읽는 걸 들어 보고 싶대요.
+**Helena** : 예비 의견서상 음성은 합성과 양립하지만 확정적이진 않아요. 다비에게 어떻게 만들었는지 직접 묻고 싶대요.
 
-**Geraldo** : 프로그램이 읽었다면서 왜?
+**Geraldo** : 진술이 벌써 안 맞는데 왜?
 
 **Helena** : 자기가 한 일을 설명할 수 있는지 보려고요. 못 하면 자백은 성립하지 않아요.
 
@@ -516,7 +516,7 @@
 
 **Davi** : 보통이요.
 
-**Dra. Lívia** : 제가 아는 프로그램들엔 그런 항목이 없어요. 지금 다시 해 볼 수 있어요?
+**Dra. Lívia** : "보통"이라는 답은 누구나 할 수 있어요. 지금 다시 해 볼 수 있어요?
 
 **Davi** : 프로그램이 이제 없어요.
 
