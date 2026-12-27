@@ -72,7 +72,7 @@
 
 *((Plínio abre o envelope com uma espátula e lê em voz pausada.))*
 
-**Plínio** : "Prezados Senhores. Na qualidade de advogado de Hidrovale Saneamento e de seu presidente, venho, por meio desta, notificar essa emissora."
+**Plínio** : "Prezados Senhores. Na qualidade de advogado da Hidrovale Saneamento e de seu presidente, venho, por meio desta, notificar essa emissora."
 
 **Marco Antônio** : Começou bonito. Parece convite de casamento.
 
@@ -220,7 +220,7 @@
 
 **Benedito** : Li. E confesso que gostei mais do que esperava.
 
-**Geraldo** : Ninguém gosta de carta de advogado, Benedito. Só se vence a própria pressa.
+**Geraldo** : Ninguém precisa gostar de carta de advogado, Benedito. Precisa é responder sem pressa.
 
 ### 장면 9. 어머니와의 통화 — 버스 정류장, 저녁
 
@@ -288,7 +288,7 @@
 
 **Regina** : Exato. Se a leitura dela bater com a sua, melhor. Se não bater, a gente quer saber antes.
 
-**Geraldo** : E até lá, o roteiro fica no computador de ninguém que almoce fora.
+**Geraldo** : E até lá, o roteiro não fica no computador de ninguém que almoce fora.
 
 **Marco Antônio** : Isso é comigo?
 
@@ -366,7 +366,7 @@
 
 **Helena** : 그럼 우리 물 기사는 그쪽보다 훨씬 더 탄탄해야겠네요.
 
-**Benedito** : 그 전에, 마투스 법률사무소에서 봉투가 왔네. 안셀무 페하스 씨 이름으로.
+**Benedito** : 그 전에, Matos Advogados 법률사무소에서 봉투가 왔네. 안셀무 페하스 씨 이름으로.
 
 **Geraldo** : 플리니우 변호사 불러. 그분 없이는 아무도 열지 마.
 
@@ -436,7 +436,7 @@
 
 **Helena** : 24시간 내 철회를 요구해요. 어떤 게 허위인지 짚지 않고 허위라고 주장해요. 정상 관행이라고 말해요.
 
-**Regina** : 우리가 기대한 부분이 빠졌어요. 평균 청구가 있었다는 걸 부정하지 않아요.
+**Regina** : 하나 빠졌어요, 우리한테 반가운 대목이요. 평균 청구가 있었다는 건 부정하지 않아요.
 
 **Helena** : 주민에게 알렸다는 말도 없고요.
 
@@ -480,7 +480,7 @@
 
 **Helena** : 끝맺음은요? "안아 드립니다"?
 
-**Plínio** : "배상(Atenciosamente)"이오, 기자님. 소송하겠다는 사람에게 포옹은 없소.
+**Plínio** : "Atenciosamente(삼가 올립니다)"요, 기자님. 소송하겠다는 사람에게 포옹은 없소.
 
 ### 장면 6. 대출 상담 — 은행 지점, 오후
 
@@ -504,7 +504,7 @@
 
 **Helena** : 조기 상환하면 이자를 깎아 주나요?
 
-**Gerente** : 네, 비례해서요. 다만 흥분하지 마세요. 월 상환액은 소득의 3분의 1을 넘으면 안 돼요.
+**Gerente** : 네, 비례해서요. 다만 너무 들뜨진 마세요. 월 상환액은 소득의 3분의 1을 넘으면 안 돼요.
 
 **Helena** : 그럼 월세가 허락하면 24회로 할게요. 시뮬레이션을 서면으로 보내 주시겠어요?
 
@@ -512,7 +512,7 @@
 
 **Lourenço** : 안녕하십니까. 로렌수 마투스 변호사입니다. 담당 기자와 통화하고 싶습니다.
 
-**Helena** : 안녕하세요, 변호사님. 엘레나 두아르치입니다. 방송국의 플리니우 변호사님이 함께 듣고 계십니다.
+**Helena** : 안녕하세요, 변호사님. 엘레나 두아르테입니다. 방송국의 플리니우 변호사님이 함께 듣고 계십니다.
 
 **Lourenço** : 좋습니다. 저희 통지서는 받으셨으리라 생각합니다.
 
@@ -554,7 +554,7 @@
 
 **Benedito** : 읽었네. 솔직히 생각보다 마음에 들어.
 
-**Geraldo** : 변호사 서한을 좋아하는 사람은 없어요. 자기 조급함을 이길 뿐이지.
+**Geraldo** : 변호사 서한을 좋아할 필요는 없어요. 서두르지 않고 답하면 되는 거죠.
 
 ### 장면 9. 어머니와의 통화 — 버스 정류장, 저녁
 
@@ -598,7 +598,7 @@
 
 **Helena** : 대조해 볼게. 세 동네 모두 번호, 날짜, 시각이 작업 기록지하고 같아.
 
-**Regina** : 그럼 작업 기록지가 봉투 바깥에도 근거가 생긴 거네요. 독립된 기술자가 양식을 확인하는 일이 남았어요.
+**Regina** : 그럼 작업 기록지에 봉투 바깥의 근거가 생긴 거네요. 독립된 기술자가 양식을 확인하는 일이 남았어요.
 
 **Geraldo** : 그래도 봉투는 여전히 증거 찾기용이야. 인용하려면 결정은 취재원이 해.
 

@@ -242,7 +242,7 @@
 
 **Cleusa** : Então anota a data e guarda o caderno em lugar seguro. Memória de fonte encurta quando o medo aperta.
 
-**Regina** : São cópias de planilhas e de dois laudos. Parecem de dias iguais, mas os números não são.
+**Regina** : São cópias de planilhas e de dois laudos. Parecem ser das mesmas datas, mas os números não batem.
 
 **Geraldo** : "Parecem". Segunda-feira a gente começa a checar. Até lá, ninguém comenta.
 
@@ -278,7 +278,7 @@
 
 **Helena** : Se a apuração fechar, você apresenta a primeira entrevista. Sem prometer data.
 
-**Marco Antônio** : Sem data? Que negociante dura.
+**Marco Antônio** : Sem data? Que negociadora dura.
 
 **Sônia** : Aprendeu depressa. Aceita, que é a melhor oferta do dia.
 
@@ -392,7 +392,7 @@
 
 **Atendente** : 네, 괜찮아요. 어느 분 이름으로 할까요?
 
-**Helena** : 엘레나 두아르치요. 그리고 생일 초는 빼 주세요. 어머니가 디저트 받으려고 생일이라고 지어내시거든요.
+**Helena** : 엘레나 두아르테요. 그리고 생일 초는 빼 주세요. 어머니가 디저트 받으려고 생일이라고 지어내시거든요.
 
 **Atendente** : 적었습니다. 일요일 열두 시 반, 세 분 자리요.
 
@@ -564,7 +564,7 @@
 
 **Cleusa** : 그럼 날짜 적고 수첩은 안전한 데 둬. 겁이 나기 시작하면 취재원의 기억력은 짧아지거든.
 
-**Regina** : 작업 기록지와 성적서 두 건의 사본이에요. 같은 날짜로 보이는데 숫자가 달라요.
+**Regina** : 작업 기록지와 성적서 두 건의 사본이에요. 같은 날짜의 것으로 보이는데 숫자가 안 맞아요.
 
 **Geraldo** : "보인다"지. 월요일부터 확인 시작해. 그때까지 아무도 언급하지 마.
 

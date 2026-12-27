@@ -150,7 +150,7 @@
 
 **Helena** : Fica a comparação em três bairros, de fevereiro a junho: os laudos publicados não batem com as planilhas. E a medição de treze de março.
 
-**Regina** : Com base em quê? Códigos iguais aos do relatório enviado à prefeitura e formato conferido por técnica independente. Escreve isso.
+**Regina** : Com base em quê? Códigos iguais aos do relatório enviado à prefeitura e, se a professora confirmar, formato conferido por especialista independente. Escreve isso.
 
 **Plínio** : Permitam-me: a medição da Vigilância é de um dia, e o laudo publicado, de outro. A frase não pode misturar as duas coisas.
 
@@ -198,7 +198,7 @@
 
 **Helena** : Vai. Queria saber se a empresa quer comentar a medição do dia treze.
 
-**Priscila** : A empresa esclarece que houve obra na adutora e que o episódio foi pontual. E destaca que investiu muito na rede nos últimos anos.
+**Priscila** : A empresa esclarece que houve obra na adutora e que o episódio foi pontual. E destaca que investiu muito na estação de tratamento e na rede.
 
 **Helena** : Os moradores foram avisados?
 
@@ -224,7 +224,7 @@
 
 **Marco Antônio** : Há alguma medição de fora da empresa?
 
-**Helena** : A Vigilância Sanitária mediu, em treze de março, um valor acima do limite no Alto da Serrinha. Na época, havia obra na adutora.
+**Helena** : No Alto da Serrinha, o laudo de doze de março dava zero vírgula nove. No dia treze, a Vigilância Sanitária mediu seis vírgula quatro; o limite é cinco. Havia obra na adutora.
 
 **Marco Antônio** : Isso quer dizer que alguém ficou doente?
 
@@ -308,9 +308,9 @@
 
 **Geraldo** : Teria perguntado da foto antes. Você aprendeu isso sozinha.
 
-**Helena** : Eu teria publicado na sexta, se você deixasse.
+**Helena** : Eu teria publicado na sexta, se você tivesse deixado.
 
-**Geraldo** : Eu sei. Por isso o chefe existe. E você ligou para a fonte antes de ligar para mim hoje?
+**Geraldo** : Eu sei. Por isso o chefe existe. E hoje você ligou para a fonte antes de vir falar comigo?
 
 **Helena** : Liguei. Para avisar que o nome não saiu.
 
@@ -502,7 +502,7 @@
 
 **Helena** : 남는 건 세 동네의 2월~6월 대조예요. 공개 성적서가 작업 기록지와 일치하지 않는다는 것. 그리고 3월 13일 측정이요.
 
-**Regina** : 근거는요? 시청에 보낸 보고서와 같은 번호, 그리고 독립 전문가의 양식 확인. 그걸 적어 둬요.
+**Regina** : 근거는요? 시청에 보낸 보고서와 같은 번호, 그리고 교수님이 확인해 주면 독립 전문가의 양식 검토. 그걸 적어 둬요.
 
 **Plínio** : 한마디 하겠소. 감시국 측정과 공개 성적서는 날짜가 다르오. 문장이 그 둘을 섞어서는 안 돼요.
 
@@ -514,7 +514,7 @@
 
 **Helena** : 어디에도 없어요. "오염된"도요.
 
-**Sônia** : 페드라 라브라다는요?
+**Sônia** : Pedra Lavrada는요?
 
 **Geraldo** : 서랍. 낱장 하나는 방송에 안 나가. 미확인으로 기록만 해 둬.
 
@@ -550,7 +550,7 @@
 
 **Helena** : 네. 13일 측정에 대해 회사가 말씀하실 게 있는지 여쭤보고 싶었어요.
 
-**Priscila** : 회사는 송수관 공사가 있었고 일시적인 일이었다고 밝힙니다. 그리고 최근 몇 년간 배관망에 크게 투자했다는 점을 강조합니다.
+**Priscila** : 회사는 송수관 공사가 있었고 일시적인 일이었다고 밝힙니다. 그리고 정수장과 배관망에 크게 투자했다는 점을 강조합니다.
 
 **Helena** : 주민들에게 알렸나요?
 
@@ -570,13 +570,13 @@
 
 ### 장면 8. 온에어 — 스튜디오, 오후 여섯 시
 
-**Marco Antônio** : 6시 정각입니다. 엘레나 두아르치 기자가 산타 히타 두 발리의 수돗물에 대해 칸데에이루가 취재한 내용을 전합니다.
+**Marco Antônio** : 6시 정각입니다. 엘레나 두아르테 기자가 산타 히타 두 발리의 수돗물에 대해 칸데에이루가 취재한 내용을 전합니다.
 
 **Helena** : 세 동네에서 2월부터 6월 사이 공개된 검사 성적서가 실험실 작업 기록지와 일치하지 않습니다. 항목은 탁도입니다.
 
 **Marco Antônio** : 회사 바깥의 측정 결과도 있습니까?
 
-**Helena** : 보건 감시국이 3월 13일 아우투 다 세히냐에서 기준을 넘는 값을 측정했습니다. 당시 송수관 공사가 있었습니다.
+**Helena** : 아우투 다 세히냐의 3월 12일 검사서는 0.9였습니다. 13일 보건 감시국 측정치는 6.4였고, 기준치는 5입니다. 당시 송수관 공사가 있었습니다.
 
 **Marco Antônio** : 누군가 병이 났다는 뜻입니까?
 
@@ -656,13 +656,13 @@
 
 **Geraldo** : 모순 아니야. 두려움은 소송 쪽, 평온은 원고 쪽. 주소가 달라.
 
-**Helena** : 제랄두 씨, 만약 편집장님… 아니, 당신이라면 뭘 다르게 했을까요?
+**Helena** : 제랄두 씨, 편집장님께서는… 아니, 제랄두 씨라면 뭘 다르게 했을까요?
 
 **Geraldo** : 사진 얘기를 더 일찍 물었겠지. 그건 너 혼자 배웠어.
 
 **Helena** : 저는 편집장님이 허락했다면 금요일에 내보냈을 거예요.
 
-**Geraldo** : 알아. 그래서 윗사람이 있는 거지. 오늘 나보다 취재원한테 먼저 전화했어?
+**Geraldo** : 알아. 그래서 윗사람이 있는 거지. 오늘 나한테 오기 전에 취재원한테 먼저 전화했어?
 
 **Helena** : 했어요. 이름이 안 나갔다고 알려 주려고요.
 

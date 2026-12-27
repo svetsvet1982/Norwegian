@@ -112,7 +112,7 @@
 
 **Helena** : Três? A terceira sempre sai torta.
 
-**Atendente** : Torta todo mundo tem, desde que seja sua. Autenticação por folha e firma por assinatura.
+**Atendente** : Torta, a de todo mundo sai. O importante é ser a sua. Autenticação por folha e firma por assinatura.
 
 **Helena** : Quanto fica no total?
 
@@ -276,7 +276,7 @@
 
 **Helena** : Obrigada. E o seu Arlindo, consertou a fechadura?
 
-**Bia** : Veio hoje. Demorou um mês, mas ficou bom.
+**Bia** : Veio hoje. Demorou meses, mas ficou bom.
 
 **Helena** : Pelo menos uma coisa neste dia se resolveu.
 
@@ -338,7 +338,7 @@
 
 ### 장면 1. 배달된 봉투 — 뉴스룸 입구, 아침
 
-**Oficial** : 안녕하세요. 엘레나 두아르치 기자님을 찾습니다. 직접 전달해야 하는 출석요구서가 있어서요.
+**Oficial** : 안녕하세요. 엘레나 두아르테 기자님을 찾습니다. 직접 전달해야 하는 출석요구서가 있어서요.
 
 **Helena** : 전데요. 무슨 출석요구서죠?
 
@@ -354,7 +354,7 @@
 
 **Helena** : 아니, 진술하러 오라는 거야. 아무도 누구를 체포하지 않아.
 
-**Geraldo** : 진정해, 인턴. 이리 와, 엘레나. 그 종이를 뉴스룸 전체에 보여 주지 말고.
+**Geraldo** : 진정해, 이 친구야. 이리 와, 엘레나. 그 종이를 뉴스룸 전체에 보여 주지 말고.
 
 **Helena** : 겁을 먹었어야 하는데, 배가 묘하게 서늘해요.
 
@@ -364,7 +364,7 @@
 
 **Secretária** : 플리니우 카르발랴우 변호사 사무실입니다, 안녕하세요.
 
-**Helena** : 안녕하세요. 라디오 칸데에이루의 엘레나 두아르치입니다. 급히 상담이 필요해요.
+**Helena** : 안녕하세요. 라디오 칸데에이루의 엘레나 두아르테입니다. 급히 상담이 필요해요.
 
 **Secretária** : 변호사님은 목요일 오후 4시에 시간이 있으세요.
 
@@ -434,7 +434,7 @@
 
 **Helena** : 세 번이요? 세 번째는 늘 삐뚤어지는데요.
 
-**Atendente** : 삐뚤어도 누구나 그래요, 본인 것이면 돼요. 인증은 장당, 공증은 서명당 요금이에요.
+**Atendente** : 삐뚤어지는 건 누구나 그래요. 본인 서명이면 돼요. 인증은 장당, 공증은 서명당 요금이에요.
 
 **Helena** : 모두 얼마예요?
 
@@ -490,11 +490,11 @@
 
 **Helena** : 맞아요. 일관성 있게, 문서에 대해서는 아무것도.
 
-**Atendente** : 엘레나 두아르치 씨? 들어오세요. 변호사님도요.
+**Atendente** : 엘레나 두아르테 씨? 들어오세요. 변호사님도요.
 
 ### 장면 7. 진술 — 조사실, 오전 열 시
 
-**Freitas** : 안녕하십니까. 라디오 칸데에이루의 엘레나 두아르치 기자 맞습니까?
+**Freitas** : 안녕하십니까. 라디오 칸데에이루의 엘레나 두아르테 기자 맞습니까?
 
 **Helena** : 네, 맞습니다. 변호사와 함께 왔습니다.
 
@@ -598,7 +598,7 @@
 
 **Helena** : 고마워. 그런데 아를린두 씨, 자물쇠는 고쳤어?
 
-**Bia** : 오늘 왔어. 한 달 걸렸지만 잘 고쳤어.
+**Bia** : 오늘 왔어. 몇 달이나 걸렸지만 잘 고쳤어.
 
 **Helena** : 그래도 오늘 하나는 해결됐네.
 

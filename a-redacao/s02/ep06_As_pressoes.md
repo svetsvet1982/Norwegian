@@ -286,7 +286,7 @@
 
 **Benedito** : E eu quero saber, antes de todo mundo, a data prevista. Nem que seja "ainda não há".
 
-**Helena** : Hoje a resposta é essa, senhor Benedito: ainda não há. Falta a ficha de coleta ou outra prova independente.
+**Helena** : Hoje a resposta é essa, seu Benedito: ainda não há. Falta a ficha de coleta ou outra prova independente.
 
 **Benedito** : E se ela nunca aparecer?
 
@@ -480,7 +480,7 @@
 
 **Anselmo** : 안녕하세요. 안셀무 페하스입니다. 베네지투에게 인사하러 왔는데 회의 중이라더군요.
 
-**Helena** : 안녕하세요, 안셀무 대표님. 엘레나 두아르치입니다. 제가 도울 일이 있을까요?
+**Helena** : 안녕하세요, 안셀무 대표님. 엘레나 두아르테입니다. 제가 도울 일이 있을까요?
 
 **Anselmo** : 그럼 질문을 보낸 아가씨가 당신이군요. 반가운 우연이네요.
 

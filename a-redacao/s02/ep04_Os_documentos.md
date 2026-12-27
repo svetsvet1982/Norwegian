@@ -64,7 +64,7 @@
 
 **Cleusa** : Uai, tudo interior, menina. Para mim é do lado.
 
-**Regina** : Mas ela tem um ponto. Vamos pedir a lista oficial de pontos de coleta.
+**Regina** : Mas ela levantou uma coisa importante. Vamos pedir a lista oficial de pontos de coleta.
 
 **Helena** : Pedimos à empresa? Ela vai perguntar por quê.
 
@@ -581,7 +581,7 @@
 
 **Geraldo** : "확인 예정"은 입증이 아니야. 도착할 때까지는 오른쪽이야.
 
-**Helena** : 오른쪽. 누가 성적서를 고쳤는지, 누가, 왜, 대출 문제, 물이 누구의 건강을 해쳤는지.
+**Helena** : 오른쪽. 누가 성적서를 고치기는 했는지, 했다면 누가 왜 그랬는지, 대출 건, 그리고 물 때문에 탈 난 사람이 있는지.
 
 **Regina** : 마지막이 제일 중요해요. 이 수치들 어느 것도 질병을 증명하지 않아요.
 
@@ -625,4 +625,4 @@
 
 **Helena** : 부탁해. 빈속에 세면 계산이 틀려.
 
-**Bia** : 콘타, 콘타르, 콘타. 그 말만 들어도 졸려.
+**Bia** : 세고, 세고, 또 세고. 그 말만 들어도 벌써 졸려.

@@ -36,9 +36,9 @@
 
 **Renato** : Agora sou eu que não vou dormir.
 
-**Helena** : Então não espero amanhã para dizer isto: não estou te acusando de nada.
+**Helena** : Então não espero até quarta para dizer isto: não estou te acusando de nada.
 
-**Renato** : Está bem. Amanhã, na hora do almoço. Eu ligo.
+**Renato** : Amanhã eu não consigo. Quarta, na hora do almoço. Eu ligo.
 
 ### 장면 2. 빨간 밑줄 — 뉴스룸, 화요일 아침
 
@@ -76,7 +76,7 @@
 
 **Helena** : Então como eu começo?
 
-**Cleusa** : Diz o que você tem: "Anotei que o senhor viu no dia doze. Ontem ouvi que estava de férias." Ponto.
+**Cleusa** : Diz o que você tem: "Anotei que o senhor viu no dia doze. Depois ouvi que estava de férias." Ponto.
 
 **Helena** : E depois a pergunta: "Como as duas coisas se encaixam?"
 
@@ -104,7 +104,7 @@
 
 **Recepcionista** : Documento e cartão de saúde, por favor. Ela tem alguma alergia?
 
-**Bia** : A dipirona. E a fila.
+**Bia** : À dipirona. E à fila.
 
 **Recepcionista** : A primeira eu anoto. Aguardem a triagem, chamam pelo nome.
 
@@ -168,7 +168,7 @@
 
 **Renato** : Fala.
 
-**Helena** : Você me disse que viu o sete vírgula oito na bancada no dia doze. Ontem, disse que estava de férias nessa semana.
+**Helena** : Você me disse que viu o sete vírgula oito na bancada no dia doze. Na segunda, disse que estava de férias nessa semana.
 
 *((Ninguém fala. Helena ouve um carro passar do outro lado da linha e não diz nada.))*
 
@@ -312,7 +312,7 @@
 
 **Bia** : Quem te manda mensagem a essa hora?
 
-**Helena** : Ninguém. Você está delirando de febre.
+**Helena** : Ninguém. Você ainda está delirando de febre.
 
 ---
 
@@ -362,9 +362,9 @@
 
 **Renato** : 이제 내가 못 자겠네요.
 
-**Helena** : 그럼 이 말은 내일까지 미루지 않을게요. 당신을 뭐라고 비난하는 게 아니에요.
+**Helena** : 그럼 이 말은 수요일까지 미루지 않을게요. 당신을 뭐라고 비난하는 게 아니에요.
 
-**Renato** : 알겠어요. 내일 점심때 전화할게요.
+**Renato** : 내일은 안 돼요. 수요일 점심때 전화할게요.
 
 ### 장면 2. 빨간 밑줄 — 뉴스룸, 화요일 아침
 
@@ -402,7 +402,7 @@
 
 **Helena** : 그럼 어떻게 시작해요?
 
-**Cleusa** : 가진 걸 말해. "12일에 보셨다고 적었는데, 어제는 휴가 중이셨다고 들었어요." 끝.
+**Cleusa** : 가진 걸 말해. "12일에 보셨다고 적었는데, 나중에는 그때 휴가 중이셨다고 들었어요." 끝.
 
 **Helena** : 그다음 질문은 "두 가지가 어떻게 맞아떨어지나요?"
 
@@ -494,7 +494,7 @@
 
 **Renato** : 말해요.
 
-**Helena** : 12일에 실험대에서 7.8을 봤다고 했어요. 그리고 어제는 그 주에 휴가였다고 했어요.
+**Helena** : 12일에 실험대에서 7.8을 봤다고 했어요. 그리고 월요일에는 그 주에 휴가였다고 했어요.
 
 *((아무도 말이 없다. 엘레나는 수화기 너머로 차가 지나가는 소리를 듣고도 아무 말 하지 않는다.))*
 
@@ -566,7 +566,7 @@
 
 **Regina** : 그리고 외부 측정이 필요해요. 그 주에 그 동네에서 물을 채수한 누군가요.
 
-**Yago** : 시 보건 감시국이 채수해. 기록을 신청할 수 있어.
+**Yago** : 시 보건 감시국이 채수해. 기록을 신청할 수 있어요.
 
 **Regina** : 그럼 오늘 접수 번호를 받아서 신청해요. 날짜와 지점을 적고, 이유는 말하지 말고.
 
@@ -638,4 +638,4 @@
 
 **Bia** : 이 시간에 누가 메시지를 보내?
 
-**Helena** : 아무도 아니야. 너 열 때문에 헛것 보는 거야.
+**Helena** : 아무도 아니야. 너 아직 열기운에 헛것 보는 거야.

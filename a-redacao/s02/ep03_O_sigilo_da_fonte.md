@@ -34,7 +34,7 @@
 
 **Yago** : E se a fonte mentiu para mim? Continuo protegendo?
 
-**Regina** : Boa pergunta, e não tem resposta de bolso. Em princípio, o compromisso vale.
+**Regina** : Boa pergunta, e não tem resposta pronta. Em princípio, o compromisso vale.
 
 **Helena** : Mas se mentiu de propósito para usar a gente, a redação discute se o acordo ainda faz sentido.
 
@@ -206,7 +206,7 @@
 
 **Marco Antônio** : E, na prática, o que isso quer dizer?
 
-**Helena** : Que a discussão sobre quem mandou o crime está encerrada na Justiça. Agora começa o cumprimento da pena.
+**Helena** : Que a discussão sobre quem encomendou o crime está encerrada na Justiça. Agora começa o cumprimento da pena.
 
 **Marco Antônio** : Quem era o vereador, para quem não lembra?
 
@@ -355,7 +355,7 @@
 
 **Yago** : 취재원이 나한테 거짓말을 했다면? 그래도 보호해?
 
-**Regina** : 좋은 질문이에요. 그리고 주머니에서 바로 꺼낼 답은 없어요. 원칙적으로 약속은 유효해요.
+**Regina** : 좋은 질문이에요. 그리고 뚝딱 내놓을 정답은 없어요. 원칙적으로 약속은 유효해요.
 
 **Helena** : 하지만 우리를 이용하려고 일부러 거짓말했다면, 그 합의가 여전히 의미가 있는지 뉴스룸에서 논의해.
 
@@ -371,7 +371,7 @@
 
 **Regina** : 취재원도 맞고, 무엇보다 청취자를 위한 거예요. 누군가 용기 내 말했기 때문에 청취자가 알게 되니까요.
 
-**Helena** : 비유 하나 해 볼게요. 의사가 진료 내용을 이웃에게 말하지 않는 것과 같아.
+**Helena** : 비유 하나 해 볼게요. 의사가 진료 내용을 이웃에게 말하지 않는 것과 같아요.
 
 **Yago** : 의사가 말해 버리면 아무도 진료실에서 사실을 말하지 않겠지.
 
@@ -397,7 +397,7 @@
 
 **Atendente** : 봉 헤치루 진료소입니다, 안녕하세요. 누구신가요?
 
-**Helena** : 안녕하세요, 엘레나 두아르치라고 합니다. 일반 내과 진료를 예약하고 싶어요.
+**Helena** : 안녕하세요, 엘레나 두아르테라고 합니다. 일반 내과 진료를 예약하고 싶어요.
 
 **Atendente** : 비보험이세요, 건강보험(사보험) 적용이세요?
 
@@ -463,7 +463,7 @@
 
 **Helena** : 원칙적으로는요. 하지만 "더 이상 불복 절차가 없다"라고 하는 게 낫겠어요. 결정문에 나온 말이 그거니까요.
 
-**Marco Antônio** : 그럼 "만단치(배후 지시자)"는? 직책 이름 같아.
+**Marco Antônio** : 그럼 "mandante"(배후 지시자)는? 직책 이름 같아.
 
 **Helena** : 범행을 시킨 사람이요. "살해를 지시한 사람"이라고 해도 되지만, 저라면 "배후로 지목돼 유죄가 확정된 이들"이라고 하겠어요.
 
@@ -591,7 +591,7 @@
 
 **Bia** : 취재원이 필요한 건 내일 마트에 가는 거야.
 
-**Helena** : 알았어. 금요일에 공복 검사가 있으니까, 진료 마치고 가자.
+**Helena** : 좋아. 내일 진료 끝나고 가자, 금요일엔 공복 검사가 있으니까.
 
 **Bia** : 공복에 마트는 위험한 조합인데.
 

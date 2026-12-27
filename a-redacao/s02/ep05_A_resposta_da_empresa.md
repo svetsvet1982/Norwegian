@@ -174,15 +174,15 @@
 
 ### 장면 6. 윗집의 쿵쿵 — 셰어하우스 건물 계단, 밤 열한 시
 
-**Bia** : Outra vez esse som. O vizinho do trezentos e dois resolveu ser DJ às onze da noite.
+**Bia** : Outra vez esse som. O vizinho do quatrocentos e dois resolveu ser DJ às onze da noite.
 
 **Helena** : Deixa que eu falo. Passei o dia treinando.
 
-*((Um rapaz abre a porta do 302, ainda de fone no pescoço.))*
+*((Um rapaz abre a porta do 402, ainda de fone no pescoço.))*
 
 **Vizinho** : Boa noite! Está tudo dentro da normalidade, viu.
 
-**Helena** : "Dentro da normalidade" para quem? A gente está ouvindo do segundo andar.
+**Helena** : "Dentro da normalidade" para quem? A gente está ouvindo do terceiro andar.
 
 **Vizinho** : É uma situação pontual. Aniversário de um amigo.
 
@@ -306,7 +306,7 @@
 
 **Helena** : Foi sem querer, seu Geraldo. Obrigada. Você vai dormir também?
 
-**Geraldo** : Eu durmo por profissão. Vai, antes que o ônibus passe.
+**Geraldo** : Vou. Editor com sono assina besteira. Vai, antes que o ônibus passe.
 
 ---
 
@@ -398,7 +398,7 @@
 
 **Priscila** : Hidrovale 홍보실 프리실라 아모링입니다. 칸데에이루와 통화하게 되어 반갑습니다!
 
-**Helena** : 안녕하세요, 프리실라 씨. 엘레나 두아르치예요. 방금 질문 세 개를 보냈는데 받으셨나요?
+**Helena** : 안녕하세요, 프리실라 씨. 엘레나 두아르테예요. 방금 질문 세 개를 보냈는데 받으셨나요?
 
 **Priscila** : 받았어요. 우선 말씀드리자면 투명성은 저희의 핵심 가치예요.
 
@@ -494,15 +494,15 @@
 
 ### 장면 6. 윗집의 쿵쿵 — 셰어하우스 건물 계단, 밤 열한 시
 
-**Bia** : 또 저 소리야. 302호 이웃이 밤 11시에 DJ를 하기로 했나 봐.
+**Bia** : 또 저 소리야. 402호 이웃이 밤 11시에 DJ를 하기로 했나 봐.
 
 **Helena** : 내가 말할게. 하루 종일 연습했거든.
 
-*((302호 문을 연 청년이 목에 헤드폰을 건 채 서 있다.))*
+*((402호 문을 연 청년이 목에 헤드폰을 건 채 서 있다.))*
 
 **Vizinho** : 안녕하세요! 다 정상 범위예요.
 
-**Helena** : 누구 기준으로 "정상 범위"예요? 2층에서 다 들려요.
+**Helena** : 누구 기준으로 "정상 범위"예요? 3층에서 다 들려요.
 
 **Vizinho** : 일시적인 상황이에요. 친구 생일이라서요.
 
@@ -626,4 +626,4 @@
 
 **Helena** : 저도 모르게 나왔어요, 제랄두 씨. 고마워요. 편집장님도 주무실 거예요?
 
-**Geraldo** : 난 자는 게 직업이야. 버스 놓치기 전에 가.
+**Geraldo** : 자야지. 졸린 편집장은 엉터리에 도장을 찍거든. 버스 놓치기 전에 가.

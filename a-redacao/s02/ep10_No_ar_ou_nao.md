@@ -52,7 +52,7 @@
 
 **Recepcionista** : Só conversa. Mas confirme até quarta, senão o sistema cancela.
 
-**Helena** : Confirmado agora. E o aviso com menos de duas horas cobra taxa?
+**Helena** : Confirmado agora. E avisando com menos de duas horas, tem taxa?
 
 **Recepcionista** : Só para faltas sem aviso. A senhora avisou, está tudo certo.
 
@@ -302,7 +302,7 @@
 
 **Bia** : E o melhor argumento contrário? O preço.
 
-**Helena** : Resposta: meia a meia, dividida por duas.
+**Helena** : Resposta: meio a meio, dividida entre nós duas.
 
 **Bia** : E se eu quiser borda recheada? Isso é contra-argumento?
 
@@ -382,7 +382,7 @@
 
 **Recepcionista** : 목요일에 뵈어요. 약은 커피 말고 물로 드세요, 아셨죠?
 
-**Helena** : 아주머니랑 저희 엄마가 짜신 게 틀림없어요.
+**Helena** : 저희 엄마랑 짜신 게 틀림없네요.
 
 ### 장면 3. 토론의 규칙 — 회의실, 오전 11시
 
@@ -418,7 +418,7 @@
 
 **Marco Antônio** : 아는 것만 말하고 모르는 건 말 안 하지. 평균 요금 고지서, 답 없는 세 질문. 이건 버티고 있어.
 
-**Yago** : 동의해. 청취자가 전화해서 고지서를 더 보내면 기사가 저절로 커져.
+**Yago** : 동의해요. 청취자가 전화해서 고지서를 더 보내면 기사가 저절로 커져요.
 
 **Regina** : "저절로"요, 야구? 저절로 크는 기사는 보통 삐뚤게 커요.
 
@@ -506,7 +506,7 @@
 
 **Marco Antônio** : 수요일은? 경쟁사가 밤에 내보내.
 
-**Geraldo** : 수요일에 요금 기사를 낸다, 회사가 우리 수치 하나를 무너뜨리지 못하면. 물 기사는 측정 결과를 기다려.
+**Geraldo** : 회사가 우리 수치를 하나라도 뒤집지 못하면, 수요일에 요금 기사를 낸다. 물 기사는 측정 결과를 기다려.
 
 **Helena** : 회사 답변이 오면 원고에서 눈에 띄게 다루도록 해 주실 수 있나요?
 
@@ -538,7 +538,7 @@
 
 **Helena** : 그럴 거라 생각해요. 저희 법률 자문도 읽어요.
 
-**Priscila** : 그럼 그때까지요. 엘레나 씨, 기록을 위해 말해 두는데, 나는 내 일을 할 뿐이에요.
+**Priscila** : 그럼 그때까지요. 엘레나 씨, 기록을 위해 말해 두는데, 저는 제 일을 할 뿐이에요.
 
 **Helena** : 알아요, 프리실라. 저도 그래요.
 
