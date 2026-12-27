@@ -6,7 +6,7 @@
 | 말하기 기술 | 출처 확인 질문 |
 | 일상 장면 | 쉐어하우스 방 보러 가기·면접, 열쇠 복사 |
 | 난이도 | B1 중심 + B2 |
-| 분량 | 대사 139턴 · 장면 10개 · 핵심 표현 14개 |
+| 분량 | 대사 140턴 · 장면 10개 · 핵심 표현 14개 |
 
 > 산타 히타의 간호사 주사라가 메신저 앱으로 산부인과 폐쇄 소식을 흘린다. 엘레나는 누가, 무엇을, 어떻게 알았는지를 하나씩 따져 묻는다. 그 사이 비아의 아파트를 보러 가 집주인 아를링두 앞에서 면접을 통과한다.
 
@@ -100,7 +100,7 @@
 
 **Helena** : Você teria coragem de me mostrar pessoalmente?
 
-**Jussara** : Na cidade, não. Perto da rodoviária tem um café. Segunda, às três.
+**Jussara** : No centro, não. Perto da rodoviária tem um café. Segunda, às três.
 
 **Helena** : Combinado. E, por favor, não encaminhe essa foto para mais ninguém por enquanto.
 
@@ -184,7 +184,7 @@
 
 **Seu Arlindo** : Gostei. Tem comprovante de renda?
 
-**Helena** : Tenho o contrato de experiência e os três últimos pagamentos do jornal.
+**Helena** : Tenho o contrato de experiência e os três últimos holerites do jornal.
 
 **Seu Arlindo** : Experiência, hein? E se não passar?
 
@@ -257,6 +257,8 @@
 **Jussara** : No ano passado foram duzentos e quarenta, pelo livro da sala de parto.
 
 **Helena** : Você aceita que eu confirme isso com a direção, sem dizer de onde veio?
+
+**Jussara** : Aceito. Só não fala que foi alguém da enfermagem.
 
 ### 장면 9. O que se pode dizer — 편집국, 월요일 저녁
 
@@ -407,7 +409,7 @@
 
 ### 장면 3. A primeira ligação — 복도, 오전 10시
 
-**Helena** : 여보세요? 하디우 칸데에이루의 엘레나 두아르테예요. 지금 통화 괜찮으세요?
+**Helena** : 여보세요? 칸데에이루 라디오의 엘레나 두아르테예요. 지금 통화 괜찮으세요?
 
 **Jussara** : 돼요, 근데 2분만요. 차 안이에요.
 
@@ -429,7 +431,7 @@
 
 **Helena** : 만나서 저에게 보여 주실 수 있을까요?
 
-**Jussara** : 시내에서는 안 돼요. 터미널 근처에 카페가 있어요. 월요일 3시에요.
+**Jussara** : 중심가에서는 안 돼요. 터미널 근처에 카페가 있어요. 월요일 3시에요.
 
 **Helena** : 좋아요. 그리고 당분간 그 사진은 다른 누구에게도 보내지 말아 주세요.
 
@@ -457,7 +459,7 @@
 
 **Helena** : 그럼 그 사람의 동기가 방법을 바꾸진 않는군요.
 
-**Cleusa** : 네 조심성은 바꾸되, 방법은 안 바꾸지.
+**Cleusa** : 조심하는 정도는 달라지지만, 방법은 그대로야.
 
 **Helena** : 제보자를 잃어 본 적 있어요?
 
@@ -505,7 +507,7 @@
 
 **Seu Arlindo** : 무슨 일을 하나?
 
-**Helena** : 하디우 칸데에이루 기자예요.
+**Helena** : 칸데에이루 라디오 기자예요.
 
 **Seu Arlindo** : 기자라고! 방송에서 동 대표 흉보는 건 아니겠지?
 
@@ -587,6 +589,8 @@
 
 **Helena** : 출처를 밝히지 않고 병원 측에 확인해도 괜찮으세요?
 
+**Jussara** : 괜찮아요. 간호사 쪽에서 나왔다는 말만 하지 마요.
+
 ### 장면 9. O que se pode dizer — 편집국, 월요일 저녁
 
 **Helena** : 요약하면, 서명 없는 공지문을 봤고 전화 통화를 들었어요.
@@ -605,7 +609,7 @@
 
 **Regina** : 좋아요. 시 보건국에는 해 봤어요?
 
-**Helena** : 전화했어요. 담당 비서가 "확인도 부인도 하지 않겠습니다" 했어요.
+**Helena** : 전화했어요. 담당 공보관이 "확인도 부인도 하지 않겠습니다" 했어요.
 
 **Regina** : 시간까지 적어 둬요. 확인은 아니지만 부인도 아니에요.
 
@@ -623,7 +627,7 @@
 
 **Helena** : 보여 준 걸 본 건 믿습니다. 나머지는 아직 모르겠어요.
 
-**Geraldo** : 좋은 대답이야. 그 인터넷 매체 '발리 아고라'가 같은 사진을 갖고 있으면?
+**Geraldo** : 좋은 대답이야. 그 인터넷 매체 Vale Agora가 같은 사진을 갖고 있으면?
 
 **Helena** : 다른 사람한테 넘기지 말라고 부탁했어요. 하지만 장담은 못 합니다.
 

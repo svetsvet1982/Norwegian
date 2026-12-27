@@ -70,7 +70,7 @@
 
 **Helena** : Corta. Mas não corta o "não há decisão". Se cortar, muda o sentido.
 
-**Tomás** : Fica tranquila. Frase de autoridade eu não aleijo.
+**Tomás** : Fica tranquila. Frase de autoridade eu não mutilo.
 
 **Helena** : "Há um estudo que considera essa hipótese, mas não há decisão." Perfeito, fica inteira.
 
@@ -369,7 +369,7 @@
 
 **Helena** : 길었지?
 
-**Tomás** : 크레우자 말마따나 끝없는 열차야. 열다섯 단어로 해 봐.
+**Tomás** : 크레우자 말마따나 끝이 없는 trem('것'이라는 미나스 말, 원뜻은 기차)이야. 열다섯 단어로 해 봐.
 
 **Helena** : "산타 히타가 분만 중단을 검토 중이며, 그러면 임산부는 60킬로미터를 가야 합니다."
 
@@ -399,7 +399,7 @@
 
 **Helena** : 잘라. 근데 "결정은 없다"는 자르면 안 돼. 자르면 뜻이 달라져.
 
-**Tomás** : 안심해. 책임자 발언을 불구로 만들진 않아.
+**Tomás** : 안심해. 책임자 발언을 멋대로 토막 내진 않아.
 
 **Helena** : "그 가능성을 고려하는 검토안이 있지만, 결정은 없습니다." 좋아, 통째로 넣자.
 
@@ -575,7 +575,7 @@
 
 **Atendente** : 25분쯤요. 배달비는 5헤알이에요.
 
-**Helena** : 보내 주세요. 하디우 칸데에이루 3층, 안내 데스크로요.
+**Helena** : 보내 주세요. 칸데에이루 라디오 3층, 안내 데스크로요.
 
 **Atendente** : 거스름돈 필요하세요?
 

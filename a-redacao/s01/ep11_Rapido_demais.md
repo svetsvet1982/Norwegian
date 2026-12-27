@@ -162,7 +162,7 @@
 
 **Helena** : De duas em duas horas, pode ser? Senão passo o dia no telefone com o senhor.
 
-**Geraldo** : De hora em hora. E não me negocia mais nada antes do almoço.
+**Geraldo** : De hora em hora. E não negocia mais nada comigo antes do almoço.
 
 ### 장면 6. A secretaria — 편집국, 오전 11시
 
@@ -210,7 +210,7 @@
 
 **Helena** : O que se discute é só o serviço de parto, e ainda não há decisão.
 
-**Motorista** : Uai, mas a notícia diz...
+**Motorista** : Mas a notícia diz...
 
 **Helena** : Qual notícia? A do grupo ou a do portal?
 
@@ -234,7 +234,7 @@
 
 **Geraldo** : Isso é bom. E o diretor?
 
-**Helena** : Não atende. Deixei recado na secretaria dele.
+**Helena** : Não atende. Deixei recado com a secretária dele.
 
 **Geraldo** : E a sua enfermeira?
 
@@ -371,7 +371,7 @@
 
 ### 장면 2. O Vale Agora saiu na frente — 편집국, 오전 9시
 
-**Yago** : 여러분, 발리 아고라가 올렸어요. "산타 히타 산부인과 6월 폐쇄".
+**Yago** : 여러분, Vale Agora가 올렸어요. "산타 히타 산부인과 6월 폐쇄".
 
 **Helena** : "폐쇄한다"고? 출처가 뭐야?
 
@@ -385,7 +385,7 @@
 
 **Regina** : 그 종이가 초안이면?
 
-**Marco Antônio** : 그럼 "발리 아고라에 따르면"이라고 하면 되지.
+**Marco Antônio** : 그럼 "Vale Agora에 따르면"이라고 하면 되지.
 
 **Regina** : 확인 안 한 걸 인용하는 건 출입증 달고 소문을 퍼 나르는 거예요.
 
@@ -449,7 +449,7 @@
 
 **Marco Antônio** : 확인이라는 건 뒤처진 걸 예쁘게 부른 거지.
 
-**Helena** : 발리 아고라는 "폐쇄한다"고 했어요. 병원 책임자는 검토안을 말했고, 시장은 서명된 게 없다고 했어요.
+**Helena** : Vale Agora는 "폐쇄한다"고 했어요. 병원 책임자는 검토안을 말했고, 시장은 서명된 게 없다고 했어요.
 
 **Benedito** : 그래서 저쪽이 틀렸다고 보나?
 
@@ -477,7 +477,7 @@
 
 **Helena** : 5시에는 날짜에 대한 시청의 답을 가져오겠습니다. 없으면 뭐가 없는지 말씀드리고요.
 
-**Benedito** : 그 전에 발리 아고라가 확인해 버리면?
+**Benedito** : 그 전에 Vale Agora가 확인해 버리면?
 
 **Helena** : 문서로 확인하면 그쪽에 공을 돌리고 우리 것을 덧붙입니다.
 
@@ -487,7 +487,7 @@
 
 **Helena** : 두 시간마다는 안 될까요? 아니면 하루 종일 편집장님과 통화만 할 것 같아서요.
 
-**Geraldo** : 매시간. 점심 전에는 더 이상 흥정하지 마.
+**Geraldo** : 매시간. 점심 전에는 더 이상 흥정하지 말게.
 
 ### 장면 6. A secretaria — 편집국, 오전 11시
 
@@ -535,7 +535,7 @@
 
 **Helena** : 논의되는 건 분만 서비스뿐이고, 아직 결정은 없어요.
 
-**Motorista** : 아니(uai), 근데 기사에는…
+**Motorista** : 아니, 근데 기사에는…
 
 **Helena** : 어떤 기사요? 대화방 거요, 매체 거요?
 
@@ -565,7 +565,7 @@
 
 **Helena** : 방금 답장 왔어요. 회의는 "누가 유출했느냐"였고, 본인은 아무 말도 안 했대요.
 
-**Geraldo** : 발리 아고라는?
+**Geraldo** : Vale Agora는?
 
 **Helena** : 30분 전에 제목을 바꿨어요. "폐쇄한다"에서 "폐쇄할 수도"로.
 

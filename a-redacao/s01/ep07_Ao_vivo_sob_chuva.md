@@ -40,7 +40,7 @@
 
 **Ambulante** : Caiu. Cuidado com a poça ali na esquina, que é funda.
 
-*(Helena pula a poça e não acerta o outro lado.)*
+*(Helena pula a poça e não alcança o outro lado.)*
 
 **Helena** : Obrigada pelo aviso! Um pouco tarde, mas obrigada.
 
@@ -50,7 +50,7 @@
 
 ### 장면 2. O plantão — 편집국, 오전 8시
 
-**Sônia** : Gente, parou tudo. O temporal atingiu Santa Rita e Vale Verde de madrugada.
+**Sônia** : Gente, para tudo. O temporal atingiu Santa Rita e Vale Verde de madrugada.
 
 **Cleusa** : A ponte do córrego alagou de novo, pelo que me disseram.
 
@@ -260,11 +260,11 @@
 
 **Tomás** : Fora do ar. Limpo, sem um "eu acho".
 
-**Helena** : Eu quis dizer "não há risco". Quase saiu.
+**Helena** : Eu queria dizer "não há risco". Quase saiu.
 
 **Sônia** : Por isso a gente fala "não há ordem". É outra coisa.
 
-### 장면 9. Desmarcando — 편집국 계단, 오후 1시
+### 장면 9. Desmarcando — 편집국 계단, 낮 12시 55분
 
 **Helena** : Alô, é do consultório da doutora Simone? Eu tinha consulta às três hoje.
 
@@ -355,7 +355,7 @@
 
 *(비가 퍼붓는다. 지하철 출구에서 노점상이 우산을 흔든다.)*
 
-**Ambulante** : 우산 있어요! 두 개 사면 감기보다 싸요!
+**Ambulante** : 우산 있어요! 두 개 사도 감기보다 싸요!
 
 **Helena** : 작은 건 얼마예요?
 
@@ -513,7 +513,7 @@
 
 **Helena** : 니바우두 씨, 안녕하세요. 방송에 연결됐습니다.
 
-**Seu Nivaldo** : 아가씨, 난 세하 도라다 광산 폐기물 저수지 아래에 살아요. 이 비를 견딥니까, 못 견딥니까?
+**Seu Nivaldo** : 아가씨, 난 Serra Dourada 광산 폐기물 저수지 아래에 살아요. 이 비를 견딥니까, 못 견딥니까?
 
 *(엘레나가 소니아를 보자, 소니아가 추측하지 말라고 고개를 젓는다.)*
 
@@ -541,7 +541,7 @@
 
 ### 장면 7. O que está confirmado — 편집국, 오전 10시 30분
 
-**Helena** : 여보세요, 안전당국이죠? 하디우 칸데에이루입니다. 세하 도라다 저수지에 대한 정보가 필요합니다.
+**Helena** : 여보세요, 안전당국이죠? 칸데에이루 라디오입니다. Serra Dourada 저수지에 대한 정보가 필요합니다.
 
 **Agente** : 네. 지금까지 이상 징후 보고는 없습니다.
 
@@ -559,7 +559,7 @@
 
 *(크레우자가 광산회사 홍보팀 전화를 넘겨준다.)*
 
-**Assessor** : 세하 도라다 광산은 저수지 수위가 안전 범위 내에 있음을 알려 드립니다.
+**Assessor** : Serra Dourada 광산은 저수지 수위가 안전 범위 내에 있음을 알려 드립니다.
 
 **Helena** : 그 측정은 언제 한 건가요?
 
@@ -577,7 +577,7 @@
 
 **Tomás** : 방송 2… 1…
 
-**Helena** : 세하 도라다 저수지에 관해 지금까지 확인된 것. 안전당국은 10시까지 이상 징후가 접수되지 않았다고 밝혔습니다.
+**Helena** : Serra Dourada 저수지에 관해 지금까지 확인된 것. 안전당국은 10시까지 이상 징후가 접수되지 않았다고 밝혔습니다.
 
 **Sônia** : 천천히. 좋아.
 
@@ -601,7 +601,7 @@
 
 **Sônia** : 그래서 "명령은 없다"고 말하는 거야. 전혀 다른 말이지.
 
-### 장면 9. Desmarcando — 편집국 계단, 오후 1시
+### 장면 9. Desmarcando — 편집국 계단, 낮 12시 55분
 
 **Helena** : 여보세요, 시모니 선생님 치과죠? 오늘 3시에 예약이 있었는데요.
 
@@ -655,9 +655,9 @@
 
 **Geraldo** : 라디오 20년을 하고도 그 문장을 못 하는 사람이 있네.
 
-**Helena** : 감사합니다, 세우… 감사합니다, 편집장님.
+**Helena** : 감사합니다, 제랄두 씨… 아니, 감사합니다, 편집장님.
 
-**Geraldo** : '세우'는 아직 이르네. 거의 다 왔지만. 가서 그 양말이나 말려.
+**Geraldo** : '제랄두 씨'는 아직 이르네. 거의 다 왔지만. 가서 그 양말이나 말려.
 
 **Helena** : 양말 젖은 걸 눈치채셨어요?
 

@@ -104,7 +104,7 @@
 
 **Helena** : O que é, por que agora, como descobrir.
 
-**Cleusa** : E, quando ele atacar, não se defende tudo de uma vez. Primeiro você escuta até o fim.
+**Cleusa** : E, quando ele atacar, não tenta se defender de tudo de uma vez. Primeiro você escuta até o fim.
 
 **Helena** : E depois?
 
@@ -170,7 +170,7 @@
 
 **Helena** : Com base em uma fila e numa comadre da Cleusa.
 
-**Cleusa** : Não me mete nisso, trem.
+**Cleusa** : Não me mete nesse trem, não.
 
 ### 장면 6. A recusa — 회의실, 이어서
 
@@ -264,7 +264,7 @@
 
 ### 장면 9. O gravador — 편집실, 오후 4시
 
-**Tomás** : Vem cá, que eu vou te ensinar o gravador antes da viagem.
+**Tomás** : Vem cá, que eu vou te ensinar a usar o gravador antes da viagem.
 
 **Helena** : No jornal eu gravava com o celular.
 
@@ -290,7 +290,7 @@
 
 **Tomás** : Faz. Confiança se ganha no detalhe. Agora testa: me pergunta qualquer coisa.
 
-**Helena** : Tomás, por que o seu fone é preso com fita adesiva?
+**Helena** : Tomás, por que o seu fone está preso com fita adesiva?
 
 ### 장면 10. Véspera de estrada — 편집국, 저녁 6시
 
@@ -421,7 +421,7 @@
 
 **Helena** : 거의 없어요. 산부인과를 닫는다는 말이 있다고 하셨죠.
 
-**Cleusa** : 그런 말이 있지. 내 대모 친구가 거기 사는데 보건소 줄에서 들었대.
+**Cleusa** : 그런 말이 있지. 내 친한 친구가 거기 사는데 보건소 줄에서 들었대.
 
 **Helena** : 보건소 줄은 취재원이 아니죠.
 
@@ -503,7 +503,7 @@
 
 **Helena** : 줄에서 들은 말과 크레우자의 친구분을 근거로요.
 
-**Cleusa** : 나는 끼우지 마, 이 녀석(trem, 여기서는 사람을 가리키는 미나스 말)아.
+**Cleusa** : 나는 그 일(trem, '것·일'이라는 미나스 말)에 끼우지 마.
 
 ### 장면 6. A recusa — 회의실, 이어서
 

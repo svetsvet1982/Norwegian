@@ -296,7 +296,7 @@
 
 **Cleusa** : Olha que a mulher da feira falou de água marrom.
 
-**Helena** : E me prometeu o protocolo das reclamações.
+**Helena** : E eu pedi o número do protocolo das reclamações.
 
 **Geraldo** : Não respondam com pressa. O que vocês sabem?
 
@@ -310,7 +310,7 @@
 
 **Helena** : "Como você sabe" primeiro, seu Geraldo. Você me ensinou.
 
-**Geraldo** : Ensinei, nada. Come sua mandioca, que amanhã é outro dia.
+**Geraldo** : Ensinei nada. Come sua mandioca, que amanhã é outro dia.
 
 **Helena** : Só vou mandar uma mensagem curta: "Recebi. Podemos conversar?"
 
@@ -449,7 +449,7 @@
 
 **Cleusa** : 과장하지 마(sô, 미나스식 호칭). 간호사도, 물 아줌마도, 공청회의 주민들도 있었어.
 
-**Helena** : 좋든 싫든 소란을 일으킨 발리 아고라도요.
+**Helena** : 좋든 싫든 소란을 일으킨 Vale Agora도요.
 
 **Tomás** : 그럼 넌 뭐라고 말할 건데?
 
@@ -573,7 +573,7 @@
 
 **Geraldo** : "제"라고 부르는 것까지 버릇 들이진 말고.
 
-**Helena** : "제"는 생각도 안 했어요, 세우 제랄두. 이제 생각 중이지만요.
+**Helena** : "제"는 생각도 안 했어요, 제랄두 씨. 이제 생각 중이지만요.
 
 **Yago** : 사진! 다들 여기 보세요. 설명은 나중에 엘레나한테 읽어 주고 허락받을게요.
 
@@ -589,25 +589,25 @@
 
 **Seu Jorge** : 내가 통과할 거라고 했지. 6시 리포트를 휴대폰으로 들었다.
 
-**Helena** : 아빠! 정말 들었어요?
+**Helena** : 아빠! 정말 들었어?
 
 **Seu Jorge** : 들었지. 천천히, 더듬지 않고 말하더라. 목소리가 좀 가늘긴 했지만.
 
-**Helena** : 긴장해서 그래요.
+**Helena** : 긴장해서 그래.
 
 **Dona Lúcia** : 여보, 애 목소리 가지고 그러지 마요.
 
 **Seu Jorge** : 칭찬이야! 예전엔 속으로 말했잖아.
 
-**Helena** : 정말 그랬어요. 트리부나 사람들은요?
+**Helena** : 정말 그랬지. 트리부나 사람들은?
 
 **Seu Jorge** : 가판대 헤지나우두가 언제 돌아와서 기사 쓰냐고 묻더라.
 
-**Helena** : 크리스마스에 들르겠다고 전해 주세요.
+**Helena** : 크리스마스에 들르겠다고 전해 줘.
 
 **Dona Lúcia** : 꼭 와! 오라프로노비스 넣은 닭요리 해 줄게.
 
-**Helena** : 좋아요, 엄마. 다 먹어 치우기 전에 자리로 갈게요.
+**Helena** : 알았어, 엄마. 다 먹어 치우기 전에 자리로 갈게.
 
 **Seu Jorge** : 가 봐라, 딸. 축하한다.
 
@@ -625,7 +625,7 @@
 
 **Cleusa** : 가만, 장터 아줌마가 갈색 물 얘기를 했잖아.
 
-**Helena** : 그리고 민원 접수 번호를 주겠다고 했어요.
+**Helena** : 그리고 제가 민원 접수 번호를 부탁해 뒀어요.
 
 **Geraldo** : 서둘러 답하지 말게. 자네들이 아는 게 뭔가?
 
@@ -637,7 +637,7 @@
 
 **Geraldo** : 두 달 전이면 자네는 누구냐고 물었을 거야.
 
-**Helena** : "어떻게 아느냐"가 먼저죠, 세우 제랄두. 가르쳐 주셨잖아요.
+**Helena** : "어떻게 아느냐"가 먼저죠, 제랄두 씨. 가르쳐 주셨잖아요.
 
 **Geraldo** : 가르치긴 뭘. 카사바나 먹게, 내일은 또 새 날이니.
 

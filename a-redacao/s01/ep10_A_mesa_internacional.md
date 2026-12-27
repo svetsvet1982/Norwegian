@@ -118,7 +118,7 @@
 
 **Marta** : "Cerca de" ou "mais de"?
 
-**Helena** : "Mais de noventa por cento". É mais preciso que "cerca".
+**Helena** : "Mais de noventa por cento". É mais preciso que "cerca de".
 
 **Marta** : E o prazo?
 
@@ -284,7 +284,7 @@
 
 **Helena** : Há quem ache a regra fraca, quem a veja como barreira e quem diga que ela abre mercados.
 
-**Marco Antônio** : E você volta com mais?
+**Marco Antônio** : E vai ter continuação?
 
 **Helena** : Voltamos amanhã, com um produtor e uma pesquisadora.
 
@@ -383,7 +383,7 @@
 
 **Helena** : 어디서부터 시작하나요?
 
-**Marta** : 속보 알림을 봐. 오늘 새벽에 아틀란치쿠 술 협정이 비준됐어.
+**Marta** : 속보 알림을 봐. 오늘 새벽에 Acordo Atlântico-Sul 협정이 비준됐어.
 
 **Helena** : 비준이면 벌써 효력이 있는 건가요?
 
@@ -457,7 +457,7 @@
 
 **Helena** : "수입 식품과 브라질이 파는 식품에 붙는 일부 세금이 조금씩 내려갑니다."
 
-**Marta** : "관세"는 그가 떠올리는 '세금'과는 다르지만, "수입 관세"라고 하면 괜찮아.
+**Marta** : "관세"는 청취자가 떠올리는 '세금'과는 다르지만, "수입 관세"라고 하면 괜찮아.
 
 **Helena** : "식품 수입 관세가 조금씩 내려갑니다."
 
@@ -499,7 +499,7 @@
 
 ### 장면 6. A encomenda — 점심 직전 전화
 
-**Helena** : 여보세요, '도시 마냐' 제과점이죠? 내일 아침에 찾을 케이크를 주문하려고요.
+**Helena** : 여보세요, Doce Manhã 제과점이죠? 내일 아침에 찾을 케이크를 주문하려고요.
 
 **Confeiteira** : 몇 인분으로요?
 
@@ -535,7 +535,7 @@
 
 **Marta** : "한 걸음 더"는 모호해. 그 걸음이 뭐야?
 
-**Helena** : 비준이요. "아틀란치쿠 술 협정이 비준돼 다음 달부터 잠정 적용됩니다."
+**Helena** : 비준이요. "Acordo Atlântico-Sul 협정이 비준돼 다음 달부터 잠정 적용됩니다."
 
 **Marta** : 이제 됐어. 확실한 동사, 날짜, 조건.
 
@@ -561,7 +561,7 @@
 
 **Marta** : 시간 재면서 원고 전체를 읽어 봐.
 
-**Helena** : "브라질과 이웃 국가들, 그리고 상대 블록 간의 아틀란치쿠 술 협정이 오늘 새벽 비준돼…"
+**Helena** : "브라질과 이웃 국가들, 그리고 상대 블록 간의 Acordo Atlântico-Sul 협정이 오늘 새벽 비준돼…"
 
 **Marta** : "오늘 새벽". 밤에 재방송해도 여전히 맞아?
 
@@ -581,7 +581,7 @@
 
 **Marta** : 완벽해. 조항은?
 
-**Helena** : "협정은 환경 목표 불이행 시 혜택 중단을 허용합니다. 환경 단체와 생산자들은 이 규정의 실효성과 영향에 대해 의견이 갈립니다."
+**Helena** : "협정은 환경 목표 불이행 시 혜택 중단을 허용합니다. 환경 단체와 생산자들은 이 규정이 미치는 범위를 두고 의견이 갈립니다."
 
 **Marta** : 38초. 분량 딱 좋아.
 
@@ -613,7 +613,7 @@
 
 **Helena** : 규정이 약하다는 쪽, 장벽이라는 쪽, 시장을 연다는 쪽이 있습니다.
 
-**Marco Antônio** : 더 들고 돌아오겠습니까?
+**Marco Antônio** : 후속 보도도 있습니까?
 
 **Helena** : 내일 생산자와 연구자를 모시고 돌아오겠습니다.
 

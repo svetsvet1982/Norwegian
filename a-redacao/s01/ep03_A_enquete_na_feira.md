@@ -94,7 +94,7 @@
 
 **Helena** : A gente não precisa dizer o seu nome.
 
-**Aposentado** : Ela conhece a minha voz há quarenta anos. Passar bem!
+**Aposentado** : Ela conhece a minha voz há quarenta anos. Passe bem!
 
 **Tomás** : Dois a zero.
 
@@ -136,7 +136,7 @@
 
 ### 장면 5. "A culpa é do meio ambiente" — 장터 한복판, 오전 10시
 
-**Morador** : Vocês estão falando do hospital? Grava o meu aqui.
+**Morador** : Vocês estão falando do hospital? Grava a minha opinião.
 
 **Helena** : Claro. O que o senhor quer contar?
 
@@ -361,7 +361,7 @@
 
 **Bilheteiro** : 168헤알입니다. 회사 제출용 영수증 필요하세요?
 
-**Helena** : 네, 필요해요. 하디우 칸데에이루 명의로요.
+**Helena** : 네, 필요해요. 칸데에이루 라디오 명의로요.
 
 **Bilheteiro** : 아, 아침 프로! 마르쿠 안토니우한테 안부 전해 줘요.
 
@@ -403,7 +403,7 @@
 
 *(장터가 두 거리를 차지하고 있다. 파스텔 튀김 냄새가 나고 사람들 목소리가 크다.)*
 
-**Helena** : 안녕하세요! 하디우 칸데에이루에서 왔어요. 잠깐 시간 있으세요?
+**Helena** : 안녕하세요! 칸데에이루 라디오에서 왔어요. 잠깐 시간 있으세요?
 
 **Feirante** : 지금은 안 돼요, 아가씨. 줄 선 것 좀 봐요.
 
@@ -461,7 +461,7 @@
 
 ### 장면 5. "A culpa é do meio ambiente" — 장터 한복판, 오전 10시
 
-**Morador** : 병원 얘기 하는 거예요? 내 말 녹음해요.
+**Morador** : 병원 얘기 하는 거예요? 내 의견도 녹음해요.
 
 **Helena** : 물론이죠. 어떤 말씀을 하고 싶으세요?
 

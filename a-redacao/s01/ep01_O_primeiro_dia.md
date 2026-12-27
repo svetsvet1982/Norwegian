@@ -124,7 +124,7 @@
 
 **Helena** : Trinta e dois anos? E não cansa?
 
-**Cleusa** : Cansa, sim. Por isso me aposento no fim do ano. Quer um cafezinho?
+**Cleusa** : Cansa, sim. Por isso já estou pensando em me aposentar. Quer um cafezinho?
 
 **Helena** : Quero, obrigada. A senhora... quer dizer, você começou aqui na rádio?
 
@@ -204,7 +204,7 @@
 
 *(A porta está entreaberta. Helena bate de leve.)*
 
-**Helena** : Com licença. O senhor é o senhor Geraldo?
+**Helena** : Com licença. O senhor é o Geraldo Pimentel?
 
 **Geraldo** : Sou. E você deve ser a Heloísa.
 
@@ -428,7 +428,7 @@
 
 **Helena** : 편집장님한테는요?
 
-**Regina** : 제랄두한테는 'o senhor'로 시작해요. 편집국 사람들은 다 '세우 제랄두'라고 부르는데, 그건 시간이 지나야 해요.
+**Regina** : 제랄두한테는 'o senhor'로 시작해요. 편집국 사람들은 다 '제랄두 씨(seu Geraldo)'라고 부르는데, 그건 시간이 지나야 해요.
 
 **Helena** : 틀리면 어떡해요?
 
@@ -460,7 +460,7 @@
 
 **Helena** : 32년이요? 안 지치세요?
 
-**Cleusa** : 지치지. 그래서 올해 말에 은퇴해. 커피 한 잔 할래?
+**Cleusa** : 지치지. 그래서 슬슬 은퇴할 생각이야. 커피 한 잔 할래?
 
 **Helena** : 네, 고맙습니다. 세뇨라… 아니, 여기 라디오에서 시작하신 거예요?
 
@@ -514,7 +514,7 @@
 
 **Marco Antônio** : 사진? 미나스 최고의 진행자를 옆에 안 두고?
 
-**Yago** : 이분은 마르쿠 안토니우예요. 〈봉 지아 미나스〉를 진행하고, 자기소개는 알아서 하세요.
+**Yago** : 이분은 마르쿠 안토니우예요. 〈봉 지아 미나스〉도 진행하고, 자기 홍보도 알아서 진행해요.
 
 **Marco Antônio** : 정말 반가워. 그럼 말해 봐. 30초 안에 당신은 누구지?
 
@@ -540,7 +540,7 @@
 
 *(문이 반쯤 열려 있다. 엘레나가 가볍게 노크한다.)*
 
-**Helena** : 실례합니다. 제랄두 편집장님이신가요?
+**Helena** : 실례합니다. 제랄두 피멘텔 편집장님이신가요?
 
 **Geraldo** : 그래. 자네가 엘로이자겠군.
 

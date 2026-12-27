@@ -110,7 +110,7 @@
 
 **Dr. Otávio** : Essa é uma forma simplista de colocar a questão.
 
-**Helena** : Pode ser. Mas uma grávida de sete meses precisa de uma resposta simples.
+**Helena** : Pode ser. Mas quem está grávida precisa de uma resposta simples.
 
 **Dr. Otávio** : O que eu posso dizer é que nenhuma gestante ficará desassistida.
 
@@ -290,7 +290,7 @@
 
 **Helena** : Feito sabonete. Mas na terceira ele parou.
 
-**Cleusa** : A terceira é santa. Eu aprendi isso com um deputado que só falava de estradas.
+**Cleusa** : A terceira é a que vale. Eu aprendi isso com um deputado que só falava de estradas.
 
 **Helena** : Quando eu perguntei do texto, ele quis saber quem contou.
 
@@ -304,7 +304,7 @@
 
 **Cleusa** : Menina, você está aprendendo. Vai para casa descansar.
 
-**Helena** : Mudei ontem. Ainda não sei onde estão as minhas meias.
+**Helena** : Me mudei ontem. Ainda não sei onde estão as minhas meias.
 
 **Cleusa** : Meia a gente acha. Sono perdido, não.
 
@@ -434,7 +434,7 @@
 
 **Dr. Otávio** : 그건 문제를 지나치게 단순하게 제기하는 겁니다.
 
-**Helena** : 그럴 수도 있습니다. 하지만 임신 7개월인 분에게는 간단한 답이 필요합니다.
+**Helena** : 그럴 수도 있습니다. 하지만 임신 중인 분에게는 간단한 답이 필요합니다.
 
 **Dr. Otávio** : 말씀드릴 수 있는 건 어떤 임산부도 방치되지 않는다는 겁니다.
 
@@ -614,7 +614,7 @@
 
 **Helena** : 비누처럼요. 그런데 세 번째에 멈췄어요.
 
-**Cleusa** : 세 번째는 영험하지. 난 도로 얘기만 하던 어느 의원한테서 배웠어.
+**Cleusa** : 세 번째가 진짜야. 난 도로 얘기만 하던 어느 의원한테서 배웠어.
 
 **Helena** : 문서를 물었더니 누가 말했는지 알려고 했어요.
 

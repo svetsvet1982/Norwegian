@@ -52,7 +52,7 @@
 
 **Bia** : Não usa a data do seu aniversário, tá?
 
-**Helena** : Nem a data do primeiro parto de duzentos e quarenta.
+**Helena** : Nem duzentos e quarenta.
 
 **Bia** : Que horror, Helena. Larga o trabalho um pouco.
 
@@ -122,7 +122,7 @@
 
 **Helena** : Só o quebrado, por favor.
 
-**Sapateiro** : O outro está quase. Quer pagar duas vezes?
+**Sapateiro** : O outro está quase indo também. Quer pagar duas vezes?
 
 **Helena** : Tá bom, os dois. Mas em quinze minutos.
 
@@ -132,7 +132,7 @@
 
 **Sapateiro** : No rádio ninguém vê o sapato.
 
-**Helena** : Eu vou andar até o rádio, senhor.
+**Helena** : Mas eu vou a pé até a rádio, senhor.
 
 **Sapateiro** : Então senta aí e me conta o que vai perguntar a ela.
 
@@ -383,7 +383,7 @@
 
 **Bia** : 생일은 쓰지 마, 알았지?
 
-**Helena** : 240건 중 첫 분만 날짜도 안 쓸게.
+**Helena** : 240도 안 쓸게.
 
 **Bia** : 어휴, 엘레나. 일 좀 내려놔.
 
@@ -453,7 +453,7 @@
 
 **Helena** : 부러진 것만요.
 
-**Sapateiro** : 다른 쪽도 거의 다 됐는데. 두 번 낼 거예요?
+**Sapateiro** : 다른 쪽도 곧 나갈 판인데. 두 번 낼 거예요?
 
 **Helena** : 좋아요, 양쪽 다요. 대신 15분 안에.
 
@@ -463,7 +463,7 @@
 
 **Sapateiro** : 라디오에선 구두 안 보여요.
 
-**Helena** : 라디오까지는 걸어가야 해요, 아저씨.
+**Helena** : 라디오 방송국까지는 걸어가야 해요, 아저씨.
 
 **Sapateiro** : 그럼 거기 앉아서 그분한테 뭘 물을 건지 말해 봐요.
 
@@ -635,7 +635,7 @@
 
 **Geraldo** : 다음 주에 따져 묻세. 방송에서 한 약속은 책임이야.
 
-**Helena** : 편집장님, 그러니까 당신은… 죄송해요.
+**Helena** : 편집장님은, 그러니까 você는… 죄송해요.
 
 **Geraldo** : 문장 끝내게. 나도 안 끊겠네.
 
