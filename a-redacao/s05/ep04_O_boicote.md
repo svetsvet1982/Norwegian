@@ -78,7 +78,7 @@
 
 **Yago** : Mesmo achando que tá tudo certo?
 
-**Regina** : Principalmente. É quando a gente tem certeza que o erro passa sem pedir licença.
+**Regina** : Principalmente. É quando a gente tem certeza de que o erro passa sem pedir licença.
 
 ### 장면 3. 회사 측 방문 — 대표실, 낮 12시
 
@@ -324,7 +324,7 @@
 
 **Helena** : A senhora não precisa chorar para ser levada a sério.
 
-**Tomás** : Vinte e uma casas pela frente, Helena. E o café aqui é ótimo.
+**Tomás** : Vinte e duas casas pela frente, Helena. E o café aqui é ótimo.
 
 ---
 
@@ -607,7 +607,7 @@
 
 **Sônia** : 전부 중단. 타격이 커. 회사에서 두 번째로 큰 계약이었어.
 
-**Benedito** : 메리지아누에서도 연락이 왔어요. 뉴스룸이 지금 "꼭" 이 싸움을 해야 했느냐고 묻더군요.
+**Benedito** : Meridiano에서도 연락이 왔어요. 뉴스룸이 지금 "꼭" 이 싸움을 해야 했느냐고 묻더군요.
 
 **Geraldo** : 뭐라고 답하셨습니까?
 
@@ -659,4 +659,4 @@
 
 **Helena** : 진지하게 받아들여지려고 우실 필요는 없어요.
 
-**Tomás** : 남은 집이 스물한 곳이야, 엘레나. 그리고 여기 커피 끝내준다.
+**Tomás** : 남은 집이 스물두 곳이야, 엘레나. 그리고 여기 커피 끝내준다.

@@ -20,7 +20,7 @@
 
 **Helena** : Bom dia, dona Cida. Três orçamentos e um primo, deu certo.
 
-**Dona Cida** : Deu. E você não devia estar na rádio? Liguei às seis e ouvi o moço chorão dizer que não tinha programa.
+**Dona Cida** : Deu. E você não devia estar na rádio? Liguei o rádio às seis e ouvi o moço chorão dizer que não tinha programa.
 
 **Helena** : Ele não chorou. Só tremeu um pouco. Hoje a gente parou, por um dia.
 
@@ -44,7 +44,7 @@
 
 **Seu Arlindo** : E o aluguel, menina? Se a rádio parar de pagar, como é que fica?
 
-**Helena** : Fica pago até o dia cinco, seu Arlindo. O contrato a senhora Bia guarda na gaveta.
+**Helena** : O aluguel sai até o dia cinco, seu Arlindo. E o contrato a Bia guarda na gaveta.
 
 **Seu Arlindo** : Ah, essa do contrato eu já conheço.
 
@@ -58,7 +58,7 @@
 
 **Helena** : Sobre o Júlio?
 
-**Marta** : Sobre a correspondência. Se eu levar o Júlio, ele discute uma pessoa. Se eu levar a cobertura, ele discute o que a rádio perde.
+**Marta** : Sobre o posto. Se eu levar o Júlio, ele discute uma pessoa. Se eu levar a cobertura, ele discute o que a rádio perde.
 
 **Helena** : E como se escolhe o que vem primeiro num argumento desses?
 
@@ -72,7 +72,7 @@
 
 **Marta** : Qual vem primeiro para a feirante de Santa Rita?
 
-**Helena** : Tarifa. Se o imposto sobre a exportação cair, a fábrica de Vale Verde contrata. Se não, não.
+**Helena** : Tarifa. Se a tarifa lá fora cair, a fábrica de Vale Verde contrata. Se não, não.
 
 **Marta** : E o fundo climático?
 
@@ -190,7 +190,7 @@
 
 **Marta** : No corredor, sim. A coletiva dura vinte minutos e a agência já leva três perguntas prontas.
 
-**Helena** : E, se a resposta chegar só amanhã, o prazo da fábrica para aderir já venceu. Ele fecha na sexta.
+**Helena** : E, se a resposta demorar, a fábrica perde o prazo para aderir. Ele fecha na sexta.
 
 **Valadares** : Quem disse?
 
@@ -404,7 +404,7 @@
 
 **Marta** : 산타 히타 시장 상인에게는 어느 게 먼저일까?
 
-**Helena** : 관세요. 수출 관세가 내려가면 Vale Verde 공장이 채용해요. 아니면 안 하고요.
+**Helena** : 관세요. 상대국 관세가 내려가면 Vale Verde 공장이 채용해요. 아니면 안 하고요.
 
 **Marta** : 기후 기금은?
 
@@ -458,7 +458,7 @@
 
 **Regina** : 잘하셨어요. 거기 계세요. 민방위에 확인하고 바로 다시 전화드릴게요.
 
-**Tomás** : 민방위 말로는 저수지가 아니라 개천이래. 다리는 통제, 저지대에 경보.
+**Tomás** : 민방위 말로는 저수지가 아니라 개천이래요. 다리는 통제, 저지대에 경보.
 
 **Regina** : 지금 내보내. 30초, 형용사 없이.
 
@@ -522,7 +522,7 @@
 
 **Marta** : 복도에서는요. 기자회견은 20분이고 통신사는 질문 세 개를 미리 정해 옵니다.
 
-**Helena** : 그리고 답이 내일 도착하면 공장 신청 기한이 지나요. 금요일에 마감이에요.
+**Helena** : 그리고 답이 늦어지면 공장은 신청 기한을 놓쳐요. 마감이 금요일이에요.
 
 **Valadares** : 누가 그러던가요?
 
@@ -564,7 +564,7 @@
 
 **Valadares** : 줄리우 등록 유지. 그리고 하나 더. 이런 회의는 더 못 버티겠습니다. 조정자를 추천하세요.
 
-**Benedito** : 한 분 있습니다. 이아라 바스투스 박사. 우리 누구와도 일한 적 없는 분입니다.
+**Benedito** : 한 분 있습니다. 이아라 바스투스 박사. 우리 어느 쪽 소속도 아닙니다.
 
 **Valadares** : 이력서를 보내세요.
 
@@ -574,15 +574,15 @@
 
 ### 장면 8. 저녁의 확인 — 당직실, 밤 8시
 
-**Tomás** : Vale Verde는 물이 빠졌어. 다리는 30분 전에 풀렸고.
+**Tomás** : Vale Verde는 물이 빠졌어요. 다리는 30분 전에 풀렸고요.
 
 **Regina** : 누가 확인했어?
 
-**Tomás** : 민방위랑 지라 아주머니. 젖은 달력 사진을 보내셨더라.
+**Tomás** : 민방위랑 지라 아주머니요. 젖은 달력 사진을 보내셨더라고요.
 
 **Helena** : 달력은 무사해요?
 
-**Tomás** : 흠뻑 젖었는데 읽을 만해. 다시 전화해 준 데는 우리뿐이었대.
+**Tomás** : 흠뻑 젖었는데 읽을 만해요. 다시 전화해 준 데는 우리뿐이었대요.
 
 **Regina** : 그건 파업 보고서에 넣어. 당직이 장식이라고 아무도 생각 못 하게.
 

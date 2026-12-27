@@ -144,7 +144,7 @@
 
 **Dra. Iara** : Pode. Não levo para a outra sala sem autorização.
 
-**Helena** : A Sônia precisa de pelo menos doze meses, com avaliação. O Júlio, de um contrato até o meio do ano que vem.
+**Helena** : A Sônia precisa de pelo menos doze meses, com avaliação. O Júlio, de um contrato até o meio do ano.
 
 **Dra. Iara** : E se vocês tiverem que escolher entre os dois?
 
@@ -204,7 +204,7 @@
 
 **Valadares** : Estamos ouvindo.
 
-**Dra. Iara** : "Cláusula editorial com conselho de três; função de produção mantida com formação acumulada; correspondência com teste e avaliação; regra de aviso."
+**Dra. Iara** : "Cláusula editorial com conselho de três; função de produção mantida com formação acumulada; posto de correspondente com teste e avaliação; regra de aviso."
 
 **Regina** : "Mantida" por quanto tempo?
 
@@ -276,7 +276,7 @@
 
 **Geraldo** : Não precisaram. Em toda mesa, a conta fecha em algum lugar.
 
-**Helena** : Então a gente separa o que sabe do que teme. O senhor me ensinou.
+**Helena** : Então a gente separa o que sabe do que teme. Você me ensinou.
 
 **Geraldo** : Quem ensinou foi a Sônia. Eu só copiei no quadro.
 
@@ -284,7 +284,7 @@
 
 **Geraldo** : Não. Mas talvez eu vá embora depois de falar.
 
-**Helena** : A gente não vai deixar o senhor decidir sozinho.
+**Helena** : A gente não vai deixar você decidir sozinho.
 
 **Geraldo** : Deixem, sim. A decisão é minha. O que eu aceito é companhia enquanto penso.
 
@@ -302,7 +302,7 @@
 
 **Helena** : E o que o fez ficar?
 
-**Cleusa** : Eu disse que, se ele saísse, eu saía junto, e o salário dele não pagava os dois.
+**Cleusa** : Eu disse que, se ele saísse, eu saía junto, e aí o sacrifício dele não servia para nada.
 
 **Marco Antônio** : Se ele sair, eu vou junto.
 
@@ -349,7 +349,7 @@
 
 **Helena** : 무슨 말씀을요! 어제는 파업이었고 오늘 돌아왔어요. 드립 커피랑 버터 구운 빵 하나요.
 
-**Atendente** : 사모님은요?
+**Atendente** : 손님은요?
 
 **Dra. Iara** : 계피 뺀 카푸치노랑 저 옥수수 케이크 한 조각 주세요.
 
@@ -473,7 +473,7 @@
 
 **Dra. Iara** : 하세요. 허락 없이는 저쪽 방으로 안 가져갑니다.
 
-**Helena** : 소니아 선배는 평가를 포함해 최소 12개월이 필요하고, 줄리우 선배는 내년 중반까지의 계약이요.
+**Helena** : 소니아 선배는 평가를 포함해 최소 12개월이 필요하고, 줄리우 선배는 6월까지의 계약이요.
 
 **Dra. Iara** : 둘 중 하나를 골라야 한다면요?
 
@@ -589,7 +589,7 @@
 
 ### 장면 9. 편집장실 — 제랄두의 방, 오후 6시
 
-**Helena** : 편집장님, 받아들이실 거예요?
+**Helena** : 제랄두 씨, 받아들이실 거예요?
 
 **Geraldo** : 모르겠어. 오랜만에 처음으로 모르겠어.
 
@@ -631,7 +631,7 @@
 
 **Helena** : 뭐 때문에 남으셨어요?
 
-**Cleusa** : 당신이 나가면 나도 나간다고 했지. 그 사람 월급으로 둘을 먹일 순 없었거든.
+**Cleusa** : 당신이 나가면 나도 나간다고 했지. 그러면 그 양반의 희생은 아무 소용이 없어지거든.
 
 **Marco Antônio** : 그 사람이 나가면 나도 나가.
 

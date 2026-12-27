@@ -110,7 +110,7 @@
 
 **Helena** : "Seu Geraldo, obrigada por ter me feito refazer a primeira nota seis vezes."
 
-**Regina** : "De nada. Ainda estava ruim na sexta." Viu? Ele desvia. Aí você não desvia junto.
+**Regina** : "De nada. Ainda estava ruim na sexta vez." Viu? Ele desvia. Aí você não desvia junto.
 
 **Helena** : "Estava ruim, sim. E você ficou até as dez para eu entender por quê."
 
@@ -174,7 +174,7 @@
 
 *((Geraldo demora a responder.))*
 
-**Geraldo** : Ensinei mal a me despedir, seu Aristides. O resto, acho que eles sabem.
+**Geraldo** : Só não ensinei direito a se despedir, seu Aristides. O resto, acho que eles sabem.
 
 **Seu Aristides** : Então termine o serviço. Passar bem.
 
@@ -270,7 +270,7 @@
 
 **Geraldo** : A redação tá quase pronta.
 
-**Helena** : "Quase" é outra carta. Essa diz que alguém precisa de um ano ao lado da Regina.
+**Helena** : "Quase" é outra carta. Uma que diz que alguém precisa de um ano ao lado da Regina.
 
 **Geraldo** : Um ano. A Regina não quer ser editora-chefe.
 
@@ -470,7 +470,7 @@
 
 **Regina** : 엘레나, 연습해 볼래? 내가 그 사람인 척할게.
 
-**Helena** : "제랄두 편집장님, 제 첫 단신을 여섯 번 다시 쓰게 해 주셔서 감사합니다."
+**Helena** : "제랄두 씨, 제 첫 단신을 여섯 번 다시 쓰게 해 주셔서 감사합니다."
 
 **Regina** : "천만에. 여섯 번째도 별로였어." 봤지? 그 사람은 슬쩍 피해. 그때 같이 피하면 안 돼.
 
@@ -484,7 +484,7 @@
 
 **Geraldo** : 나 아직 안 갔어, 마르쿠.
 
-**Marco Antônio** : 그럼 미리 들어. 20년 동안 당신은 유리 너머에서 소니아 인이어로 "좀 줄여"라고 했지.
+**Marco Antônio** : 그럼 미리 들어. 20년 동안 유리 너머에서 소니아 인이어로 "좀 줄여"라고 했지.
 
 **Geraldo** : 그리고 20년 동안 자네는 더 했고.
 
@@ -502,7 +502,7 @@
 
 **Geraldo** : 유리하게 쓸게. 위원회에 있든 밖에 있든.
 
-**Marco Antônio** : 밖도 안 돼, 안도 안 돼. 당신 방에 있어. 당신이 제대로 까다로울 줄 아는 곳.
+**Marco Antônio** : 밖도 안 돼, 안도 안 돼. 편집장 방에 있어. 거기가 제대로 까다롭게 구는 곳이니까.
 
 **Geraldo** : 그게 논거인가?
 
@@ -514,7 +514,7 @@
 
 **Tomás** : 이상한 전화야. 여든 되신 어르신이 "기자들 대장"이랑 통화하고 싶대.
 
-**Sônia** : 편집장님께 돌려. 방송에 내지 말고.
+**Sônia** : 제랄두한테 돌려. 방송에 내지 말고.
 
 **Seu Aristides** : 여보세요? 대장이오? 당신이 떠난다는 말을 들었소.
 
@@ -704,7 +704,7 @@
 
 **Geraldo** : 빨개지지. 그런데도 말하잖아, 그게 중요한 거야.
 
-**Helena** : 남아 주셔서 고마워요, 제랄두 편집장님. 이유와 함께 한 번 말했어요.
+**Helena** : 남아 주셔서 고마워요, 제랄두 씨. 이유와 함께 한 번 말했어요.
 
 **Geraldo** : 무슨 이유?
 

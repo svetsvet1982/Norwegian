@@ -86,7 +86,7 @@
 
 **Valadares** : De acordo.
 
-**Dra. Iara** : Correspondência em Brasília.
+**Dra. Iara** : Posto de correspondente em Brasília.
 
 **Valadares** : Mantida até junho, com metade do custo dividida com a agência do grupo.
 
@@ -110,7 +110,7 @@
 
 ### 장면 4. 잃은 것 — 조정 회의실, 낮 12시 30분
 
-**Regina** : Falta o que a gente abre mão. Vamos dizer em voz alta.
+**Regina** : Falta falar do que a gente vai abrir mão. Vamos dizer em voz alta.
 
 **Benedito** : Sem reposição salarial neste ano.
 
@@ -134,7 +134,7 @@
 
 **Yago** : E o que eu digo?
 
-**Sônia** : O fato, o que muda para eles e o que ainda não se sabe. Nessa ordem.
+**Helena** : O fato, o que muda para eles e o que ainda não se sabe. Nessa ordem.
 
 **Cleusa** : Essa menina aprendeu comigo e agora tá ensinando o menino. A coisa se espalha.
 
@@ -158,7 +158,7 @@
 
 **Cleusa** : Voto a favor, com um aviso: assinar não é o fim, é o começo da fiscalização.
 
-**Regina** : Favor, e quero um relatório a cada três meses sobre o que foi cumprido.
+**Regina** : A favor, e quero um relatório a cada três meses sobre o que foi cumprido.
 
 **Wagner** : Incluído como encaminhamento. Agora os braços.
 
@@ -172,7 +172,7 @@
 
 **Dra. Iara** : Em todas as páginas, com rubrica. A última é a assinatura completa.
 
-**Benedito** : Geraldo, a sua testemunha é importante.
+**Benedito** : Geraldo, a sua assinatura como testemunha é importante.
 
 **Geraldo** : Só assino se puder ler de novo.
 
@@ -184,11 +184,11 @@
 
 **Valadares** : Posso perguntar uma coisa fora da ata? O senhor ia mesmo embora?
 
-**Geraldo** : Cheguei a contratar as caixas.
+**Geraldo** : Cheguei a receber as caixas.
 
 **Valadares** : E o que o fez ficar?
 
-**Geraldo** : Uma repórter que aparece com pizza e uma adjunta que cobra condições.
+**Geraldo** : Uma repórter que aparece com pizza e uma adjunta que impõe condições.
 
 **Valadares** : Não posso orçar isso.
 
@@ -248,11 +248,11 @@
 
 **Tomás** : Qual foi a reclamação?
 
-**Dona Neide** : Que "pãozinho" não rima com "vizinho".
+**Dona Neide** : Que rimar "pãozinho" com "vizinho" é preguiça.
 
-**Tomás** : Ela tem direito de resposta. Depois eu respondo cantando.
+**Tomás** : Ele tem direito de resposta. Depois eu respondo cantando.
 
-**Sônia** : Se for cantando, a gente vai à greve de novo.
+**Sônia** : Se for cantando, a gente entra em greve de novo.
 
 **Marco Antônio** : Eu toco o violão.
 
@@ -270,7 +270,7 @@
 
 **Lia** : Manda. Promessa boa eu já ouvi muitas; página, nunca.
 
-**Benedito** : Lia, eu devo um pedido de desculpa. Errei no planejamento, e quem pagou foi você.
+**Benedito** : Lia, eu te devo um pedido de desculpa. Errei no planejamento, e quem pagou foi você.
 
 **Lia** : Aceito a desculpa. O emprego eu queria mais.
 
@@ -298,11 +298,11 @@
 
 **Regina** : A adjunta concorda, com uma correção: não é "não venceu". É "ainda está em andamento".
 
-**Geraldo** : Essa é a minha correção da semana. Sobrou meia.
+**Geraldo** : Se eu rebater, gasto a minha correção da semana. Só sobra meia.
 
 **Regina** : A meia é por e-mail.
 
-**Helena** : E o que a gente brinda, então?
+**Helena** : E a gente brinda a quê, então?
 
 **Geraldo** : A quem parou, a quem ficou no plantão, a quem votou contra e a quem não está aqui.
 
@@ -350,7 +350,7 @@
 
 **Helena** : 선배, 잠은 주무셨어요?
 
-**Regina** : 세 시간에 버스에서 졸기. 메리지아누가 자정에 역제안을 보냈어.
+**Regina** : 세 시간, 그리고 버스에서 졸기. Meridiano가 자정에 역제안을 보냈어.
 
 **Tomás** : 와, 엑셀파는 새벽에 일하네. 이번 지분은 얼마예요?
 
@@ -466,7 +466,7 @@
 
 **Yago** : 뭐라고 해요?
 
-**Sônia** : 사실, 그들에게 달라지는 것, 아직 모르는 것. 그 순서로.
+**Helena** : 사실, 그들에게 달라지는 것, 아직 모르는 것. 그 순서로.
 
 **Cleusa** : 저 애가 나한테 배우더니 이젠 이 녀석을 가르치네. 번지는구먼.
 
@@ -516,7 +516,7 @@
 
 **Valadares** : 회의록 밖에서 하나 물어도 됩니까? 정말 떠나려고 했습니까?
 
-**Geraldo** : 상자까지 맞췄었소.
+**Geraldo** : 상자까지 받아 놨었죠.
 
 **Valadares** : 뭐가 붙잡았습니까?
 
@@ -534,7 +534,7 @@
 
 **Marco Antônio** : 안녕하십니까. 오늘은 칸데에이루 자신에 관한 뉴스라서 두 배로 조심하겠습니다.
 
-**Helena** : 방송국은 그루푸 메리지아누와 합의에 서명했고, 메리지아누는 40퍼센트 지분을 갖게 됩니다. 대표는 계속 베네지투 한젤입니다.
+**Helena** : 방송국은 Grupo Meridiano와 합의에 서명했고, Meridiano는 40퍼센트 지분을 갖게 됩니다. 대표는 계속 베네지투 한젤입니다.
 
 **Marco Antônio** : 청취자에게 달라지는 것은요?
 
@@ -548,7 +548,7 @@
 
 **Helena** : 독립 감사로 검증됩니다. 현재까지 위법의 증거는 없으며, 그 반대를 주장하지 않겠습니다.
 
-**Marco Antônio** : 타이어집 제 아저씨 연결됐습니다. 말씀하세요.
+**Marco Antônio** : 타이어집 제(Zé) 아저씨 연결됐습니다. 말씀하세요.
 
 **Seu Zé** : 내일 방송하는지만 알려 줘.
 
@@ -580,7 +580,7 @@
 
 **Tomás** : 무슨 흉이요?
 
-**Dona Neide** : "pãozinho"랑 "vizinho"는 운이 안 맞는대.
+**Dona Neide** : "pãozinho"에 "vizinho"로 운을 맞춘 건 성의가 없대.
 
 **Tomás** : 그분께 반론권을 드려야죠. 나중에 노래로 답할게요.
 
@@ -600,7 +600,7 @@
 
 **Helena** : 계약서에 12개월 기한으로 있어요. 그 쪽을 보내 드릴게요.
 
-**Lia** : 보내 주세요. 근사한 약속은 많이 들었어도 계약서 쪽은 처음이네.
+**Lia** : 보내 주세요. 근사한 약속은 많이 들었어도 계약서 쪽을 받는 건 처음이에요.
 
 **Benedito** : 리아, 사과해야겠네. 내가 계획을 잘못 세웠고, 값을 치른 건 자네야.
 
@@ -630,7 +630,7 @@
 
 **Regina** : 부편집장 동의. 정정 하나. "이기지 않았다"가 아니라 "아직 진행 중"이야.
 
-**Geraldo** : 그게 내 이번 주 교정분이군. 반 번 남았네.
+**Geraldo** : 반박하면 이번 주 내 교정권을 쓰는 거지. 그럼 반 번밖에 안 남고.
 
 **Regina** : 반은 메일로.
 

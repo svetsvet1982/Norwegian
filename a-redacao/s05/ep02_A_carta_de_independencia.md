@@ -70,7 +70,7 @@
 
 **Regina** : Enfeite bonito, mas enfeite. Desce no próximo ponto, senão a gente vai parar na rodoviária.
 
-**Helena** : Então deixa eu aproveitar o último ponto. Eu levo alguma coisa escrita?
+**Helena** : Então deixa eu aproveitar esse restinho de caminho. Eu levo alguma coisa escrita?
 
 **Regina** : Leva uma frase só, e que caiba num guardanapo. Se não couber, você ainda não sabe o que quer.
 
@@ -130,7 +130,7 @@
 
 **Helena** : Então a gente precisa separar o que é inegociável do que é desejável.
 
-**Regina** : Isso. Vamos pôr no quadro: quais das cinco a gente não abre mão?
+**Regina** : Isso. Vamos pôr no quadro: de quais das cinco a gente não abre mão?
 
 **Sônia** : A decisão do editor-chefe e o veto a qualquer revisão prévia. Essas são a espinha dorsal.
 
@@ -294,7 +294,7 @@
 
 **Helena** : Topa, desde que o reajuste extra só comece depois do conserto pronto.
 
-**Bia** : Você anda insuportável com esses “desde que”. Ontem pediu para lavar a louça desde que eu cozinhasse.
+**Bia** : Você anda insuportável com esses “desde que”. Ontem só topou lavar a louça desde que eu cozinhasse.
 
 **Helena** : E funcionou. Você cozinhou.
 
@@ -395,7 +395,7 @@
 
 **Regina** : 예쁜 장식이지만 장식이야. 다음 정류장에서 내려. 안 그러면 버스터미널까지 가.
 
-**Helena** : 그럼 남은 한 정거장 써먹을게요. 뭔가 적어 갈까요?
+**Helena** : 그럼 남은 길 써먹을게요. 뭔가 적어 갈까요?
 
 **Regina** : 냅킨에 들어갈 한 문장만 가져와. 안 들어가면 아직 뭘 원하는지 모르는 거야.
 
@@ -511,7 +511,7 @@
 
 **Benedito** : 가치 논리는 좋군요. 아무도 진지하게 안 듣는 방송국을 사고 싶은 그룹은 없으니까.
 
-**Geraldo** : 그럼 문안을 메리지아누에 가져가시겠습니까?
+**Geraldo** : 그럼 문안을 Meridiano에 가져가시겠습니까?
 
 **Benedito** : 가져가지요. 하지만 그대로 돌아온다고는 약속 못 합니다. 위원회에 손대려 할 겁니다.
 
@@ -533,7 +533,7 @@
 
 **Geraldo** : 그 질문은 함정입니다, 대표님. 출구가 두 개만은 아니라는 걸 아시잖습니까.
 
-**Benedito** : 뭐가 있지요? 4월 청구서를 낼 수 있는 방법을 하나만 대 보시게.
+**Benedito** : 뭐가 있지요? 4월 청구서를 낼 수 있는 방법을 하나만 대 보세요.
 
 **Helena** : 경영권 없는 더 작은 지분에 청취자 후원을 더하는 거요. 계산이 맞을지는 모르지만, 아직 아무도 계산해 보지 않았어요.
 
@@ -565,7 +565,7 @@
 
 **Sônia** : 2년 전부터 4분이야, 마르쿠. 그래서 네가 늘 시간을 넘기는 거고.
 
-**Yago** : 편집장님, 그룹이 위원회를 빼면 우리는 어떻게 해요?
+**Yago** : 제랄두 씨, 그룹이 위원회를 빼면 우리는 어떻게 해요?
 
 **Geraldo** : 우선 왜냐고 물어. 때로는 문제가 생각이 아니라 문장 표현에 있거든.
 
@@ -581,7 +581,7 @@
 
 **Regina** : 대표님이 장부를 두 사람에게 열어 주셨어. 너랑 나. 이 방에서 사진으로 나가는 건 아무것도 없어.
 
-**Helena** : 편집장님께도요?
+**Helena** : 제랄두 씨께도요?
 
 **Regina** : 결론만 전해. 동료 월급은 호기심거리가 아니라 비밀 정보야.
 

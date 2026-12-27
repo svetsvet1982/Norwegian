@@ -38,7 +38,7 @@
 
 **Caio** : A cadeira era para doar. Tá bem, leva. Mas ela range.
 
-**Helena** : Range por cento e vinte e cinco no total?
+**Helena** : E rangendo, continua cento e vinte e cinco no total?
 
 **Caio** : Fechado. A senhora negocia para quem, para um banco?
 
@@ -126,7 +126,7 @@
 
 **Valadares** : A redação do texto é larga. “Condicionar publicidade”, por exemplo. Se eu deixar de anunciar, violei?
 
-**Helena** : Se deixar de anunciar, não. Se disser que volta quando sair a reportagem tal, sim.
+**Helena** : Se deixar de anunciar, não. Se disser que só volta se tal reportagem sair do ar, sim.
 
 **Valadares** : Então escrevam assim, com o exemplo.
 
@@ -184,7 +184,7 @@
 
 **Valadares** : Haverá um sistema de apoio remoto.
 
-**Tomás** : E os erros do ano que vem, o sistema remoto vai saber quais são?
+**Helena** : E os erros do ano que vem, o sistema remoto vai saber quais são?
 
 **Valadares** : Ninguém sabe.
 
@@ -413,7 +413,7 @@
 
 ### 장면 3. 협상 시작 — 협상 회의실, 오후 2시
 
-**Valadares** : 안녕하십니까. 그루푸 메리지아누 이사 에두아르두 발라다리스입니다. 다들 동의하신다면 한 시간 반입니다.
+**Valadares** : 안녕하십니까. Grupo Meridiano 이사 에두아르두 발라다리스입니다. 다들 동의하신다면 한 시간 반입니다.
 
 **Regina** : 동의합니다. 오늘 못 끝낸 것은 날짜를 정해 둔다면요.
 
@@ -515,7 +515,7 @@
 
 **Valadares** : 원격 지원 체계를 둘 겁니다.
 
-**Tomás** : 내년에 생길 실수가 뭔지 그 원격 체계가 압니까?
+**Helena** : 내년에 생길 실수가 뭔지 그 원격 체계가 압니까?
 
 **Valadares** : 그건 아무도 모르죠.
 
@@ -595,7 +595,7 @@
 
 *((화면이 멈춘다.))*
 
-**Tomás** : 3, 2, 1, 끊겼다. 통신사보다 예고를 잘하네.
+**Tomás** : 3, 2, 1, 끊겼다. 인터넷 업체보다 예고를 잘하네.
 
 **Helena** : 헤지나 선배, 총회에 뭘 가져가요?
 

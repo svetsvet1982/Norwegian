@@ -54,7 +54,7 @@
 
 **Yago** : Aceitaram? Então acabou!
 
-**Regina** : Não acabou. A função da Sônia termina em seis meses, sem avaliação. E a correspondência em Brasília fecha no dia trinta.
+**Regina** : Não acabou. A função da Sônia termina em seis meses, sem avaliação. E o posto de correspondente em Brasília acaba no dia trinta.
 
 **Tomás** : Dia trinta deste mês? O Júlio foi avisado?
 
@@ -70,7 +70,7 @@
 
 **Tomás** : Então é greve. Sem conversa.
 
-**Geraldo** : É assembleia, Tomás. Foi o combinado. Quem decide não somos nós cinco no corredor.
+**Geraldo** : É assembleia, Tomás. Foi o combinado. Não somos nós, no corredor, que decidimos.
 
 **Cleusa** : E cada um vai ter que olhar para a própria conta antes de levantar o braço, sô.
 
@@ -260,7 +260,7 @@
 
 **Helena** : Por causa de você e de como fizeram isso. Quer seu nome na nota?
 
-**Júlio** : Não. Põe “a correspondência em Brasília”. Se der errado, não quero ser o rosto.
+**Júlio** : Não. Põe “o posto em Brasília”. Se der errado, não quero ser o rosto.
 
 **Helena** : Combinado. E como você está?
 
@@ -350,7 +350,7 @@
 
 ### 장면 1. 병원 진료 — 동네 병원, 월요일 오전 7시 30분
 
-**Recepcionista** : 엘레나 두아르치 님? 파울라 선생님 진료, 2번 진료실입니다.
+**Recepcionista** : 엘레나 두아르테 님? 파울라 선생님 진료, 2번 진료실입니다.
 
 **Dra. Paula** : 안녕하세요. 어디가 불편하세요?
 
@@ -404,7 +404,7 @@
 
 **Tomás** : 그럼 파업이야. 더 말할 것 없어.
 
-**Geraldo** : 총회야, 토마스. 그게 약속이었지. 복도의 우리 다섯이 정하는 게 아니야.
+**Geraldo** : 총회야, 토마스. 그게 약속이었지. 복도에 모인 우리가 정하는 게 아니야.
 
 **Cleusa** : 그리고 각자 손 들기 전에 제 통장부터 들여다봐야 해. (sô: '이 사람들아')
 
@@ -414,7 +414,7 @@
 
 **Helena** : 아무도 안 그래요. 왜요?
 
-**Marco Antônio** : 20년 동안 타이어집 제 아저씨가 내 목소리로 아침을 열었어. 내가 하루 사라지면 방송국이 망한 줄 알 거야.
+**Marco Antônio** : 20년 동안 타이어집 제(Zé) 아저씨가 내 목소리로 아침을 열었어. 내가 하루 사라지면 방송국이 망한 줄 알 거야.
 
 **Helena** : 그 걱정은 진지하고, 선배의 힘이에요. 한 부분은 반박해도 될까요?
 
@@ -486,11 +486,11 @@
 
 **Regina** : 그룹이 파업이 무책임하다고 말해 달라고 하면?
 
-**Sílvia** : 거절해. 내 일은 민원을 듣는 거지 의견을 만들어 내는 게 아니니까.
+**Sílvia** : 거절할 거예요. 내 일은 민원을 듣는 거지 의견을 만들어 내는 게 아니니까.
 
 **Tomás** : 좋아요, "선배까지"는 취소. 대신 커피 빚진 거예요.
 
-**Sílvia** : 빚지죠. 그쪽은 긴급 당직 시그널을 녹음해 주고.
+**Sílvia** : 빚지죠. 토마스 씨는 긴급 당직 시그널을 녹음해 줘요.
 
 **Tomás** : 벌써 녹음했어요. 소박한 종소리, 드라마 없이.
 
@@ -516,7 +516,7 @@
 
 **Marco Antônio** : 난 안 멈춘다고 했었어. 반은 바꿨어. 진행은 안 하고, 허락한다면 첫머리 공지문만 읽을게.
 
-**Tomás** : 반쪽 파업? 그런 게 있어?
+**Tomás** : 반쪽 파업? 그런 것도 있어요?
 
 **Wagner** : 마이크를 방송이 안 나간다고 알리는 데만 쓴다면 총회가 허용할 수 있습니다.
 

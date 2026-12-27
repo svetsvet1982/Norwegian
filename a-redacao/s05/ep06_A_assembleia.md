@@ -44,7 +44,7 @@
 
 **Helena** : É treino. Amanhã a rádio faz assembleia.
 
-**Dona Cida** : Pois leve o elevador na conta, menina. Quem não anda de escada vota com mais pressa.
+**Dona Cida** : Pois leve o elevador na conta, menina. Quem não aguenta subir escada vota com mais pressa.
 
 ### 장면 2. 총회 전야의 소식 — 뉴스룸, 다음 날 오전 9시
 
@@ -72,7 +72,7 @@
 
 **Cleusa** : Então a gente vota primeiro o direito de sair da sala.
 
-**Yago** : A primeira vez que eu vou numa assembleia. Tem regra?
+**Yago** : É a primeira vez que eu vou a uma assembleia. Tem regra?
 
 **Regina** : Tem: inscrição, tempo igual, ninguém interrompe, e quem discorda não é inimigo. A última é a que mais se perde.
 
@@ -282,7 +282,7 @@
 
 **Sônia** : Indico a Regina, o Tomás e a Helena.
 
-**Helena** : Eu? Eu sou a mais nova da casa.
+**Helena** : Eu? Eu sou das mais novas da casa.
 
 **Sônia** : É a única que resumiu o que os outros disseram sem apanhar de ninguém.
 
@@ -314,7 +314,7 @@
 
 **Bia** : Sobe no carro. Você vai precisar dormir antes de negociar.
 
-**Helena** : Vou. Mas antes me empresta o papel do seu orçamento de elevador. Quero ver como o primo apresentou.
+**Helena** : Vou. Mas antes me empresta o orçamento do primo do seu Arlindo. Quero ver como ele apresentou.
 
 ---
 
@@ -421,7 +421,7 @@
 
 **Wagner** : 좋습니다. 마르쿠 씨는 이의 없이 끝에서 두 번째로.
 
-**Marco Antônio** : 항의하면서 항의를 접수합니다.
+**Marco Antônio** : 항의하지 말라는 것에 항의합니다.
 
 **Wagner** : 안건은 하나입니다. 그룹 제안에 어떻게 답할 것인가. 세 갈래 길이 올라와 있습니다.
 
@@ -529,13 +529,13 @@
 
 **Wagner** : 끼어들기 안 됩니다, 토마스 씨.
 
-**Benedito** : 두세요, 정당한 질문입니다. 이달부터 제 인출금을 절반으로 줄입니다. 서류도 보여 드릴 수 있어요.
+**Benedito** : 두세요, 정당한 질문입니다. 이달부터 제가 가져가는 보수를 절반으로 줄입니다. 서류도 보여 드릴 수 있어요.
 
 **Tomás** : 와… 비웃는 얼굴은 거두겠습니다.
 
 **Benedito** : 편집권 조항과 직무에 대한 기한도 그룹에 가져가겠습니다. 받아들일지는 보장 못 합니다.
 
-**Sônia** : 여기로 다시 오지 않고는 아무것도 서명하지 않겠다고 약속해요?
+**Sônia** : 여기로 다시 오지 않고는 아무것도 서명하지 않겠다고 약속하시겠어요?
 
 **Benedito** : 사람에 관한 부분은 이 총회의 의견을 듣지 않고는 서명하지 않겠다고 약속합니다.
 
@@ -609,7 +609,7 @@
 
 **Sônia** : 헤지나, 토마스, 엘레나를 추천합니다.
 
-**Helena** : 저요? 제가 제일 신참인데요.
+**Helena** : 저요? 저는 신참 축에 드는데요.
 
 **Sônia** : 아무한테도 얻어맞지 않고 남의 말을 요약한 사람은 너뿐이야.
 
@@ -641,4 +641,4 @@
 
 **Bia** : 차에 타. 협상하기 전에 잠부터 자야겠다.
 
-**Helena** : 갈게. 그 전에 승강기 견적서 좀 빌려줘. 사촌분이 어떻게 내밀었는지 보고 싶어.
+**Helena** : 갈게. 그 전에 아를린두 아저씨 사촌이 낸 견적서 좀 빌려줘. 어떻게 내밀었는지 보고 싶어.

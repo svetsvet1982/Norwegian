@@ -64,7 +64,7 @@
 
 **Tomás** : Viu? Se a Cleusa farejou, pode preparar o currículo.
 
-**Cleusa** : Eu me aposento no ano que vem, menino. Quem precisa de currículo é você.
+**Cleusa** : Eu me aposento em julho, menino. Quem precisa de currículo é você.
 
 **Marco Antônio** : Bom dia, plebe! Alguém pode me explicar por que estragaram o meu intervalo com uma reunião?
 
@@ -108,7 +108,7 @@
 
 ### 장면 4. 질문과 반응 — 대회의실, 잠시 후
 
-**Cleusa** : Na minha experiência, quando falam em sinergia, alguém junta a própria cadeira e vai embora.
+**Cleusa** : Na minha experiência, quando falam em sinergia, alguém acaba juntando as próprias coisas e indo embora.
 
 **Benedito** : Entendo a desconfiança, Cleusa. Mas a alternativa, sinceramente, pode ser fechar as portas.
 
@@ -162,7 +162,7 @@
 
 **Helena** : E evitar o “eu já sabia”, né?
 
-**Cleusa** : Evite como o diabo foge da cruz. Quem diz “eu já sabia” encerra a conversa e ainda irrita.
+**Cleusa** : Fuja disso como o diabo foge da cruz. Quem diz “eu já sabia” encerra a conversa e ainda irrita.
 
 **Helena** : Vou anotar. Vai me servir hoje à noite, quando eu ligar para casa.
 
@@ -384,7 +384,7 @@
 
 **Tomás** : 봐요. 크레우자 선배가 냄새 맡았으면 이력서 준비해야 해요.
 
-**Cleusa** : 난 내년에 은퇴야, 이 친구야. 이력서는 네가 필요하지.
+**Cleusa** : 난 7월이면 은퇴야, 이 친구야. 이력서는 네가 필요하지.
 
 **Marco Antônio** : 좋은 아침, 백성들! 누가 내 휴식 시간을 회의로 망쳤는지 설명 좀 해 줄래?
 
@@ -392,11 +392,11 @@
 
 **Marco Antônio** : 아주 심각한 신호지. 20년 동안 이 회사 일은 내가 제일 먼저 알았는데.
 
-**Sônia** : 제일 먼저 알고 제일 늦게까지 비밀을 못 지키지. 자, 다들 회의실로.
+**Sônia** : 제일 먼저 알기는 하는데, 비밀 지키는 건 꼴찌지. 자, 다들 회의실로.
 
 ### 장면 3. 발표 — 대회의실, 오전 9시
 
-**Benedito** : 다들 와 줘서 고맙습니다. 돌려 말하지 않겠습니다. 라디우 칸데에이루가 그루푸 메리지아누로부터 인수 제안을 받았습니다.
+**Benedito** : 다들 와 줘서 고맙습니다. 돌려 말하지 않겠습니다. 라디우 칸데에이루가 Grupo Meridiano로부터 인수 제안을 받았습니다.
 
 *((정적. 토마스가 씹던 것을 멈춘다.))*
 
@@ -422,13 +422,13 @@
 
 **Benedito** : 자금 투입이 없으면 3월까지는 월급을 드릴 수 있습니다. 그 뒤로는 아무것도 약속할 수 없습니다.
 
-**Sônia** : 메리지아누 쪽은 편성과 직원들을 어떻게 하겠다고 말했나요?
+**Sônia** : Meridiano 쪽은 편성과 직원들을 어떻게 하겠다고 말했나요?
 
 **Benedito** : 시너지와 효율을 얘기했습니다. 세부 사항은 앞으로 협상할 겁니다.
 
 ### 장면 4. 질문과 반응 — 대회의실, 잠시 후
 
-**Cleusa** : 내 경험으론, 시너지 얘기가 나오면 누군가는 자기 의자 챙겨서 나가게 돼.
+**Cleusa** : 내 경험으론, 시너지 얘기가 나오면 누군가는 자기 짐 챙겨서 나가게 돼.
 
 **Benedito** : 의심하시는 건 이해합니다, 크레우자 선배. 하지만 솔직히 다른 선택지는 문을 닫는 것일 수도 있어요.
 
@@ -488,7 +488,7 @@
 
 ### 장면 6. 야구가 물고 온 소문 — 팩트체크 데스크, 오전 11시
 
-**Yago** : 헤지나 선배, 하던 거 멈춰 봐요. 메리지아누의 돈이 망한 Banco Pedra Lavrada에서 나왔다는 계정이 있어요.
+**Yago** : 헤지나 선배, 하던 거 멈춰 봐요. Meridiano의 돈이 망한 Banco Pedra Lavrada에서 나왔다는 계정이 있어요.
 
 **Regina** : 우선, 그 계정은 제안 얘기를 어떻게 알았지? 회의실에서 나온 지 두 시간도 안 됐는데.
 
@@ -526,13 +526,13 @@
 
 **Regina** : 바로 그거야. 선의가 있다고 방법론이 필요 없어지는 건 아니야. 공개된 것과 뜬소문을 나누자.
 
-**Helena** : 공개된 것: 그룹의 정관, 등록된 사원, 그리고 은행 청산 절차요.
+**Helena** : 공개된 것: 그룹의 정관, 등록된 출자자, 그리고 은행 청산 절차요.
 
 **Regina** : 소문인 것: 투자금의 출처, 개인적인 연결 고리, 그리고 글 올린 사람의 의도.
 
-**Helena** : 공통 사원이 한 명 나오면, 연결 고리가 있다고 말해도 될까요?
+**Helena** : 공통 출자자가 한 명 나오면, 연결 고리가 있다고 말해도 될까요?
 
-**Regina** : 공통 사원이 있다고는 말할 수 있어. 자금상의 연결은 다른 얘기고 다른 문서가 필요해.
+**Regina** : 공통 출자자가 있다고는 말할 수 있어. 자금상의 연결은 다른 얘기고 다른 문서가 필요해.
 
 **Helena** : 알겠어요. 문장 하나하나는 서류가 가는 데까지만 가는 거네요.
 
@@ -548,23 +548,23 @@
 
 **Dona Lúcia** : 딸! 월요일 한낮에 전화를 다 하고? 무슨 일 있어?
 
-**Helena** : 일이 있긴 한데 다친 사람은 없어요, 엄마. 방송국을 사겠다는 데가 있어요.
+**Helena** : 일이 있긴 한데 다친 사람은 없어, 엄마. 방송국을 사겠다는 데가 있어.
 
 **Dona Lúcia** : 어머나! 그럼 너는 어떻게 되는 거야?
 
-**Helena** : 당분간은 그대로예요. 월급은 3월까지 보장되고, 나머지는 앞으로 협상해요.
+**Helena** : 당분간은 그대로야. 월급은 3월까지 보장되고, 나머지는 앞으로 협상해.
 
-**Seu Jorge** : 나 좀 바꿔 봐, 루시아. 엘레나, 대도시 라디오는 밑 빠진 배라고 내가 말했지.
+**Seu Jorge** : 나 좀 바꿔 봐, 루시아. 엘레나, 대도시 라디오는 침몰하는 배라고 내가 말했지.
 
-**Helena** : 아빠, "그럴 줄 알았다"는 지금 별로 도움이 안 돼요.
+**Helena** : 아빠, "그럴 줄 알았다"는 지금 별로 도움이 안 돼.
 
 **Seu Jorge** : 알았다, 알았어. 저런, 딸, 얼마나 조마조마할지 알겠다. 뭘 할 수 있는데?
 
-**Helena** : 이제 됐네요. 지켜보고, 묻고, 놀란 김에 아무것도 결정하지 않는 거요.
+**Helena** : 이제 됐네. 지켜보고, 묻고, 놀란 김에 아무것도 결정하지 않는 거.
 
 **Dona Lúcia** : 그리고 빵집에서 Tribuna 사람들이 네 안부 묻더라. 문은 계속 열려 있대.
 
-**Helena** : 안부 전해 주세요. 그래도 저는 이 일을 끝까지 보고 싶어요.
+**Helena** : 안부 전해 줘. 그래도 나는 이 일을 끝까지 보고 싶어.
 
 **Seu Jorge** : 고집은 제 엄마를 쏙 뺐어. 그럼 밥이라도 제대로 챙겨 먹어라.
 
@@ -602,7 +602,7 @@
 
 ### 장면 10. 저녁의 편집장실 — 제랄두의 방, 오후 7시
 
-**Helena** : 제랄두 편집장님, 들어가도 돼요? 하루 종일 점심 거른 사람 얼굴이셨어요.
+**Helena** : 제랄두 씨, 들어가도 돼요? 하루 종일 점심 거른 사람 얼굴이셨어요.
 
 **Geraldo** : 들어와. 진짜 안 먹었어. 그 외교용 팡지케이주 남은 거 있나?
 

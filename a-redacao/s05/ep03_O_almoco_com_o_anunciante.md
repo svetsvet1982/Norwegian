@@ -192,7 +192,7 @@
 
 **Marco Antônio** : Na minha época, a gente chamava isso de bom relacionamento.
 
-**Cleusa** : Na sua época e na minha, muita coisa boa de relacionamento nunca foi ao ar, uai.
+**Cleusa** : Na sua época e na minha, muita coisa deixou de ir ao ar por causa de bom relacionamento, uai.
 
 **Geraldo** : Helena, registra por escrito: quem disse, o que disse, na frente de quem. Ainda hoje.
 
@@ -254,9 +254,9 @@
 
 **Seu Nivaldo** : Vou ligar, hein. Eu sou chato.
 
-**Marco Antônio** : Chato é a nossa melhor categoria de ouvinte. E as apostas, fez falta?
+**Marco Antônio** : Chato é a nossa melhor categoria de ouvinte. E das apostas, o senhor sentiu falta?
 
-**Seu Nivaldo** : Fez falta nenhuma. Eu devia três salários. Agora tô renegociando e dormindo.
+**Seu Nivaldo** : Falta nenhuma. Eu devia três salários. Agora tô renegociando e dormindo.
 
 **Helena** : Obrigada por contar, seu Nivaldo. Se quiser, a produção passa o contato de um serviço de apoio gratuito.
 
@@ -522,7 +522,7 @@
 
 **Marco Antônio** : 우리 때는 그걸 원만한 관계라고 불렀어.
 
-**Cleusa** : 네 때나 내 때나, 관계가 원만한 덕에 방송에 못 나간 게 많지, 그야. (uai: 미나스 말의 감탄사)
+**Cleusa** : 네 때나 내 때나, 원만한 관계 때문에 방송에 못 나간 게 많지, 그야. (uai: 미나스 말의 감탄사)
 
 **Geraldo** : 엘레나, 서면으로 남겨. 누가, 무슨 말을, 누구 앞에서 했는지. 오늘 안에.
 
