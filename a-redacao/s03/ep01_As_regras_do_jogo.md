@@ -34,7 +34,7 @@
 
 **Helena** : Isso é um elogio ou um diagnóstico?
 
-**Geraldo** : Aqui costuma ser a mesma coisa. Você tem até quinta pra me trazer uma proposta.
+**Geraldo** : Aqui costuma ser a mesma coisa. Você tem até sexta pra me trazer as regras assinadas.
 
 **Tomás** : Fica tranquila, Helena. Se der errado, a culpa é do cronômetro. E o cronômetro sou eu.
 
@@ -104,7 +104,7 @@
 
 **Bia** : Protesto! Peço direito de resposta em nome do chocolate.
 
-**Caixa** : Pedido negado, moça. Tem fila. Segunda via do comprovante?
+**Caixa** : Pedido negado, moça. Tem fila. Quer a sua via do comprovante?
 
 **Helena** : Não, obrigada. Bom trabalho e boa noite!
 
@@ -166,7 +166,7 @@
 
 **Helena** : A senhora não quer mediar comigo?
 
-**Cleusa** : Eu, não, sô. Vou me aposentar, quero ouvir esse trem de pijama. (sô = 얘야, trem = 그거)
+**Cleusa** : Eu, não, sô. Já tô com um pé na aposentadoria, quero ouvir esse trem de pijama. (sô = 얘야, trem = 그거)
 
 ### 장면 6. 첫 리허설 — A스튜디오, 수요일 아침
 
@@ -282,9 +282,9 @@
 
 **Yago** : Um tal de Fausto Bragança lançou a candidatura pela Frente Trabalho e Serra. Promete ampliar a mina e acelerar licença.
 
-**Sônia** : Já está com quantos seguidores nesse anúncio?
+**Sônia** : Quanta gente já viu esse anúncio?
 
-**Yago** : Bastante. E no fim do vídeo ele diz que quer a cadeira dele no debate da Candeeiro.
+**Yago** : Muita gente. E no fim do vídeo ele diz que quer a cadeira dele no debate da Candeeiro.
 
 **Helena** : Mas as regras acabaram de ser assinadas pra duas candidaturas.
 
@@ -329,7 +329,7 @@
 
 **Geraldo** : 다들 시작하지. 산타 히타 두 발리 선거 날짜가 확정됐어. 11주 뒤야. 그리고 칸데에이루는 토론회를 연다.
 
-**Marco Antônio** : 드디어 좋은 소식이네! 토론은 내 전문이지. 넥타이부터 골라도 돼요?
+**Marco Antônio** : 드디어 좋은 소식이네요! 토론은 제 전문이죠. 넥타이부터 골라도 돼요?
 
 **Sônia** : 라디오에서는 아무도 당신 넥타이 안 봐요, 마르쿠.
 
@@ -345,7 +345,7 @@
 
 **Helena** : 그거 칭찬이에요, 진단이에요?
 
-**Geraldo** : 여기선 보통 둘이 같은 거야. 목요일까지 초안 가져와.
+**Geraldo** : 여기선 보통 둘이 같은 거야. 금요일까지 서명받은 규칙 가져와.
 
 **Tomás** : 걱정 마, 엘레나. 일이 꼬이면 초시계 탓이야. 그 초시계가 나고.
 
@@ -415,7 +415,7 @@
 
 **Bia** : 이의 있습니다! 초콜릿 대신 반론권을 요청합니다.
 
-**Caixa** : 요청 기각이에요, 손님. 뒤에 줄 섰어요. 영수증 한 장 더 드려요?
+**Caixa** : 요청 기각이에요, 손님. 뒤에 줄 섰어요. 카드 영수증 드려요?
 
 **Helena** : 아니요, 감사합니다. 수고하시고 좋은 밤 되세요!
 
@@ -477,7 +477,7 @@
 
 **Helena** : 저랑 같이 진행해 주시면 안 돼요?
 
-**Cleusa** : 난 싫다, 얘(sô). 곧 은퇴하는데, 그거(trem)는 잠옷 바람으로 들을 거야.
+**Cleusa** : 난 싫다, 얘(sô). 은퇴가 코앞인데, 그거(trem)는 잠옷 바람으로 들을 거야.
 
 ### 장면 6. 첫 리허설 — A스튜디오, 수요일 아침
 
@@ -573,7 +573,7 @@
 
 **Geraldo** : 그럼 추첨하지. 누가 먼저 답하지?
 
-**Regina** : 병 안에 접은 쪽지 두 장이에요. 편집국이 손썼다는 말 안 나오게 참모님이 뽑으세요.
+**Regina** : 통 안에 접은 쪽지 두 장이에요. 편집국이 손썼다는 말 안 나오게 참모님이 뽑으세요.
 
 **Assessora** : 카시우 델가두네요. 그쪽이 시작하고 시장님이 마무리하는군요.
 
@@ -591,9 +591,9 @@
 
 **Helena** : 오늘 휴대폰도 못 봤어. 뭔데?
 
-**Yago** : 파우스투 브라강사라는 사람이 ‘일과 산맥 전선’ 소속으로 출마를 선언했어요. 광산 확대와 허가 간소화를 내걸었고요.
+**Yago** : 파우스투 브라강사라는 사람이 ‘Frente Trabalho e Serra’ 소속으로 출마를 선언했어요. 광산 확대와 허가 간소화를 내걸었고요.
 
-**Sônia** : 그 발표, 반응이 어느 정도야?
+**Sônia** : 그 발표, 벌써 몇 명이나 봤어?
 
 **Yago** : 꽤 돼요. 그리고 영상 끝에 칸데에이루 토론회에 자기 자리를 달라고 해요.
 

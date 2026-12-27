@@ -5,7 +5,7 @@
 @skill: 속보 진행, 불확실성 표현
 @daily: 밤 앱 택시, 야식(lanchonete)
 @level: B2
-@summary: 개표 밤, 시장 선거의 중간 집계가 엎치락뒤치락하는 가운데 전국 결선 결과와 ‘여소야대’ 의회 소식이 겹쳐 들어온다. 엘레나는 확정된 것과 아직 모르는 것을 구분해 방송하고, 근소한 승부가 갈린 뒤에는 크레우자의 마지막 밤을 함께한다.
+@summary: 개표 밤, 시장 선거의 중간 집계가 엎치락뒤치락하는 가운데 전국 결선 결과와 ‘여소야대’ 의회 소식이 겹쳐 들어온다. 엘레나는 확정된 것과 아직 모르는 것을 구분해 방송하고, 근소한 승부가 갈린 뒤에는 크레우자의 마지막 개표 밤을 함께한다.
 
 ## 1. 개표 방송 시작 — A스튜디오, 일요일 오후 다섯 시
 Sônia: Urnas fechadas. Marco abre, Helena segue. Só entra número que tenha origem. || 투표함 닫혔어. 마르쿠가 열고 엘레나가 이어. 출처 있는 숫자만 내보내.
@@ -90,8 +90,8 @@ Fausto: Registra: o nosso grupo sai forte, e a gente vai acompanhar a totalizaç
 Helena: Registrado. Faltam as seções do centro e duas da zona rural. || 기록했습니다. 시내 투표소와 농촌 투표소 두 곳이 남았습니다.
 Fausto: Vocês acham que perdi. || 내가 졌다고 생각하는군.
 Helena: Acho que ainda não sei. E é isso que vou dizer no ar. || 아직 모른다고 생각합니다. 방송에서도 그렇게 말할 거고요.
-Fausto: Está bem. Sem “vitória” antes, então pros dois lados. || 좋아. 그럼 양쪽 다 미리 ‘승리’는 없는 걸로.
-Helena: Pros três. Obrigada, candidato. || 세 분 모두요. 감사합니다, 후보님.
+Fausto: Está bem. Sem “vitória” antes da hora, então, pros dois lados. || 좋아. 그럼 양쪽 다 미리 ‘승리’는 없는 걸로.
+Helena: Pros três. Obrigada, candidato. || 세 후보 모두요. 감사합니다, 후보님.
 
 ## 7. 최종 결과 — A스튜디오, 여덟 시 사십 분
 Regina: Cem por cento. Odete, nove mil duzentos e dezesseis votos, trinta e oito vírgula quatro por cento. || 100퍼센트예요. 오데치 9,216표, 38.4퍼센트.
@@ -109,12 +109,12 @@ Helena: A campanha dele informa que reconhece o resultado e vai cobrar o laborat
 Regina: E quanto ao Fausto: nenhuma contestação formal até agora. Não digam que ele aceitou. || 파우스투는 아직 공식 이의 제기가 없어요. 승복했다고 말하지 마요.
 
 ## 8. 당선자와 낙선자 — A스튜디오, 아홉 시
-Odete: Obrigada, Santa Rita. Ganhei por pouco, e isso quer dizer que mais da metade da cidade não votou em mim. || 감사합니다, 산타 히타. 근소하게 이겼고, 그건 도시의 절반 넘게 저를 안 찍었다는 뜻입니다.
+Odete: Obrigada, Santa Rita. Ganhei por pouco, e isso quer dizer que mais da metade da cidade não votou em mim. || 감사합니다, 산타 히타. 근소하게 이겼고, 그건 도시의 절반 넘게 저를 찍지 않았다는 뜻입니다.
 Helena: Prefeita, a primeira pergunta: a senhora vai manter o pedido de laudo da água? || 시장님, 첫 질문입니다. 수질 감정 요청을 유지하시겠습니까?
 Odete: Mantenho. Se o resultado mostrar risco, a ampliação espera. Se não mostrar, a gente discute condições. || 유지합니다. 결과가 위험을 보여 주면 확장은 기다리고, 아니면 조건을 논의합니다.
 Helena: E o que a senhora diz a quem votou no Fausto, pensando em emprego? || 일자리를 생각해 파우스투를 찍은 분들에게는 뭐라고 하시겠습니까?
-Odete: Que o emprego deles é problema meu também. Vou ouvi-los, sem chamar ninguém de nada. || 그분들의 일자리는 제 문제이기도 하다고요. 누구도 어떤 식으로도 부르지 않고 듣겠습니다.
-Marco Antônio: Candidato Fausto, o senhor pede um minuto. Pode falar. || 파우스투 후보, 1분을 요청하셨죠. 말씀하세요.
+Odete: Que o emprego deles é problema meu também. Vou ouvi-los, sem chamar ninguém de nada. || 그분들의 일자리는 제 문제이기도 하다고요. 누구에게도 딱지를 붙이지 않고 듣겠습니다.
+Marco Antônio: Candidato Fausto, o senhor pediu um minuto. Pode falar. || 파우스투 후보, 1분을 요청하셨죠. 말씀하세요.
 Fausto: Perdi por pouco. O povo da mina falou alto, e ninguém vai governar Santa Rita sem esse povo. || 근소하게 졌습니다. 광산 사람들이 크게 말했고, 그 사람들 없이 누구도 산타 히타를 운영할 수 없어요.
 Helena: O senhor pretende contestar o resultado? || 결과에 이의를 제기하실 겁니까?
 Fausto: Vou ler os boletins primeiro. Se houver motivo, peço pelos meios certos. || 먼저 집계표를 읽어 보겠습니다. 근거가 있으면 정당한 절차로 청구합니다.
@@ -126,42 +126,42 @@ Marco Antônio: Obrigado, Helena, Regina, Júlio, Marta, Tomás e Sônia. Daqui 
 Atendente: Boa noite! A cozinha fecha em vinte minutos. O que vai ser? || 어서 오세요! 주방은 20분 뒤에 마감해요. 뭘로 드릴까요?
 Helena: Um misto quente e um suco de maracujá, por favor. || 햄치즈 토스트랑 패션프루트 주스 주세요.
 Cleusa: Pra mim, um caldo de mandioca. Uai, depois de um dia desses, só caldo me entende. (uai = 아) || 난 만디오카 수프. 아(uai), 이런 날 뒤엔 수프만 날 이해해.
-Atendente: Caldo acabou, dona. Só o de feijão. || 만디오카는 다 떨어졌어요. 콩 수프만 있어요.
+Atendente: O de mandioca acabou, dona. Só tem o de feijão. || 만디오카는 다 떨어졌어요. 콩 수프만 있어요.
 Cleusa: Então é o de feijão, sem reclamação formal. || 그럼 콩 수프로. 공식 이의 제기는 안 할게요.
-Helena: A senhora está mesmo indo embora? || 정말 떠나시는 거예요?
-Cleusa: Sexta é meu último dia. Hoje foi a última noite. || 금요일이 마지막 출근이야. 오늘이 마지막 밤이었어.
-Helena: Eu não vou saber o que fazer sem a senhora na copa. || 탕비실에 선배님이 없으면 어떡해야 할지 모르겠어요.
+Helena: Essa foi mesmo a sua última apuração? || 정말 마지막 개표였어요?
+Cleusa: Foi. No ano que vem eu me aposento. Hoje foi a minha última noite de urna. || 그래. 난 내년에 은퇴해. 오늘이 내 마지막 선거 밤이었어.
+Helena: Na próxima eleição, não vou saber o que fazer sem a senhora na copa. || 다음 선거 때 탕비실에 선배님이 없으면 어떡해야 할지 모르겠어요.
 Cleusa: Vai. Hoje você disse “ainda não sei” umas seis vezes sem tremer. Isso não se ensina na copa. || 알게 돼. 오늘 ‘아직 몰라요’를 여섯 번쯤 떨지 않고 했어. 그건 탕비실에서 안 가르쳐.
-Helena: Ensina, sim. Foi lá que a senhora me disse pra não preencher o silêncio. || 가르쳐요. 거기서 침묵을 채우지 말라고 하셨잖아요.
-Cleusa: Eu disse isso? Sô, como eu era sábia na terça-feira. (sô = 얘) || 내가 그랬어? 얘(sô), 화요일의 난 아주 현명했네.
+Helena: Ensina, sim. A senhora mesma me ensinou a deixar o silêncio trabalhar. || 가르쳐요. 침묵이 일하게 두라고 선배님이 가르쳐 주셨잖아요.
+Cleusa: Eu disse isso? Sô, então eu já fui sábia. (sô = 얘) || 내가 그랬어? 얘(sô), 나도 현명할 때가 있었구나.
 Atendente: Um misto, um suco e um caldo. Vão pagar junto ou separado? || 토스트 하나, 주스 하나, 수프 하나. 같이 계산하실 거예요, 따로 하실 거예요?
 Helena: Junto. Hoje é por minha conta, e sem direito de resposta. || 같이요. 오늘은 제가 내요. 반론권 없어요.
 
 ## 10. 밤 택시 — 앱 택시 안, 자정
-Motorista: Boa noite. Santa Rita ainda está na rua? Vi fogos ali atrás. || 안녕하세요. 산타 히타는 아직 거리에 사람이 있어요? 저쪽에서 불꽃놀이를 봤어요.
-Cleusa: Está. Uns comemorando, outros digerindo. || 있죠. 누구는 축하하고 누구는 삭이고.
+Motorista: Boa noite. Noite de eleição, hein? Vi fogos ali atrás. || 안녕하세요. 선거 날 밤이네요. 저쪽에서 불꽃놀이를 봤어요.
+Cleusa: Pois é. Uns comemorando, outros digerindo. || 그러게요. 누구는 축하하고 누구는 삭이고.
 Motorista: E a do presidente, a moça viu? || 그럼 대통령 선거 결과는, 아가씨 봤어요?
 Helena: Vi. Mas já cumpri a minha cota de noticiário. Se o senhor quiser, ouve a Candeeiro. || 봤죠. 하지만 오늘 뉴스 할당량은 채웠어요. 원하시면 칸데에이루를 들으세요.
 Motorista: Ouvi no caminho. Foi a moça que leu o resultado da cidade, né? Falou “ainda” um monte. || 오는 길에 들었어요. 시 결과 읽은 분이죠? ‘아직’을 엄청 많이 하던데.
-Helena: Fui eu, sim. Sinto muito pelo excesso. || 네, 저예요. 너무 많아서 미안해요.
+Helena: Fui eu, sim. Desculpa pelo excesso. || 네, 저예요. 너무 많아서 미안해요.
 Motorista: Que nada, gostei. Os outros deram o nome do vencedor três vezes, um diferente de cada vez. || 미안할 것 없어요, 좋았어요. 다른 데선 승자 이름을 세 번, 매번 다르게 말했거든요.
-Cleusa: Menina, guarda esse comentário pro seu Geraldo. Vale mais que um prêmio. || 아가, 그 말 제랄두에게 전해. 상보다 값진 거야.
+Cleusa: Menina, guarda esse comentário pro seu Geraldo. Vale mais que um prêmio. || 아가, 그 말 제랄두 씨한테 전해. 상보다 값진 거야.
 Helena: Vou mandar agora. “Um motorista disse que ‘ainda’ foi a melhor palavra da noite.” || 지금 보낼게요. “기사님이 오늘 밤 최고의 단어는 ‘아직’이래요.”
 > (O celular vibra. É o Yago, com um monte de mensagens encaminhadas, e um bocejo no áudio.) || (휴대폰이 진동한다. 야구가 전달된 메시지 여러 개를 보내며, 음성에는 하품 소리가 섞여 있다.)
 Yago: Helena, tem um monte de coisa estranha circulando. Amanhã eu olho. Hoje eu durmo. || 엘레나, 이상한 게 잔뜩 돌아다녀. 내일 볼게. 오늘은 잘 거야.
 Helena: Dorme, Yago. E amanhã a gente confere, com calma. || 자, 야구. 내일 차분하게 확인하자.
 Cleusa: Amanhã vocês conferem. Eu vou dormir até o meio-dia. || 내일 확인은 너희가 해. 난 정오까지 잘 거야.
 Motorista: Chegamos. Cuidado com o degrau, dona. || 다 왔어요. 턱 조심하세요, 어르신.
-Cleusa: Obrigada, meu bem. Menina, me liga na sexta, antes do bolo. || 고마워요. 아가, 금요일에 케이크 자르기 전에 전화해.
-Helena: Ligo. E corto o seu discurso aos dez segundos, como combinamos. || 할게요. 약속대로 연설은 10초에 끊을게요.
+Cleusa: Obrigada, meu bem. Menina, quando eu me aposentar, nada de discurso comprido. || 고마워요. 아가, 내가 은퇴할 때 긴 연설은 없기다.
+Helena: Prometo. Corto o microfone aos dez segundos, como combinamos. || 약속해요. 정한 대로 10초에 마이크를 끊을게요.
 Cleusa: Nem tenta. No meu último dia, o microfone é meu. || 꿈도 꾸지 마. 마지막 날 마이크는 내 거야.
-Helena: Então, por favor, grave. Eu quero ouvir inteiro. || 그럼 꼭 녹음해 주세요. 처음부터 끝까지 듣고 싶어요.
+Helena: Então, por favor, grave o discurso. Eu quero ouvir inteiro. || 그럼 연설을 꼭 녹음해 주세요. 처음부터 끝까지 듣고 싶어요.
 Cleusa: Grava você. Agora aprendeu. Boa noite. || 녹음은 네가 해. 이제 배웠잖아. 잘 자.
 Helena: Boa noite, dona Cleusa. || 안녕히 주무세요, 크레우자 선배님.
 
 @expressions
 Só entra número que tenha origem | B2 | [속보 원칙] 출처 있는 숫자만 내보낸다 | 장면 1
-A apuração ainda não começou | B1 | [불확실성] 아직 개표(발표)가 시작되지 않았다 | 장면 1
+ainda não começou a divulgar parciais | B1 | [불확실성] 아직 중간 집계를 발표하기 전이다 | 장면 1
 Não representam o total | B2 | [불확실성] 전체를 대표하지 않는다 | 장면 2
 Elas podem mudar o quadro, ou não | B2 | [불확실성] 판세를 바꿀 수도 아닐 수도 | 장면 2
 Está se aproximando | B1 | [속보] 좁혀 가고 있다 | 장면 3

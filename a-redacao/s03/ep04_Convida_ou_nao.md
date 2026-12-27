@@ -58,7 +58,7 @@
 
 **Helena** : Isso é importante. Muita gente imagina que vocês querem fechar tudo.
 
-**Márcia** : Não queremos. Queremos que ampliar não seja decidido antes de saber se a água aguenta.
+**Márcia** : Não queremos. Queremos que a ampliação não seja decidida antes de saber se a água aguenta.
 
 **Helena** : E o que a senhora pede à rádio, exatamente?
 
@@ -76,7 +76,7 @@
 
 **Helena** : Prazer, candidato. O senhor queria falar sobre o convite.
 
-**Fausto** : Santa Rita perdeu gente jovem porque não tem serviço. A mina cresce, o serviço volta. Esse assunto merece ouvido.
+**Fausto** : Santa Rita perdeu gente jovem porque não tem serviço. A mina cresce, o serviço volta. Esse assunto merece ser ouvido.
 
 **Helena** : A perda de jovens aparece nos áudios que a gente recebe. É um tema real.
 
@@ -266,7 +266,7 @@
 
 **Helena** : Eu. “Declaramos que a Mineradora Serra Dourada anuncia nesta emissora. Isso não influi nos convites nem nas perguntas.”
 
-**Sônia** : Curta demais pro fim. Fecha com o endereço do regulamento.
+**Sônia** : O final tá seco demais. Fecha com o endereço do regulamento.
 
 **Helena** : “O regulamento completo está no nosso site.” Pronto.
 
@@ -331,7 +331,7 @@
 
 **Helena** : 발리 베르지 주민단체의 마르시아요? 광산을 지켜보는 그 단체?
 
-**Regina** : 바로 그 단체예요. 그의 후보 캠프가 세하 도라다 광산 회사 돈으로 굴러간다고 주장해요.
+**Regina** : 바로 그 단체예요. 그의 후보 캠프가 Serra Dourada 광산 회사 돈으로 굴러간다고 주장해요.
 
 **Geraldo** : “주장한다”가 핵심이야. 증거로 뭘 보냈지?
 
@@ -507,7 +507,7 @@
 
 ### 장면 7. 사장님의 걱정 — 대표실, 목요일
 
-**Benedito** : 앉아요, 엘레나. 세하 도라다는 우리 광고주예요. 후보를 들이면 팔렸다고 할 거고, 안 들이면 회사를 벌줬다고 할 거예요.
+**Benedito** : 앉아요, 엘레나. Serra Dourada는 우리 광고주예요. 후보를 들이면 팔렸다고 할 거고, 안 들이면 회사를 벌줬다고 할 거예요.
 
 **Helena** : 그럼 광고는 계산에 넣으면 안 돼요. 넣으면 어느 쪽이든 지는 거예요.
 
@@ -533,7 +533,7 @@
 
 ### 장면 8. 결정 통보 — 편집국, 금요일 오전
 
-**Fausto** : 말해 봐요, 엘레나 씨. 메일 받았어요. 내가 들어가는 거요?
+**Fausto** : 안녕하세요, 엘레나 씨. 메일 받았어요. 내가 들어가는 거요?
 
 **Helena** : 세 후보 토론에 같은 규칙으로 초청합니다. 조건이 있고, 하나씩 설명드릴게요.
 
@@ -553,7 +553,7 @@
 
 **Helena** : 그렇다면 다른 두 후보도 심문받는 거예요. 그게 취지예요.
 
-**Fausto** : 그 광고 얘기는? 세하 도라다가 여기 광고비 낸다고 할 거예요?
+**Fausto** : 그 광고 얘기는? Serra Dourada가 여기 광고비 낸다고 할 거예요?
 
 **Helena** : 할 겁니다. 자문의 기부도요, 다른 후보들의 기부와 함께.
 
@@ -575,9 +575,9 @@
 
 **Marco Antônio** : 광고 얘기는 누가 읽어? 나야, 너야?
 
-**Helena** : 저요. “세하 도라다 광산 회사가 본 방송의 광고주임을 밝힙니다. 이는 초청과 질문에 영향을 주지 않습니다.”
+**Helena** : 저요. “Serra Dourada 광산 회사가 본 방송의 광고주임을 밝힙니다. 이는 초청과 질문에 영향을 주지 않습니다.”
 
-**Sônia** : 끝맺음이 너무 짧아. 규정 주소로 마무리해.
+**Sônia** : 끝이 너무 뚝 끊겨. 규정 주소로 마무리해.
 
 **Helena** : “전체 규정은 저희 홈페이지에 있습니다.” 끝.
 

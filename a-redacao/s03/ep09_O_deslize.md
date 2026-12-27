@@ -30,7 +30,7 @@
 
 **Geraldo** : Ele foi. Faz parte. Interromper acusação sem prova é o nosso trabalho.
 
-**Helena** : Preciso dos fatos na mão. Quantas pessoas da associação trabalham na mina?
+**Helena** : Preciso dos fatos na mão. Quantas pessoas da associação têm parente na mina?
 
 **Regina** : A Márcia informou que metade tem parente lá. Conferi a lista de presença: dos sessenta, vinte e sete têm.
 
@@ -40,7 +40,7 @@
 
 **Marco Antônio** : Tá. Quem segura a linha, eu ou você?
 
-**Helena** : A primeira frase é sua, que o ouvinte confia. O fato eu dou.
+**Helena** : A primeira frase é sua, porque o ouvinte confia em você. O fato eu dou.
 
 **Marco Antônio** : Combinado. Se eu me empolgar, me chuta por baixo da mesa.
 
@@ -136,7 +136,7 @@
 
 **Márcia** : Vou corrigir. Mas a água continua marrom em um dos poços.
 
-**Helena** : E isso a gente vai dizer também, do jeito certo: um poço, três acima do limite, causa não comprovada.
+**Helena** : E isso a gente vai dizer também, do jeito certo: um poço com água marrom, três acima do limite, causa não comprovada.
 
 ### 장면 5. 마르시아의 정정 — 편집국, 오후
 
@@ -192,7 +192,7 @@
 
 ### 장면 7. 파우스투의 항의 전화 — 편집국, 오후
 
-**Fausto** : Helena, você me cortou no meio da frase. O meu pessoal está furioso.
+**Fausto** : Helena, vocês me cortaram no meio da frase. O meu pessoal está furioso.
 
 **Helena** : Boa tarde, candidato. Cortamos uma frase sobre um grupo inteiro. O restante o senhor falou.
 
@@ -230,7 +230,7 @@
 
 **Helena** : Não precisa, eu gosto do cabelo como ele é. Só seca um pouco.
 
-**Cliente** : Ouviu a rádio hoje? Aquele Fausto disse que quem reclama não quer trabalhar.
+**Cliente** : Ouviu a rádio essa semana? Aquele Fausto disse que quem reclama não quer trabalhar.
 
 **Cabeleireira** : E o rapaz da rádio cortou ele.
 
@@ -341,7 +341,7 @@
 
 **Geraldo** : 끼어든 거 맞아. 당연한 거야. 증거 없는 비난을 끊는 게 우리 일이야.
 
-**Helena** : 사실을 손에 쥐고 있어야 해요. 단체 회원 중 광산에서 일하는 사람이 몇 명이에요?
+**Helena** : 사실을 손에 쥐고 있어야 해요. 단체에서 가족이 광산에 다니는 사람이 몇 명이에요?
 
 **Regina** : 마르시아는 절반이 가족이 거기 있다고 했어요. 참석 명부를 확인했더니 60명 중 27명이에요.
 
@@ -421,9 +421,9 @@
 
 **Yago** : 여러분, 반대편도요. 단체를 지지하는 계정이 “우물 넷 중 셋이 오염됐다”고 올렸어요.
 
-**Helena** : 마르시아가 그 말을 했어?
+**Helena** : 마르시아 씨가 그 말을 했어?
 
-**Yago** : 공유했어요. 직접 쓴 건 아니고 공유했어요.
+**Yago** : 공유했어. 직접 쓴 건 아니고 공유만 했어.
 
 **Regina** : 제가 가진 보고서는 우물 14개를 분석했어요. 3개가 기준치를 넘었고요.
 
@@ -447,7 +447,7 @@
 
 **Márcia** : 정정할게요. 하지만 우물 하나는 여전히 갈색 물이에요.
 
-**Helena** : 그것도 정확히 말할 거예요. 우물 하나, 기준 초과 셋, 원인은 미확인.
+**Helena** : 그것도 정확히 말할 거예요. 갈색 물 우물 하나, 기준 초과 셋, 원인은 미확인.
 
 ### 장면 5. 마르시아의 정정 — 편집국, 오후
 
@@ -503,7 +503,7 @@
 
 ### 장면 7. 파우스투의 항의 전화 — 편집국, 오후
 
-**Fausto** : 엘레나 씨, 내 말을 중간에 끊었죠. 우리 쪽 사람들이 격분했어요.
+**Fausto** : 엘레나 씨, 당신들이 내 말을 중간에 끊었죠. 우리 쪽 사람들이 격분했어요.
 
 **Helena** : 안녕하세요, 후보님. 집단 전체에 대한 말 한마디를 끊었습니다. 나머지는 다 말씀하셨어요.
 
@@ -541,7 +541,7 @@
 
 **Helena** : 괜찮아요, 원래 머릿결이 좋아요. 살짝 말려만 주세요.
 
-**Cliente** : 오늘 라디오 들었어요? 그 파우스투가 불평하는 사람은 일하기 싫은 거라던데.
+**Cliente** : 이번 주 라디오 들었어요? 그 파우스투가 불평하는 사람은 일하기 싫은 거라던데.
 
 **Cabeleireira** : 그런데 방송국 사람이 딱 끊었어.
 
@@ -563,41 +563,41 @@
 
 **Dona Lúcia** : 얘야, 옆집 아줌마가 네가 라디오에서 후보랑 싸웠다던데.
 
-**Helena** : 안 싸웠어요, 엄마. 말 한마디를 끊었을 뿐이에요.
+**Helena** : 안 싸웠어, 엄마. 말 한마디 끊었을 뿐이야.
 
 **Dona Lúcia** : 내 때는 말 끊는 게 버릇없는 거였는데.
 
-**Seu Jorge** : 당신 때 당신은 신부님 말도 끊었잖아.
+**Seu Jorge** : 당신은 그 시절에 신부님 말도 끊었잖아.
 
 **Dona Lúcia** : 신부님이 틀렸으니까, 조르지.
 
-**Helena** : 그럼 이해하시겠네요. 누가 증거도 없이 여러 사람을 헐뜯으면 전 끊어요.
+**Helena** : 그럼 이해하겠네. 누가 증거도 없이 여러 사람을 헐뜯으면 난 끊어.
 
 **Seu Jorge** : 그 사람이 여기 포우수 다스 아카시아스 사람이면?
 
-**Helena** : 똑같이 끊죠, 아빠. 아마 조금 더 민망하겠지만.
+**Helena** : 똑같이 끊지, 아빠. 아마 좀 더 민망하겠지만.
 
 **Dona Lúcia** : 올 때 옆집 아줌마랑만 싸우지 마.
 
-**Helena** : 옆집 아줌마한텐 기자가 아니에요. 엄마 딸일 뿐이에요.
+**Helena** : 옆집 아줌마한텐 기자가 아니야. 엄마 딸일 뿐이지.
 
 **Dona Lúcia** : 그럼 닭고기 오크라 요리나 조용히 먹어.
 
-**Helena** : 조용히 하는 건 입이 가득 찼을 때뿐이에요.
+**Helena** : 입에 가득 물고 있어야 조용해지지.
 
 ### 장면 10. 위협적인 말투의 메시지 — 편집국, 월요일
 
-**Yago** : 인터뷰 후에 메시지가 왔어요. 단체랑 우리를 향한 센 것들도 몇 개 있어요.
+**Yago** : 인터뷰 후에 메시지가 왔어. 마르시아 씨랑 우리를 향한 센 것들도 몇 개 있어.
 
-**Helena** : 위협이에요, 무례한 말이에요?
+**Helena** : 위협이야, 그냥 막말이야?
 
-**Yago** : 지금까진 무례한 말이에요. 둘은 우리 주소를 물어요.
+**Yago** : 지금까진 막말이야. 둘은 우리 주소를 물어.
 
 **Geraldo** : 주소는 안 알려 줘. 날짜와 시간까지 메시지를 보관해.
 
 **Helena** : 마르시아 씨는요? 거기에도 왔대요?
 
-**Yago** : 왔대요. 익숙하다고 했지만 지쳐 보였어요.
+**Yago** : 왔대. 익숙하다고 했지만 지쳐 보였어.
 
 **Helena** : 다음 예고에서 이름을 빼길 원하는지 물어볼게.
 

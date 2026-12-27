@@ -126,7 +126,7 @@
 
 **Regina** : Gostei. Curta, com um “se” e um substantivo que o ouvinte conhece.
 
-**Helena** : Posso testar a do turno? “Se a jornada for menor, quantos turnos a fábrica vai precisar?”
+**Helena** : Posso testar a do turno? “Se a jornada for menor, de quantos turnos a fábrica vai precisar?”
 
 **Regina** : Boa. Se ele souber o número, ótimo. Se não souber, a gente diz que não soube.
 
@@ -208,7 +208,7 @@
 
 **Helena** : Candidato Fausto, por favor, a sua fala é depois.
 
-**Cássio** : Eu sou filho de desempregado, candidato. Guardo essa conta melhor que o senhor imagina.
+**Cássio** : Eu sou filho de desempregado, candidato. Conheço essa conta melhor do que o senhor imagina.
 
 **Marco Antônio** : Trinta segundos, candidato.
 
@@ -250,7 +250,7 @@
 
 **Sônia** : Acabou. Três candidatos, três “se” e nenhum grito.
 
-**Yago** : As mensagens estão pedindo os “se” de volta. Alguém escreveu: “Se prometer, mostra a conta”.
+**Yago** : As mensagens estão pedindo mais “se”. Alguém escreveu: “Se prometer, mostra a conta”.
 
 **Helena** : Põe no mural, mas não no ar como se fosse a nossa frase.
 
@@ -290,7 +290,7 @@
 
 **Garçom** : Um cortado e um pingado. Se quiserem mais alguma coisa, é só chamar.
 
-**Bia** : Se a gente quiser pão de queijo, a senhora traz?
+**Bia** : Se a gente quiser pão de queijo, o senhor traz?
 
 **Garçom** : Se o forno cooperar, trago.
 
@@ -328,7 +328,7 @@
 
 **Marta** : 앉아요, 엘레나. 토론 전에 배경을 알려 줄게요. 다들 ‘협정’이라는 말을 사방에 던질 테니까.
 
-**Helena** : 아틀란치쿠수우 협정은 이미 발효 중이죠? 잠정적으로요.
+**Helena** : Atlântico-Sul 협정은 이미 발효 중이죠? 잠정적으로요.
 
 **Marta** : 잠정적으로는 그래요. 관세 일부는 이미 내려갔지만, 무역 상대국들이 지키라고 요구하는 환경 조건이 있어요.
 
@@ -446,9 +446,9 @@
 
 **Helena** : 한 가지만 분명히 하겠습니다. 계약은 서명 전입니다. 발표된 일자리는 “최대 400개”입니다.
 
-**Fausto** : ‘일과 산맥 전선’이 시정을 맡으면, 이 공장은 첫해에 돌아갑니다.
+**Fausto** : ‘Frente Trabalho e Serra’가 시정을 맡으면, 이 공장은 첫해에 돌아갑니다.
 
-**Marco Antônio** : 후보님, 공장은 시청 것이 아닌 계약에 달려 있습니다.
+**Marco Antônio** : 후보님, 공장은 시청이 당사자가 아닌 계약에 달려 있습니다.
 
 **Fausto** : 시청은 허가를 앞당길 수 있습니다. 광산을 확장하면 바로 옆에서 광석을 댈 수 있고요.
 

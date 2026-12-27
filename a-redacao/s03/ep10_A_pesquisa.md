@@ -62,7 +62,7 @@
 
 **Helena** : Fugiriam. Por isso ninguém chama pesquisa de resultado.
 
-**Regina** : E Fausto? Faixa?
+**Regina** : E o Fausto? A faixa?
 
 **Helena** : De trinta a trinta e seis. As duas faixas se cruzam, então não dá pra dizer quem está na frente.
 
@@ -88,7 +88,7 @@
 
 **Yago** : Isso é bom. “A sobreposição é a notícia” posso usar?
 
-**Helena** : Pode, se for no corpo, não no título. E pequeno: quem pagou, quantas entrevistas, quando.
+**Helena** : Pode, se for no corpo, não no título. E, em letra miúda: quem pagou, quantas entrevistas, quando.
 
 **Yago** : Tudo isso numa arte de celular?
 
@@ -112,7 +112,7 @@
 
 **Bia** : A máquina quatro engoliu a minha ficha e não começou a lavar.
 
-**Helena** : A ficha é do aplicativo ou daquela de plástico?
+**Helena** : A ficha é do aplicativo ou daquelas de plástico?
 
 **Bia** : Aplicativo. Debitou doze reais e a porta nem travou.
 
@@ -202,19 +202,19 @@
 
 **Helena** : Então eles explicam a escolha deles. A nossa está na margem.
 
-**Assessor** : Aqui é o Fausto. Quero a frase “empate técnico” na manchete, com o meu nome primeiro.
+**Assessor** : Aqui é da campanha do Fausto. A gente quer “empate técnico” na manchete, com o nome do nosso candidato primeiro.
 
 **Helena** : A ordem dos nomes segue a ordem dos números. Quem tem mais aparece primeiro, e isso não muda.
 
 **Assessor** : Então empate com ela na frente?
 
-**Helena** : Empate técnico, com os dois números lado a lado. Os dois sabem ler o gráfico.
+**Helena** : Empate técnico, com os dois números lado a lado. Os dois lados sabem ler um gráfico.
 
 **Regina** : Dois telefonemas opostos em dez minutos. Sinal de que a frase está no lugar.
 
 **Helena** : Ou de que a gente errou dos dois lados. A Cleusa me avisou.
 
-**Regina** : Releia o texto uma vez mais. Se nenhum dos dois errou o número, está certo.
+**Regina** : Releia o texto mais uma vez. Se nenhum dos dois apontou número errado, está certo.
 
 ### 장면 8. 인터넷 투표 — 편집국, 수요일
 
@@ -236,7 +236,7 @@
 
 **Yago** : Vou gravar um vídeo de quinze segundos com essa frase.
 
-**Helena** : Grave com o seu celular. O meu rosto é inimigo de vídeo.
+**Helena** : Grava com o seu celular. O meu rosto é inimigo de vídeo.
 
 **Yago** : E se a página apagar a enquete depois?
 
@@ -290,7 +290,7 @@
 
 **Cleusa** : Boa. Só tira a segunda metade, que o seu Geraldo está ouvindo.
 
-**Geraldo** : A apuração é depois da véspera. E na véspera a gente tem outra conversa.
+**Geraldo** : Antes da apuração vem a véspera. E na véspera a gente tem outra conversa.
 
 **Helena** : Sobre o quê?
 
@@ -306,7 +306,7 @@
 | 2 | empate técnico | B2 | [통계] 통계적 동률 | 장면 1 |
 | 3 | pra mais ou pra menos | B1 | [통계] 플러스마이너스 | 장면 1 |
 | 4 | As duas faixas se cruzam | B2 | [해석] 두 구간이 겹친다 | 장면 2 |
-| 5 | pesquisa de resultado | B2 | [해석] 조사를 결과라고 부르지 않는다 | 장면 2 |
+| 5 | ninguém chama pesquisa de resultado | B2 | [해석] 아무도 조사를 결과라고 부르지 않는다 | 장면 2 |
 | 6 | A sobreposição é a notícia | C1 | [보도] 겹침이 뉴스다 | 장면 3 |
 | 7 | pedir estorno | B1 | [빨래방] 환불을 신청하다 | 장면 4 |
 | 8 | palavra contra palavra | B2 | [구어] 말싸움(증거 없는 주장 대립) | 장면 4 |
@@ -509,7 +509,7 @@
 
 **Helena** : 그건 그쪽이 설명할 일이죠. 저희 선택은 오차 범위에 근거해요.
 
-**Assessor** : 파우스투 쪽입니다. 헤드라인에 ‘통계적 동률’을 넣고 우리 후보 이름을 먼저 써 주세요.
+**Assessor** : 파우스투 캠프입니다. 헤드라인에 ‘통계적 동률’을 넣고 우리 후보 이름을 먼저 써 주세요.
 
 **Helena** : 이름 순서는 수치 순서를 따라요. 높은 쪽이 먼저고, 그건 바뀌지 않아요.
 
@@ -521,7 +521,7 @@
 
 **Helena** : 아니면 양쪽 다 틀렸다는 신호거나. 크레우자 선배님이 경고했어요.
 
-**Regina** : 원고를 한 번 더 읽어요. 두 전화 중 어느 쪽도 숫자를 틀리게 말하지 않았다면 맞아요.
+**Regina** : 원고를 한 번 더 읽어요. 어느 쪽도 틀린 수치를 지적하지 못했다면 맞아요.
 
 ### 장면 8. 인터넷 투표 — 편집국, 수요일
 
@@ -597,7 +597,7 @@
 
 **Cleusa** : 좋아. 뒷부분만 빼. 제랄두가 듣고 있어.
 
-**Geraldo** : 개표는 전날 다음이야. 그리고 전날엔 다른 얘기를 해야 해.
+**Geraldo** : 개표보다 전날이 먼저야. 그리고 전날엔 다른 얘기를 해야 해.
 
 **Helena** : 무슨 얘기요?
 

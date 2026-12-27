@@ -78,7 +78,7 @@
 
 **Tomás** : Bah, hoje o bufê tá cheio. Tu vai primeiro que tu come pouco.
 
-**Helena** : Come pouco nada. Eu peso o prato com cuidado, é diferente.
+**Helena** : Pouco nada. Eu peso o prato com cuidado, é diferente.
 
 **Yago** : Cuidado com o ovo frito. Ele parece leve, mas pesa na balança.
 
@@ -128,7 +128,7 @@
 
 **Helena** : Palavra por palavra? Então alguém mandou o texto. Conta como um pedido, não como trinta.
 
-**Yago** : Vou marcar quem mandou como campanha organizada, sem dizer de quem, porque eu não sei.
+**Yago** : Vou marcar esses áudios como campanha organizada, sem dizer de quem, porque eu não sei.
 
 **Helena** : Isso. O tema da ponte pode ser bom, mas o volume não prova nada.
 
@@ -150,7 +150,7 @@
 
 **Helena** : A senhora já caiu numa pergunta assim?
 
-**Cleusa** : Já fiz. Perguntei a um candidato se ele já tinha parado de maltratar os servidores.
+**Cleusa** : Pior: quem fez fui eu. Perguntei a um candidato se ele já tinha parado de maltratar os servidores.
 
 **Helena** : Se ele dissesse sim, confessava que fazia. Se dissesse não, continuava fazendo.
 
@@ -200,7 +200,7 @@
 
 **Helena** : “Prefeita, a senhora promete um novo posto de saúde. Qual é o custo e qual é a fonte do dinheiro?”
 
-**Marco Antônio** : “Quando assumi esta cidade, meu filho, ela estava um caos, e ninguém falava nisso...”
+**Marco Antônio** : “Quando assumi esta cidade, minha filha, ela estava um caos, e ninguém falava nisso...”
 
 **Sônia** : Trinta segundos e nenhum real. Helena, se isso acontecer ao vivo?
 
@@ -457,7 +457,7 @@
 
 **Helena** : 선배님도 그런 질문에 걸려 본 적 있으세요?
 
-**Cleusa** : 내가 던진 적이 있지. 후보한테 공무원 괴롭히는 건 이제 그만뒀느냐고 물었어.
+**Cleusa** : 더했지. 던진 게 나였어. 후보한테 공무원 괴롭히는 건 이제 그만뒀느냐고 물었어.
 
 **Helena** : “네”라고 하면 그랬다는 자백이고, “아니요”라고 하면 계속하고 있다는 거네요.
 
@@ -581,24 +581,24 @@
 
 **Dona Lúcia** : 얘야, 너 일은 너무 많이 하고 밥은 너무 적게 먹는다고 생각하지 않니?
 
-**Helena** : 엄마, 그 질문엔 의견이 실려 있어요. 제대로 물어보세요.
+**Helena** : 엄마, 그 질문엔 의견이 실려 있어. 제대로 물어봐.
 
 **Dona Lúcia** : 그래? 그럼, 이번 주에 저녁을 빵으로 때운 게 몇 번이니?
 
-**Helena** : 세 번이요. 금요일 치즈빵까지 치면 네 번.
+**Helena** : 세 번. 금요일 치즈빵까지 치면 네 번.
 
 **Seu Jorge** : 닫힌 질문에 숫자까지. 네 엄마는 누구한테 배웠다니?
 
 **Dona Lúcia** : 결혼 30년이 선생이지, 조르지. 당신은 열린 질문에는 절대 대답을 안 하잖아.
 
-**Helena** : 아빠, 열린 질문 하나요. 언젠가 제가 우리 동네 토론을 맡으면, 후보가 뭐에 답하길 바라세요?
+**Helena** : 아빠, 열린 질문 하나. 언젠가 내가 우리 동네 토론을 맡으면, 후보가 뭐에 답했으면 좋겠어?
 
 **Seu Jorge** : 약속한 걸 무슨 돈으로 할 건지. 여긴 체육관 약속을 세 번이나 했어.
 
-**Helena** : 비용은 얼마이고 재원은 무엇인가. 이미 제 목록에 있어요.
+**Helena** : 비용은 얼마이고 재원은 무엇인가. 이미 내 목록에 있어.
 
 **Dona Lúcia** : 그 목록에 “언제 포우수 다스 아카시아스에 올 거니”도 있니?
 
-**Helena** : 개표 끝나고요. 예, 아니요로만. 닭고기 오크라 요리 해 주실 거죠?
+**Helena** : 개표 끝나고. 예, 아니요로만 답해. 닭고기 오크라 요리 해 줄 거지?
 
 **Dona Lúcia** : 그래. 반박은 필요 없다.

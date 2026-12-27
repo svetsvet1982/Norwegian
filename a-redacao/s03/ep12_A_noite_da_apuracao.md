@@ -8,7 +8,7 @@
 | 난이도 | B2 |
 | 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 14개 |
 
-> 개표 밤, 시장 선거의 중간 집계가 엎치락뒤치락하는 가운데 전국 결선 결과와 ‘여소야대’ 의회 소식이 겹쳐 들어온다. 엘레나는 확정된 것과 아직 모르는 것을 구분해 방송하고, 근소한 승부가 갈린 뒤에는 크레우자의 마지막 밤을 함께한다.
+> 개표 밤, 시장 선거의 중간 집계가 엎치락뒤치락하는 가운데 전국 결선 결과와 ‘여소야대’ 의회 소식이 겹쳐 들어온다. 엘레나는 확정된 것과 아직 모르는 것을 구분해 방송하고, 근소한 승부가 갈린 뒤에는 크레우자의 마지막 개표 밤을 함께한다.
 
 ---
 
@@ -170,7 +170,7 @@
 
 **Helena** : Acho que ainda não sei. E é isso que vou dizer no ar.
 
-**Fausto** : Está bem. Sem “vitória” antes, então pros dois lados.
+**Fausto** : Está bem. Sem “vitória” antes da hora, então, pros dois lados.
 
 **Helena** : Pros três. Obrigada, candidato.
 
@@ -214,7 +214,7 @@
 
 **Odete** : Que o emprego deles é problema meu também. Vou ouvi-los, sem chamar ninguém de nada.
 
-**Marco Antônio** : Candidato Fausto, o senhor pede um minuto. Pode falar.
+**Marco Antônio** : Candidato Fausto, o senhor pediu um minuto. Pode falar.
 
 **Fausto** : Perdi por pouco. O povo da mina falou alto, e ninguém vai governar Santa Rita sem esse povo.
 
@@ -236,21 +236,21 @@
 
 **Cleusa** : Pra mim, um caldo de mandioca. Uai, depois de um dia desses, só caldo me entende. (uai = 아)
 
-**Atendente** : Caldo acabou, dona. Só o de feijão.
+**Atendente** : O de mandioca acabou, dona. Só tem o de feijão.
 
 **Cleusa** : Então é o de feijão, sem reclamação formal.
 
-**Helena** : A senhora está mesmo indo embora?
+**Helena** : Essa foi mesmo a sua última apuração?
 
-**Cleusa** : Sexta é meu último dia. Hoje foi a última noite.
+**Cleusa** : Foi. No ano que vem eu me aposento. Hoje foi a minha última noite de urna.
 
-**Helena** : Eu não vou saber o que fazer sem a senhora na copa.
+**Helena** : Na próxima eleição, não vou saber o que fazer sem a senhora na copa.
 
 **Cleusa** : Vai. Hoje você disse “ainda não sei” umas seis vezes sem tremer. Isso não se ensina na copa.
 
-**Helena** : Ensina, sim. Foi lá que a senhora me disse pra não preencher o silêncio.
+**Helena** : Ensina, sim. A senhora mesma me ensinou a deixar o silêncio trabalhar.
 
-**Cleusa** : Eu disse isso? Sô, como eu era sábia na terça-feira. (sô = 얘)
+**Cleusa** : Eu disse isso? Sô, então eu já fui sábia. (sô = 얘)
 
 **Atendente** : Um misto, um suco e um caldo. Vão pagar junto ou separado?
 
@@ -258,9 +258,9 @@
 
 ### 장면 10. 밤 택시 — 앱 택시 안, 자정
 
-**Motorista** : Boa noite. Santa Rita ainda está na rua? Vi fogos ali atrás.
+**Motorista** : Boa noite. Noite de eleição, hein? Vi fogos ali atrás.
 
-**Cleusa** : Está. Uns comemorando, outros digerindo.
+**Cleusa** : Pois é. Uns comemorando, outros digerindo.
 
 **Motorista** : E a do presidente, a moça viu?
 
@@ -268,7 +268,7 @@
 
 **Motorista** : Ouvi no caminho. Foi a moça que leu o resultado da cidade, né? Falou “ainda” um monte.
 
-**Helena** : Fui eu, sim. Sinto muito pelo excesso.
+**Helena** : Fui eu, sim. Desculpa pelo excesso.
 
 **Motorista** : Que nada, gostei. Os outros deram o nome do vencedor três vezes, um diferente de cada vez.
 
@@ -286,13 +286,13 @@
 
 **Motorista** : Chegamos. Cuidado com o degrau, dona.
 
-**Cleusa** : Obrigada, meu bem. Menina, me liga na sexta, antes do bolo.
+**Cleusa** : Obrigada, meu bem. Menina, quando eu me aposentar, nada de discurso comprido.
 
-**Helena** : Ligo. E corto o seu discurso aos dez segundos, como combinamos.
+**Helena** : Prometo. Corto o microfone aos dez segundos, como combinamos.
 
 **Cleusa** : Nem tenta. No meu último dia, o microfone é meu.
 
-**Helena** : Então, por favor, grave. Eu quero ouvir inteiro.
+**Helena** : Então, por favor, grave o discurso. Eu quero ouvir inteiro.
 
 **Cleusa** : Grava você. Agora aprendeu. Boa noite.
 
@@ -305,7 +305,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | Só entra número que tenha origem | B2 | [속보 원칙] 출처 있는 숫자만 내보낸다 | 장면 1 |
-| 2 | A apuração ainda não começou | B1 | [불확실성] 아직 개표(발표)가 시작되지 않았다 | 장면 1 |
+| 2 | ainda não começou a divulgar parciais | B1 | [불확실성] 아직 중간 집계를 발표하기 전이다 | 장면 1 |
 | 3 | Não representam o total | B2 | [불확실성] 전체를 대표하지 않는다 | 장면 2 |
 | 4 | Elas podem mudar o quadro, ou não | B2 | [불확실성] 판세를 바꿀 수도 아닐 수도 | 장면 2 |
 | 5 | Está se aproximando | B1 | [속보] 좁혀 가고 있다 | 장면 3 |
@@ -481,7 +481,7 @@
 
 **Fausto** : 좋아. 그럼 양쪽 다 미리 ‘승리’는 없는 걸로.
 
-**Helena** : 세 분 모두요. 감사합니다, 후보님.
+**Helena** : 세 후보 모두요. 감사합니다, 후보님.
 
 ### 장면 7. 최종 결과 — A스튜디오, 여덟 시 사십 분
 
@@ -513,7 +513,7 @@
 
 ### 장면 8. 당선자와 낙선자 — A스튜디오, 아홉 시
 
-**Odete** : 감사합니다, 산타 히타. 근소하게 이겼고, 그건 도시의 절반 넘게 저를 안 찍었다는 뜻입니다.
+**Odete** : 감사합니다, 산타 히타. 근소하게 이겼고, 그건 도시의 절반 넘게 저를 찍지 않았다는 뜻입니다.
 
 **Helena** : 시장님, 첫 질문입니다. 수질 감정 요청을 유지하시겠습니까?
 
@@ -521,7 +521,7 @@
 
 **Helena** : 일자리를 생각해 파우스투를 찍은 분들에게는 뭐라고 하시겠습니까?
 
-**Odete** : 그분들의 일자리는 제 문제이기도 하다고요. 누구도 어떤 식으로도 부르지 않고 듣겠습니다.
+**Odete** : 그분들의 일자리는 제 문제이기도 하다고요. 누구에게도 딱지를 붙이지 않고 듣겠습니다.
 
 **Marco Antônio** : 파우스투 후보, 1분을 요청하셨죠. 말씀하세요.
 
@@ -549,17 +549,17 @@
 
 **Cleusa** : 그럼 콩 수프로. 공식 이의 제기는 안 할게요.
 
-**Helena** : 정말 떠나시는 거예요?
+**Helena** : 정말 마지막 개표였어요?
 
-**Cleusa** : 금요일이 마지막 출근이야. 오늘이 마지막 밤이었어.
+**Cleusa** : 그래. 난 내년에 은퇴해. 오늘이 내 마지막 선거 밤이었어.
 
-**Helena** : 탕비실에 선배님이 없으면 어떡해야 할지 모르겠어요.
+**Helena** : 다음 선거 때 탕비실에 선배님이 없으면 어떡해야 할지 모르겠어요.
 
 **Cleusa** : 알게 돼. 오늘 ‘아직 몰라요’를 여섯 번쯤 떨지 않고 했어. 그건 탕비실에서 안 가르쳐.
 
-**Helena** : 가르쳐요. 거기서 침묵을 채우지 말라고 하셨잖아요.
+**Helena** : 가르쳐요. 침묵이 일하게 두라고 선배님이 가르쳐 주셨잖아요.
 
-**Cleusa** : 내가 그랬어? 얘(sô), 화요일의 난 아주 현명했네.
+**Cleusa** : 내가 그랬어? 얘(sô), 나도 현명할 때가 있었구나.
 
 **Atendente** : 토스트 하나, 주스 하나, 수프 하나. 같이 계산하실 거예요, 따로 하실 거예요?
 
@@ -567,9 +567,9 @@
 
 ### 장면 10. 밤 택시 — 앱 택시 안, 자정
 
-**Motorista** : 안녕하세요. 산타 히타는 아직 거리에 사람이 있어요? 저쪽에서 불꽃놀이를 봤어요.
+**Motorista** : 안녕하세요. 선거 날 밤이네요. 저쪽에서 불꽃놀이를 봤어요.
 
-**Cleusa** : 있죠. 누구는 축하하고 누구는 삭이고.
+**Cleusa** : 그러게요. 누구는 축하하고 누구는 삭이고.
 
 **Motorista** : 그럼 대통령 선거 결과는, 아가씨 봤어요?
 
@@ -581,7 +581,7 @@
 
 **Motorista** : 미안할 것 없어요, 좋았어요. 다른 데선 승자 이름을 세 번, 매번 다르게 말했거든요.
 
-**Cleusa** : 아가, 그 말 제랄두에게 전해. 상보다 값진 거야.
+**Cleusa** : 아가, 그 말 제랄두 씨한테 전해. 상보다 값진 거야.
 
 **Helena** : 지금 보낼게요. “기사님이 오늘 밤 최고의 단어는 ‘아직’이래요.”
 
@@ -595,13 +595,13 @@
 
 **Motorista** : 다 왔어요. 턱 조심하세요, 어르신.
 
-**Cleusa** : 고마워요. 아가, 금요일에 케이크 자르기 전에 전화해.
+**Cleusa** : 고마워요. 아가, 내가 은퇴할 때 긴 연설은 없기다.
 
-**Helena** : 할게요. 약속대로 연설은 10초에 끊을게요.
+**Helena** : 약속해요. 정한 대로 10초에 마이크를 끊을게요.
 
 **Cleusa** : 꿈도 꾸지 마. 마지막 날 마이크는 내 거야.
 
-**Helena** : 그럼 꼭 녹음해 주세요. 처음부터 끝까지 듣고 싶어요.
+**Helena** : 그럼 연설을 꼭 녹음해 주세요. 처음부터 끝까지 듣고 싶어요.
 
 **Cleusa** : 녹음은 네가 해. 이제 배웠잖아. 잘 자.
 

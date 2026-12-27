@@ -184,7 +184,7 @@
 
 **Yago** : Vai dar a mesma confusão que com o Cássio.
 
-**Helena** : Que dê. Um de cada lado, e os dois ouvem a mesma música.
+**Helena** : Que dê. Uma de cada lado, e os dois ouvem a mesma música.
 
 **Regina** : Publica os dois no mesmo bloco, com a mesma duração. Se um durar três minutos e o outro trinta segundos, virou campanha.
 
@@ -196,7 +196,7 @@
 
 **Sônia** : Cinco segundos. Marco abre, você fecha.
 
-**Marco Antônio** : Bom dia! Ontem falamos de desemprego, e a Helena quer acrescentar uma informação.
+**Marco Antônio** : Bom dia! Na terça falamos de desemprego, e a Helena quer acrescentar uma informação.
 
 **Helena** : Obrigada. Os números que citei, de oito e onze por cento, seguem métodos diferentes. Não podem ser comparados diretamente.
 
@@ -216,7 +216,7 @@
 
 **Helena** : É. Entre os jovens, o candidato tem razão; no total, não. Os dados são da secretaria, e o nosso documento está no site.
 
-**Marco Antônio** : E vamos ouvir a resposta da candidata Odete sobre as filas no próximo bloco. Mesmo tempo, mesma medida.
+**Marco Antônio** : E, sem sair deste bloco, a resposta da candidata Odete sobre as filas. Mesmo tempo, mesma medida.
 
 ### 장면 8. 탕비실의 반응 — copa, 목요일
 
@@ -246,11 +246,11 @@
 
 **Bia** : Você nunca lava a panela. Nunca.
 
-**Helena** : É verdade que eu deixei a panela ontem. Mas lavei a do fim de semana inteiro.
+**Helena** : É verdade que eu deixei a panela ontem. Mas lavei as do fim de semana inteiro.
 
-**Bia** : A do fim de semana foi a sua própria panela de miojo.
+**Bia** : As do fim de semana eram uma só: a sua panela de miojo.
 
-**Helena** : Aí você tem razão, não foi “o fim de semana inteiro”. Foi uma panela.
+**Helena** : Aí você tem razão, não foram “as do fim de semana inteiro”. Foi uma panela.
 
 **Bia** : Viu? Quando corrigem você, a conversa fica curta.
 
@@ -504,7 +504,7 @@
 
 **Sônia** : 5초 전. 마르쿠가 열고 네가 닫아.
 
-**Marco Antônio** : 좋은 아침입니다! 어제 실업 얘기를 했는데, 엘레나 기자가 덧붙일 정보가 있습니다.
+**Marco Antônio** : 좋은 아침입니다! 지난 화요일에 실업 얘기를 했는데, 엘레나 기자가 덧붙일 정보가 있습니다.
 
 **Helena** : 감사합니다. 제가 언급한 8퍼센트와 11퍼센트는 산정 방식이 달라 직접 비교할 수 없습니다.
 
@@ -524,7 +524,7 @@
 
 **Helena** : 네. 청년층에서는 후보님 말씀이 맞고, 전체로는 아닙니다. 자료는 시 부서 것이고, 저희 문서는 홈페이지에 있습니다.
 
-**Marco Antônio** : 다음 코너에서 대기 줄에 대한 오데치 후보의 답을 듣겠습니다. 같은 시간, 같은 잣대로.
+**Marco Antônio** : 이 코너에서 이어서, 대기 줄에 대한 오데치 후보의 답입니다. 같은 시간, 같은 잣대로.
 
 ### 장면 8. 탕비실의 반응 — copa, 목요일
 
@@ -556,7 +556,7 @@
 
 **Helena** : 어제 냄비를 놔둔 건 사실이야. 하지만 주말 동안의 냄비는 내가 다 씻었어.
 
-**Bia** : 주말 건 네가 먹은 라면 냄비였잖아.
+**Bia** : 주말 거라곤 네가 먹은 라면 냄비 하나였잖아.
 
 **Helena** : 그건 네 말이 맞아. ‘주말 내내’는 아니었어. 냄비 하나였어.
 

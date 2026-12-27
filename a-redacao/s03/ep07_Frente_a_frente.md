@@ -208,7 +208,7 @@
 
 **Helena** : Na água, quase deixei a prefeita contar o passado inteiro.
 
-**Regina** : Quase. Você voltou pra pergunta na segunda vez, sem discutir se ele tinha atacado.
+**Regina** : Quase. Na segunda vez, você voltou pra pergunta sem entrar na briga do passado.
 
 **Sônia** : Só uma coisa: “um momento” na primeira vez soou como se pedisse licença. Fala como quem tem o relógio.
 
@@ -238,7 +238,7 @@
 
 **Helena** : Uma cadeira custa caro. Um jogo de copos?
 
-**Vendedora** : Temos copo de vidro e copo de plástico resistente. O de plástico vai pro churrasco melhor.
+**Vendedora** : Temos copo de vidro e copo de plástico resistente. O de plástico é melhor pra churrasco.
 
 **Yago** : Vidro quebra e vira polêmica. Levo o de plástico.
 
@@ -254,7 +254,7 @@
 
 **Helena** : Ela moderaria um debate melhor do que eu.
 
-**Vendedora** : Moderar eu não sei, mas cortar fila eu corto. São trinta e oito reais.
+**Vendedora** : Moderar eu não sei, mas furão de fila eu corto. São trinta e oito reais.
 
 ### 장면 9. 토마스의 바비큐 — 새 아파트 발코니, 토요일 오후
 
@@ -292,9 +292,9 @@
 
 **Cleusa** : É pedir o que você já vai tomar. Trinta anos de microfone me ensinaram a diferença.
 
-**Helena** : E a senhora já sabe quando vai embora?
+**Helena** : E a senhora já sabe quando vai parar?
 
-**Cleusa** : Depois da apuração. Quero fazer a última noite e sair sem discurso.
+**Cleusa** : No ano que vem. Mas esta é a minha última apuração, e quero passar por ela sem discurso.
 
 **Helena** : Sem discurso a senhora não passa por essa redação.
 
@@ -359,7 +359,7 @@
 
 **Regina** : 당신이 “인신공격이나 범죄 주장이 있었나?” 묻고, 내가 인이어로 예, 아니요로 답해요.
 
-**Tomás** : 그리고 난 저 손가락 신호에 맞춰 마이크를 끄지. 손짓 하나에 버튼 하나.
+**Tomás** : 그리고 난 엘레나 손가락 신호에 맞춰 마이크를 끄지. 손짓 하나에 버튼 하나.
 
 **Helena** : 손 들면 10초. 두 손은?
 
@@ -527,7 +527,7 @@
 
 **Helena** : 수도 코너에서는 시장님이 과거 얘기를 다 하게 둘 뻔했어요.
 
-**Regina** : 뻔했죠. 두 번째에 공격이 있었는지 따지지 않고 질문으로 돌아왔어요.
+**Regina** : 뻔했죠. 두 번째에는 과거 싸움에 끼지 않고 질문으로 돌아갔어요.
 
 **Sônia** : 하나만. 처음 “잠시만요”는 허락을 구하는 것처럼 들렸어. 시계를 쥔 사람처럼 말해.
 
@@ -573,13 +573,13 @@
 
 **Helena** : 이분이 나보다 토론 진행 잘하겠어.
 
-**Vendedora** : 진행은 모르겠지만 새치기는 잘라요. 38헤알입니다.
+**Vendedora** : 진행은 모르겠지만 새치기하는 사람은 딱 잘라요. 38헤알입니다.
 
 ### 장면 9. 토마스의 바비큐 — 새 아파트 발코니, 토요일 오후
 
 **Tomás** : 오, 왔구나! 들어와, 원하면 신발 벗어. 여기엔 아직 서명한 규칙 없어.
 
-**Helena** : 집 좋다! 그런데 발코니에 비해 화덕이 크네.
+**Helena** : 집 좋다! 그런데 발코니에 비해 그릴이 크네.
 
 **Tomás** : 남부 사람은 프라이팬에 바비큐 안 해, 알잖아.
 
@@ -611,9 +611,9 @@
 
 **Cleusa** : 이미 가져갈 걸 달라고 하는 거지. 마이크 30년이 그 차이를 가르쳐 줬어.
 
-**Helena** : 언제 떠나실지는 정하셨어요?
+**Helena** : 언제 은퇴하실지는 정하셨어요?
 
-**Cleusa** : 개표 끝나고. 마지막 밤을 치르고 연설 없이 나갈 거야.
+**Cleusa** : 내년에. 그래도 이번이 내 마지막 개표야. 연설 없이 넘어가고 싶어.
 
 **Helena** : 연설 없이 이 편집국을 빠져나가진 못하실걸요.
 

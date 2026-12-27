@@ -52,7 +52,7 @@
 
 **Marco Antônio** : Foi espontâneo, Geraldo. O ouvinte quer saber o que o âncora pensa.
 
-**Geraldo** : O ouvinte quer saber o que aconteceu. O que você pensa, ele liga pra descobrir no bar.
+**Geraldo** : O ouvinte quer saber o que aconteceu. O que você pensa, se ele quiser, descobre no bar.
 
 **Marco Antônio** : Metade dos apresentadores do país faz isso.
 
@@ -100,7 +100,7 @@
 
 **Marco Antônio** : Os dois lados me xingando ao mesmo tempo. Isso é quase um recorde.
 
-**Helena** : Eu não chamaria de elogio.
+**Helena** : Eu não comemoraria.
 
 **Marco Antônio** : Tá bom. Eu corrijo. Mas você escreve a primeira frase, que eu não sei pedir desculpa sozinho.
 
@@ -128,7 +128,7 @@
 
 **Geraldo** : Primeira coisa inteligente que você disse hoje.
 
-**Helena** : Eu escrevo os dois, e a Regina e o Marco leem cada um do lado que menos combina com eles.
+**Helena** : Eu escrevo os dois, e a Regina e o Marco leem, cada um, o lado que menos combina com eles.
 
 **Regina** : Se a gente conseguir defender o lado que menos gosta, o resumo está justo.
 
@@ -214,7 +214,7 @@
 
 **Marco Antônio** : E o deputado preso?
 
-**Helena** : A prisão foi confirmada hoje. A defesa a contesta, e ainda não há julgamento sobre a acusação.
+**Helena** : A prisão foi confirmada ontem. A defesa a contesta, e ainda não há julgamento sobre a acusação.
 
 **Marco Antônio** : Vamos aos argumentos. Primeiro, quem apoia.
 
@@ -226,7 +226,7 @@
 
 ### 장면 8. 청취자의 전화 — A스튜디오, 오전
 
-**Ouvinte** : Eu sou o Seu Antero, de Contagem. Vocês ficaram em cima do muro!
+**Ouvinte** : Aqui é o Antero, de Contagem. Vocês ficaram em cima do muro!
 
 **Marco Antônio** : Seu Antero, o que o senhor queria que a gente dissesse?
 
@@ -248,7 +248,7 @@
 
 **Ouvinte** : Malandro. Marca o dia.
 
-**Marco Antônio** : Quinta, na padaria da esquina. E quem paga o café é quem acusou de ficar em cima do muro.
+**Marco Antônio** : Quinta, na padaria da esquina. E quem paga o café é quem acusou a gente de ficar em cima do muro.
 
 **Ouvinte** : Vou pensar. Se o senhor me explicar a pena de novo, eu pago até o pão de queijo.
 
@@ -290,7 +290,7 @@
 
 **Feirante** : Um de queijo, um de carne. E o mesmo preço pros dois.
 
-**Helena** : Pelo menos aqui o mesmo tempo é o mesmo preço.
+**Helena** : Pelo menos aqui a regra do mesmo tempo virou mesmo preço.
 
 **Bia** : Você não consegue parar, né? Toma a manga, está madura.
 
@@ -363,7 +363,7 @@
 
 **Marco Antônio** : 즉흥이었어요, 제랄두. 청취자는 앵커 생각을 알고 싶어 해요.
 
-**Geraldo** : 청취자는 무슨 일이 있었는지를 알고 싶어 해. 자네 생각은 술집에서 물어보면 돼.
+**Geraldo** : 청취자는 무슨 일이 있었는지를 알고 싶어 해. 자네 생각이 궁금하면 술집에서 알아내겠지.
 
 **Marco Antônio** : 이 나라 진행자 절반은 그렇게 합니다.
 
@@ -411,7 +411,7 @@
 
 **Marco Antônio** : 양쪽이 동시에 욕을 해? 거의 신기록이네.
 
-**Helena** : 칭찬이라고는 안 하겠어요.
+**Helena** : 축하할 일은 아니에요.
 
 **Marco Antônio** : 알았어. 정정할게. 근데 첫 문장은 네가 써. 난 혼자서는 사과할 줄 몰라.
 
@@ -525,7 +525,7 @@
 
 **Marco Antônio** : 구속된 의원은요?
 
-**Helena** : 구속은 오늘 확인됐습니다. 변호인 측은 이의를 제기하며, 혐의에 대한 판결은 아직 없습니다.
+**Helena** : 구속은 어제 확인됐습니다. 변호인 측은 이의를 제기하며, 혐의에 대한 판결은 아직 없습니다.
 
 **Marco Antônio** : 논거로 갑시다. 먼저 지지 측입니다.
 
@@ -601,7 +601,7 @@
 
 **Feirante** : 치즈 하나, 고기 하나. 둘 다 같은 값이에요.
 
-**Helena** : 여기선 적어도 같은 시간 대신 같은 값이네.
+**Helena** : 여기선 '같은 시간'이 '같은 값'이 됐네.
 
 **Bia** : 멈출 수가 없구나. 망고 받아, 잘 익었어.
 

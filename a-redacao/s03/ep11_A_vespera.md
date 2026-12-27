@@ -16,7 +16,7 @@
 
 ### 장면 1. 토요일 아침 회의 — 편집국
 
-**Geraldo** : Amanhã é domingo de eleição duas vezes: prefeito em Santa Rita e segundo turno nacional. Hoje é véspera.
+**Geraldo** : Amanhã é domingo de duas eleições: prefeito em Santa Rita e segundo turno nacional. Hoje é véspera.
 
 **Regina** : Este ano o calendário juntou as duas votações. É raro, e é por isso que a gente precisa combinar tudo antes.
 
@@ -160,7 +160,7 @@
 
 **Assessor** : E a prefeita, vai saber que a gente mandou?
 
-**Helena** : Ela vai saber a acusação, sem o nome de quem mandou, a não ser que o senhor queira aparecer.
+**Helena** : Ela vai saber da acusação, sem o nome de quem mandou, a não ser que o senhor queira aparecer.
 
 ### 장면 6. 방송 중 질문 — A스튜디오, 오후 네 시
 
@@ -451,7 +451,7 @@
 
 **Assessor** : 그 여자 편이니까 그렇지.
 
-**Helena** : 전날이니까요. 영상이 후보님을 겨냥한 거였어도 답은 똑같았을 거예요.
+**Helena** : 전날이니까요. 영상이 그쪽 후보를 겨냥한 거였어도 답은 똑같았을 거예요.
 
 **Assessor** : 약속해요?
 
@@ -545,7 +545,7 @@
 
 **Benedito** : 두 문장이었어.
 
-**Helena** : 두 번째는 사장님의 답이에요.
+**Helena** : 두 번째 문장은 사장님이 답하실 질문이에요.
 
 **Benedito** : 좋아. 내가 직접 전화해서 편집국이 결정했다고 하지.
 
@@ -559,7 +559,7 @@
 
 **Dona Lúcia** : 얘야, 네 아빠가 누굴 찍어야 할지 네 생각을 묻는다.
 
-**Helena** : 엄마, 오늘은 아빠한테도 안 돼요. 규정에 서명하셨어요?
+**Helena** : 엄마, 오늘은 아빠한테도 안 돼. 규정에 서명했어?
 
 **Dona Lúcia** : 무슨 규정? 나는 혼인 신고서에만 서명했어.
 
@@ -567,19 +567,19 @@
 
 **Dona Lúcia** : 말 한마디 안 하는 딸이 생겼지. 적어도 어디서 투표하는지는 말해 줘, 네 아빠가 까먹었어.
 
-**Helena** : 그건 말할 수 있어요. 선거 당국 사이트에서 선거인 번호를 넣으면 투표할 학교가 나와요.
+**Helena** : 그건 말할 수 있어. 선거 당국 사이트에서 선거인 번호를 넣으면 투표할 학교가 나와.
 
 **Seu Jorge** : 번호가 안경이랑 같이 사라졌으면?
 
-**Helena** : 그럼 CPF로 앱에서 찾으세요. 사진 있는 신분증 꼭 챙기고요, 아빠.
+**Helena** : 그럼 CPF로 앱에서 찾아. 사진 있는 신분증 꼭 챙기고, 아빠.
 
 **Dona Lúcia** : 봐요, 조르지. 얘가 생활 정보에 강하잖아.
 
-**Helena** : 생활 정보는 오늘 돼요. 추측은 안 돼요. 대신 모레 다 얘기할게요.
+**Helena** : 생활 정보는 오늘 돼. 내 예상은 안 돼. 대신 모레 다 얘기할게.
 
 **Seu Jorge** : 모레면 난 이미 투표한 뒤다, 얘야.
 
-**Helena** : 그럼 줄에서 뭘 들었는지 얘기해 주세요. 그건 돼요, 아빠.
+**Helena** : 그럼 줄에서 뭘 들었는지 얘기해 줘. 그건 괜찮아, 아빠.
 
 ### 장면 10. 전날 밤의 점검 — 편집국
 

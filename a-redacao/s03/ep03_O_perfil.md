@@ -236,7 +236,7 @@
 
 **Helena** : Deixa o silêncio depois da história da água. Uns dois segundos.
 
-**Tomás** : Silêncio no rádio assusta operador. Tu quer que eu pareça dormindo?
+**Tomás** : Silêncio no rádio assusta operador. Tu quer que pensem que eu dormi?
 
 **Helena** : Quero que o ouvinte imagine os galões. Se ficar estranho, a Sônia manda cortar.
 
@@ -527,7 +527,7 @@
 
 **Comerciante** : 꽤 줄었지. 얼마인지는 몰라요, 난 표 만드는 사람이 아니라.
 
-**Odete** : 니쿠 씨, 적어 두셔야 해요. 수치가 있으면 시세 감면을 요청할 수 있어요.
+**Odete** : 니쿠 씨, 적어 두셔야 해요. 수치가 있으면 시 세금 감면을 요청할 수 있어요.
 
 **Comerciante** : 감면이 된다면 사탕값까지 적죠.
 
@@ -553,7 +553,7 @@
 
 **Helena** : 물 얘기 뒤에 침묵을 남겨 줘. 2초 정도.
 
-**Tomás** : 라디오의 침묵은 음향 담당을 떨게 해. 내가 조는 것처럼 보이길 원해?
+**Tomás** : 라디오의 침묵은 음향 담당을 떨게 해. 내가 존 줄 알게 하려고?
 
 **Helena** : 청취자가 물통을 상상하게 하고 싶어. 이상하면 소니아가 자르라고 할 거야.
 
@@ -599,7 +599,7 @@
 
 **Helena** : 후보님 것은 화요일이고, 똑같이 8분입니다. 어디서 녹음하고 싶으세요?
 
-**Cássio** : 시장 장터에서요. 포즈 잡는 게 아니라 사람들과 이야기하는 걸 들려주고 싶어요.
+**Cássio** : 장터에서요. 포즈 잡는 게 아니라 사람들과 이야기하는 걸 들려주고 싶어요.
 
 **Helena** : 좋습니다. 조건이 하나 있어요. 장소는 후보님이 고르셨다고 청취자에게 알릴게요.
 
