@@ -180,7 +180,7 @@
 
 **Helena** : Isso não muda os laudos, mas é bom a gente não esquecer que é uma pessoa do outro lado.
 
-**Balconista** : Senhores da terceira vara, estão chamando lá em cima.
+**Balconista** : Senhores da segunda vara, estão chamando lá em cima.
 
 ### 장면 6. 홍보 담당의 증언 — 법정
 
@@ -200,11 +200,11 @@
 
 **Dr. Plínio** : Poucas. A senhora recebeu as perguntas da repórter por escrito?
 
-**Priscila** : Recebi, por e-mail, numa sexta.
+**Priscila** : Recebi, por e-mail, numa segunda.
 
 **Dr. Plínio** : Qual foi o prazo?
 
-**Priscila** : Até a terça seguinte.
+**Priscila** : Quarenta e oito horas.
 
 **Dr. Plínio** : A primeira pergunta, leio: “Os valores publicados foram alterados em relação aos do laboratório?” A nota responde a isso?
 
@@ -226,9 +226,9 @@
 
 ### 장면 7. 증거 서류 — 법정
 
-**Dr. Lourenço** : Excelência, requeiro a juntada do registro de cancelamentos de clientes após a veiculação da matéria.
+**Dr. Lourenço** : Excelência, requeiro a juntada do registro de reclamações de clientes após a veiculação da matéria.
 
-**Dr. Plínio** : Com a devida vênia, o documento vem sem data de emissão e sem indicar o motivo dos cancelamentos.
+**Dr. Plínio** : Com a devida vênia, o documento vem sem data de emissão e sem indicar o motivo das reclamações.
 
 **Dr. Lourenço** : A cronologia fala por si, colega.
 
@@ -260,13 +260,13 @@
 
 **Sônia** : O jornal das seis precisa noticiar a audiência. Quem escreve?
 
-**Yago** : Não pode ser a Helena, que ela vai depor. Nem o Marco, que é o homem da palavra.
+**Yago** : Não pode ser a Helena, que ela vai depor. Nem o Marco, que é o homem daquela palavra.
 
 **Regina** : Eu escrevo e o Geraldo revisa. E o texto começa dizendo que a rádio é parte.
 
 **Geraldo** : Sem “o empresário admitiu a fraude”. Ele admitiu ajustes e disse que foi por erro de coleta.
 
-**Helena** : E a versão dele com o mesmo tamanho: os ajustes, a padaria, os cancelamentos.
+**Helena** : E a versão dele com o mesmo tamanho: os ajustes, a padaria, as reclamações.
 
 **Yago** : Vocês vão dar munição pro cara no próprio jornal?
 
@@ -377,9 +377,9 @@
 
 ### 장면 2. 복도 — 법정 앞
 
-**Dr. Plínio** : 들어가기 전에 말씀드립니다. 판사가 들어오면 일어서고, ‘재판장님’이나 ‘판사님’이라고 부르십시오.
+**Dr. Plínio** : 들어가기 전에 말씀드립니다. 판사가 들어오면 일어서고, ‘재판장님(Excelência)’이나 ‘판사님(doutora)’이라고 부르십시오.
 
-**Helena** : 박사 학위가 없어도 ‘독토라’예요?
+**Helena** : 박사 학위가 없어도 ‘doutora(박사님)’예요?
 
 **Dr. Plínio** : 법정의 관례입니다. 지금은 그걸 토론할 때가 아니지요.
 
@@ -511,7 +511,7 @@
 
 **Helena** : 그렇다고 검사서가 바뀌진 않지만, 상대편도 사람이라는 걸 잊지 않아야죠.
 
-**Balconista** : 3번 법정 손님들, 위에서 부르던데요.
+**Balconista** : 민사 2부 손님들, 위에서 부르던데요.
 
 ### 장면 6. 홍보 담당의 증언 — 법정
 
@@ -531,11 +531,11 @@
 
 **Dr. Plínio** : 몇 가지만 하겠습니다. 기자의 질문을 서면으로 받았습니까?
 
-**Priscila** : 네, 금요일에 이메일로 받았습니다.
+**Priscila** : 네, 월요일에 이메일로 받았습니다.
 
 **Dr. Plínio** : 답변 기한은 언제였습니까?
 
-**Priscila** : 다음 주 화요일까지였습니다.
+**Priscila** : 48시간이었습니다.
 
 **Dr. Plínio** : 첫 번째 질문을 읽겠습니다. “공개 수치가 실험실 수치에서 변경되었습니까?” 입장문에 그에 대한 답이 있습니까?
 
@@ -557,9 +557,9 @@
 
 ### 장면 7. 증거 서류 — 법정
 
-**Dr. Lourenço** : 재판장님, 보도 이후의 고객 해지 기록을 증거로 제출하고자 신청합니다.
+**Dr. Lourenço** : 재판장님, 보도 이후의 고객 민원 기록을 증거로 제출하고자 신청합니다.
 
-**Dr. Plínio** : 외람되오나, 그 문서는 발행일이 없고 해지 사유도 표시돼 있지 않습니다.
+**Dr. Plínio** : 외람되오나, 그 문서는 발행일이 없고 민원 사유도 표시돼 있지 않습니다.
 
 **Dr. Lourenço** : 시점이 스스로 말해 주지요, 변호사님.
 
@@ -593,11 +593,11 @@
 
 **Yago** : 엘레나는 진술할 거니까 안 되고, 마르쿠 형은 그 말의 주인공이라 안 되죠.
 
-**Regina** : 내가 쓰고 제랄두 씨가 검토할게. 첫머리에 방송국이 당사자라고 밝히고.
+**Regina** : 제가 쓰고 제랄두 씨가 검토할 거예요. 첫머리에 방송국이 당사자라고 밝히고요.
 
 **Geraldo** : ‘대표가 조작을 인정했다’는 안 돼. 그 사람은 조정을 인정했고 채취 오류 때문이라고 했어.
 
-**Helena** : 그쪽 입장도 같은 분량으로요. 조정, 빵집, 해지 건까지.
+**Helena** : 그쪽 입장도 같은 분량으로요. 조정, 빵집, 민원 건까지.
 
 **Yago** : 우리 뉴스에서 그 사람한테 탄약을 대 주는 거예요?
 

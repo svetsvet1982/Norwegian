@@ -40,9 +40,9 @@
 
 **Helena** : Minha mãe faz feira todo sábado e não tem paciência pra palavra difícil. É um bom teste.
 
-**Júlio** : Então pergunta como se fosse sua mãe quem paga o rastreio.
+**Júlio** : Então pergunta como se fosse sua mãe quem pagasse o rastreio.
 
-**Helena** : E o embaixador? Saiu mesmo?
+**Helena** : E o aceite dos embaixadores? Saiu mesmo?
 
 **Júlio** : Saiu ontem. Os dois governos confirmaram o aceite dos embaixadores, um de cada lado, no mesmo dia.
 
@@ -138,7 +138,7 @@
 
 **Helena** : E atenção com a tradução. “Committed” virou “comprometido”, mas pode ser só interesse.
 
-**Júlio** : Quando der dúvida, pede o texto original e confere com quem fala a língua.
+**Júlio** : Na dúvida, pede o texto original e confere com quem fala a língua.
 
 **Helena** : A Marta tem gente pra isso?
 
@@ -176,7 +176,7 @@
 
 **Helena** : Respirei porque lembrei do fórum.
 
-**Júlio** : Queijo mineiro em rede nacional. A sua mãe vai amar.
+**Júlio** : Queijo mineiro direto de Brasília. A sua mãe vai amar.
 
 ### 장면 6. 뜻밖의 제안 — 로비
 
@@ -196,7 +196,7 @@
 
 **Helena** : Eu me lembro do cachorro.
 
-**Seu Nestor** : O salário é menor que o de capital, mas o aluguel aqui é uma piada e a sua mãe mora a duas quadras.
+**Seu Nestor** : O salário é menor que o da capital, mas o aluguel aqui é uma piada e a sua mãe mora a duas quadras.
 
 **Helena** : Obrigada de verdade. Posso ter uns dias? Estou no meio de um processo, o senhor deve saber.
 
@@ -373,7 +373,7 @@
 
 **Júlio** : 그럼 추적제 비용을 네 어머니가 낸다고 생각하고 물어.
 
-**Helena** : 대사 건은요? 정말 정리된 거예요?
+**Helena** : 대사 상호 인정은요? 정말 난 거예요?
 
 **Júlio** : 어제 정리됐어. 양국 정부가 같은 날 서로의 대사를 받아들였다고 확인했어.
 
@@ -445,7 +445,7 @@
 
 **Helena** : 대변인께서 그렇게 말씀하셨다고는 전할 수 있습니다.
 
-**Porta-voz** : 공정하네요. 마감 잘 맞추세요.
+**Porta-voz** : 일리 있네요. 마감 잘 맞추세요.
 
 **Júlio** : 외교관한테서 ‘안 잡았다’는 말을 뽑아냈어. 훈장감이야.
 
@@ -507,13 +507,13 @@
 
 **Helena** : 법원이 생각나서 숨을 쉬었어요.
 
-**Júlio** : 전국 방송에 미나스 치즈라니. 어머니가 좋아하시겠다.
+**Júlio** : 브라질리아에서 미나스 치즈 중계라니. 어머니가 좋아하시겠다.
 
 ### 장면 6. 뜻밖의 제안 — 로비
 
 **Seu Nestor** : 여보세요, 엘레나? 트리부나의 네스토르야. 방금 라디오에서 네 목소리 들었다.
 
-**Helena** : 네스토르 사장님! 뜻밖이네요. 포수에서도 칸데에이루가 잡혀요?
+**Helena** : 네스토르 사장님! 뜻밖이네요. 포우수에서도 칸데에이루가 잡혀요?
 
 **Seu Nestor** : 손녀 컴퓨터로. 본론부터 말할게. 휴대폰 통화는 영 답답해서.
 
@@ -543,7 +543,7 @@
 
 **Atendente** : 다음 분! 어디까지요, 아가씨?
 
-**Helena** : 안녕하세요. 금요일에 포수 다스 아카시아스 직행 버스 있나요?
+**Helena** : 안녕하세요. 금요일에 포우수 다스 아카시아스 직행 버스 있나요?
 
 **Atendente** : 직행은 밤 9시 반 차 하나예요. 완전 침대석이요, 반침대석이요?
 
@@ -607,7 +607,7 @@
 
 **Dona Lúcia** : 그럼 와. 밤엔 쌀쌀하니까 겉옷 챙겨.
 
-**Helena** : 챙길게. 뽀뽀, 엄마. 뽀뽀, 아빠.
+**Helena** : 챙길게. 끊을게, 엄마. 아빠도.
 
 **Seu Jorge** : 코시냐는 그만 먹어라. 네 엄마가 따질 거다.
 
@@ -645,7 +645,7 @@
 
 **Júlio** : 누구였어? 엘리베이터에서 내리면서 마감 얘기를 하던데.
 
-**Helena** : 마르타 부장님이요. 그리고 ‘포수 다스 아카시아스’라는 유령 하나요.
+**Helena** : 마르타 부장님이요. 그리고 ‘포우수 다스 아카시아스’라는 유령 하나요.
 
 **Júlio** : 작은 도시 유령은 자정에 안 나타나. 빵 나오는 시간에 나타나지.
 

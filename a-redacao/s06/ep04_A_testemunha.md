@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 무대 | 엘레나의 셰어하우스, 사보아시 근처의 카페, 플리니우 변호사의 사무실, 라디오 칸데에이루 |
+| 무대 | 엘레나의 셰어하우스, 사바시의 카페, 플리니우 변호사의 사무실, 라디오 칸데에이루 |
 | 말하기 기술 | 설득하고 안심시키기 |
 | 일상 장면 | 인터넷 설치 기사 응대, 카페에서 음료 주문하기 |
 | 난이도 | C1 |
@@ -42,7 +42,7 @@
 
 **Bia** : Que cara é essa? Cobrança?
 
-**Helena** : Pior. Quer dizer, melhor. É uma pessoa que eu não ouvia fazia muito tempo.
+**Helena** : Pior. Quer dizer, melhor. É uma pessoa de quem eu não tinha notícia fazia muito tempo.
 
 **Bia** : Ex-namorado?
 
@@ -280,7 +280,7 @@
 
 **Helena** : É ele. E agora eu não lembro nem como se atende um telefone.
 
-**Cleusa** : Atende. E deixa ele falar primeiro, uai. (uai = 얼른)
+**Cleusa** : Atende. E deixa ele falar primeiro, uai. (uai = 감탄)
 
 ### 장면 9. 대답 — 옥상, 통화
 
@@ -328,7 +328,7 @@
 | 10 | em outras palavras | B2 | [풀어 말하기] 다시 말해 | 장면 6 |
 | 11 | desaconselho com veemência | C1 | [격식 반대] 강력히 말립니다 | 장면 7 |
 | 12 | subscrevo cada palavra | C1 | [동의] 전적으로 동의합니다 | 장면 7 |
-| 13 | convite de cerco | C1 | [비유] 초대와 포위(를 가르다) | 장면 8 |
+| 13 | separa convite de cerco | C1 | [비유] 초대와 포위를 가르다 | 장면 8 |
 | 14 | pode mudar de ideia | B1 | [안심시키기] 마음을 바꿔도 돼요 | 장면 9 |
 
 ---
@@ -379,7 +379,7 @@
 
 **Helena** : 사과하실 것 없어요. 무엇보다 먼저, 어떻게 지내세요?
 
-**Renato** : 좋았던 때도 있었죠. Hidrovale는 그만두고 프리랜서로 일해요. 방송국 이름만 들으면 잠을 설쳐요.
+**Renato** : 썩 좋진 않아요. Hidrovale는 그만두고 프리랜서로 일해요. 방송국 이름만 들으면 잠을 설쳐요.
 
 **Helena** : 안타깝네요. 소송 이후에 무슨 일 있었어요? 누가 찾아왔나요?
 
@@ -475,7 +475,7 @@
 
 **Renato** : 그럼 아는 걸 말해 봐요.
 
-**Helena** : 방송국은 당신 이름을 말하지 않아요. 누가 물으면 취재원은 밝히지 않는다고 답할 거예요. 그건 확실해요.
+**Helena** : 방송국은 당신 이름을 말하지 않아요. 누가 물으면 취재원은 밝히지 않는다고 답할 거예요.
 
 **Renato** : 판사가 강요하면요?
 

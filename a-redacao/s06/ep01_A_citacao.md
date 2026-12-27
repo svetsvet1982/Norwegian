@@ -32,7 +32,7 @@
 
 **Helena** : Salgada quanto? Semana passada eu consertei aquela torneira que pingava.
 
-**Seu Arlindo** : Uns trinta reais a mais que no mês passado. Pode ser a torneira, pode ser os banhos da Bia.
+**Seu Arlindo** : Uns trinta reais a mais que no mês passado. Pode ser a torneira, podem ser os banhos da Bia.
 
 **Helena** : Aposto nos banhos. Vou dividir com ela e mandar o comprovante pro senhor até sexta, pode ser?
 
@@ -98,7 +98,7 @@
 
 **Geraldo** : Quinhentos mil. O homem tem imaginação.
 
-**Helena** : Retratação completa quer dizer dizer que tudo era falso?
+**Helena** : Retratação completa significa dizer que tudo era falso?
 
 **Regina** : Na prática, sim. Ele afirma que os documentos foram mal interpretados e que a reportagem destruiu a reputação dele.
 
@@ -519,7 +519,7 @@
 
 **Marco Antônio** : 껄끄러운 질문 하나 해도 돼? 이 소송에 내가 한 말도 언급돼 있어?
 
-**Regina** : 있어요, 마르쿠. 소장은 그 기사뿐 아니라 다음 날 아침 당신의 오프닝 멘트도 인용했어요. 차분히 다시 확인해 봐요.
+**Regina** : 있어요, 마르쿠. 소장은 그 기사뿐 아니라 다음 날 아침 마르쿠 씨의 오프닝 멘트도 인용했어요. 차분히 다시 확인해 봐요.
 
 *((마르쿠 안토니우가 웃음기를 거두고 손에 뭔가를 적는다.))*
 
@@ -545,11 +545,11 @@
 
 *((엘레나가 원고지 뒷면에 글을 써서 마르쿠 안토니우에게 건넨다.))*
 
-**Marco Antônio** : “라디오 칸데에이루는 Hidrovale 대표가 제기한 소송의 대상이 되었음을 알려 드립니다.” 건조한데?
+**Marco Antônio** : “라디오 칸데에이루는 Hidrovale 대표가 제기한 소송의 표적이 되었음을 알려 드립니다.” 건조한데?
 
 **Helena** : 건조한 게 좋아요. 그다음에 청구 내용, 마지막으로 법원에 답변서를 내겠다는 말이 와요.
 
-**Sônia** : 그리고 ‘대상’이라는 말에서 과녁 느낌을 빼. 아무도 화살 맞지 않았어.
+**Sônia** : 그리고 ‘표적’이라는 말은 빼. 아무도 화살 맞지 않았어.
 
 **Helena** : “라디오 칸데에이루는 Hidrovale 대표가 본 방송국을 상대로 소송을 냈음을 알려 드립니다.” 이렇게요?
 

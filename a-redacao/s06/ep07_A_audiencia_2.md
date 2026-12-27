@@ -30,7 +30,7 @@
 
 **Helena** : Se puder, liga pra clínica e avisa do atraso. Eles costumam segurar um pouco.
 
-**Passageira** : Boa ideia. Você é boa de instrução.
+**Passageira** : Boa ideia. Você é boa de explicação.
 
 **Helena** : É o hábito. Passo o dia perguntando e respondendo.
 
@@ -98,15 +98,15 @@
 
 **Juíza** : Quanto tempo, informante?
 
-**Helena** : Quatro anos e meio, Excelência.
+**Helena** : Cinco anos, Excelência.
 
 **Dr. Plínio** : Como a senhora verificou os números que foram ao ar?
 
-**Helena** : Comparando o registro oficial da Vigilância com o laudo publicado pela empresa para o mesmo ponto e ouvindo uma professora especialista.
+**Helena** : Comparando os laudos publicados com as planilhas do laboratório e com o registro oficial da Vigilância, e ouvindo uma professora especialista.
 
 **Dr. Plínio** : A empresa teve oportunidade de responder?
 
-**Helena** : Teve quatro dias. A nota chegou na terça e o trecho que tratava do assunto foi ao ar.
+**Helena** : Teve quarenta e oito horas, e ainda ligamos no dia de ir ao ar. O trecho que tratava do assunto foi lido.
 
 **Dr. Plínio** : Sem mais perguntas, Excelência.
 
@@ -134,7 +134,7 @@
 
 **Dr. Lourenço** : E a senhora, que ouviu, fez o quê?
 
-**Helena** : Nada, naquele momento. Percebi mais tarde e não avisei a tempo.
+**Helena** : Nada, naquele momento. Estranhei, o programa correu e eu não avisei a tempo.
 
 **Dr. Lourenço** : Portanto a senhora é responsável.
 
@@ -198,7 +198,7 @@
 
 ### 장면 6. 휴정 — 복도
 
-**Cleusa** : Sai dessa cadeira parecendo que correu uma maratona, mas saiu inteira.
+**Cleusa** : Saiu dessa cadeira parecendo que correu uma maratona, mas saiu inteira.
 
 **Helena** : Minhas pernas não estão concordando com a senhora.
 
@@ -276,7 +276,7 @@
 
 **Dr. Lourenço** : Tem cópia desse escrito?
 
-**Renato** : Está com a minha advogada. Pode ser juntada, se a Excelência autorizar.
+**Renato** : Está com a minha advogada. Pode ser juntada, se o juízo autorizar.
 
 **Juíza** : Autorizo. Cinco dias para a juntada, com vista à parte autora.
 
@@ -294,7 +294,7 @@
 
 **Cleusa** : Viu? “Não sei” bem dito é remédio.
 
-**Helena** : O que me marcou foi outra coisa. Ele pediu a palavra pra dizer que não sabia se o presidente sabia.
+**Helena** : O que me marcou foi outra coisa. Ele fez questão de dizer que não sabia se o presidente sabia.
 
 **Cleusa** : E isso te incomoda?
 
@@ -423,15 +423,15 @@
 
 **Juíza** : 얼마나 일하셨습니까?
 
-**Helena** : 4년 반입니다, 재판장님.
+**Helena** : 5년입니다, 재판장님.
 
 **Dr. Plínio** : 방송에 나간 수치는 어떻게 검증했습니까?
 
-**Helena** : 보건 감시국의 공식 기록을 회사가 같은 지점에 대해 공개한 검사서와 대조하고, 전문 교수의 의견을 들었습니다.
+**Helena** : 회사가 공개한 검사서를 실험실 작업 기록지와 보건 감시국의 공식 기록에 대조하고, 전문 교수의 의견을 들었습니다.
 
 **Dr. Plínio** : 회사에 답변할 기회가 있었습니까?
 
-**Helena** : 나흘을 드렸습니다. 화요일에 입장문이 왔고, 해당 사안을 다룬 부분을 방송했습니다.
+**Helena** : 48시간을 드렸고, 방송 당일에도 전화했습니다. 해당 사안을 다룬 부분은 방송에서 읽었습니다.
 
 **Dr. Plínio** : 질문 마치겠습니다, 재판장님.
 
@@ -459,7 +459,7 @@
 
 **Dr. Lourenço** : 그 말을 들은 당신은 무엇을 했습니까?
 
-**Helena** : 그 순간에는 아무것도 하지 않았습니다. 나중에 깨달았고, 제때 알리지 않았습니다.
+**Helena** : 그 순간에는 아무것도 하지 않았습니다. 이상하다고 느꼈지만 방송이 흘러갔고, 제때 알리지 않았습니다.
 
 **Dr. Lourenço** : 그러니 당신에게 책임이 있는 거군요.
 
@@ -569,7 +569,7 @@
 
 **Renato** : 모릅니다. 대표와 이 일을 상의한 적은 없습니다.
 
-**Dr. Plínio** : 알투 다 세힝야의 물은 오염돼 있었습니까?
+**Dr. Plínio** : 아우투 다 세히냐의 물은 오염돼 있었습니까?
 
 **Renato** : 말할 수 없습니다. 기준치를 넘는 탁도는 조사가 필요했는데, 조사가 이뤄졌는지는 모릅니다.
 
@@ -601,7 +601,7 @@
 
 **Dr. Lourenço** : 그 서면의 사본이 있습니까?
 
-**Renato** : 제 변호사가 갖고 있습니다. 재판장님이 허가하시면 제출할 수 있습니다.
+**Renato** : 제 변호사가 갖고 있습니다. 법원이 허가하시면 제출할 수 있습니다.
 
 **Juíza** : 허가합니다. 닷새 안에 제출하고, 원고 측에도 열람 기회를 주겠습니다.
 

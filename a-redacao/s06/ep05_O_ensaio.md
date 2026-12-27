@@ -156,7 +156,7 @@
 
 ### 장면 5. 복기 — 회의실
 
-**Dr. Plínio** : Vamos por partes. Na primeira pergunta, que a senhora precisava dizer?
+**Dr. Plínio** : Vamos por partes. Na primeira pergunta, o que a senhora precisava dizer?
 
 **Helena** : “Cerca de seis meses.”
 
@@ -278,7 +278,7 @@
 
 **Sônia** : E a resposta?
 
-**Helena** : “Ouvi. Percebi tarde que ia além do que tínhamos, e não avisei no intervalo.”
+**Helena** : “Ouvi. Estranhei na hora, mas o programa correu e eu não avisei no intervalo.”
 
 **Sônia** : Agora dói menos, não dói?
 
@@ -394,7 +394,7 @@
 
 **Helena** : 그러세요. 미터기로 가죠?
 
-**Taxista** : 그럼요, 기본요금이요. 방송국에서 일하세요? 그 소송 걸린 데?
+**Taxista** : 그럼요, 일반 요금이요. 방송국에서 일하세요? 그 소송 걸린 데?
 
 **Helena** : 거기서 일해요.
 
@@ -614,7 +614,7 @@
 
 **Sônia** : 대답은?
 
-**Helena** : “들었습니다. 저희가 확보한 것보다 더 나아간 말이라는 걸 늦게 깨달았고, 쉬는 시간에 알리지 않았습니다.”
+**Helena** : “들었습니다. 그 순간 이상하다고 느꼈지만, 방송이 흘러갔고 쉬는 시간에 알리지 않았습니다.”
 
 **Sônia** : 이제 덜 아프지?
 

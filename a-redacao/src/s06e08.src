@@ -19,7 +19,7 @@ Helena: Só um antialérgico, de vez em quando. || 알레르기 약만 가끔요
 Farmacêutica: Então tudo bem. Mas, se passar de uma semana ou a dor ficar diferente, procure um médico, combinado? || 그럼 괜찮아요. 그런데 일주일이 넘거나 통증 양상이 달라지면 병원에 가세요, 약속이죠?
 Helena: Combinado. E pro pescoço, compressa quente ajuda? || 약속할게요. 목에는 온찜질이 도움이 될까요?
 Farmacêutica: Ajuda, e levantar da cadeira de hora em hora ajuda mais. Vai pagar no caixa do fundo. || 돼요. 한 시간마다 의자에서 일어나는 게 더 좋고요. 계산은 안쪽 계산대에서 하세요.
-Helena: A senhora aceita a receita de levantar da cadeira no meu chefe? || 의자에서 일어나라는 처방, 저희 상사한테도 통할까요?
+Helena: A senhora receita isso de levantar da cadeira pro meu chefe também? || 의자에서 일어나라는 처방, 저희 상사한테도 해 주실 수 있어요?
 Farmacêutica: Manda ele vir aqui que eu passo pessoalmente. || 여기로 보내세요. 직접 처방해 드릴게요.
 Helena: Aviso, mas ele vai pedir a prova. || 전하긴 하겠는데, 증거를 달라고 할 거예요.
 Farmacêutica: Diga que a prova é o pescoço dele. || 증거는 본인 목이라고 하세요.
@@ -40,7 +40,7 @@ Helena: Ninguém vai olhar pro meu pé. Hoje quem fala são os advogados. || 아
 Sapateiro: Advogado também fala com o pé. Já reparou? Quando não tem prova, não para quieto. || 변호사도 발로 말해요. 눈치챘어요? 증거가 없으면 가만히 못 서 있어.
 Helena: Vou prestar atenção nos pés, então. || 그럼 발을 잘 봐야겠네요.
 Sapateiro: Preste atenção nos pés, mas anote o que sai da boca. Fica em trinta reais. || 발은 보되, 적는 건 입에서 나오는 걸로 하세요. 30헤알입니다.
-Helena: Volto depois da audiência. Se perguntarem, o senhor tem o comprovante. || 공판 끝나고 올게요. 누가 물으면 접수증 있으시죠.
+Helena: Volto depois da audiência. Me dá o comprovante, que hoje eu só acredito em prova. || 공판 끝나고 올게요. 접수증 주세요. 오늘은 증거만 믿으니까요.
 
 ## 3. 뼈대 — 법원 대기실
 Dr. Plínio: Cada lado tem vinte minutos. Muita gente se perde na eloquência. A senhora vai se perder menos se procurar o esqueleto. || 양측에 20분씩 주어집니다. 다들 말솜씨에 홀려 길을 잃지요. 뼈대를 찾으면 덜 헤맬 겁니다.
@@ -66,13 +66,13 @@ Juíza: Pois exponha, doutor. O relógio já está correndo. || 그럼 말씀하
 > (Helena escreve “pede” no alto da primeira coluna.) || (엘레나가 첫째 칸 위에 ‘요청’이라고 쓴다.)
 Dr. Lourenço: Primeiro: a ré afirmou que a população bebeu água contaminada. Não provou. Ela própria admitiu isso nesta sala. || 첫째, 피고는 주민들이 오염된 물을 마셨다고 주장했습니다. 입증하지 못했습니다. 이 법정에서 스스로 인정했습니다.
 Juíza: Doutor, a informante admitiu quanto à expressão. Não quanto aos laudos. || 변호사님, 참고인이 인정한 것은 그 표현에 관해서입니다. 검사서에 관해서가 아닙니다.
-Dr. Lourenço: Pois não, Excelência. Segundo ponto: a ré suprimiu parte da nota de resposta, onde a empresa descrevia seus investimentos. || 알겠습니다, 재판장님. 둘째, 피고는 회사가 투자 내역을 설명한 답변서 일부를 삭제했습니다.
+Dr. Lourenço: Pois não, Excelência. Segundo ponto: a ré suprimiu parte da nota de resposta, na qual a empresa descrevia seus investimentos. || 알겠습니다, 재판장님. 둘째, 피고는 회사가 투자 내역을 설명한 답변서 일부를 삭제했습니다.
 Juíza: A nota integral está nos autos. || 입장문 전문은 기록에 있습니다.
 Dr. Lourenço: Está, hoje. O ouvinte não a ouviu. Terceiro: a honra de um homem não se recupera com um aviso em letras pequenas. || 지금은 있습니다. 청취자는 듣지 못했습니다. 셋째, 한 사람의 명예는 작은 글씨의 알림으로 회복되지 않습니다.
 Juíza: E quanto às alterações nos valores, que o próprio autor reconheceu? || 원고 본인이 인정한 수치 변경은 어떻게 됩니까?
 Dr. Lourenço: Ajustes técnicos, Excelência. A má-fé não se presume, nem do meu constituinte nem de ninguém. || 기술적 조정입니다, 재판장님. 악의는 추정되지 않습니다. 제 의뢰인이든 누구든 마찬가지입니다.
 Juíza: A defesa também alega boa-fé. || 피고 측도 선의를 주장합니다.
-Dr. Lourenço: Boa-fé não paga o nome de quem foi chamado de envenenador na padaria. A imprensa tem o dever de ser exata, sobretudo quando é local e é ouvida. || 선의가 빵집에서 ‘독 타는 놈’ 소리를 들은 사람의 이름값을 물어 주지는 않습니다. 언론은 정확해야 합니다. 특히 지역에서 많이 듣는 언론이라면 더욱.
+Dr. Lourenço: Boa-fé não limpa o nome de quem foi chamado de envenenador na padaria. A imprensa tem o dever de ser exata, sobretudo quando é local e é ouvida. || 선의가 빵집에서 ‘독 타는 놈’ 소리를 들은 사람의 이름을 씻어 주지는 않습니다. 언론은 정확해야 합니다. 특히 지역에서 많이 듣는 언론이라면 더욱.
 Juíza: Restam dois minutos, doutor. || 2분 남았습니다, 변호사님.
 Dr. Lourenço: Concluo. Se uma emissora pode dizer “contaminada” e só corrigir quando processada, a honra de qualquer cidadão fica à mercê da audiência. || 마무리하겠습니다. 방송국이 ‘오염’이라 말하고 소송을 당해서야 바로잡을 수 있다면, 누구의 명예든 청취율에 좌우됩니다.
 > (Lourenço senta. Os pés dele, repara Helena, não se mexeram uma vez.) || (로렌수가 앉는다. 엘레나가 보니 그의 발은 한 번도 움직이지 않았다.)
@@ -88,20 +88,20 @@ Yago: A palavra, a gravação. A nota, o e-mail. O aviso, a captura de tela. || 
 Helena: E o que ficou sem resposta? || 답이 없는 채 남은 건?
 Yago: Hum... por que os valores mudaram pra baixo do limite. Ele só disse “ajustes técnicos”. || 음… 수치가 왜 하필 기준치 아래로 바뀌었느냐는 거. ‘기술적 조정’이라고만 했어.
 Helena: Pronto. O esqueleto dele é forte em dois ossos e manco no terceiro. || 됐어. 그 뼈대는 뼈 두 개는 튼튼하고 셋째가 절뚝거려.
-Regina: E atenção: o primeiro osso é nosso calcanhar. Ele sabe disso. || 그리고 조심해. 첫 번째 뼈가 우리 아킬레스건이야. 그 사람도 알고 있어.
+Regina: E atenção: o primeiro osso é o nosso calcanhar de aquiles. Ele sabe disso. || 그리고 조심해요. 첫 번째 뼈가 우리 아킬레스건이에요. 그 사람도 알고 있어요.
 Helena: Por isso ele começou e terminou por ali. || 그래서 거기서 시작해서 거기서 끝낸 거군요.
 Yago: Começar e terminar no mesmo ponto. Isso é técnica? || 같은 데서 시작하고 끝내는 거, 그것도 기술이야?
-Regina: É a mais antiga. O que se ouve primeiro e por último é o que se leva pra casa. || 제일 오래된 기술이지. 처음과 끝에 들은 걸 집에 가져가거든.
+Regina: É a mais antiga. O que se ouve primeiro e por último é o que se leva pra casa. || 제일 오래된 기술이에요. 처음과 끝에 들은 걸 집에 가져가거든요.
 
 ## 6. 피고 측 변론 — 법정
 Juíza: Com a palavra a defesa. || 피고 측 발언하십시오.
 Dr. Plínio: Excelência, a ré pede a improcedência dos pedidos e, subsidiariamente, que eventual correção se limite à expressão que a própria emissora reconhece. || 재판장님, 피고는 청구의 기각을 구합니다. 예비적으로는, 정정이 필요하다면 방송국이 스스로 인정하는 표현에 한정해 주시기를 구합니다.
-Juíza: Subsidiariamente. O senhor admite, portanto, que algo há de corrigir? || 예비적으로라. 그렇다면 바로잡을 것이 있다는 것을 인정합니까?
+Juíza: Subsidiariamente. O senhor admite, portanto, que algo há de ser corrigido? || 예비적으로라. 그렇다면 바로잡을 것이 있다는 것을 인정합니까?
 Dr. Plínio: Admito uma palavra, Excelência. Uma. Não admito a reportagem. || 한 단어는 인정합니다, 재판장님. 한 단어입니다. 보도 전체는 인정하지 않습니다.
 Juíza: Prossiga. || 계속하십시오.
 Dr. Plínio: Primeiro: o núcleo é verdadeiro. O laudo publicado não se harmoniza com a medição oficial. O autor confirmou ajustes, e a testemunha descreveu como foram pedidos. || 첫째, 핵심은 사실입니다. 공개된 검사서는 공식 측정치와 어긋납니다. 원고는 조정을 확인했고, 증인은 그 조정이 어떻게 요구됐는지 진술했습니다.
 Juíza: A testemunha disse não saber se o autor tinha ciência. || 증인은 원고가 알았는지는 모른다고 했습니다.
-Dr. Plínio: E a reportagem tampouco o afirmou. Segundo: houve diligência. Perguntas por escrito, prazo de quatro dias, consulta a uma especialista. || 보도도 그렇게 주장하지 않았습니다. 둘째, 주의 의무를 다했습니다. 서면 질문, 나흘의 기한, 전문가 자문이 있었습니다.
+Dr. Plínio: E a reportagem tampouco o afirmou. Segundo: houve diligência. Perguntas por escrito, prazo de quarenta e oito horas, consulta a uma especialista. || 보도도 그렇게 주장하지 않았습니다. 둘째, 주의 의무를 다했습니다. 서면 질문, 48시간의 기한, 전문가 자문이 있었습니다.
 Juíza: Quanto à nota cortada? || 잘린 입장문에 대해서는요?
 Dr. Plínio: Cortou-se o que não respondia à pergunta. O trecho integral está nos autos, e o ouvinte ouviu o que interessava ao assunto. || 질문에 답하지 않는 부분을 덜어 냈습니다. 전문은 기록에 있고, 청취자는 사안에 관련된 것을 들었습니다.
 Juíza: E o interesse público, doutor? || 공익성은요, 변호사님?
@@ -119,10 +119,10 @@ Helena: A padaria. Não é argumento jurídico, mas é humano, e o juiz também 
 Cleusa: E o nosso, qual foi? || 그럼 우리 쪽은 뭐였어?
 Geraldo: “Não há assunto mais público do que aquilo que se bebe.” Roubo a frase pra quando eu me aposentar. || “마시는 것보다 더 공적인 사안은 없습니다.” 은퇴할 때 그 문장 훔쳐 가야지.
 Dr. Plínio: Cedo os direitos autorais em troca de um café. || 커피 한 잔에 저작권을 양도하지.
-Marco Antônio: Fui eu que disse que não podia usar frase do colega no ar. Do nosso pode? || 상대편 문장은 방송에서 쓰지 말라며. 우리 편 건 써도 돼?
+Marco Antônio: O senhor disse que não podia usar frase do colega no ar. Do nosso pode? || 상대편 문장은 방송에서 쓰지 말라면서요. 우리 편 건 써도 돼요?
 Dr. Plínio: Não pode. Antes da sentença, ninguém comenta nada. || 안 됩니다. 판결 전에는 누구도 어떤 논평도 하지 않습니다.
 Helena: E se perderem a paciência nas redes? Vai aparecer pergunta. || 온라인에서 참지 못하는 사람들이 있으면요? 질문이 들어올 거예요.
-Regina: Uma resposta única: “A rádio aguarda a decisão e vai noticiá-la, qualquer que seja.” || 답은 하나야. “본 방송국은 결정을 기다리고 있으며, 어떤 결정이든 보도하겠습니다.”
+Regina: Uma resposta única: “A rádio aguarda a decisão e vai noticiá-la, qualquer que seja.” || 답은 하나예요. “본 방송국은 결정을 기다리고 있으며, 어떤 결정이든 보도하겠습니다.”
 Helena: “Qualquer que seja” é importante. || ‘어떤 결정이든’이 중요하네요.
 Geraldo: É o que separa noticiário de torcida. || 그게 뉴스와 응원의 차이야.
 Cleusa: Trem bonito, o Geraldo falando. Só falta pagar o café, sô. (trem, sô = 참, 이 사람아) || 제랄두 말하는 거 참 근사하네. 이제 커피값만 내면 완벽해.
@@ -137,7 +137,7 @@ Helena: Quinze pro autor, quinze pra gente e dez pro que vem agora. || 원고 15
 Sônia: E o nome da fonte, da testemunha, de quem for? || 취재원이든 증인이든 이름은?
 Helena: Nenhum. “Uma testemunha foi ouvida sob sigilo.” Nem idade, nem função, nem bairro. || 아무것도요. “증인 한 명이 비공개로 진술했습니다.” 나이도, 직책도, 동네도 안 돼요.
 Yago: Nem “um engenheiro”? || ‘한 엔지니어’도 안 돼?
-Regina: Nem “um”, nem “uma”. Cidade pequena monta quebra-cabeça com três peças. || 아무 단서도 안 돼. 작은 도시에서는 조각 세 개면 퍼즐을 맞춰.
+Regina: Nem isso. Cidade pequena monta quebra-cabeça com três peças. || 그것도 안 돼요. 작은 도시에서는 조각 세 개면 퍼즐을 맞춰요.
 Yago: Justo. Eu ia pôr isso na legenda. || 그러네. 자막에 넣으려고 했는데.
 Sônia: Pois não põe. || 그러니까 넣지 마.
 Helena: Não ponho. Pode confiar. || 안 넣을게요. 믿으세요.
@@ -153,7 +153,7 @@ Yago: E agora? Quanto tempo demora essa sentença? || 이제 어떡해? 판결�
 Helena: Pode ser um mês, podem ser três. O doutor Plínio não arrisca palpite. || 한 달일 수도 있고 석 달일 수도 있대. 플리니우 변호사님도 짐작을 안 하셔.
 Yago: E você aguenta? || 버틸 수 있어?
 Helena: Vou ter trabalho. A Marta me chamou pra Brasília, pra cobrir a reunião de comércio e clima. || 일이 있을 거야. 마르타 부장님이 브라질리아 통상·기후 회의 취재에 부르셨어.
-Yago: Brasília? Sorte! Traz um chaveiro. || 브라질리아? 좋겠다! 열쇠고리 하나 사 와.
+Yago: Brasília? Que sorte! Traz um chaveiro. || 브라질리아? 좋겠다! 열쇠고리 하나 사 와.
 Helena: Trago o que couber na mala de mão. || 기내 가방에 들어가는 거면 사 올게.
 Yago: Posso te perguntar uma coisa séria? Você ficaria se a gente perdesse? || 진지한 거 하나 물어도 돼? 우리가 져도 남을 거야?
 Helena: Por que eu não ficaria? || 안 남을 이유가 뭔데?
@@ -174,10 +174,10 @@ com a palavra | C1 | [법정·회의] ~에게 발언권을 | 장면 4
 em três pontos se funda | C1 | [논증] 세 가지에 근거한다 | 장면 4
 à mercê da | C1 | [문어] ~에 좌우되는 | 장면 4
 o que ficou sem resposta | B2 | [분석] 답 없이 남은 것 | 장면 5
-calcanhar | B2 | [비유] 약점(아킬레스건) | 장면 5
+calcanhar de aquiles | B2 | [비유] 약점(아킬레스건) | 장면 5
 improcedência dos pedidos | C1 | [법률] 청구 기각 | 장면 6
 subsidiariamente | C1 | [법률] 예비적으로 | 장면 6
-há de corrigir | C1 | [문어] 바로잡아야 할 | 장면 6
+há de ser corrigido | C1 | [문어] 바로잡아야 한다 | 장면 6
 qualquer que seja | C1 | [양보] 어떤 것이든 | 장면 7
 separa noticiário de torcida | C1 | [보도 윤리] 뉴스와 응원을 가르다 | 장면 7
 não arrisca palpite | B2 | [불확실성] 섣불리 점치지 않는다 | 장면 9

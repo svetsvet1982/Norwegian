@@ -26,7 +26,7 @@
 
 **Dr. Plínio** : Compreendo perfeitamente. Só que o juiz não costuma medir a pegada. Costuma medir a prova.
 
-**Regina** : E a nossa prova mostra o quê? Que no Alto da Serrinha a Vigilância mediu um valor acima do limite, um dia depois de um laudo que dizia o contrário.
+**Regina** : E a nossa prova mostra o quê? Que os laudos publicados não batiam com as planilhas e que, no Alto da Serrinha, a Vigilância mediu um valor acima do limite um dia depois de um laudo normal.
 
 **Helena** : No mesmo ponto: o laudo do dia doze de março marcava zero vírgula nove; a medição do dia treze, seis vírgula quatro. O parâmetro era a turbidez.
 
@@ -42,7 +42,7 @@
 
 **Sônia** : Ninguém está te jogando na fogueira, Marco. Melhor ouvir agora, nesta sala, do que em audiência.
 
-**Cleusa** : Uai, eu ouvi essa abertura no carro e até aumentei o volume. Bonita ela era, sô. (uai, sô = 감탄)
+**Cleusa** : Uai, eu ouvi essa abertura no carro e até aumentei o volume. Bonita ela era, viu. (uai = 감탄)
 
 **Dr. Plínio** : As frases mais bonitas são as que mais me dão trabalho, dona Cleusa.
 
@@ -98,13 +98,13 @@
 
 **Yago** : E onde a gente pode escorregar?
 
-**Helena** : Numa frase dita no ar que vai além do que os documentos mostram. A gente pode mostrar que o laudo e a medição não contam a mesma história, não água contaminada.
+**Helena** : Numa frase dita no ar que vai além do que os documentos mostram. A gente pode mostrar que o laudo e a medição não contam a mesma história; não pode mostrar água contaminada.
 
 **Yago** : Peraí, turva não é contaminada?
 
 **Regina** : Não necessariamente. Turbidez alta é um alerta, mas quem afirma contaminação precisa de análise que encontre o agente.
 
-**Helena** : Então, resumindo: temos registro de uma divergência, temos o direito de publicar e temos uma palavra pra responder.
+**Helena** : Então, resumindo: temos registro de uma divergência, temos o direito de publicar e temos uma palavra pela qual responder.
 
 **Dr. Plínio** : Três orações, meu Deus. Eu levo três páginas para dizer o mesmo.
 
@@ -354,7 +354,7 @@
 
 **Dr. Plínio** : 충분히 이해합니다. 다만 판사는 끌어당기는 맛을 재지 않지요. 대개 증거를 잽니다.
 
-**Regina** : 그럼 우리 증거가 보여 주는 건 뭐죠? 알투 다 세힝야에서, 반대 내용의 검사서가 나온 하루 뒤에 보건 감시국이 기준 초과 수치를 쟀다는 거예요.
+**Regina** : 그럼 우리 증거가 보여 주는 건 뭐죠? 공개된 검사서가 작업 기록지와 맞지 않았고, 아우투 다 세히냐에서는 정상이라는 검사서가 나온 하루 뒤에 보건 감시국이 기준 초과 수치를 쟀다는 거예요.
 
 **Helena** : 같은 지점에서요. 3월 12일 검사서는 0.9였고, 13일 측정치는 6.4였어요. 항목은 탁도고요.
 
@@ -404,7 +404,7 @@
 
 **Helena** : 잘못 쌓은 벽이 ‘오염된’이라는 말이겠네요.
 
-**Dr. Plínio** : 제가 아니라 당신이 말한 겁니다. 다만 반박하지는 않겠습니다.
+**Dr. Plínio** : 제가 아니라 엘레나 씨가 말한 겁니다. 다만 반박하지는 않겠습니다.
 
 **Helena** : 저희가 같이 보도한 평균치 요금 고지서 건은요?
 
@@ -430,7 +430,7 @@
 
 **Yago** : 잠깐, 뿌연 거랑 오염된 거는 다른 거야?
 
-**Regina** : 꼭 같은 건 아니야. 탁도가 높은 건 경고 신호지만, 오염을 단정하려면 오염원을 찾아낸 분석이 있어야 해.
+**Regina** : 꼭 같은 건 아니에요. 탁도가 높은 건 경고 신호지만, 오염을 단정하려면 오염원을 찾아낸 분석이 있어야 해요.
 
 **Helena** : 그럼 요약하면, 수치 불일치의 기록이 있고, 보도할 권리가 있고, 해명해야 할 단어가 하나 있다는 거네요.
 
@@ -466,7 +466,7 @@
 
 **Helena** : 저는 증인으로 들어가요? 그런데 저는 라디오 직원이잖아요.
 
-**Dr. Plínio** : 잘 짚었습니다. 결과에 이해관계가 있으니 판사는 아마 당신을 참고인으로 들을 겁니다. 당신 말은 반영되지만 신중하게 저울질되지요.
+**Dr. Plínio** : 잘 짚었습니다. 결과에 이해관계가 있으니 판사는 아마 당신을 참고인으로 들을 겁니다. 엘레나 씨의 말은 반영되지만 신중하게 저울질되지요.
 
 **Regina** : 취재원 보호는요? 회사 내부에서 누가 우리를 찾아왔느냐고 물으면요?
 
@@ -544,7 +544,7 @@
 
 **Helena** : 화를 내시면요?
 
-**Sílvia** : 내게 둬. 화를 내면서도 전화하는 청취자는 우리가 들어 준다고 아직 믿는 사람이야.
+**Sílvia** : 그러게 두지. 화를 내면서도 전화하는 청취자는 우리가 들어 준다고 아직 믿는 사람이야.
 
 ### 장면 7. 열쇠 가게 — 퇴근길
 

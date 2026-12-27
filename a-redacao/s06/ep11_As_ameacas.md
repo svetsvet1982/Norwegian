@@ -36,9 +36,9 @@
 
 **Yago** : Uns perfis contra a mina dizem que você “se vendeu” quando leu a correção.
 
-**Helena** : Vendi pra quem? Pra mina ou pra água?
+**Helena** : Me vendi pra quem? Pra mina ou pra água?
 
-**Yago** : Ninguém explicou. Só a raiva.
+**Yago** : Ninguém explicou. Só tem raiva.
 
 **Helena** : Não apaga nada. Guarda com data, hora e o nome do perfil.
 
@@ -152,7 +152,7 @@
 
 **Bia** : Do mês em que veio salgada.
 
-**Atendente** : Serve. Pega a senha quarenta e um e aguardem ali. Hoje está na trinta e oito.
+**Atendente** : Serve. Peguem a senha quarenta e um e aguardem ali. Hoje está na trinta e oito.
 
 **Helena** : Demora muito?
 
@@ -186,7 +186,7 @@
 
 **Helena** : Não. São perfis sem nome real. Não quero supor quem é.
 
-**Escrivão** : Anota os nomes dos perfis mesmo assim. E como a senhora se sente? Isso também vai no registro.
+**Escrivão** : Vou anotar os nomes dos perfis mesmo assim. E como a senhora se sente? Isso também vai no registro.
 
 **Helena** : Tenho medo de andar sozinha, durmo mal e mudei o caminho pro trabalho.
 
@@ -220,7 +220,7 @@
 
 **Márcia** : E não concordo em tudo. Mas discordar é uma coisa; rondar a casa de alguém é outra.
 
-**Yago** : Helena, a frente do Fausto também publicou uma nota. Repudia as ameaças e pede calma aos apoiadores.
+**Yago** : Helena, a Frente do Fausto também publicou uma nota. Repudia as ameaças e pede calma aos apoiadores.
 
 **Helena** : Coloca a nota inteira, igual à da Márcia, e com o mesmo tamanho.
 
@@ -286,7 +286,7 @@
 
 **Geraldo** : Precisar, não preciso. Vou.
 
-**Helena** : Seu Geraldo, se eu aceitasse a Tribuna, parecia que eu fugi das ameaças?
+**Helena** : Seu Geraldo, se eu aceitasse a Tribuna, ia parecer que eu fugi das ameaças?
 
 **Geraldo** : Pra quem olha de fora, talvez. A pergunta é se é verdade.
 
@@ -304,7 +304,7 @@
 
 **Geraldo** : Boa noite, Helena. Tranca a porta e manda mensagem pro grupo.
 
-**Helena** : Mando. E digo que o chefe esperou a luz.
+**Helena** : Mando. E digo que o chefe esperou a luz acender.
 
 ---
 
@@ -569,7 +569,7 @@
 
 **Helena** : 저 혼자 안 돌아가게 하려고 다들 짠 거죠?
 
-**Regina** : 그래, 짰어. 순번표는 단체방에 있어. 월요일 토마스, 화요일 야구, 수요일 나.
+**Regina** : 네, 짰어요. 순번표는 단체방에 있어요. 월요일 토마스, 화요일 야구, 수요일 저.
 
 **Yago** : 화요일 걸 불평했는데 작게 했어.
 

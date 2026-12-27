@@ -15,7 +15,7 @@ Passageira: Desculpa, moça, esse trem vai pro centro ou pro outro lado? || 실�
 Helena: Vai pro centro. A senhora desce na quarta estação, na praça. || 시내 방향이에요. 네 번째 역 광장에서 내리시면 돼요.
 Passageira: Deus te ajude. Com essa lentidão vou perder a consulta. || 복 받아요. 이렇게 느려서는 진료 시간 놓치겠네.
 Helena: Se puder, liga pra clínica e avisa do atraso. Eles costumam segurar um pouco. || 가능하면 병원에 전화해서 늦는다고 하세요. 보통 조금은 기다려 줘요.
-Passageira: Boa ideia. Você é boa de instrução. || 좋은 생각이에요. 아가씨 설명 잘하네.
+Passageira: Boa ideia. Você é boa de explicação. || 좋은 생각이에요. 아가씨 설명 잘하네.
 Helena: É o hábito. Passo o dia perguntando e respondendo. || 직업병이에요. 온종일 묻고 답하거든요.
 Passageira: Então pergunta pra esse trem quando ele vai andar. || 그럼 이 열차한테 언제 갈 건지 좀 물어봐요.
 Cleusa: Ouviu? Se der errado no fórum, você abre um balcão de informações. || 들었어? 법원 일 망치면 안내 데스크 차려.
@@ -51,11 +51,11 @@ Helena: Repórter. Apurei e redigi a reportagem sobre os laudos, com revisão da
 Dr. Plínio: Antes de vir para a capital, a senhora trabalhou onde? || 대도시에 오기 전에는 어디에서 일하셨습니까?
 Helena: Num jornal diário do interior, a Tribuna das Acácias, onde eu cobria prefeitura e serviços públicos. || 지방 일간지 ‘트리부나 다스 아카시아스’에서 시청과 공공 서비스를 취재했습니다.
 Juíza: Quanto tempo, informante? || 얼마나 일하셨습니까?
-Helena: Quatro anos e meio, Excelência. || 4년 반입니다, 재판장님.
+Helena: Cinco anos, Excelência. || 5년입니다, 재판장님.
 Dr. Plínio: Como a senhora verificou os números que foram ao ar? || 방송에 나간 수치는 어떻게 검증했습니까?
-Helena: Comparando o registro oficial da Vigilância com o laudo publicado pela empresa para o mesmo ponto e ouvindo uma professora especialista. || 보건 감시국의 공식 기록을 회사가 같은 지점에 대해 공개한 검사서와 대조하고, 전문 교수의 의견을 들었습니다.
+Helena: Comparando os laudos publicados com as planilhas do laboratório e com o registro oficial da Vigilância, e ouvindo uma professora especialista. || 회사가 공개한 검사서를 실험실 작업 기록지와 보건 감시국의 공식 기록에 대조하고, 전문 교수의 의견을 들었습니다.
 Dr. Plínio: A empresa teve oportunidade de responder? || 회사에 답변할 기회가 있었습니까?
-Helena: Teve quatro dias. A nota chegou na terça e o trecho que tratava do assunto foi ao ar. || 나흘을 드렸습니다. 화요일에 입장문이 왔고, 해당 사안을 다룬 부분을 방송했습니다.
+Helena: Teve quarenta e oito horas, e ainda ligamos no dia de ir ao ar. O trecho que tratava do assunto foi lido. || 48시간을 드렸고, 방송 당일에도 전화했습니다. 해당 사안을 다룬 부분은 방송에서 읽었습니다.
 Dr. Plínio: Sem mais perguntas, Excelência. || 질문 마치겠습니다, 재판장님.
 
 ## 4. 반대신문 — 말 한마디
@@ -70,7 +70,7 @@ Helena: Não. || 아니요.
 Dr. Lourenço: A senhora diz “não” com muita tranquilidade. Então a emissora mentiu? || 아주 태연히 ‘아니요’라고 하시는군요. 그럼 방송국이 거짓말한 겁니까?
 Helena: A palavra foi além do que os documentos mostravam. Ela foi dita sem intenção de enganar, mas foi errada. || 그 말은 자료가 보여 주는 것을 넘어섰습니다. 속이려는 의도는 없었지만 잘못된 말이었습니다.
 Dr. Lourenço: E a senhora, que ouviu, fez o quê? || 그 말을 들은 당신은 무엇을 했습니까?
-Helena: Nada, naquele momento. Percebi mais tarde e não avisei a tempo. || 그 순간에는 아무것도 하지 않았습니다. 나중에 깨달았고, 제때 알리지 않았습니다.
+Helena: Nada, naquele momento. Estranhei, o programa correu e eu não avisei a tempo. || 그 순간에는 아무것도 하지 않았습니다. 이상하다고 느꼈지만 방송이 흘러갔고, 제때 알리지 않았습니다.
 Dr. Lourenço: Portanto a senhora é responsável. || 그러니 당신에게 책임이 있는 거군요.
 Helena: Pela parte que me cabe, sim. || 제 몫의 책임은 있습니다.
 Dr. Lourenço: A “parte que lhe cabe”. E quanto é essa parte, em quinhentos mil reais? || ‘제 몫’이라. 50만 헤알 중에 그 몫은 얼마입니까?
@@ -104,7 +104,7 @@ Helena: A reportagem falou da empresa que publicou o laudo. Não disse que ele, 
 Dr. Lourenço: Sem mais, Excelência. || 이상입니다, 재판장님.
 
 ## 6. 휴정 — 복도
-Cleusa: Sai dessa cadeira parecendo que correu uma maratona, mas saiu inteira. || 그 의자에서 마라톤이라도 뛴 것처럼 나오더니, 그래도 멀쩡히 나왔네.
+Cleusa: Saiu dessa cadeira parecendo que correu uma maratona, mas saiu inteira. || 그 의자에서 마라톤이라도 뛴 것처럼 나오더니, 그래도 멀쩡히 나왔네.
 Helena: Minhas pernas não estão concordando com a senhora. || 제 다리는 동의하지 않는데요.
 Marco Antônio: Você respondeu “não” sem piscar. Eu teria feito um discurso de meia hora. || 넌 눈 하나 깜짝 안 하고 ‘아니요’라고 했어. 난 30분짜리 연설을 했을 거야.
 Helena: Quase fiz. No “quinhentos mil”, me deu vontade de responder com raiva. || 저도 그럴 뻔했어요. ‘50만’에서 화내면서 대답하고 싶었어요.
@@ -128,7 +128,7 @@ Dr. Plínio: O senhor sabe quem os modificou? || 누가 수정했는지 아십�
 Renato: A gerência pediu que eu “harmonizasse” os dados. Recusei assinar. Quem assinou, não vi. || 관리 부서에서 데이터를 ‘맞춰 달라’고 했습니다. 저는 서명을 거부했고, 누가 서명했는지는 못 봤습니다.
 Dr. Plínio: E o presidente da empresa sabia? || 회사 대표는 알고 있었습니까?
 Renato: Não sei. Nunca tratei disso com ele. || 모릅니다. 대표와 이 일을 상의한 적은 없습니다.
-Dr. Plínio: A água do Alto da Serrinha estava contaminada? || 알투 다 세힝야의 물은 오염돼 있었습니까?
+Dr. Plínio: A água do Alto da Serrinha estava contaminada? || 아우투 다 세히냐의 물은 오염돼 있었습니까?
 Renato: Não posso dizer. A turbidez acima do limite exigia investigação, e eu não sei se foi feita. || 말할 수 없습니다. 기준치를 넘는 탁도는 조사가 필요했는데, 조사가 이뤄졌는지는 모릅니다.
 Dr. Plínio: Sem mais perguntas. || 질문 마치겠습니다.
 
@@ -145,7 +145,7 @@ Renato: Nenhum. Nem um café. O café eu paguei. || 전혀요. 커피 한 잔도
 Dr. Lourenço: O senhor poderia ter denunciado ao órgão fiscalizador. Por que procurou uma rádio? || 감독 기관에 신고할 수도 있었을 텐데, 왜 라디오를 찾아갔습니까?
 Renato: Procurei primeiro dentro da empresa, por escrito. A resposta foi a transferência. || 먼저 회사 안에서, 서면으로 문제를 제기했습니다. 돌아온 답이 전보였습니다.
 Dr. Lourenço: Tem cópia desse escrito? || 그 서면의 사본이 있습니까?
-Renato: Está com a minha advogada. Pode ser juntada, se a Excelência autorizar. || 제 변호사가 갖고 있습니다. 재판장님이 허가하시면 제출할 수 있습니다.
+Renato: Está com a minha advogada. Pode ser juntada, se o juízo autorizar. || 제 변호사가 갖고 있습니다. 법원이 허가하시면 제출할 수 있습니다.
 Juíza: Autorizo. Cinco dias para a juntada, com vista à parte autora. || 허가합니다. 닷새 안에 제출하고, 원고 측에도 열람 기회를 주겠습니다.
 Dr. Lourenço: Excelência, registro o meu protesto. || 재판장님, 이의를 기록해 주십시오.
 Juíza: Registrado. Encerrada a instrução depois da juntada, as partes farão alegações finais. || 기록합니다. 서류가 제출된 뒤 증거 조사를 마치고, 양측은 최종 변론을 합니다.
@@ -155,7 +155,7 @@ Helena: Comi a paçoca. Era de prêmio e de consolo ao mesmo tempo. || 파소카
 Cleusa: E como foi o moço? || 그 청년은 어땠어?
 Helena: Firme. Disse “não sei” duas vezes e não pareceu fraco em nenhuma. || 단단했어요. ‘모른다’를 두 번 했는데 한 번도 약해 보이지 않았어요.
 Cleusa: Viu? “Não sei” bem dito é remédio. || 봤지? ‘모른다’도 잘만 하면 약이야.
-Helena: O que me marcou foi outra coisa. Ele pediu a palavra pra dizer que não sabia se o presidente sabia. || 제 기억에 남은 건 다른 거예요. 대표가 알았는지는 자기도 모른다고 분명히 말했어요.
+Helena: O que me marcou foi outra coisa. Ele fez questão de dizer que não sabia se o presidente sabia. || 제 기억에 남은 건 다른 거예요. 대표가 알았는지는 자기도 모른다고 분명히 말했어요.
 Cleusa: E isso te incomoda? || 그게 마음에 걸려?
 Helena: Não. Isso me tranquiliza. Ele não tá aqui pra condenar ninguém. || 아니요. 오히려 안심돼요. 누군가를 단죄하러 온 게 아니니까요.
 Cleusa: Então ele aprendeu com alguém. || 그럼 누구한테 배웠나 보네.

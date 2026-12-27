@@ -38,7 +38,7 @@
 
 **Farmacêutica** : Ajuda, e levantar da cadeira de hora em hora ajuda mais. Vai pagar no caixa do fundo.
 
-**Helena** : A senhora aceita a receita de levantar da cadeira no meu chefe?
+**Helena** : A senhora receita isso de levantar da cadeira pro meu chefe também?
 
 **Farmacêutica** : Manda ele vir aqui que eu passo pessoalmente.
 
@@ -78,7 +78,7 @@
 
 **Sapateiro** : Preste atenção nos pés, mas anote o que sai da boca. Fica em trinta reais.
 
-**Helena** : Volto depois da audiência. Se perguntarem, o senhor tem o comprovante.
+**Helena** : Volto depois da audiência. Me dá o comprovante, que hoje eu só acredito em prova.
 
 ### 장면 3. 뼈대 — 법원 대기실
 
@@ -126,7 +126,7 @@
 
 **Juíza** : Doutor, a informante admitiu quanto à expressão. Não quanto aos laudos.
 
-**Dr. Lourenço** : Pois não, Excelência. Segundo ponto: a ré suprimiu parte da nota de resposta, onde a empresa descrevia seus investimentos.
+**Dr. Lourenço** : Pois não, Excelência. Segundo ponto: a ré suprimiu parte da nota de resposta, na qual a empresa descrevia seus investimentos.
 
 **Juíza** : A nota integral está nos autos.
 
@@ -138,7 +138,7 @@
 
 **Juíza** : A defesa também alega boa-fé.
 
-**Dr. Lourenço** : Boa-fé não paga o nome de quem foi chamado de envenenador na padaria. A imprensa tem o dever de ser exata, sobretudo quando é local e é ouvida.
+**Dr. Lourenço** : Boa-fé não limpa o nome de quem foi chamado de envenenador na padaria. A imprensa tem o dever de ser exata, sobretudo quando é local e é ouvida.
 
 **Juíza** : Restam dois minutos, doutor.
 
@@ -168,7 +168,7 @@
 
 **Helena** : Pronto. O esqueleto dele é forte em dois ossos e manco no terceiro.
 
-**Regina** : E atenção: o primeiro osso é nosso calcanhar. Ele sabe disso.
+**Regina** : E atenção: o primeiro osso é o nosso calcanhar de aquiles. Ele sabe disso.
 
 **Helena** : Por isso ele começou e terminou por ali.
 
@@ -182,7 +182,7 @@
 
 **Dr. Plínio** : Excelência, a ré pede a improcedência dos pedidos e, subsidiariamente, que eventual correção se limite à expressão que a própria emissora reconhece.
 
-**Juíza** : Subsidiariamente. O senhor admite, portanto, que algo há de corrigir?
+**Juíza** : Subsidiariamente. O senhor admite, portanto, que algo há de ser corrigido?
 
 **Dr. Plínio** : Admito uma palavra, Excelência. Uma. Não admito a reportagem.
 
@@ -192,7 +192,7 @@
 
 **Juíza** : A testemunha disse não saber se o autor tinha ciência.
 
-**Dr. Plínio** : E a reportagem tampouco o afirmou. Segundo: houve diligência. Perguntas por escrito, prazo de quatro dias, consulta a uma especialista.
+**Dr. Plínio** : E a reportagem tampouco o afirmou. Segundo: houve diligência. Perguntas por escrito, prazo de quarenta e oito horas, consulta a uma especialista.
 
 **Juíza** : Quanto à nota cortada?
 
@@ -226,7 +226,7 @@
 
 **Dr. Plínio** : Cedo os direitos autorais em troca de um café.
 
-**Marco Antônio** : Fui eu que disse que não podia usar frase do colega no ar. Do nosso pode?
+**Marco Antônio** : O senhor disse que não podia usar frase do colega no ar. Do nosso pode?
 
 **Dr. Plínio** : Não pode. Antes da sentença, ninguém comenta nada.
 
@@ -260,7 +260,7 @@
 
 **Yago** : Nem “um engenheiro”?
 
-**Regina** : Nem “um”, nem “uma”. Cidade pequena monta quebra-cabeça com três peças.
+**Regina** : Nem isso. Cidade pequena monta quebra-cabeça com três peças.
 
 **Yago** : Justo. Eu ia pôr isso na legenda.
 
@@ -290,7 +290,7 @@
 
 **Helena** : Vou ter trabalho. A Marta me chamou pra Brasília, pra cobrir a reunião de comércio e clima.
 
-**Yago** : Brasília? Sorte! Traz um chaveiro.
+**Yago** : Brasília? Que sorte! Traz um chaveiro.
 
 **Helena** : Trago o que couber na mala de mão.
 
@@ -327,10 +327,10 @@
 | 5 | em três pontos se funda | C1 | [논증] 세 가지에 근거한다 | 장면 4 |
 | 6 | à mercê da | C1 | [문어] ~에 좌우되는 | 장면 4 |
 | 7 | o que ficou sem resposta | B2 | [분석] 답 없이 남은 것 | 장면 5 |
-| 8 | calcanhar | B2 | [비유] 약점(아킬레스건) | 장면 5 |
+| 8 | calcanhar de aquiles | B2 | [비유] 약점(아킬레스건) | 장면 5 |
 | 9 | improcedência dos pedidos | C1 | [법률] 청구 기각 | 장면 6 |
 | 10 | subsidiariamente | C1 | [법률] 예비적으로 | 장면 6 |
-| 11 | há de corrigir | C1 | [문어] 바로잡아야 할 | 장면 6 |
+| 11 | há de ser corrigido | C1 | [문어] 바로잡아야 한다 | 장면 6 |
 | 12 | qualquer que seja | C1 | [양보] 어떤 것이든 | 장면 7 |
 | 13 | separa noticiário de torcida | C1 | [보도 윤리] 뉴스와 응원을 가르다 | 장면 7 |
 | 14 | não arrisca palpite | B2 | [불확실성] 섣불리 점치지 않는다 | 장면 9 |
@@ -363,7 +363,7 @@
 
 **Farmacêutica** : 돼요. 한 시간마다 의자에서 일어나는 게 더 좋고요. 계산은 안쪽 계산대에서 하세요.
 
-**Helena** : 의자에서 일어나라는 처방, 저희 상사한테도 통할까요?
+**Helena** : 의자에서 일어나라는 처방, 저희 상사한테도 해 주실 수 있어요?
 
 **Farmacêutica** : 여기로 보내세요. 직접 처방해 드릴게요.
 
@@ -403,7 +403,7 @@
 
 **Sapateiro** : 발은 보되, 적는 건 입에서 나오는 걸로 하세요. 30헤알입니다.
 
-**Helena** : 공판 끝나고 올게요. 누가 물으면 접수증 있으시죠.
+**Helena** : 공판 끝나고 올게요. 접수증 주세요. 오늘은 증거만 믿으니까요.
 
 ### 장면 3. 뼈대 — 법원 대기실
 
@@ -463,7 +463,7 @@
 
 **Juíza** : 피고 측도 선의를 주장합니다.
 
-**Dr. Lourenço** : 선의가 빵집에서 ‘독 타는 놈’ 소리를 들은 사람의 이름값을 물어 주지는 않습니다. 언론은 정확해야 합니다. 특히 지역에서 많이 듣는 언론이라면 더욱.
+**Dr. Lourenço** : 선의가 빵집에서 ‘독 타는 놈’ 소리를 들은 사람의 이름을 씻어 주지는 않습니다. 언론은 정확해야 합니다. 특히 지역에서 많이 듣는 언론이라면 더욱.
 
 **Juíza** : 2분 남았습니다, 변호사님.
 
@@ -493,13 +493,13 @@
 
 **Helena** : 됐어. 그 뼈대는 뼈 두 개는 튼튼하고 셋째가 절뚝거려.
 
-**Regina** : 그리고 조심해. 첫 번째 뼈가 우리 아킬레스건이야. 그 사람도 알고 있어.
+**Regina** : 그리고 조심해요. 첫 번째 뼈가 우리 아킬레스건이에요. 그 사람도 알고 있어요.
 
 **Helena** : 그래서 거기서 시작해서 거기서 끝낸 거군요.
 
 **Yago** : 같은 데서 시작하고 끝내는 거, 그것도 기술이야?
 
-**Regina** : 제일 오래된 기술이지. 처음과 끝에 들은 걸 집에 가져가거든.
+**Regina** : 제일 오래된 기술이에요. 처음과 끝에 들은 걸 집에 가져가거든요.
 
 ### 장면 6. 피고 측 변론 — 법정
 
@@ -517,7 +517,7 @@
 
 **Juíza** : 증인은 원고가 알았는지는 모른다고 했습니다.
 
-**Dr. Plínio** : 보도도 그렇게 주장하지 않았습니다. 둘째, 주의 의무를 다했습니다. 서면 질문, 나흘의 기한, 전문가 자문이 있었습니다.
+**Dr. Plínio** : 보도도 그렇게 주장하지 않았습니다. 둘째, 주의 의무를 다했습니다. 서면 질문, 48시간의 기한, 전문가 자문이 있었습니다.
 
 **Juíza** : 잘린 입장문에 대해서는요?
 
@@ -551,13 +551,13 @@
 
 **Dr. Plínio** : 커피 한 잔에 저작권을 양도하지.
 
-**Marco Antônio** : 상대편 문장은 방송에서 쓰지 말라며. 우리 편 건 써도 돼?
+**Marco Antônio** : 상대편 문장은 방송에서 쓰지 말라면서요. 우리 편 건 써도 돼요?
 
 **Dr. Plínio** : 안 됩니다. 판결 전에는 누구도 어떤 논평도 하지 않습니다.
 
 **Helena** : 온라인에서 참지 못하는 사람들이 있으면요? 질문이 들어올 거예요.
 
-**Regina** : 답은 하나야. “본 방송국은 결정을 기다리고 있으며, 어떤 결정이든 보도하겠습니다.”
+**Regina** : 답은 하나예요. “본 방송국은 결정을 기다리고 있으며, 어떤 결정이든 보도하겠습니다.”
 
 **Helena** : ‘어떤 결정이든’이 중요하네요.
 
@@ -585,7 +585,7 @@
 
 **Yago** : ‘한 엔지니어’도 안 돼?
 
-**Regina** : 아무 단서도 안 돼. 작은 도시에서는 조각 세 개면 퍼즐을 맞춰.
+**Regina** : 그것도 안 돼요. 작은 도시에서는 조각 세 개면 퍼즐을 맞춰요.
 
 **Yago** : 그러네. 자막에 넣으려고 했는데.
 

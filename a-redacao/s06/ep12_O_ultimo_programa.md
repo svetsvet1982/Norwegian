@@ -58,7 +58,7 @@
 
 *((Na portaria da rádio, o porteiro confere o relógio antes de abrir a catraca.))*
 
-**Porteiro** : Cinco e dois. Chegou antes do Marco, que nunca chega antes.
+**Porteiro** : Cinco e meia. Chegou antes do Marco, que nunca chega antes.
 
 **Helena** : Ele vem hoje? Ele disse que ia passar o bastão e dormir.
 
@@ -82,7 +82,7 @@
 
 **Tomás** : Bah, o teu fone tá no volume de festa. Baixa um pouco ou tu vai falar gritando.
 
-**Helena** : Obrigada. E o teu tu sabe que volta em dia de estreia?
+**Helena** : Obrigada. E esse “tu” todo volta em dia de estreia, é?
 
 **Tomás** : Volta quando eu estou nervoso por ti. Não conta pra ninguém.
 
@@ -128,7 +128,7 @@
 
 **Helena** : Vamos ao trânsito. Na avenida principal, fila desde a rodoviária. Se puder, saia mais cedo ou mude o caminho.
 
-**Marco Antônio** : Saia mais cedo, diz a moça que chegou às cinco.
+**Marco Antônio** : Saia mais cedo, diz a moça que chegou às cinco e meia.
 
 **Helena** : E que comeu pão de queijo de ontem.
 
@@ -172,7 +172,7 @@
 
 ### 장면 6. 시장 인터뷰 — 일곱 시
 
-**Sônia** : A prefeita está na linha um. Você tem oito minutos. O Cássio Delgado ganha os oito dele na segunda.
+**Sônia** : A prefeita está na linha um. Você tem oito minutos e depois o Júlio entra de Brasília.
 
 **Helena** : Bom dia, prefeita Odete. O que muda no controle da água em Santa Rita a partir de janeiro?
 
@@ -200,7 +200,7 @@
 
 *((Sônia levanta o polegar e escreve “08:00” num papel.))*
 
-**Sônia** : No ponto: sete e cinquenta e oito. Agradece e passa pro Júlio.
+**Sônia** : No ponto: sete minutos e cinquenta e oito. Agradece e passa pro Júlio.
 
 **Helena** : Obrigada, prefeita. Agora Brasília. Júlio, está nos ouvindo?
 
@@ -216,11 +216,11 @@
 
 **Marco Antônio** : E não faz discurso. O fim do programa não é posse de cargo.
 
-**Helena** : Vou fingir que o senhor nunca fez um.
+**Helena** : Vou fingir que você nunca fez um.
 
 **Marco Antônio** : Finge bem.
 
-*((A luz vermelha continua acesa. Helena olha o relógio, depois o rosto da senhora imaginária.))*
+*((A luz vermelha continua acesa. Helena olha o relógio, depois pensa na senhora do galão.))*
 
 **Helena** : Antes de encerrar, o resumo desta manhã. A prefeitura promete exames mensais, em doze pontos, com laudo assinado.
 
@@ -230,11 +230,11 @@
 
 **Marco Antônio** : E Brasília?
 
-**Helena** : A conversa sobre tarifas está marcada pra fevereiro. A ação judicial pode ter recurso. Voltamos aos dois assuntos.
+**Helena** : A conversa sobre tarifas está marcada pra fevereiro. A ação judicial ainda depende do recurso. Voltamos aos dois assuntos.
 
 **Tomás** : Um minuto.
 
-**Helena** : A todos que ligaram, escreveram e discordaram: obrigada. Discordar também é jeito de continuar ouvindo.
+**Helena** : A todos que ligaram, escreveram e discordaram: obrigada. Discordar também é um jeito de continuar ouvindo.
 
 **Marco Antônio** : Essa você não tirou do roteiro.
 
@@ -262,7 +262,7 @@
 
 **Helena** : Na sua recepção?
 
-**Seu Nestor** : Veio ouvir no nosso rádio porque o dela estava com chiado. Então, menina, o que me diz?
+**Seu Nestor** : Veio ouvir no nosso computador, que a internet dela caiu. Então, menina, o que me diz?
 
 **Helena** : Digo que não vou agora. Obrigada de verdade. A Tribuna me ensinou a perguntar, e aqui ainda estou aprendendo a responder.
 
@@ -294,7 +294,7 @@
 
 ### 장면 9. 교통카드 충전 — 지하철역 창구, 저녁
 
-*((A mesma estação de um ano antes, com a mesma fila e outro cartaz. Helena entra sem olhar o mapa.))*
+*((A mesma estação do primeiro dia, com a mesma fila e outro cartaz. Helena entra sem olhar o mapa.))*
 
 **Atendente** : Boa noite. É recarga?
 
@@ -360,7 +360,7 @@
 
 **Bia** : 네 시 반이야. 난 자야 하는데 커피 내렸어. 조용히 고마워해.
 
-**Helena** : 고마워, 조용히. 오늘 당직 아니야?
+**Helena** : (속삭이며) 고마워. 오늘 당직 아니야?
 
 **Bia** : 밤에만. 전통대로 잠옷 차림으로 네 데뷔를 들을 거야.
 
@@ -400,7 +400,7 @@
 
 *((방송국 로비에서 경비원이 개찰구를 열기 전에 시계를 확인한다.))*
 
-**Porteiro** : 다섯 시 2분. 마르쿠보다 먼저 왔네. 그 사람은 절대 일찍 안 오지.
+**Porteiro** : 다섯 시 반. 마르쿠보다 먼저 왔네. 그 사람은 절대 일찍 안 오지.
 
 **Helena** : 오늘 온대요? 바통 넘기고 잘 거라더니.
 
@@ -424,7 +424,7 @@
 
 **Tomás** : 이야, 네 헤드폰은 파티 볼륨이야. 줄여, 안 그러면 소리 지르면서 말하게 돼.
 
-**Helena** : 고마워. 그리고 너의 ‘tu sabe’가 데뷔하는 날에 돌아오는 건 알아?
+**Helena** : 고마워. 그 ‘tu’ 말투는 데뷔 날이면 돌아오는 거야?
 
 **Tomás** : 너 때문에 긴장하면 돌아와. 아무한테도 말하지 마.
 
@@ -470,7 +470,7 @@
 
 **Helena** : 교통 정보입니다. 대로는 버스터미널부터 막힙니다. 가능하면 일찍 나서거나 길을 바꾸세요.
 
-**Marco Antônio** : 다섯 시에 출근한 분이 일찍 나서라네요.
+**Marco Antônio** : 다섯 시 반에 출근한 분이 일찍 나서라네요.
 
 **Helena** : 어제 치즈빵을 먹은 사람이기도 합니다.
 
@@ -514,7 +514,7 @@
 
 ### 장면 6. 시장 인터뷰 — 일곱 시
 
-**Sônia** : 시장님이 1번 회선에 있어. 8분이야. 카시우 델가두 쪽은 월요일에 똑같이 8분.
+**Sônia** : 시장님이 1번 회선에 있어. 8분이야. 그다음에 브라질리아의 줄리우가 들어와.
 
 **Helena** : 안녕하세요, 오데치 시장님. 1월부터 산타 히타의 수질 관리에 무엇이 달라집니까?
 
@@ -522,7 +522,7 @@
 
 **Helena** : 모든 동네입니까, 일부입니까?
 
-**Odete** : 12개 지점부터 시작합니다. 알투 다 세힝야 지점을 포함해서요.
+**Odete** : 12개 지점부터 시작합니다. 아우투 다 세히냐 지점을 포함해서요.
 
 **Helena** : 외부 실험실 비용은 누가 냅니까? 시청입니까, 측정받는 회사입니까?
 
@@ -562,7 +562,7 @@
 
 **Marco Antônio** : 그럴듯하게 쳐 줘.
 
-*((빨간 불은 계속 켜져 있다. 엘레나는 시계를 보고, 상상 속 아주머니의 얼굴을 떠올린다.))*
+*((빨간 불은 계속 켜져 있다. 엘레나는 시계를 보고, 생수통 아주머니를 떠올린다.))*
 
 **Helena** : 마치기 전에 오늘 아침을 정리하겠습니다. 시청은 12개 지점에서 매달, 서명된 검사서를 공개하겠다고 약속했습니다.
 
@@ -572,7 +572,7 @@
 
 **Marco Antônio** : 브라질리아는요?
 
-**Helena** : 관세 협의는 2월로 잡혔습니다. 소송은 항소가 있을 수 있습니다. 두 사안 모두 다시 다루겠습니다.
+**Helena** : 관세 협의는 2월로 잡혔습니다. 소송은 아직 항소 절차가 남아 있습니다. 두 사안 모두 다시 다루겠습니다.
 
 **Tomás** : 1분 남았어.
 
@@ -604,7 +604,7 @@
 
 **Helena** : 사장님 접수대에서요?
 
-**Seu Nestor** : 자기 라디오는 지직거려서 우리 걸 들으러 오셨지. 그래, 대답은?
+**Seu Nestor** : 자기 집 인터넷이 끊겨서 우리 컴퓨터로 들으러 오셨지. 그래, 대답은?
 
 **Helena** : 지금은 안 가겠어요. 정말 감사합니다. 트리부나는 제게 묻는 법을 가르쳤고, 여기서는 아직 대답하는 법을 배우는 중이에요.
 

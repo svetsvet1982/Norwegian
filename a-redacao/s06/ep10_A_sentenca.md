@@ -84,7 +84,7 @@
 
 ### 장면 3. 첫 반응 — 편집국
 
-**Benedito** : Posso abrir a champanhe que eu guardei desde o ano passado?
+**Benedito** : Posso abrir o champanhe que eu guardo desde o ano passado?
 
 **Geraldo** : Não pode.
 
@@ -108,7 +108,7 @@
 
 **Helena** : A demora. A juíza escreveu sobre ela, não escreveu?
 
-**Dr. Plínio** : Escreveu, em três linhas. “A correção tardia agravou o dano, ainda que não tenha sido comprovada a má-fé.”
+**Dr. Plínio** : Escreveu, em três linhas. “A correção tardia prolongou os efeitos da expressão, ainda que não tenha sido comprovada a má-fé.”
 
 **Marco Antônio** : Essa vai pro meu quadro. Aquele com o “nós” gigante.
 
@@ -124,13 +124,13 @@
 
 **Dr. Plínio** : Podemos recorrer da correção. Desaconselho, mas devo informar.
 
-**Geraldo** : Recorrer pra não dizer que a água talvez não estivesse contaminada? Eu me demito antes.
+**Geraldo** : Recorrer pra não dizer que a gente não provou contaminação? Eu me demito antes.
 
 **Benedito** : Calma, ninguém falou em recorrer.
 
 **Helena** : E se eles recorrerem, a gente corrige mesmo assim?
 
-**Dr. Plínio** : Em tese, poderiam pedir que se aguarde. Na prática, a emissora pode corrigir já, por iniciativa própria, sem renunciar ao direito de se defender.
+**Dr. Plínio** : Em tese, poderiam pedir que se aguardasse. Na prática, a emissora pode corrigir já, por iniciativa própria, sem renunciar ao direito de se defender.
 
 **Geraldo** : Então corrige já.
 
@@ -250,7 +250,7 @@
 
 **Geraldo** : Lê o esclarecimento. Como se fosse pra uma pessoa que comprou galão de água por três meses.
 
-**Helena** : “Esta rádio afirmou, num programa de abertura, que Santa Rita do Vale teve meses de água contaminada.”
+**Helena** : “Esta rádio afirmou, na abertura de um programa, que Santa Rita do Vale teve meses de água contaminada.”
 
 **Geraldo** : Continua.
 
@@ -310,7 +310,7 @@
 
 **Cleusa** : De dúvida. Graças a Deus.
 
-**Marco Antônio** : Se for embora, leva o meu contador de “quer dizer”. O Yago não vai precisar mais.
+**Marco Antônio** : Se for embora, leva o contador de “quer dizer” do Yago. Aqui ninguém mais vai precisar dele.
 
 **Helena** : Ninguém vai levar nada ainda. Primeiro a gente grava a correção.
 
@@ -433,7 +433,7 @@
 
 **Helena** : 지연이요. 판사가 그걸 썼죠?
 
-**Dr. Plínio** : 썼습니다. 세 줄로. “악의는 입증되지 않았으나, 지연된 정정이 피해를 가중시켰다.”
+**Dr. Plínio** : 썼습니다. 세 줄로. “악의는 입증되지 않았으나, 지연된 정정이 해당 표현의 영향을 길게 끌었다.”
 
 **Marco Antônio** : 그건 내 표에 올려야겠어. ‘저희’가 크게 적힌 그 표에.
 
@@ -449,7 +449,7 @@
 
 **Dr. Plínio** : 정정 명령에 대해 우리도 항소할 수 있습니다. 권하지는 않지만 알려 드려야 하지요.
 
-**Geraldo** : ‘물이 오염되지 않았을 수도 있다’는 말을 안 하려고 항소한다고? 그 전에 내가 사표 내.
+**Geraldo** : ‘오염을 입증하지 못했다’는 말을 안 하려고 항소한다고? 그 전에 내가 사표 내.
 
 **Benedito** : 진정해, 아무도 항소하자고 안 했어.
 
@@ -515,7 +515,7 @@
 
 *((네 시 40분에 이메일이 도착하고, 엘레나가 헤지나에게 소리 내어 읽는다.))*
 
-**Regina** : 뭐래?
+**Regina** : 뭐래요?
 
 **Helena** : “회사는 결정을 담담히 받아들이며, 대표가 겪은 부당함의 일부가 바로잡힌 것으로 봅니다.”
 
@@ -635,6 +635,6 @@
 
 **Cleusa** : 고민 쪽. 천만다행이지.
 
-**Marco Antônio** : 가게 되면 내 ‘그러니까’ 계수기도 가져가. 야구는 이제 필요 없을 거야.
+**Marco Antônio** : 가게 되면 야구의 ‘그러니까’ 계수기도 가져가. 여긴 이제 필요한 사람이 없을 거야.
 
 **Helena** : 아직 아무것도 안 가져가요. 먼저 정정 방송부터 녹음해요.

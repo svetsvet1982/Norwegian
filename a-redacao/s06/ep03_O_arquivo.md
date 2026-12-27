@@ -30,7 +30,7 @@
 
 **Tomás** : E se pedirem material que tenha a voz de alguém protegido?
 
-**Helena** : Aí se decide lá, com o rosto protegido por quem tem obrigação de proteger. Aqui ninguém toca cópia solta.
+**Helena** : Aí se decide lá, com a voz protegida por quem tem a obrigação de proteger. Aqui ninguém mexe em cópia solta.
 
 **Tomás** : Fechou. Vou copiar o resto em dois discos e anotar quem copiou, quando e de onde.
 
@@ -62,7 +62,7 @@
 
 **Helena** : Porque eu só tinha um relato e nenhum documento dos outros bairros.
 
-**Regina** : Perfeito. Escreve essa frase na margem, com a data de hoje, pra não parecer que foi escrita naquela época.
+**Regina** : Perfeito. Escreve essa frase numa folha à parte, com a data de hoje, pra não parecer que foi escrita naquela época.
 
 **Helena** : Posso passar a limpo as partes ilegíveis?
 
@@ -118,7 +118,7 @@
 
 **Bibliotecária** : Boa tarde. Os boletins oficiais do município ficam encadernados lá no fundo. Vocês precisam de qual período?
 
-**Helena** : Boa tarde. De março a junho do ano passado, de Santa Rita do Vale. A senhora tem também os daqui?
+**Helena** : Boa tarde. De março a junho do ano passado, de Santa Rita do Vale. A senhora tem os de lá também?
 
 **Bibliotecária** : Temos um depósito dos municípios da região. Poucos consultam, então está quase tudo inteiro.
 
@@ -222,7 +222,7 @@
 
 **Atendente** : Lanchonete do Zé, boa noite! O que vai ser?
 
-**Tomás** : Boa noite, meu chapa. Um xis-salada... quer dizer, um x-tudo e um misto quente.
+**Tomás** : Boa noite, meu chapa. Um x-salada... quer dizer, um x-tudo e um misto quente.
 
 **Helena** : O misto sem tomate, por favor, e um suco de acerola.
 
@@ -354,7 +354,7 @@
 
 **Tomás** : 보호해야 하는 사람 목소리가 든 자료를 달라고 하면?
 
-**Helena** : 그건 거기서, 보호할 의무가 있는 사람들이 보호 조치를 해서 정할 일이야. 여기서는 아무도 사본을 따로 틀지 않아.
+**Helena** : 그건 거기서, 목소리를 보호할 의무가 있는 사람들이 보호 조치를 해서 정할 일이야. 여기서는 아무도 사본에 따로 손대지 않아.
 
 **Tomás** : 좋아. 나머지는 디스크 두 개에 복사하고, 누가 언제 어디서 복사했는지 적어 둘게.
 
@@ -378,7 +378,7 @@
 
 **Helena** : 세 권이에요. 안타깝게도 제일 중요한 게 커피 얼룩 있는 거예요.
 
-**Regina** : 여기 ‘알투 다 세힝야’라고 적고, 그 밑에 ‘도시 전체?’라고 썼네요. 이 질문은 뭐죠?
+**Regina** : 여기 ‘아우투 다 세히냐’라고 적고, 그 밑에 ‘도시 전체?’라고 썼네요. 이 질문은 뭐죠?
 
 **Helena** : 시장에서 만난 주민이 한 말이에요. 확인하려고 적었는데 확인이 안 돼서 뺐어요.
 
@@ -386,7 +386,7 @@
 
 **Helena** : 증언 하나뿐이었고, 다른 동네 자료는 하나도 없었으니까요.
 
-**Regina** : 완벽해요. 그 문장을 여백에 오늘 날짜와 함께 적어요. 당시에 쓴 것처럼 보이면 안 되니까.
+**Regina** : 완벽해요. 그 문장을 따로 종이에 오늘 날짜와 함께 적어요. 당시에 쓴 것처럼 보이면 안 되니까.
 
 **Helena** : 알아볼 수 없는 부분은 깨끗이 옮겨 적어도 될까요?
 
@@ -546,7 +546,7 @@
 
 **Atendente** : 제네 분식입니다, 안녕하세요! 뭐로 드릴까요?
 
-**Tomás** : 안녕하세요, 사장님. 시스 샐러드… 아니, 엑스투두 버거 하나랑 햄치즈 토스트 하나요.
+**Tomás** : 안녕하세요, 사장님. 엑스 살라다… 아니, 엑스투두 버거 하나랑 햄치즈 토스트 하나요.
 
 **Helena** : 토스트는 토마토 빼 주시고, 아세롤라 주스 하나요.
 
