@@ -11,9 +11,9 @@
 | Acho que ainda não sei | B2 | [불확실성] 아직 모른다고 생각합니다 | 12 |
 | Aí você tem razão | B1 | [수긍] 그건 네 말이 맞아 | 5 |
 | ainda está em avaliação | B1 | [유보] 아직 검토 중입니다 | 2 |
+| ainda não começou a divulgar parciais | B1 | [불확실성] 아직 중간 집계를 발표하기 전이다 | 12 |
 | Ameaça ou grosseria? | B1 | [확인] 위협이야 무례한 말이야? | 9 |
 | Ameaça que não se cumpre | B2 | [진행 원칙] 지키지 않는 경고 | 7 |
-| A apuração ainda não começou | B1 | [불확실성] 아직 개표(발표)가 시작되지 않았다 | 12 |
 | Aqui não se atribui intenção a um grupo inteiro | C1 | [선 긋기] 여기서는 집단에 의도를 덮어씌우지 않습니다 | 9 |
 | Atacando a frase, não o homem | B2 | [선 긋기] 사람이 아니라 말을 겨눠 | 9 |
 | avisou antes de agir | B2 | [평가] 행동 전에 알렸다 | 7 |
@@ -105,6 +105,7 @@
 | nem pra mais nem pra menos | B2 | [형평] 더도 덜도 없이 | 4 |
 | Nem sim, nem não | B1 | [유보] 된다도 안 된다도 아니게 | 1 |
 | nem um a mais | B1 | [제한] 하나도 더는 안 돼 | 3 |
+| ninguém chama pesquisa de resultado | B2 | [해석] 아무도 조사를 결과라고 부르지 않는다 | 10 |
 | o nosso trabalho | A2 | [원칙] 우리의 일 | 9 |
 | número de protocolo | A2 | [고객센터] 접수 번호 | 4 |
 | um número que não bate | B2 | [검증] 맞지 않는 수치 | 5 |
@@ -126,7 +127,6 @@
 | pedir estorno | B1 | [빨래방] 환불을 신청하다 | 10 |
 | a pergunta é | B1 | [이탈 복귀] 질문은 ~입니다 | 7 |
 | a pergunta já condenou | B2 | [비판] 질문이 이미 유죄를 내렸다 | 2 |
-| pesquisa de resultado | B2 | [해석] 조사를 결과라고 부르지 않는다 | 10 |
 | Placa confere? | A2 | [택시] 번호판 맞으세요? | 3 |
 | Pode deixar | A2 | [구어] 걱정 마, 맡겨 둬 | 7 |
 | por escrito | B1 | [확인] 서면으로 | 2 |

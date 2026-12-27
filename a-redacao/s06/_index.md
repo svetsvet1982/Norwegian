@@ -23,7 +23,7 @@
 | cabe a ressalva | C1 | [단서 달기] 유보를 달아야 한다 | 5 |
 | cabe recurso | C1 | [법률] 항소할 수 있다 | 10 |
 | caiu da cama | B1 | [아침 인사] 웬일로 이렇게 일찍 일어났어 | 1 |
-| calcanhar | B2 | [비유] 약점(아킬레스건) | 8 |
+| calcanhar de aquiles | B2 | [비유] 약점(아킬레스건) | 8 |
 | coisa feia | B1 | [경고] 험한 것, 고약한 일 | 11 |
 | com a devida vênia | C1 | [법정 격식] 외람되오나 | 6 |
 | com a palavra | C1 | [법정·회의] ~에게 발언권을 | 8 |
@@ -35,7 +35,6 @@
 | como manda a tradição | B2 | [관용] 전통대로 | 12 |
 | se compromete a dizer a verdade | C1 | [선서] 진실을 말하겠다고 약속하다 | 6 |
 | convém não subestimá-lo | C1 | [격식 조언] 그를 얕보지 않는 게 좋다 | 1 |
-| convite de cerco | C1 | [비유] 초대와 포위(를 가르다) | 4 |
 | corra em segredo de justiça | C1 | [법률] 비공개로 진행되다 | 4 |
 | se cuida | B1 | [작별] 몸조심해요 | 11 |
 | **D** | | | |
@@ -84,7 +83,7 @@
 | a gente se ouve | B2 | [작별] (라디오) 다시 만나요 | 12 |
 | graças a Deus o senhor veio | B1 | [맞이하기] 와 주셔서 다행이에요 | 4 |
 | **H** | | | |
-| há de corrigir | C1 | [문어] 바로잡아야 할 | 8 |
+| há de ser corrigido | C1 | [문어] 바로잡아야 한다 | 8 |
 | há margem | C1 | [협상] 여지가 있다 | 6 |
 | **I** | | | |
 | ida e volta | A2 | [교통] 왕복 | 9 |
@@ -176,6 +175,7 @@
 | sem usar o dicionário deles | C1 | [쉬운 말] 그쪽 용어를 쓰지 않고 | 9 |
 | a senhora está no ar | B2 | [방송] 방송 연결됐습니다 | 12 |
 | a senhora me permite | B2 | [정중] 말씀드려도 될까요 | 12 |
+| separa convite de cerco | C1 | [비유] 초대와 포위를 가르다 | 4 |
 | separa noticiário de torcida | C1 | [보도 윤리] 뉴스와 응원을 가르다 | 8 |
 | se sinta à vontade | B2 | [배려] 편하게 느끼다 | 4 |
 | só dando uma olhadinha | B1 | [쇼핑] 그냥 구경하는 중 | 5 |

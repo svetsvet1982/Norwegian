@@ -36,6 +36,7 @@
 | com as suas palavras | B1 | [인터뷰] 당신 말로 | 9 |
 | com atraso de | B1 | [공항] ~만큼 지연 | 11 |
 | com base no material enviado | C1 | [보고] 보내온 자료를 바탕으로 | 4 |
+| com um ouvido só | B2 | [구어] 한 귀로만, 흘려듣듯 | 2 |
 | Como foi que | B1 | [질문] 어떻게 ~하게 됐나요 | 2 |
 | como os dois cabem juntos | C1 | [모순 지적] 둘이 어떻게 양립하는지 | 9 |
 | compatíveis com | C1 | [감정] ~와 양립하는 | 3 |
@@ -47,11 +48,11 @@
 | dá pra afirmar | B2 | [확인] 단언할 수 있다 | 1 |
 | dá pra ver pela entonação | B2 | [분석] 억양으로 알 수 있다 | 2 |
 | dá um jeito | B1 | [구어] 어떻게든 해결하다 | 10 |
+| dão o furo | C1 | [언론] 특종을 터뜨리다 | 5 |
 | daqui pra frente | B1 | [계획] 앞으로는 | 8 |
 | dar mais perna | C1 | [비유] 소문에 다리를 더 달아 주다 | 7 |
 | dar roteiro a | C1 | [윤리] ~에게 대본을 주다 | 9 |
 | De jeito nenhum | B1 | [거절] 절대 안 돼 | 4 |
-| de rabo de ouvido | C1 | [구어] 귓등으로, 곁에서 흘려듣기 | 2 |
 | Depende de quê? | B1 | [재질문] 뭐에 따라 다른가요? | 2 |
 | desconsiderem por enquanto | B2 | [정정] 일단 무시해 주세요 | 7 |
 | Desculpa, depois de um mês | B1 | [양해] 한 달을 겪고 나니 | 12 |
@@ -62,6 +63,7 @@
 | É uma preocupação legítima | B2 | [공감] 당연한 걱정입니다 | 1 |
 | Ela tem razão | A2 | [동의] 그 사람 말이 맞아 | 5 |
 | em carne e osso | B2 | [만남] 실물로 직접 | 6 |
+| em doze vezes sem juros | B1 | [구입] 12개월 무이자 | 4 |
 | em último caso | B2 | [조건] 최후의 경우에는 | 6 |
 | em uma frase | B1 | [요청] 한 문장으로 | 3 |
 | emprestar a nossa voz | C1 | [원칙] 우리 목소리를 빌려주다 | 5 |
@@ -92,8 +94,6 @@
 | **J** | | | |
 | já nasce fora da lei | C1 | [법] 태생부터 불법 | 8 |
 | joga a culpa de volta | C1 | [책임] 책임을 도로 떠넘기다 | 8 |
-| **L** | | | |
-| levam o furo | C1 | [언론] 특종을 가져가다 | 5 |
 | **M** | | | |
 | mantém a distância | C1 | [보도] 거리를 유지하다 | 5 |
 | me ajuda a entender uma coisa | B2 | [모순 지적] 하나만 이해하게 도와줘 | 9 |
@@ -129,7 +129,7 @@
 | Não se acostuma | B1 | [농담] 익숙해지진 마 | 5 |
 | não se sustenta | C1 | [논증] 성립하지 않는다 | 9 |
 | não vai ao ar | B2 | [방송] 방송에 나가지 않는다 | 11 |
-| a nota fala por si | C1 | [공식 답변] 입장문에 다 담겨 있다 | 1 |
+| a nota fala por si | C1 | [공식 답변] 입장문이 스스로 말해 준다 | 1 |
 | número bonito não é perícia | C1 | [경고] 근사한 숫자는 감정이 아니다 | 3 |
 | **P** | | | |
 | paráfrase | C1 | [분석] 바꿔 말하기 | 9 |
@@ -163,7 +163,6 @@
 | repudia a adulteração | C1 | [공식] 변조를 규탄한다 | 10 |
 | A responsabilidade é nossa | B2 | [사과] 책임은 저희에게 있습니다 | 11 |
 | **S** | | | |
-| Sai por doze vezes sem juros | B1 | [구입] 12개월 무이자 | 4 |
 | uma saída digna | C1 | [협상] 체면 있는 퇴로 | 9 |
 | sair ligando pra todo mundo | B2 | [업무] 여기저기 전화를 돌리기 시작하다 | 2 |
 | são duas coisas diferentes | B1 | [구분] 그 둘은 별개예요 | 1 |
@@ -186,7 +185,7 @@
 | tenho hora marcada | A2 | [택시] 약속 시간이 있어요 | 3 |
 | à toa | B2 | [구어] 괜히, 헛되이 | 11 |
 | Todo mundo que espalha | B2 | [논증] 퍼뜨리는 사람은 누구나 | 7 |
-| Todos conseguem viver com essa redação? | C1 | [합의] 이 문안 받아들일 수 있나요 | 12 |
+| Todo mundo topa essa redação? | B2 | [합의] 이 문안 받아들일 수 있나요 | 12 |
 | Se travar | B1 | [도움] 말이 막히면 | 1 |
 | troca a especulação pelo procedimento | C1 | [인터뷰] 추측 대신 절차를 묻다 | 6 |
 | **V** | | | |

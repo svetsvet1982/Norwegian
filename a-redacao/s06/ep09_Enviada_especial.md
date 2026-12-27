@@ -92,7 +92,7 @@
 
 **Júlio** : Essa frase veio pronta de fábrica. Vai lá, Helena.
 
-**Helena** : Obrigada. Uma pergunta simples: as tarifas sobre o aço e o suco de laranja continuam a valer hoje?
+**Helena** : Obrigada. Uma pergunta simples: as tarifas sobre os nossos produtos continuam a valer hoje?
 
 **Porta-voz** : As medidas comerciais serão objeto de conversas técnicas em momento oportuno.
 
@@ -423,7 +423,7 @@
 
 **Júlio** : 공장에서 완제품으로 나온 문장이네. 가 봐, 엘레나.
 
-**Helena** : 감사합니다. 간단히 여쭐게요. 철강과 오렌지 주스에 대한 관세는 오늘도 그대로 적용되나요?
+**Helena** : 감사합니다. 간단히 여쭐게요. 우리 상품에 대한 관세는 오늘도 그대로 적용되나요?
 
 **Porta-voz** : 통상 조치는 적절한 시기에 실무 협의의 대상이 될 것입니다.
 
