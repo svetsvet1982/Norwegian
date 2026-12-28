@@ -22,8 +22,8 @@
 @summary: 한국어 2~3문장
 
 ## 1. 장면 제목 — 장소, 시간
-Helena: Bom dia! ... || 안녕하세요! ...
-> (Helena, pensativa) Frase. || (생각에 잠긴 엘레나) 번역.
+Heitor: Bom dia! ... || 안녕하세요! ...
+> (Heitor, pensativa) Frase. || (생각에 잠긴 에이토르) 번역.
 
 @expressions
 Deixa eu só completar | B1 | [끼어들기] 제가 마저 말할게요 | 장면 3
@@ -46,9 +46,9 @@ Deixa eu só completar | B1 | [끼어들기] 제가 마저 말할게요 | 장면
 - 한국어 번역은 줄 단위로 자연스럽게. 말투는 PLAN §3-2 표를 따른다.
 
 ## 시즌 간 고정 설정 (병렬 집필이므로 반드시 준수)
-**호칭**: S1에서 Helena는 Geraldo에게 "o senhor"(중반부터 você 혼용 가능), S1E12 말미에 "seu Geraldo"+você로 전환하는 장면. S2부터 "seu Geraldo"+você. Geraldo→Helena는 "Helena/você". 동료끼리 você.
+**호칭**: S1에서 Heitor는 Geraldo에게 "o senhor"(중반부터 você 혼용 가능), S1E12 말미에 "seu Geraldo"+você로 전환하는 장면. S2부터 "seu Geraldo"+você. Geraldo→Heitor는 "Heitor/você". 동료끼리 você.
 **시장**: Santa Rita do Vale의 현직 시장은 **prefeita Odete Meireles**(여성). S1E9 제목은 `A prefeita no ar`. 도전 후보 Cássio Delgado, Fausto Bragança(S3부터). S1의 행인은 익명.
-**추가 고정 인물**: Bia(엘레나의 셰어하우스 룸메이트) · seu Arlindo(집주인) · dona Lúcia / seu Jorge(엘레나의 부모, 고향은 허구 소도시 Pouso das Acácias, 전 직장 지방지 Tribuna das Acácias) · Jussara(S1 제보 간호사) · Dr. Otávio Nunes(S1 병원 행정 책임자) · Priscila Amorim(Hidrovale 홍보 담당) · Dra. Iara Bastos(S5 제3자 조정자) · Márcia(Vale Verde 주민단체 대표, 광산 반대) .
+**추가 고정 인물**: Bia(에이토르의 셰어하우스 룸메이트) · seu Arlindo(집주인) · dona Lúcia / seu Jorge(에이토르의 부모, 고향은 허구 소도시 Pouso das Acácias, 전 직장 지방지 Tribuna das Acácias) · Jussara(S1 제보 간호사) · Dr. Otávio Nunes(S1 병원 행정 책임자) · Priscila Amorim(Hidrovale 홍보 담당) · Dra. Iara Bastos(S5 제3자 조정자) · Márcia(Vale Verde 주민단체 대표, 광산 반대) .
 이 밖의 새 고유명사는 최소화하고 그 화/시즌 안에서만 쓴다.
 **시즌 결말**
 - S1: 산부인과(maternidade) 폐쇄는 **유예**(완승 아님). E12 끝에 Hidrovale 수질 관련 익명 제보 → S2.
@@ -56,7 +56,7 @@ Deixa eu só completar | B1 | [끼어들기] 제가 마저 말할게요 | 장면
 - S3: E12 개표 결과 Odete 재선(근소), Fausto는 2위이며 영향력 유지. 득표 수치는 허구.
 - S4: 가짜 음성은 합성으로 판명. 누가 만들었는지는 단정하지 않음. E12에서 "Carta da Redação"(뉴스룸 헌장) 채택 → S5.
 - S5: E8 하루 파업. E12 합의: Grupo Meridiano는 소수 지분만 인수, Benedito 대표 유지, 편집권 조항(Carta 기반) 계약 명문화, Sônia 자리와 Júlio 특파원직은 조건부 유지, Geraldo는 남고 Regina가 부편집장. 불완전한 타협.
-- S6: E10 판결: Anselmo의 손해배상 청구는 대부분 기각, 부정확했던 표현 하나는 정정 방송 명령. 상대 항소 가능성 남음. E9에 Tribuna das Acácias가 편집장직 제안, E12에서 Helena는 Candeeiro에 남아 처음 메인 진행, 마지막 장면은 S1E1의 교통카드 충전과 호응.
+- S6: E10 판결: Anselmo의 손해배상 청구는 대부분 기각, 부정확했던 표현 하나는 정정 방송 명령. 상대 항소 가능성 남음. E9에 Tribuna das Acácias가 편집장직 제안, E12에서 Heitor는 Candeeiro에 남아 처음 메인 진행, 마지막 장면은 S1E1의 교통카드 충전과 호응.
 
 ## 안전·허구
 PLAN §2-2, §6, §8의 규칙 엄수: 모든 인물 성인, 성적 묘사·폭력 묘사 없음, 전부 허구, 실존 인물·정당·기업·브랜드·앱 이름 금지, 법 조문 금지, 선동 발언은 간접화법, 양측 균형, «o presidente», «a oposição», «um parceiro comercial» 표기.

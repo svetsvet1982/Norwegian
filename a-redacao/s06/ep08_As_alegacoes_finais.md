@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 138턴 · 장면 9개 · 핵심 표현 14개 |
 
-> 양측 변호사의 최종 변론이 열린다. 엘레나는 ‘요청, 주장, 근거, 반박’의 뼈대를 따라 들으며, 말솜씨와 논증을 구별하는 법을 익힌다. 판결은 서면으로 나중에 나온다.
+> 양측 변호사의 최종 변론이 열린다. 에이토르는 ‘요청, 주장, 근거, 반박’의 뼈대를 따라 들으며, 말솜씨와 논증을 구별하는 법을 익힌다. 판결은 서면으로 나중에 나온다.
 
 ---
 
@@ -18,31 +18,31 @@
 
 **Farmacêutica** : Boa noite. Em que posso ajudar?
 
-**Helena** : Boa noite. Faz três dias que acordo com dor de cabeça e com o pescoço duro. Queria alguma coisa que não dê sono.
+**Heitor** : Boa noite. Faz três dias que acordo com dor de cabeça e com o pescoço duro. Queria alguma coisa que não dê sono.
 
 **Farmacêutica** : Tem febre, enjoo, alguma alteração na vista?
 
-**Helena** : Nada disso. Só a dor, que piora no fim do dia.
+**Heitor** : Nada disso. Só a dor, que piora no fim do dia.
 
 **Farmacêutica** : E como anda o sono?
 
-**Helena** : Curto. Durmo pensando no que um advogado vai dizer amanhã.
+**Heitor** : Curto. Durmo pensando no que um advogado vai dizer amanhã.
 
 **Farmacêutica** : Parece tensão. Posso indicar um analgésico simples por poucos dias. Toma algum remédio de uso contínuo?
 
-**Helena** : Só um antialérgico, de vez em quando.
+**Heitor** : Só um antialérgico, de vez em quando.
 
 **Farmacêutica** : Então tudo bem. Mas, se passar de uma semana ou a dor ficar diferente, procure um médico, combinado?
 
-**Helena** : Combinado. E pro pescoço, compressa quente ajuda?
+**Heitor** : Combinado. E pro pescoço, compressa quente ajuda?
 
 **Farmacêutica** : Ajuda, e levantar da cadeira de hora em hora ajuda mais. Vai pagar no caixa do fundo.
 
-**Helena** : A senhora receita isso de levantar da cadeira pro meu chefe também?
+**Heitor** : A senhora receita isso de levantar da cadeira pro meu chefe também?
 
 **Farmacêutica** : Manda ele vir aqui que eu passo pessoalmente.
 
-**Helena** : Aviso, mas ele vai pedir a prova.
+**Heitor** : Aviso, mas ele vai pedir a prova.
 
 **Farmacêutica** : Diga que a prova é o pescoço dele.
 
@@ -50,41 +50,41 @@
 
 **Sapateiro** : Bom dia. Que foi que aconteceu com esse salto?
 
-**Helena** : Prendi numa grade saindo do fórum. Dá pra arrumar até a uma?
+**Heitor** : Prendi numa grade saindo do fórum. Dá pra arrumar até a uma?
 
 **Sapateiro** : A uma? Depende. Colar é rápido, mas cola sozinha não aguenta. O certo é pregar e colar.
 
-**Helena** : E qual é o mais demorado?
+**Heitor** : E qual é o mais demorado?
 
 **Sapateiro** : Pregar e colar, umas três horas, que a cola precisa secar apertada.
 
-**Helena** : E se eu precisar andar antes disso?
+**Heitor** : E se eu precisar andar antes disso?
 
-**Sapateiro** : Então a senhora vai mancar com o salto novo e voltar com o salto velho.
+**Sapateiro** : Então o senhor vai mancar com o salto novo e voltar com o salto velho.
 
-**Helena** : Não tem um meio-termo? Uma cola mais forte, sei lá.
+**Heitor** : Não tem um meio-termo? Uma cola mais forte, sei lá.
 
 **Sapateiro** : Tem cola que promete. Eu não prometo por ela.
 
-**Helena** : Convincente. Faz o certo, eu vou de tênis.
+**Heitor** : Convincente. Faz o certo, eu vou de tênis.
 
 **Sapateiro** : Tênis no fórum? Coragem.
 
-**Helena** : Ninguém vai olhar pro meu pé. Hoje quem fala são os advogados.
+**Heitor** : Ninguém vai olhar pro meu pé. Hoje quem fala são os advogados.
 
 **Sapateiro** : Advogado também fala com o pé. Já reparou? Quando não tem prova, não para quieto.
 
-**Helena** : Vou prestar atenção nos pés, então.
+**Heitor** : Vou prestar atenção nos pés, então.
 
 **Sapateiro** : Preste atenção nos pés, mas anote o que sai da boca. Fica em trinta reais.
 
-**Helena** : Volto depois da audiência. Me dá o comprovante, que hoje eu só acredito em prova.
+**Heitor** : Volto depois da audiência. Me dá o comprovante, que hoje eu só acredito em prova.
 
 ### 장면 3. 뼈대 — 법원 대기실
 
-**Dr. Plínio** : Cada lado tem vinte minutos. Muita gente se perde na eloquência. A senhora vai se perder menos se procurar o esqueleto.
+**Dr. Plínio** : Cada lado tem vinte minutos. Muita gente se perde na eloquência. O senhor vai se perder menos se procurar o esqueleto.
 
-**Helena** : Que esqueleto?
+**Heitor** : Que esqueleto?
 
 **Dr. Plínio** : Quatro peças: o que se pede, por que se pede, com que prova e o que se responde ao outro.
 
@@ -92,11 +92,11 @@
 
 **Dr. Plínio** : Se o senhor diz. Desconfie das frases que emocionam e não se ligam a nenhuma dessas quatro.
 
-**Helena** : E se uma frase emocionante vier junto com uma prova?
+**Heitor** : E se uma frase emocionante vier junto com uma prova?
 
 **Dr. Plínio** : Então anote a prova e deixe a emoção passar. Ela volta sozinha, se for o caso.
 
-**Helena** : Então eu vou fazer quatro colunas no caderno.
+**Heitor** : Então eu vou fazer quatro colunas no caderno.
 
 **Dr. Plínio** : E mais uma, pequena: o que ficou sem resposta. É ali que o juiz costuma olhar.
 
@@ -120,11 +120,11 @@
 
 **Juíza** : Pois exponha, doutor. O relógio já está correndo.
 
-*((Helena escreve “pede” no alto da primeira coluna.))*
+*((Heitor escreve “pede” no alto da primeira coluna.))*
 
 **Dr. Lourenço** : Primeiro: a ré afirmou que a população bebeu água contaminada. Não provou. Ela própria admitiu isso nesta sala.
 
-**Juíza** : Doutor, a informante admitiu quanto à expressão. Não quanto aos laudos.
+**Juíza** : Doutor, o informante admitiu quanto à expressão. Não quanto aos laudos.
 
 **Dr. Lourenço** : Pois não, Excelência. Segundo ponto: a ré suprimiu parte da nota de resposta, na qual a empresa descrevia seus investimentos.
 
@@ -144,33 +144,33 @@
 
 **Dr. Lourenço** : Concluo. Se uma emissora pode dizer “contaminada” e só corrigir quando processada, a honra de qualquer cidadão fica à mercê da audiência.
 
-*((Lourenço senta. Os pés dele, repara Helena, não se mexeram uma vez.))*
+*((Lourenço senta. Os pés dele, repara Heitor, não se mexeram uma vez.))*
 
 ### 장면 5. 쉬는 시간 — 복도 벤치
 
 **Yago** : Aquele final foi forte. Deu vontade de concordar.
 
-**Helena** : Foi forte. Agora tira a música e me diz o que ele pediu.
+**Heitor** : Foi forte. Agora tira a música e me diz o que ele pediu.
 
 **Yago** : Dinheiro e retratação.
 
-**Helena** : Por quê?
+**Heitor** : Por quê?
 
 **Yago** : A palavra, a nota cortada e o aviso pequeno.
 
-**Helena** : E com que prova?
+**Heitor** : E com que prova?
 
 **Yago** : A palavra, a gravação. A nota, o e-mail. O aviso, a captura de tela.
 
-**Helena** : E o que ficou sem resposta?
+**Heitor** : E o que ficou sem resposta?
 
 **Yago** : Hum... por que os valores mudaram pra baixo do limite. Ele só disse “ajustes técnicos”.
 
-**Helena** : Pronto. O esqueleto dele é forte em dois ossos e manco no terceiro.
+**Heitor** : Pronto. O esqueleto dele é forte em dois ossos e manco no terceiro.
 
 **Regina** : E atenção: o primeiro osso é o nosso calcanhar de aquiles. Ele sabe disso.
 
-**Helena** : Por isso ele começou e terminou por ali.
+**Heitor** : Por isso ele começou e terminou por ali.
 
 **Yago** : Começar e terminar no mesmo ponto. Isso é técnica?
 
@@ -204,7 +204,7 @@
 
 **Juíza** : E a palavra? O senhor não respondeu ao argumento da demora.
 
-*((Helena para de escrever. Plínio demora um segundo a mais do que o habitual.))*
+*((Heitor para de escrever. Plínio demora um segundo a mais do que o habitual.))*
 
 **Dr. Plínio** : A demora existiu. Não a defendo. Peço que a correção, se determinada, tenha a proporção do erro e não o tamanho da mágoa.
 
@@ -218,7 +218,7 @@
 
 **Regina** : A nota cortada. A gente tinha critério, mas o critério não apareceu no ar.
 
-**Helena** : A padaria. Não é argumento jurídico, mas é humano, e o juiz também é gente.
+**Heitor** : A padaria. Não é argumento jurídico, mas é humano, e o juiz também é gente.
 
 **Cleusa** : E o nosso, qual foi?
 
@@ -230,11 +230,11 @@
 
 **Dr. Plínio** : Não pode. Antes da sentença, ninguém comenta nada.
 
-**Helena** : E se perderem a paciência nas redes? Vai aparecer pergunta.
+**Heitor** : E se perderem a paciência nas redes? Vai aparecer pergunta.
 
 **Regina** : Uma resposta única: “A rádio aguarda a decisão e vai noticiá-la, qualquer que seja.”
 
-**Helena** : “Qualquer que seja” é importante.
+**Heitor** : “Qualquer que seja” é importante.
 
 **Geraldo** : É o que separa noticiário de torcida.
 
@@ -244,19 +244,19 @@
 
 **Sônia** : Quero quarenta segundos sobre a audiência, sem torcida. Quem faz?
 
-**Helena** : Posso montar e a Regina assina. Começo com os pedidos de cada lado, na mesma ordem.
+**Heitor** : Posso montar e a Regina assina. Começo com os pedidos de cada lado, na mesma ordem.
 
 **Sônia** : Quem fala primeiro no seu texto?
 
-**Helena** : O autor, porque é quem acusa. Depois a rádio responde.
+**Heitor** : O autor, porque é quem acusa. Depois a rádio responde.
 
 **Sônia** : Quantos segundos pra cada um?
 
-**Helena** : Quinze pro autor, quinze pra gente e dez pro que vem agora.
+**Heitor** : Quinze pro autor, quinze pra gente e dez pro que vem agora.
 
 **Sônia** : E o nome da fonte, da testemunha, de quem for?
 
-**Helena** : Nenhum. “Uma testemunha foi ouvida sob sigilo.” Nem idade, nem função, nem bairro.
+**Heitor** : Nenhum. “Uma testemunha foi ouvida sob sigilo.” Nem idade, nem função, nem bairro.
 
 **Yago** : Nem “um engenheiro”?
 
@@ -266,11 +266,11 @@
 
 **Sônia** : Pois não põe.
 
-**Helena** : Não ponho. Pode confiar.
+**Heitor** : Não ponho. Pode confiar.
 
 **Sônia** : E a demora? Vai omitir?
 
-**Helena** : Não. “A juíza questionou a rádio sobre o tempo levado para corrigir uma expressão.”
+**Heitor** : Não. “A juíza questionou a rádio sobre o tempo levado para corrigir uma expressão.”
 
 **Regina** : Isso vai doer no Marco.
 
@@ -278,41 +278,41 @@
 
 **Sônia** : Gravando em três. Sem sorriso na voz e sem luto.
 
-**Helena** : Só a notícia.
+**Heitor** : Só a notícia.
 
 ### 장면 9. 긴 기다림 — 옥상, 해 질 녘
 
 **Yago** : E agora? Quanto tempo demora essa sentença?
 
-**Helena** : Pode ser um mês, podem ser três. O doutor Plínio não arrisca palpite.
+**Heitor** : Pode ser um mês, podem ser três. O doutor Plínio não arrisca palpite.
 
 **Yago** : E você aguenta?
 
-**Helena** : Vou ter trabalho. A Marta me chamou pra Brasília, pra cobrir a reunião de comércio e clima.
+**Heitor** : Vou ter trabalho. A Marta me chamou pra Brasília, pra cobrir a reunião de comércio e clima.
 
 **Yago** : Brasília? Que sorte! Traz um chaveiro.
 
-**Helena** : Trago o que couber na mala de mão.
+**Heitor** : Trago o que couber na mala de mão.
 
 **Yago** : Posso te perguntar uma coisa séria? Você ficaria se a gente perdesse?
 
-**Helena** : Por que eu não ficaria?
+**Heitor** : Por que eu não ficaria?
 
 **Yago** : Sei lá. Gente que aprende rápido costuma ser chamada pra outro lugar.
 
-**Helena** : Ninguém me chamou pra lugar nenhum.
+**Heitor** : Ninguém me chamou pra lugar nenhum.
 
 **Yago** : Ainda.
 
-**Helena** : E, se um dia chamarem, você fica sabendo depois do seu Geraldo.
+**Heitor** : E, se um dia chamarem, você fica sabendo depois do seu Geraldo.
 
 **Yago** : E se a sentença sair enquanto você está lá?
 
-**Helena** : Aí alguém me liga, e eu peço pra me ler o final primeiro.
+**Heitor** : Aí alguém me liga, e eu peço pra me ler o final primeiro.
 
 **Yago** : Jornalista que só quer o final? Que vergonha.
 
-**Helena** : Só desta vez. O esqueleto eu leio depois.
+**Heitor** : Só desta vez. O esqueleto eu leio depois.
 
 ---
 
@@ -343,31 +343,31 @@
 
 **Farmacêutica** : 안녕하세요. 뭘 도와 드릴까요?
 
-**Helena** : 안녕하세요. 사흘째 아침마다 머리가 아프고 목이 뻣뻣해요. 졸리지 않는 약이 있으면 좋겠어요.
+**Heitor** : 안녕하세요. 사흘째 아침마다 머리가 아프고 목이 뻣뻣해요. 졸리지 않는 약이 있으면 좋겠어요.
 
 **Farmacêutica** : 열이나 메스꺼움, 시야 이상은 없어요?
 
-**Helena** : 그런 건 없어요. 통증만 있고, 저녁이 되면 심해져요.
+**Heitor** : 그런 건 없어요. 통증만 있고, 저녁이 되면 심해져요.
 
 **Farmacêutica** : 잠은 어떠세요?
 
-**Helena** : 짧아요. 내일 변호사가 뭐라고 할지 생각하다가 잠들어요.
+**Heitor** : 짧아요. 내일 변호사가 뭐라고 할지 생각하다가 잠들어요.
 
 **Farmacêutica** : 긴장성 같네요. 간단한 진통제를 며칠 쓰는 건 권해 드릴 수 있어요. 계속 드시는 약 있어요?
 
-**Helena** : 알레르기 약만 가끔요.
+**Heitor** : 알레르기 약만 가끔요.
 
 **Farmacêutica** : 그럼 괜찮아요. 그런데 일주일이 넘거나 통증 양상이 달라지면 병원에 가세요, 약속이죠?
 
-**Helena** : 약속할게요. 목에는 온찜질이 도움이 될까요?
+**Heitor** : 약속할게요. 목에는 온찜질이 도움이 될까요?
 
 **Farmacêutica** : 돼요. 한 시간마다 의자에서 일어나는 게 더 좋고요. 계산은 안쪽 계산대에서 하세요.
 
-**Helena** : 의자에서 일어나라는 처방, 저희 상사한테도 해 주실 수 있어요?
+**Heitor** : 의자에서 일어나라는 처방, 저희 상사한테도 해 주실 수 있어요?
 
 **Farmacêutica** : 여기로 보내세요. 직접 처방해 드릴게요.
 
-**Helena** : 전하긴 하겠는데, 증거를 달라고 할 거예요.
+**Heitor** : 전하긴 하겠는데, 증거를 달라고 할 거예요.
 
 **Farmacêutica** : 증거는 본인 목이라고 하세요.
 
@@ -375,41 +375,41 @@
 
 **Sapateiro** : 안녕하세요. 이 굽은 어쩌다 이랬어요?
 
-**Helena** : 법원에서 나오다가 배수구 격자에 걸렸어요. 한 시까지 될까요?
+**Heitor** : 법원에서 나오다가 배수구 격자에 걸렸어요. 한 시까지 될까요?
 
 **Sapateiro** : 한 시요? 봐야죠. 붙이는 건 금방인데, 접착제만으로는 못 버텨요. 제대로 하려면 못 박고 붙여야 해요.
 
-**Helena** : 뭐가 더 오래 걸려요?
+**Heitor** : 뭐가 더 오래 걸려요?
 
 **Sapateiro** : 박고 붙이는 거, 세 시간쯤이요. 접착제가 꽉 눌린 채 말라야 하거든요.
 
-**Helena** : 그 전에 걸어야 하면요?
+**Heitor** : 그 전에 걸어야 하면요?
 
 **Sapateiro** : 그럼 새 굽 달고 절뚝거리다가 헌 굽으로 돌아오겠죠.
 
-**Helena** : 중간은 없어요? 더 센 접착제라든가.
+**Heitor** : 중간은 없어요? 더 센 접착제라든가.
 
 **Sapateiro** : 약속하는 접착제는 있죠. 나는 걔 대신 약속 못 해요.
 
-**Helena** : 설득력 있네요. 제대로 해 주세요, 저는 운동화 신고 갈게요.
+**Heitor** : 설득력 있네요. 제대로 해 주세요, 저는 운동화 신고 갈게요.
 
 **Sapateiro** : 법원에 운동화라. 용감하시네.
 
-**Helena** : 아무도 제 발 안 볼 거예요. 오늘 말하는 건 변호사들이니까요.
+**Heitor** : 아무도 제 발 안 볼 거예요. 오늘 말하는 건 변호사들이니까요.
 
 **Sapateiro** : 변호사도 발로 말해요. 눈치챘어요? 증거가 없으면 가만히 못 서 있어.
 
-**Helena** : 그럼 발을 잘 봐야겠네요.
+**Heitor** : 그럼 발을 잘 봐야겠네요.
 
 **Sapateiro** : 발은 보되, 적는 건 입에서 나오는 걸로 하세요. 30헤알입니다.
 
-**Helena** : 공판 끝나고 올게요. 접수증 주세요. 오늘은 증거만 믿으니까요.
+**Heitor** : 공판 끝나고 올게요. 접수증 주세요. 오늘은 증거만 믿으니까요.
 
 ### 장면 3. 뼈대 — 법원 대기실
 
 **Dr. Plínio** : 양측에 20분씩 주어집니다. 다들 말솜씨에 홀려 길을 잃지요. 뼈대를 찾으면 덜 헤맬 겁니다.
 
-**Helena** : 어떤 뼈대요?
+**Heitor** : 어떤 뼈대요?
 
 **Dr. Plínio** : 네 조각입니다. 무엇을 요청하는가, 왜 요청하는가, 어떤 증거로, 그리고 상대에게 무엇이라고 답하는가.
 
@@ -417,11 +417,11 @@
 
 **Dr. Plínio** : 당신이 그렇다면 그렇겠지요. 마음을 울리는데 네 조각 어디에도 연결되지 않는 문장은 의심하십시오.
 
-**Helena** : 감동적인 문장에 증거까지 붙어 있으면요?
+**Heitor** : 감동적인 문장에 증거까지 붙어 있으면요?
 
 **Dr. Plínio** : 그럼 증거는 적고 감정은 지나가게 두십시오. 필요하면 감정은 알아서 돌아옵니다.
 
-**Helena** : 그럼 수첩에 네 칸을 만들어야겠어요.
+**Heitor** : 그럼 수첩에 네 칸을 만들어야겠어요.
 
 **Dr. Plínio** : 작은 칸을 하나 더 두세요. 답이 없는 채 남은 것. 판사가 대개 거길 봅니다.
 
@@ -445,7 +445,7 @@
 
 **Juíza** : 그럼 말씀하십시오, 변호사님. 시간은 이미 가고 있습니다.
 
-*((엘레나가 첫째 칸 위에 ‘요청’이라고 쓴다.))*
+*((에이토르가 첫째 칸 위에 ‘요청’이라고 쓴다.))*
 
 **Dr. Lourenço** : 첫째, 피고는 주민들이 오염된 물을 마셨다고 주장했습니다. 입증하지 못했습니다. 이 법정에서 스스로 인정했습니다.
 
@@ -469,33 +469,33 @@
 
 **Dr. Lourenço** : 마무리하겠습니다. 방송국이 ‘오염’이라 말하고 소송을 당해서야 바로잡을 수 있다면, 누구의 명예든 청취율에 좌우됩니다.
 
-*((로렌수가 앉는다. 엘레나가 보니 그의 발은 한 번도 움직이지 않았다.))*
+*((로렌수가 앉는다. 에이토르가 보니 그의 발은 한 번도 움직이지 않았다.))*
 
 ### 장면 5. 쉬는 시간 — 복도 벤치
 
 **Yago** : 마지막 센데. 동의하고 싶어졌어.
 
-**Helena** : 셌지. 이제 음악을 빼고, 뭘 요청했는지 말해 봐.
+**Heitor** : 셌지. 이제 음악을 빼고, 뭘 요청했는지 말해 봐.
 
 **Yago** : 돈하고 철회.
 
-**Helena** : 왜?
+**Heitor** : 왜?
 
 **Yago** : 그 단어, 잘린 입장문, 작은 알림.
 
-**Helena** : 무슨 증거로?
+**Heitor** : 무슨 증거로?
 
 **Yago** : 단어는 녹음, 입장문은 이메일, 알림은 화면 캡처.
 
-**Helena** : 답이 없는 채 남은 건?
+**Heitor** : 답이 없는 채 남은 건?
 
 **Yago** : 음… 수치가 왜 하필 기준치 아래로 바뀌었느냐는 거. ‘기술적 조정’이라고만 했어.
 
-**Helena** : 됐어. 그 뼈대는 뼈 두 개는 튼튼하고 셋째가 절뚝거려.
+**Heitor** : 됐어. 그 뼈대는 뼈 두 개는 튼튼하고 셋째가 절뚝거려.
 
 **Regina** : 그리고 조심해요. 첫 번째 뼈가 우리 아킬레스건이에요. 그 사람도 알고 있어요.
 
-**Helena** : 그래서 거기서 시작해서 거기서 끝낸 거군요.
+**Heitor** : 그래서 거기서 시작해서 거기서 끝낸 거군요.
 
 **Yago** : 같은 데서 시작하고 끝내는 거, 그것도 기술이야?
 
@@ -529,7 +529,7 @@
 
 **Juíza** : 그 단어는요? 지연에 관한 주장에는 답하지 않으셨습니다.
 
-*((엘레나의 펜이 멈춘다. 플리니우가 평소보다 1초 더 뜸을 들인다.))*
+*((에이토르의 펜이 멈춘다. 플리니우가 평소보다 1초 더 뜸을 들인다.))*
 
 **Dr. Plínio** : 지연은 있었습니다. 변호하지 않겠습니다. 정정을 명하신다면, 상처의 크기가 아니라 잘못의 크기에 비례하게 해 주시기를 구합니다.
 
@@ -543,7 +543,7 @@
 
 **Regina** : 잘린 입장문. 우리한테 기준은 있었지만 방송에서는 그 기준이 드러나지 않았어요.
 
-**Helena** : 빵집 얘기요. 법적 논거는 아니지만 사람의 이야기고, 판사도 사람이에요.
+**Heitor** : 빵집 얘기요. 법적 논거는 아니지만 사람의 이야기고, 판사도 사람이에요.
 
 **Cleusa** : 그럼 우리 쪽은 뭐였어?
 
@@ -555,11 +555,11 @@
 
 **Dr. Plínio** : 안 됩니다. 판결 전에는 누구도 어떤 논평도 하지 않습니다.
 
-**Helena** : 온라인에서 참지 못하는 사람들이 있으면요? 질문이 들어올 거예요.
+**Heitor** : 온라인에서 참지 못하는 사람들이 있으면요? 질문이 들어올 거예요.
 
 **Regina** : 답은 하나예요. “본 방송국은 결정을 기다리고 있으며, 어떤 결정이든 보도하겠습니다.”
 
-**Helena** : ‘어떤 결정이든’이 중요하네요.
+**Heitor** : ‘어떤 결정이든’이 중요하네요.
 
 **Geraldo** : 그게 뉴스와 응원의 차이야.
 
@@ -569,19 +569,19 @@
 
 **Sônia** : 공판 40초짜리, 편들기 없이. 누가 할래?
 
-**Helena** : 제가 짜고 헤지나 선배 이름으로 내면 돼요. 양측 요청을 같은 순서로 시작할게요.
+**Heitor** : 제가 짜고 헤지나 선배 이름으로 내면 돼요. 양측 요청을 같은 순서로 시작할게요.
 
 **Sônia** : 네 원고에서는 누가 먼저 말해?
 
-**Helena** : 원고요, 문제를 제기한 쪽이니까요. 그다음에 방송국이 답해요.
+**Heitor** : 원고요, 문제를 제기한 쪽이니까요. 그다음에 방송국이 답해요.
 
 **Sônia** : 각각 몇 초야?
 
-**Helena** : 원고 15초, 우리 15초, 앞으로의 절차 10초요.
+**Heitor** : 원고 15초, 우리 15초, 앞으로의 절차 10초요.
 
 **Sônia** : 취재원이든 증인이든 이름은?
 
-**Helena** : 아무것도요. “증인 한 명이 비공개로 진술했습니다.” 나이도, 직책도, 동네도 안 돼요.
+**Heitor** : 아무것도요. “증인 한 명이 비공개로 진술했습니다.” 나이도, 직책도, 동네도 안 돼요.
 
 **Yago** : ‘한 엔지니어’도 안 돼?
 
@@ -591,11 +591,11 @@
 
 **Sônia** : 그러니까 넣지 마.
 
-**Helena** : 안 넣을게요. 믿으세요.
+**Heitor** : 안 넣을게요. 믿으세요.
 
 **Sônia** : 지연 얘기는? 뺄 거야?
 
-**Helena** : 아니요. “판사는 방송국이 한 표현을 바로잡는 데 걸린 시간을 문제 삼았습니다.”
+**Heitor** : 아니요. “판사는 방송국이 한 표현을 바로잡는 데 걸린 시간을 문제 삼았습니다.”
 
 **Regina** : 마르쿠한텐 아프겠다.
 
@@ -603,38 +603,38 @@
 
 **Sônia** : 셋 뒤에 녹음한다. 목소리에 웃음도 초상도 넣지 마.
 
-**Helena** : 뉴스만요.
+**Heitor** : 뉴스만요.
 
 ### 장면 9. 긴 기다림 — 옥상, 해 질 녘
 
 **Yago** : 이제 어떡해? 판결은 얼마나 걸려?
 
-**Helena** : 한 달일 수도 있고 석 달일 수도 있대. 플리니우 변호사님도 짐작을 안 하셔.
+**Heitor** : 한 달일 수도 있고 석 달일 수도 있대. 플리니우 변호사님도 짐작을 안 하셔.
 
 **Yago** : 버틸 수 있어?
 
-**Helena** : 일이 있을 거야. 마르타 부장님이 브라질리아 통상·기후 회의 취재에 부르셨어.
+**Heitor** : 일이 있을 거야. 마르타 부장님이 브라질리아 통상·기후 회의 취재에 부르셨어.
 
 **Yago** : 브라질리아? 좋겠다! 열쇠고리 하나 사 와.
 
-**Helena** : 기내 가방에 들어가는 거면 사 올게.
+**Heitor** : 기내 가방에 들어가는 거면 사 올게.
 
 **Yago** : 진지한 거 하나 물어도 돼? 우리가 져도 남을 거야?
 
-**Helena** : 안 남을 이유가 뭔데?
+**Heitor** : 안 남을 이유가 뭔데?
 
 **Yago** : 몰라. 빨리 배우는 사람은 보통 다른 데서 부르잖아.
 
-**Helena** : 아무도 어디로 부르지 않았어.
+**Heitor** : 아무도 어디로 부르지 않았어.
 
 **Yago** : 아직은.
 
-**Helena** : 그리고 언젠가 부르면, 넌 제랄두 씨 다음으로 알게 될 거야.
+**Heitor** : 그리고 언젠가 부르면, 넌 제랄두 씨 다음으로 알게 될 거야.
 
 **Yago** : 거기 있는 동안 판결이 나오면?
 
-**Helena** : 그럼 누가 전화하겠지. 나는 결론부터 읽어 달라고 할 거야.
+**Heitor** : 그럼 누가 전화하겠지. 나는 결론부터 읽어 달라고 할 거야.
 
 **Yago** : 결론만 원하는 기자라니. 부끄럽다.
 
-**Helena** : 이번만. 뼈대는 나중에 읽을게.
+**Heitor** : 이번만. 뼈대는 나중에 읽을게.

@@ -5,73 +5,73 @@
 @skill: 정중하게 끼어들기
 @daily: 은행 계좌 개설(창구·앱), 구두 수선 맡기기
 @level: B1 중심 + B2
-@summary: 산타 히타 두 발리의 오데치 메이렐리스 시장이 아침 방송에 나온다. 엘레나는 크레우자에게 배운 대로 긴 답변을 정중히 끊어 되묻는다. 방송 중에는 온라인 베팅 빚에 시달리는 청취자의 전화도 걸려 온다.
+@summary: 산타 히타 두 발리의 오데치 메이렐리스 시장이 아침 방송에 나온다. 에이토르는 크레우자에게 배운 대로 긴 답변을 정중히 끊어 되묻는다. 방송 중에는 온라인 베팅 빚에 시달리는 청취자의 전화도 걸려 온다.
 
 ## 1. A abertura da conta — 은행 지점, 오전 10시(방송 전날)
 Atendente: Senha cento e doze. Pois não? || 112번 번호표. 무엇을 도와 드릴까요?
-Helena: Bom dia. Queria abrir uma conta para receber o salário. || 안녕하세요. 급여를 받을 계좌를 개설하고 싶은데요.
+Heitor: Bom dia. Queria abrir uma conta para receber o salário. || 안녕하세요. 급여를 받을 계좌를 개설하고 싶은데요.
 Atendente: Conta corrente ou só conta salário? || 입출금 계좌요, 급여 전용 계좌요?
-Helena: Qual é a diferença? || 차이가 뭔가요?
+Heitor: Qual é a diferença? || 차이가 뭔가요?
 Atendente: A conta salário não tem tarifa, mas só recebe do seu empregador. A corrente faz de tudo. || 급여 전용은 수수료가 없는데 회사에서 넣는 돈만 받아요. 입출금 계좌는 뭐든 다 되고요.
-Helena: E a corrente cobra quanto por mês? || 입출금 계좌는 한 달 수수료가 얼마예요?
+Heitor: E a corrente cobra quanto por mês? || 입출금 계좌는 한 달 수수료가 얼마예요?
 Atendente: Tem um pacote sem tarifa, com poucos saques. Depois disso, cobra. || 무료 패키지가 있는데 출금 횟수가 적어요. 넘으면 부과돼요.
-Helena: Quantos saques? || 몇 번이요?
+Heitor: Quantos saques? || 몇 번이요?
 Atendente: Quatro por mês. || 한 달에 네 번요.
-Helena: Quase não saco dinheiro. Pode ser o pacote sem tarifa. || 현금은 거의 안 뽑아요. 무료 패키지로 할게요.
+Heitor: Quase não saco dinheiro. Pode ser o pacote sem tarifa. || 현금은 거의 안 뽑아요. 무료 패키지로 할게요.
 Atendente: Preciso de identidade, CPF e comprovante de residência. || 신분증, CPF, 거주 증명이 필요해요.
-Helena: O comprovante vem no nome da minha colega de apartamento. Serve? || 거주 증명은 룸메이트 이름으로 나와요. 괜찮나요?
+Heitor: O comprovante vem no nome da minha colega de apartamento. Serve? || 거주 증명은 룸메이트 이름으로 나와요. 괜찮나요?
 Atendente: Serve, se ela assinar uma declaração. Leva o formulário e traz amanhã. || 그분이 확인서에 서명하면 돼요. 양식 가져가셨다가 내일 가져오세요.
-Helena: Obrigada. Volto depois do programa. || 고맙습니다. 방송 끝나고 올게요.
+Heitor: Obrigado. Volto depois do programa. || 고맙습니다. 방송 끝나고 올게요.
 
 ## 2. O aplicativo — 아파트 거실, 그날 밤
 Bia: Assinei a sua declaração. Agora baixa o aplicativo do banco. || 확인서에 서명했어. 이제 은행 앱을 깔아.
-Helena: Está baixando. Pede uma senha de seis números. || 받고 있어. 여섯 자리 비밀번호를 달래.
+Heitor: Está baixando. Pede uma senha de seis números. || 받고 있어. 여섯 자리 비밀번호를 달래.
 Bia: Não usa a data do seu aniversário, tá? || 생일은 쓰지 마, 알았지?
-Helena: Nem duzentos e quarenta. || 240도 안 쓸게.
-Bia: Que horror, Helena. Larga o trabalho um pouco. || 어휴, 엘레나. 일 좀 내려놔.
-Helena: Agora pede uma foto do meu rosto. || 이번엔 얼굴 사진을 달래.
+Heitor: Nem duzentos e quarenta. || 240도 안 쓸게.
+Bia: Que horror, Heitor. Larga o trabalho um pouco. || 어휴, 에이토르. 일 좀 내려놔.
+Heitor: Agora pede uma foto do meu rosto. || 이번엔 얼굴 사진을 달래.
 Bia: Encosta na parede, sem óculos, e olha para a câmera. || 벽에 기대고 안경 벗고 카메라를 봐.
-Helena: Aprovado! "Sua conta será analisada em até um dia útil." || 통과! "계좌는 영업일 기준 1일 이내에 심사됩니다."
+Heitor: Aprovado! "Sua conta será analisada em até um dia útil." || 통과! "계좌는 영업일 기준 1일 이내에 심사됩니다."
 Bia: Depois cadastra a chave para pagamento instantâneo. || 그다음에 즉시이체 키를 등록해.
-Helena: Pode ser o número do celular? || 휴대폰 번호로 해도 돼?
+Heitor: Pode ser o número do celular? || 휴대폰 번호로 해도 돼?
 Bia: Pode. Mas não passa essa chave em grupo de mensagens. || 돼. 근데 그 키를 단체 대화방에 뿌리지 마.
-Helena: Pode deixar. E se alguém pedir o código por telefone? || 그럴게. 누가 전화로 인증번호를 달라고 하면?
+Heitor: Pode deixar. E se alguém pedir o código por telefone? || 그럴게. 누가 전화로 인증번호를 달라고 하면?
 Bia: Desliga. Banco nenhum pede código por telefone. || 끊어. 전화로 인증번호 묻는 은행은 없어.
-Helena: Sim, senhora fisioterapeuta. || 네, 물리치료사 선생님.
+Heitor: Sim, senhora fisioterapeuta. || 네, 물리치료사 선생님.
 
 ## 3. A aula da Cleusa — 편집국 창가, 방송 당일 오전 7시
 Cleusa: A prefeita Odete fala bonito e não para. Você vai ter que cortar. || 오데치 시장은 말을 잘하고 멈추질 않아. 네가 끊어야 할 거야.
-Helena: Cortar uma prefeita? Parece falta de educação. || 시장을 끊어요? 무례해 보이는데요.
+Heitor: Cortar uma prefeita? Parece falta de educação. || 시장을 끊어요? 무례해 보이는데요.
 Cleusa: Falta de educação é deixar o ouvinte sem resposta. || 청취자에게 답을 못 주는 게 무례한 거야.
-Helena: Então como faz? || 그럼 어떻게 해요?
+Heitor: Então como faz? || 그럼 어떻게 해요?
 Cleusa: Três passos. Primeiro, pede licença: "Prefeita, me permite?" || 세 단계야. 첫째, 양해를 구해. "시장님, 잠깐 괜찮을까요?"
-Helena: E se ela continuar? || 계속 말하면요?
+Heitor: E se ela continuar? || 계속 말하면요?
 Cleusa: Segundo, resume o que ela disse numa frase. Ela para para ouvir se você entendeu certo. || 둘째, 그 사람 말을 한 문장으로 요약해. 제대로 알아들었나 들으려고 멈춰.
-Helena: Que esperto. || 영리하네요.
+Heitor: Que esperto. || 영리하네요.
 Cleusa: Terceiro, faz a pergunta curta. Sem introdução. || 셋째, 짧은 질문을 던져. 서론 없이.
-Helena: "Me permite? A senhora disse que nada foi assinado. E a decisão, quando sai?" || "괜찮으실까요? 시장님은 서명된 게 없다고 하셨습니다. 그럼 결정은 언제 나옵니까?"
+Heitor: "Me permite? A senhora disse que nada foi assinado. E a decisão, quando sai?" || "괜찮으실까요? 시장님은 서명된 게 없다고 하셨습니다. 그럼 결정은 언제 나옵니까?"
 Cleusa: Isso. E não pede desculpa por perguntar. || 그거야. 질문한다고 사과하지 말고.
-Helena: E se ela ficar brava? || 화를 내면요?
+Heitor: E se ela ficar brava? || 화를 내면요?
 Cleusa: Você agradece a explicação e repete a pergunta, com a mesma voz. || 설명 감사하다고 하고, 같은 목소리로 질문을 반복해.
-Helena: A mesma voz é o mais difícil, né? || 같은 목소리가 제일 어렵겠네요.
+Heitor: A mesma voz é o mais difícil, né? || 같은 목소리가 제일 어렵겠네요.
 Cleusa: Por isso a gente treina. Vai lá, eu faço a prefeita. || 그래서 연습하는 거야. 자, 내가 시장 역을 할게.
 
 ## 4. O sapato — 방송국 옆 구두 수선점, 오전 7시 20분
-> O salto de Helena quebra na calçada, pouco antes da entrevista. || 인터뷰를 앞두고 길에서 엘레나의 구두 굽이 부러진다.
+> O salto do sapato de Heitor se solta na calçada, pouco antes da entrevista. || 인터뷰를 앞두고 길에서 에이토르의 구두 뒷굽이 떨어진다.
 Sapateiro: Ih, esse salto pediu demissão. || 어이구, 굽이 사직서를 냈네.
-Helena: O senhor consegue colar agora? Tenho vinte minutos. || 지금 붙여 주실 수 있어요? 20분밖에 없어요.
+Heitor: O senhor consegue colar agora? Tenho vinte minutos. || 지금 붙여 주실 수 있어요? 20분밖에 없어요.
 Sapateiro: Colar, não aguenta. Tem que pregar. Quinze minutos. || 접착으론 못 버텨요. 못을 박아야 해요. 15분.
-Helena: E quanto fica? || 얼마예요?
+Heitor: E quanto fica? || 얼마예요?
 Sapateiro: Vinte e cinco. Os dois saltos, quarenta. || 25헤알. 양쪽 다 하면 40.
-Helena: Só o quebrado, por favor. || 부러진 것만요.
+Heitor: Só o que soltou, por favor. || 떨어진 쪽만요.
 Sapateiro: O outro está quase indo também. Quer pagar duas vezes? || 다른 쪽도 곧 나갈 판인데. 두 번 낼 거예요?
-Helena: Tá bom, os dois. Mas em quinze minutos. || 좋아요, 양쪽 다요. 대신 15분 안에.
-Sapateiro: A moça tem encontro? || 데이트 있어요?
-Helena: Com a prefeita de Santa Rita. No rádio. || 산타 히타 시장님하고요. 라디오에서.
+Heitor: Tá bom, os dois. Mas em quinze minutos. || 좋아요, 양쪽 다요. 대신 15분 안에.
+Sapateiro: O moço tem encontro? || 데이트 있어요?
+Heitor: Com a prefeita de Santa Rita. No rádio. || 산타 히타 시장님하고요. 라디오에서.
 Sapateiro: No rádio ninguém vê o sapato. || 라디오에선 구두 안 보여요.
-Helena: Mas eu vou a pé até a rádio, senhor. || 라디오 방송국까지는 걸어가야 해요, 아저씨.
+Heitor: Mas eu vou a pé até a rádio, senhor. || 라디오 방송국까지는 걸어가야 해요, 아저씨.
 Sapateiro: Então senta aí e me conta o que vai perguntar a ela. || 그럼 거기 앉아서 그분한테 뭘 물을 건지 말해 봐요.
-Helena: Isso o senhor vai ouvir. É às oito e meia. || 그건 들으시면 돼요. 8시 30분이에요.
+Heitor: Isso o senhor vai ouvir. É às oito e meia. || 그건 들으시면 돼요. 8시 30분이에요.
 
 ## 5. Antes do microfone — 스튜디오 대기실, 오전 8시 10분
 Sônia: Prefeita, seja bem-vinda. A senhora aceita uma água? || 시장님, 어서 오세요. 물 한 잔 드릴까요?
@@ -80,12 +80,12 @@ Sônia: Vinte e cinco minutos, com participação de ouvintes. || 청취자 참�
 Marco Antônio: E com o meu melhor sorriso. || 제 최고의 미소도 함께요.
 Odete: O sorriso não sai no rádio, Marco. || 라디오에서는 미소가 안 보여요, 마르쿠.
 Sônia: Sai, sim, prefeita. A gente escuta. || 보여요, 시장님. 들려요.
-Odete: E a moça é quem? || 이 아가씨는 누구죠?
-Helena: Helena Duarte, repórter. Vou fazer as perguntas sobre o hospital. || 엘레나 두아르테 기자입니다. 병원 관련 질문을 드리겠습니다.
-Odete: Ah, a repórter dos quatrocentos e vinte. || 아, 420건의 그 기자군요.
-Helena: A dos quatrocentos e vinte e da correção, senhora prefeita. || 420건과 정정의 그 기자입니다, 시장님.
+Odete: E o moço é quem? || 이 청년은 누구죠?
+Heitor: Heitor Duarte, repórter. Vou fazer as perguntas sobre o hospital. || 에이토르 두아르테 기자입니다. 병원 관련 질문을 드리겠습니다.
+Odete: Ah, o repórter dos quatrocentos e vinte. || 아, 420건의 그 기자군요.
+Heitor: O dos quatrocentos e vinte e da correção, senhora prefeita. || 420건과 정정의 그 기자입니다, 시장님.
 Odete: Gostei. Só peço que não me interrompam a cada frase. || 마음에 드네요. 다만 문장마다 끼어들지만 말아 주세요.
-Helena: A senhora vai ter tempo de responder. Se a resposta for longa, eu peço licença. || 답변하실 시간은 충분히 드리겠습니다. 답이 길어지면 양해를 구하겠습니다.
+Heitor: A senhora vai ter tempo de responder. Se a resposta for longa, eu peço licença. || 답변하실 시간은 충분히 드리겠습니다. 답이 길어지면 양해를 구하겠습니다.
 Odete: Muito bem. Pede com educação, que eu escuto. || 좋아요. 정중하게 청하면 들을게요.
 Sônia: No ar em um minuto. Todo mundo para o estúdio. || 1분 후 방송. 모두 스튜디오로.
 
@@ -94,81 +94,81 @@ Marco Antônio: Bom dia, Minas! Hoje recebemos a prefeita de Santa Rita do Vale,
 Odete: Bom dia, Marco. Bom dia, ouvintes. É sempre um prazer. || 안녕하세요, 마르쿠. 청취자 여러분, 안녕하세요. 늘 반갑습니다.
 Marco Antônio: Prefeita, como está a cidade depois das chuvas? || 시장님, 비 이후 도시는 어떻습니까?
 Odete: Santa Rita é uma cidade de gente trabalhadora, que não se curva diante de nenhuma dificuldade. Desde o primeiro minuto, a nossa gestão esteve nas ruas, com as equipes... || 산타 히타는 어떤 어려움 앞에서도 굽히지 않는 부지런한 사람들의 도시입니다. 첫 순간부터 저희 시정은 팀과 함께 거리에 나가…
-Sônia: Três minutos de resposta. Marco, deixa a Helena entrar. || 답변이 3분째야. 마르쿠, 엘레나 들여보내.
-Marco Antônio: Prefeita, a Helena tem uma pergunta. || 시장님, 엘레나가 질문이 있답니다.
-Helena: Prefeita, me permite? A senhora disse que as equipes estiveram nas ruas. || 시장님, 잠깐 괜찮을까요? 팀이 거리에 나갔다고 하셨습니다.
+Sônia: Três minutos de resposta. Marco, deixa o Heitor entrar. || 답변이 3분째야. 마르쿠, 에이토르 들여보내.
+Marco Antônio: Prefeita, o Heitor tem uma pergunta. || 시장님, 에이토르가 질문이 있답니다.
+Heitor: Prefeita, me permite? A senhora disse que as equipes estiveram nas ruas. || 시장님, 잠깐 괜찮을까요? 팀이 거리에 나갔다고 하셨습니다.
 Odete: Estiveram, e com muito empenho, porque nós... || 나갔죠, 아주 열심히, 왜냐하면 저희는…
-Helena: Então uma pergunta direta: a ponte do córrego já foi liberada? || 그럼 직접 여쭙겠습니다. 개울 다리는 이제 개통됐습니까?
+Heitor: Então uma pergunta direta: a ponte do córrego já foi liberada? || 그럼 직접 여쭙겠습니다. 개울 다리는 이제 개통됐습니까?
 Odete: Foi liberada ontem à tarde, para veículos leves. || 어제 오후에 소형 차량에 한해 개통됐습니다.
-Helena: E ônibus, ambulância? || 버스와 구급차는요?
+Heitor: E ônibus, ambulância? || 버스와 구급차는요?
 Odete: A ambulância passa. O ônibus, a partir de amanhã. || 구급차는 지나갑니다. 버스는 내일부터요.
-Helena: Obrigada. Essa informação é importante para quem mora do outro lado. || 감사합니다. 건너편 주민에게는 중요한 정보입니다.
+Heitor: Obrigado. Essa informação é importante para quem mora do outro lado. || 감사합니다. 건너편 주민에게는 중요한 정보입니다.
 Odete: E é importante dizer também que a cidade agiu rápido. || 도시가 신속히 대응했다는 점도 말씀드려야겠네요.
 Marco Antônio: Anotado, prefeita. Vamos ao hospital. || 알겠습니다, 시장님. 병원 얘기로 넘어가죠.
 
 ## 7. Nada foi assinado — 스튜디오, 오전 8시 40분
-Helena: Prefeita, o diretor do hospital confirmou que há um estudo para suspender os partos. A senhora conhece esse estudo? || 시장님, 병원 책임자는 분만 중단 검토안이 있다고 확인했습니다. 시장님은 그 검토안을 아십니까?
+Heitor: Prefeita, o diretor do hospital confirmou que há um estudo para suspender os partos. A senhora conhece esse estudo? || 시장님, 병원 책임자는 분만 중단 검토안이 있다고 확인했습니다. 시장님은 그 검토안을 아십니까?
 Odete: Eu quero deixar muito claro que nada foi assinado. || 아무것도 서명되지 않았다는 점을 아주 분명히 해 두고 싶습니다.
-Helena: Entendi: nada foi assinado. E o estudo, a senhora leu? || 알겠습니다. 서명된 것은 없다는 말씀이군요. 그럼 검토안은 읽으셨습니까?
-Odete: Uma gestão responsável analisa todos os cenários, minha filha. || 책임 있는 시정은 모든 시나리오를 검토합니다, 아가씨.
-Helena: Então esse cenário está em análise? || 그럼 그 시나리오가 검토 중이라는 거죠?
+Heitor: Entendi: nada foi assinado. E o estudo, a senhora leu? || 알겠습니다. 서명된 것은 없다는 말씀이군요. 그럼 검토안은 읽으셨습니까?
+Odete: Uma gestão responsável analisa todos os cenários, meu filho. || 책임 있는 시정은 모든 시나리오를 검토합니다, 총각.
+Heitor: Então esse cenário está em análise? || 그럼 그 시나리오가 검토 중이라는 거죠?
 Odete: Está em análise, como tantos outros. O custo de manter plantão de anestesista é alto, e não há profissional disponível. || 다른 여러 건처럼 검토 중입니다. 마취과 당직을 유지하는 비용은 크고, 올 인력도 없어요.
-Helena: Me permite um detalhe? A falta é de dinheiro ou de médico? || 한 가지만 여쭤봐도 될까요? 부족한 게 돈입니까, 의사입니까?
+Heitor: Me permite um detalhe? A falta é de dinheiro ou de médico? || 한 가지만 여쭤봐도 될까요? 부족한 게 돈입니까, 의사입니까?
 Odete: Das duas coisas. Abrimos concurso duas vezes e ninguém apareceu. || 둘 다요. 채용 공고를 두 번 냈는데 아무도 지원하지 않았습니다.
-Helena: Dois concursos sem candidatos. Há um terceiro previsto? || 두 번의 공고에 지원자가 없었군요. 세 번째가 예정돼 있습니까?
+Heitor: Dois concursos sem candidatos. Há um terceiro previsto? || 두 번의 공고에 지원자가 없었군요. 세 번째가 예정돼 있습니까?
 Odete: Estamos estudando contratar de forma temporária, com remuneração diferenciada. || 별도 보수를 주는 임시 계약을 검토 중입니다.
-Helena: E, até lá, a suspensão vale a partir de junho? || 그럼 그때까지, 중단은 6월부터 적용되나요?
+Heitor: E, até lá, a suspensão vale a partir de junho? || 그럼 그때까지, 중단은 6월부터 적용되나요?
 Odete: Não há data fixada. Antes de qualquer decisão, haverá uma audiência pública. || 확정된 날짜는 없습니다. 어떤 결정 전에든 공청회를 열겠습니다.
-Helena: Audiência pública. Quando, prefeita? || 공청회라고요. 언제입니까, 시장님?
+Heitor: Audiência pública. Quando, prefeita? || 공청회라고요. 언제입니까, 시장님?
 Odete: Vou anunciar a data nos próximos dias. Pode anotar. || 며칠 안에 날짜를 발표하겠습니다. 적어 두셔도 됩니다.
 
 ## 8. O ouvinte Rogério — 스튜디오, 오전 8시 48분
 Sônia: Marco, ouvinte na linha. Rogério, de Santa Rita. É delicado. || 마르쿠, 청취자 연결. 산타 히타의 호제리우 씨야. 민감한 얘기야.
 Marco Antônio: Rogério, bom dia. Qual é a sua pergunta para a prefeita? || 호제리우 씨, 안녕하세요. 시장님께 드릴 질문이 뭔가요?
 Rogério: Bom dia. Não é sobre hospital. Eu devo quase nove mil reais por causa de aposta on-line. || 안녕하세요. 병원 얘기는 아니에요. 온라인 베팅 때문에 9천 헤알 가까이 빚이 있어요.
-Helena: Rogério, obrigada pela coragem. Pode contar como começou, se quiser. || 호제리우 씨, 용기 내 주셔서 감사합니다. 원하시면 어떻게 시작됐는지 말씀해 주세요.
+Heitor: Rogério, obrigado pela coragem. Pode contar como começou, se quiser. || 호제리우 씨, 용기 내 주셔서 감사합니다. 원하시면 어떻게 시작됐는지 말씀해 주세요.
 Rogério: Começou com vinte reais num jogo de futebol. Ganhei uma vez e não parei mais. || 축구 경기에 20헤알 건 게 시작이었어요. 한 번 따고는 멈추질 못했어요.
 Marco Antônio: E a sua família sabe? || 가족은 알아요?
 Rogério: Minha mulher sabe desde sábado. Peguei dinheiro que era do aluguel. || 아내는 토요일부터 알아요. 월세 낼 돈을 썼거든요.
-Helena: Antes da pergunta: tem ajuda no posto de saúde para quem não consegue parar. Você sabia? || 질문 전에 말씀드릴게요. 끊지 못하는 분들을 위한 보건소 상담이 있습니다. 알고 계셨어요?
+Heitor: Antes da pergunta: tem ajuda no posto de saúde para quem não consegue parar. Você sabia? || 질문 전에 말씀드릴게요. 끊지 못하는 분들을 위한 보건소 상담이 있습니다. 알고 계셨어요?
 Rogério: Não sabia. Pensei que era só falta de vergonha minha. || 몰랐어요. 그냥 내가 못나서 그런 줄 알았어요.
-Helena: Não é. É um problema que tem tratamento. E qual é a sua pergunta? || 그렇지 않습니다. 치료가 가능한 문제예요. 그럼 질문은 무엇인가요?
+Heitor: Não é. É um problema que tem tratamento. E qual é a sua pergunta? || 그렇지 않습니다. 치료가 가능한 문제예요. 그럼 질문은 무엇인가요?
 Rogério: Quero saber o que a prefeitura faz, porque tem muita gente como eu aqui. || 시청이 뭘 하는지 알고 싶어요. 여긴 저 같은 사람이 많거든요.
 Odete: É um problema muito sério, que o país inteiro discute, inclusive a possibilidade de proibir essas apostas. || 아주 심각한 문제입니다. 전국적으로 논의 중이고, 베팅 금지 방안까지 거론되고 있죠.
 Marco Antônio: E em Santa Rita, prefeita, o que muda na prática? || 그럼 산타 히타에서는 실제로 뭐가 달라집니까, 시장님?
 Odete: Nós temos um olhar muito atento às famílias, porque a família é a base da nossa sociedade, e sempre foi... || 저희는 가정을 각별히 살피고 있습니다. 가정은 우리 사회의 기초이고, 늘 그래 왔고…
 
 ## 9. A interrupção — 스튜디오, 오전 8시 52분
-Helena: Prefeita, me permite? Só para o Rogério não ficar sem resposta. || 시장님, 잠깐 괜찮을까요? 호제리우 씨가 답을 못 받는 일이 없도록요.
+Heitor: Prefeita, me permite? Só para o Rogério não ficar sem resposta. || 시장님, 잠깐 괜찮을까요? 호제리우 씨가 답을 못 받는 일이 없도록요.
 Odete: Eu ainda estava falando. || 아직 말하는 중이었어요.
-Helena: A senhora disse que a prefeitura está atenta às famílias. Há hoje um atendimento específico para esse caso? || 시청이 가정을 살핀다고 하셨습니다. 지금 이런 사례를 위한 전담 지원이 있습니까?
+Heitor: A senhora disse que a prefeitura está atenta às famílias. Há hoje um atendimento específico para esse caso? || 시청이 가정을 살핀다고 하셨습니다. 지금 이런 사례를 위한 전담 지원이 있습니까?
 Odete: Há o atendimento psicológico no posto, para todos os casos. || 보건소의 심리 상담이 모든 사례를 다룹니다.
-Helena: Quantos dias leva para conseguir uma consulta? || 상담 예약을 잡으려면 며칠이나 걸립니까?
+Heitor: Quantos dias leva para conseguir uma consulta? || 상담 예약을 잡으려면 며칠이나 걸립니까?
 Odete: Não tenho esse número aqui. || 지금 그 수치는 없습니다.
-Helena: A senhora poderia nos enviar? A gente volta ao assunto. || 저희에게 보내 주실 수 있을까요? 이 주제는 다시 다루겠습니다.
+Heitor: A senhora poderia nos enviar? A gente volta ao assunto. || 저희에게 보내 주실 수 있을까요? 이 주제는 다시 다루겠습니다.
 Odete: Posso. Vou pedir à secretaria de saúde. || 그러죠. 보건국에 요청하겠습니다.
-Helena: Obrigada. Rogério, continua na linha: a produção vai te passar o endereço do atendimento. || 감사합니다. 호제리우 씨, 끊지 말고 계세요. 제작진이 상담 주소를 알려 드릴 겁니다.
-Rogério: Obrigado, moça. Vou lá hoje. || 고마워요, 아가씨. 오늘 가 볼게요.
+Heitor: Obrigado. Rogério, continua na linha: a produção vai te passar o endereço do atendimento. || 감사합니다. 호제리우 씨, 끊지 말고 계세요. 제작진이 상담 주소를 알려 드릴 겁니다.
+Rogério: Obrigado, moço. Vou lá hoje. || 고마워요, 총각. 오늘 가 볼게요.
 Marco Antônio: Prefeita, nosso tempo acabou. A senhora volta depois da audiência? || 시장님, 시간이 다 됐습니다. 공청회 후에 다시 나와 주시겠습니까?
-Odete: Volto, se a repórter prometer deixar eu terminar uma frase. || 나오죠, 기자가 내 문장 하나는 끝내게 해 준다고 약속하면.
-Helena: Prometo, prefeita. Se for uma frase. || 약속드립니다, 시장님. 한 문장이라면요.
+Odete: Volto, se o repórter prometer deixar eu terminar uma frase. || 나오죠, 기자가 내 문장 하나는 끝내게 해 준다고 약속하면.
+Heitor: Prometo, prefeita. Se for uma frase. || 약속드립니다, 시장님. 한 문장이라면요.
 Marco Antônio: Essa vai para o quadro. Até amanhã, Minas! || 이건 액자에 넣어야겠네. 내일 만나요, 미나스!
 
 ## 10. O saldo — 편집국, 오전 9시 15분
 Cleusa: Três interrupções, e a mulher ainda saiu sorrindo. || 세 번이나 끊었는데도 그 양반은 웃으며 갔네.
-Helena: Sorrindo? A boca estava sorrindo; o olho, não. || 웃어요? 입은 웃었는데 눈은 아니었어요.
+Heitor: Sorrindo? A boca estava sorrindo; o olho, não. || 웃어요? 입은 웃었는데 눈은 아니었어요.
 Cleusa: Isso é política, uai. || 그게 정치야(uai).
 Geraldo: Anota as duas promessas: audiência pública e o prazo das consultas. || 약속 두 개를 적어 두게. 공청회와 상담 대기 기간.
-Helena: Já anotei, com a hora exata. || 벌써 적었습니다. 정확한 시각까지요.
+Heitor: Já anotei, com a hora exata. || 벌써 적었습니다. 정확한 시각까지요.
 Geraldo: Vamos cobrar na semana que vem. Promessa no ar é compromisso. || 다음 주에 따져 묻세. 방송에서 한 약속은 책임이야.
-Helena: O senhor, quer dizer, você... desculpa. || 편집장님은, 그러니까 você는… 죄송해요.
+Heitor: O senhor, quer dizer, você... desculpa. || 편집장님은, 그러니까 você는… 죄송해요.
 Geraldo: Termina a frase. Eu também não vou interromper. || 문장 끝내게. 나도 안 끊겠네.
-Helena: O senhor achou que eu fui dura com ela? || 제가 그분께 너무 심했다고 보셨어요?
-Geraldo: Achei que você foi clara. Dura é outra coisa. || 분명했다고 봤네. 심한 건 다른 거고.
+Heitor: O senhor achou que eu fui duro com ela? || 제가 그분께 너무 심했다고 보셨어요?
+Geraldo: Achei que você foi claro. Duro é outra coisa. || 분명했다고 봤네. 심한 건 다른 거고.
 Sônia: O Rogério ligou de volta. Agradeceu e foi ao posto. || 호제리우 씨가 다시 전화했어. 고맙다며 보건소에 갔대.
-Helena: Isso vale mais que a audiência. || 그게 공청회보다 값지네요.
+Heitor: Isso vale mais que a audiência. || 그게 공청회보다 값지네요.
 Geraldo: Vale. Mas a audiência também vai valer. Fica de olho. || 그렇지. 하지만 공청회도 값질 걸세. 눈여겨보게.
-Helena: Pode deixar. Agora preciso voltar ao banco, com o formulário. || 맡겨 주세요. 이제 양식 들고 은행에 다시 가야 해요.
+Heitor: Pode deixar. Agora preciso voltar ao banco, com o formulário. || 맡겨 주세요. 이제 양식 들고 은행에 다시 가야 해요.
 
 @expressions
 Pois não | A2 | [응대] 무엇을 도와 드릴까요 | 장면 1
@@ -180,7 +180,7 @@ a cada frase | B1 | [빈도] 문장마다 | 장면 5
 Então uma pergunta direta | B2 | [재질문] 그럼 직접 여쭙겠습니다 | 장면 6
 está em análise | B2 | [행정] 검토 중이다 | 장면 7
 Me permite um detalhe | B2 | [끼어들기] 한 가지만 여쭤도 될까요 | 장면 7
-obrigada pela coragem | B1 | [방송] 용기 내 주셔서 감사합니다 | 장면 8
+obrigado pela coragem | B1 | [방송] 용기 내 주셔서 감사합니다 | 장면 8
 continua na linha | B1 | [방송] 끊지 말고 계세요 | 장면 9
 nosso tempo acabou | A2 | [진행] 시간이 다 됐습니다 | 장면 9
 Fica de olho | B1 | [당부] 눈여겨봐 | 장면 10

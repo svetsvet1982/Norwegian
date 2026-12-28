@@ -119,7 +119,7 @@
 | Parabéns ou pêsames | B2 | [농담] 축하야 위로야 | 6 |
 | passei uma semana | B1 | [회상] 일주일을 보냈다 | 11 |
 | passou por cima dele | B2 | [권한] 그를 건너뛰었다 | 8 |
-| Pechincheira | B2 | [구어] 흥정 잘하는 사람 | 7 |
+| Pechincheiro | B2 | [구어] 흥정 잘하는 사람 | 7 |
 | pedido de desculpa | B1 | [사과] 사과 | 12 |
 | pegaram gosto | B2 | [구어] 재미 붙였다 | 2 |
 | pela escala | C1 | [회의] 근무표부터 | 7 |
@@ -142,7 +142,7 @@
 | prestação de contas | C1 | [책임] 책임 설명 | 2 |
 | prioridade de recontratação | C1 | [고용] 재고용 우선권 | 12 |
 | **Q** | | | |
-| Que inquilinas perigosas | B1 | [농담] 무서운 세입자들 | 2 |
+| Que inquilinos perigosos | B1 | [농담] 무서운 세입자들 | 2 |
 | o que mais me pega | C1 | [감정] 가장 걸리는 것 | 5 |
 | a que matérias se refere | C1 | [되묻기] 어떤 기사를 말씀하시는지 | 3 |
 | o que sabemos | B1 | [정리] 우리가 아는 것 | 5 |
@@ -164,7 +164,7 @@
 | sem multa | B1 | [계약] 위약금 없이 | 4 |
 | sem poupar | C1 | [요청] 봐주지 말고 | 7 |
 | sem validade e com efeito | C1 | [법·행정] 효력은 없지만 영향은 있는 | 8 |
-| A senhora não perde uma | B2 | [반응] 하나도 안 놓치시네 | 9 |
+| O senhor não perde uma | B2 | [반응] 하나도 안 놓치시네 | 9 |
 | um sim com contrapartida | C1 | [협상] 대가가 붙은 수락 | 11 |
 | Só para eu entender | B2 | [확인] 제가 이해하려고 여쭙는데 | 3 |
 | sobrou para mim | B2 | [구어] 불똥이 나한테 튀었다 | 7 |

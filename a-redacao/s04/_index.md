@@ -61,7 +61,7 @@
 | é a cara dele | B2 | [구어] 딱 그 사람답다 | 1 |
 | É prematuro | C1 | [외교] 시기상조입니다 | 6 |
 | É uma preocupação legítima | B2 | [공감] 당연한 걱정입니다 | 1 |
-| Ela tem razão | A2 | [동의] 그 사람 말이 맞아 | 5 |
+| Ele tem razão | A2 | [동의] 그 사람 말이 맞아 | 5 |
 | em carne e osso | B2 | [만남] 실물로 직접 | 6 |
 | em doze vezes sem juros | B1 | [구입] 12개월 무이자 | 4 |
 | em último caso | B2 | [조건] 최후의 경우에는 | 6 |

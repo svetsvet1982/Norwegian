@@ -5,97 +5,97 @@
 @skill: 압박 질문에 답하기
 @daily: 법원에 입고 갈 옷 사기, 택시 타기
 @level: C1
-@summary: 공판을 앞두고 뉴스룸이 반대신문을 연습한다. 헤지나가 상대 변호사 역을 맡아 몰아붙이자 엘레나는 무너진다. 질문을 끝까지 듣고, 물은 것에만 답하고, 틀린 전제는 바로잡는 법을 익힌다.
+@summary: 공판을 앞두고 뉴스룸이 반대신문을 연습한다. 헤지나가 상대 변호사 역을 맡아 몰아붙이자 에이토르는 무너진다. 질문을 끝까지 듣고, 물은 것에만 답하고, 틀린 전제는 바로잡는 법을 익힌다.
 
 ## 1. 법정에 입을 옷 — 시내 옷 가게, 토요일
 Vendedora: Boa tarde! Posso ajudar ou estão só dando uma olhadinha? || 어서 오세요! 도와 드릴까요, 그냥 구경하시는 거예요?
-Helena: Preciso de um blazer. Discreto, que não amasse muito e que não me faça parecer outra pessoa. || 블레이저가 필요해요. 점잖고, 구김이 덜 가고, 딴사람처럼 보이지 않는 걸로요.
-Bia: E que não custe o salário dela inteiro. || 그리고 얘 월급이 통째로 안 나가는 걸로요.
+Heitor: Preciso de um blazer. Discreto, que não amasse muito e que não me faça parecer outra pessoa. || 블레이저가 필요해요. 점잖고, 구김이 덜 가고, 딴사람처럼 보이지 않는 걸로요.
+Bia: E que não custe o salário dele inteiro. || 그리고 얘 월급이 통째로 안 나가는 걸로요.
 Vendedora: É pra entrevista de emprego? || 면접용인가요?
-Helena: É pra uma audiência. || 공판용이에요.
+Heitor: É pra uma audiência. || 공판용이에요.
 Vendedora: Ih. Separação? || 어머. 이혼이에요?
-Bia: Pior: ela é jornalista. || 더 심각해요. 얘가 기자거든요.
+Bia: Pior: ele é jornalista. || 더 심각해요. 얘가 기자거든요.
 Vendedora: Então azul-marinho. Preto parece velório e branco suja no primeiro cafezinho. || 그럼 남색이죠. 검정은 장례식 같고, 흰색은 첫 커피에 바로 얼룩져요.
-Helena: Tem trinta e oito? || 38 사이즈 있어요?
+Heitor: Tem quarenta e oito? || 48 사이즈 있어요?
 Vendedora: Tem. O provador é no fundo, à esquerda. Se a manga ficar comprida, a gente faz a barra sem custo. || 있어요. 탈의실은 안쪽 왼편이에요. 소매가 길면 무료로 줄여 드려요.
-> (Helena volta vestida e gira diante do espelho com os braços duros.) || (엘레나가 옷을 입고 나와 팔을 뻣뻣하게 뻗은 채 거울 앞에서 돈다.)
+> (Heitor volta vestido e gira diante do espelho com os braços duros.) || (에이토르가 옷을 입고 나와 팔을 뻣뻣하게 뻗은 채 거울 앞에서 돈다.)
 Bia: Tá ótimo, mas você tá com cara de réu. Relaxa o ombro. || 아주 좋은데, 너 피고 같은 표정이야. 어깨 힘 빼.
-Helena: Quem é ré é a rádio. Eu sou informante. || 피고는 방송국이야. 나는 참고인이고.
+Heitor: Quem é ré é a rádio. Eu sou informante. || 피고는 방송국이야. 나는 참고인이고.
 Bia: Informante elegante. Parcela em quantas vezes? || 우아한 참고인이네. 몇 개월 할부 돼요?
 Vendedora: Em três sem juros no crédito, ou dez por cento de desconto à vista. || 신용카드 3개월 무이자, 아니면 일시불 10퍼센트 할인이요.
-Helena: À vista, no débito. Dívida já basta o processo. || 일시불, 체크카드로요. 빚은 소송 하나로 충분해요.
+Heitor: À vista, no débito. Dívida já basta o processo. || 일시불, 체크카드로요. 빚은 소송 하나로 충분해요.
 
 ## 2. 택시 — 방송국 가는 길
-Taxista: Pra onde, moça? || 어디로 모실까요, 손님?
-Helena: Rádio Candeeiro, na Floresta. Se der pra evitar a avenida, melhor. || 플로레스타 동네의 라디오 칸데에이루요. 대로를 피할 수 있으면 좋고요.
-Taxista: A avenida está parada por causa da feira. Vou por cima, demora o mesmo e a senhora vê paisagem. || 대로는 장 때문에 꽉 막혔어요. 윗길로 갈게요. 시간은 같고 경치는 보이죠.
-Helena: Pode ser. No taxímetro, né? || 그러세요. 미터기로 가죠?
-Taxista: Claro, bandeira um. A senhora trabalha na rádio? Aquela do processo? || 그럼요, 일반 요금이요. 방송국에서 일하세요? 그 소송 걸린 데?
-Helena: Trabalho lá. || 거기서 일해요.
+Taxista: Pra onde, moço? || 어디로 모실까요, 손님?
+Heitor: Rádio Candeeiro, na Floresta. Se der pra evitar a avenida, melhor. || 플로레스타 동네의 라디오 칸데에이루요. 대로를 피할 수 있으면 좋고요.
+Taxista: A avenida está parada por causa da feira. Vou por cima, demora o mesmo e o senhor vê paisagem. || 대로는 장 때문에 꽉 막혔어요. 윗길로 갈게요. 시간은 같고 경치는 보이죠.
+Heitor: Pode ser. No taxímetro, né? || 그러세요. 미터기로 가죠?
+Taxista: Claro, bandeira um. O senhor trabalha na rádio? Aquela do processo? || 그럼요, 일반 요금이요. 방송국에서 일하세요? 그 소송 걸린 데?
+Heitor: Trabalho lá. || 거기서 일해요.
 Taxista: E é verdade ou é invenção esse negócio da água? || 그 물 얘기, 진짜예요, 지어낸 거예요?
-Helena: O processo está correndo, então prefiro não comentar o que a Justiça vai decidir. || 소송이 진행 중이라, 법원이 판단할 일은 말씀 안 드릴게요.
-Taxista: Mas a senhora acha o quê? Só entre nós, o carro não tem gravador. || 그래도 손님 생각은요? 우리끼리 얘긴데, 차에 녹음기 없어요.
-Helena: Acho que o senhor está me fazendo um ensaio de graça. || 기사님이 저한테 공짜 연습을 시켜 주시는 것 같은데요.
+Heitor: O processo está correndo, então prefiro não comentar o que a Justiça vai decidir. || 소송이 진행 중이라, 법원이 판단할 일은 말씀 안 드릴게요.
+Taxista: Mas o senhor acha o quê? Só entre nós, o carro não tem gravador. || 그래도 손님 생각은요? 우리끼리 얘긴데, 차에 녹음기 없어요.
+Heitor: Acho que o senhor está me fazendo um ensaio de graça. || 기사님이 저한테 공짜 연습을 시켜 주시는 것 같은데요.
 Taxista: Ensaio de quê? || 무슨 연습이요?
-Helena: De resposta a pergunta insistente. O que a rádio publicou está no site, com o que foi verificado e o que foi corrigido. || 끈질긴 질문에 답하는 연습이요. 방송국이 보도한 내용은 홈페이지에 있어요. 확인한 것과 바로잡은 것까지요.
+Heitor: De resposta a pergunta insistente. O que a rádio publicou está no site, com o que foi verificado e o que foi corrigido. || 끈질긴 질문에 답하는 연습이요. 방송국이 보도한 내용은 홈페이지에 있어요. 확인한 것과 바로잡은 것까지요.
 Taxista: Corrigido? Então tinha erro! || 바로잡은 거요? 그럼 틀린 게 있었네!
-Helena: Teve uma palavra esclarecida. Os laudos continuam lá, do jeito que foram apresentados. || 단어 하나에 해명이 붙었어요. 검사서는 보도한 그대로 남아 있고요.
-Taxista: A senhora é boa nisso. Minha mulher me pergunta onde eu estava e eu gaguejo até o fim da rua. || 말씀 잘하시네. 난 집사람이 어디 있었냐고 물으면 골목 끝까지 더듬는데.
-Helena: Conta o que aconteceu, na ordem, e para de falar. || 있었던 일을 순서대로 말하고, 거기서 멈추세요.
+Heitor: Teve uma palavra esclarecida. Os laudos continuam lá, do jeito que foram apresentados. || 단어 하나에 해명이 붙었어요. 검사서는 보도한 그대로 남아 있고요.
+Taxista: O senhor é bom nisso. Minha mulher me pergunta onde eu estava e eu gaguejo até o fim da rua. || 말씀 잘하시네. 난 집사람이 어디 있었냐고 물으면 골목 끝까지 더듬는데.
+Heitor: Conta o que aconteceu, na ordem, e para de falar. || 있었던 일을 순서대로 말하고, 거기서 멈추세요.
 Taxista: Parar é a parte difícil. Deu vinte e três e cinquenta. || 멈추는 게 어렵죠. 23헤알 50센타보 나왔습니다.
 
 ## 3. 규칙 — 회의실
 Dr. Plínio: Antes de encenar, três regras. Primeira: ouça a pergunta até o fim, mesmo que já saiba para onde vai. || 역할극에 앞서 세 가지 규칙입니다. 첫째, 질문이 어디로 가는지 알 것 같아도 끝까지 들으십시오.
-Helena: Essa eu quebro todo dia no trabalho. || 그건 직장에서 매일 어기는데요.
-Dr. Plínio: Pois desaprenda por uma tarde. Segunda: responda ao que foi perguntado, não ao que a senhora gostaria que perguntassem. || 그럼 한나절만 잊으세요. 둘째, 물어봐 주길 바라는 것이 아니라 물은 것에 답하십시오.
-Helena: E a terceira? || 셋째는요?
+Heitor: Essa eu quebro todo dia no trabalho. || 그건 직장에서 매일 어기는데요.
+Dr. Plínio: Pois desaprenda por uma tarde. Segunda: responda ao que foi perguntado, não ao que o senhor gostaria que perguntassem. || 그럼 한나절만 잊으세요. 둘째, 물어봐 주길 바라는 것이 아니라 물은 것에 답하십시오.
+Heitor: E a terceira? || 셋째는요?
 Dr. Plínio: Não aceite premissa falsa por educação. Se a pergunta vier com um erro embutido, desarme o erro antes. || 예의 때문에 틀린 전제를 받아들이지 마십시오. 질문 속에 오류가 박혀 있으면 오류부터 해체하세요.
-Yago: Tipo “quando a senhora parou de inventar notícia?” || “언제부터 뉴스 지어내는 걸 그만두셨죠?” 같은 거요?
+Yago: Tipo “quando o senhor parou de inventar notícia?” || “언제부터 뉴스 지어내는 걸 그만두셨죠?” 같은 거요?
 Dr. Plínio: Exatamente esse gênero, embora eu espere do colega um pouco mais de finura. || 바로 그런 부류지요. 상대 동료는 좀 더 세련되게 하기를 바라지만요.
 Regina: E se a pergunta pedir sim ou não e a resposta honesta for “depende”? || 예, 아니오로 답하라는데 정직한 답이 ‘경우에 따라 다르다’면요?
 Dr. Plínio: Diz-se: “Não consigo responder com sim ou não sem induzir a erro. Posso explicar em uma frase?” || 이렇게 말합니다. “예, 아니오로만 답하면 오해를 낳습니다. 한 문장으로 설명해도 되겠습니까?”
-Helena: E se ele não deixar? || 못 하게 하면요?
-Dr. Plínio: A juíza pode deixar. E, se não deixar, eu pergunto depois. A senhora não está sozinha na sala. || 판사가 허락할 수 있습니다. 안 하면 제가 나중에 묻지요. 법정에 혼자 있는 게 아닙니다.
+Heitor: E se ele não deixar? || 못 하게 하면요?
+Dr. Plínio: A juíza pode deixar. E, se não deixar, eu pergunto depois. O senhor não está sozinho na sala. || 판사가 허락할 수 있습니다. 안 하면 제가 나중에 묻지요. 법정에 혼자 있는 게 아닙니다.
 Geraldo: Resumindo: ouve, respira, responde e cala. || 요약하면, 듣고, 숨 쉬고, 답하고, 입 다물어.
 Yago: Cala é a parte premium. || ‘입 다물기’가 프리미엄 기능이네요.
 Regina: Eu serei o doutor Lourenço. Vou ser desagradável. Não é pessoal. || 제가 로렌수 변호사 역을 할게요. 고약하게 굴 거예요. 개인적인 감정은 아니에요.
-Helena: Você falando “não é pessoal” já me deu frio na barriga. || 선배가 ‘개인적인 감정은 아니’라고 하니까 벌써 속이 서늘해요.
+Heitor: Você falando “não é pessoal” já me deu frio na barriga. || 선배가 ‘개인적인 감정은 아니’라고 하니까 벌써 속이 서늘해요.
 Regina: Ótimo. Começamos. || 좋아요. 시작합니다.
 
 ## 4. 첫 번째 모의 신문 — 회의실
-Regina: Quando publicou a reportagem, a senhora estava há poucos meses na capital, correto? || 그 보도를 냈을 때 대도시에 온 지 몇 달 안 됐지요?
-Helena: Na capital, sim, mas eu trabalhei antes num jornal do interior, e lá a gente... || 대도시에서는요, 그런데 그 전에 지방 신문에서 일했고, 거기서는 저희가…
-Regina: Eu perguntei na capital. A senhora tinha formação em química quando leu os laudos? || 대도시를 물었습니다. 검사서를 읽을 당시 화학을 전공했습니까?
-Helena: Não, mas eu consultei um técnico, e além disso a professora explicou os números, e a Regina... || 아니요, 하지만 기술자에게 자문했고, 게다가 교수님이 수치를 설명해 줬고, 헤지나 선배가…
-Regina: A senhora não tinha formação. E a senhora nunca gostou da Hidrovale, não é? || 전공이 없었군요. 그리고 처음부터 Hidrovale를 좋게 보지 않았죠, 그렇죠?
-Helena: Não é verdade! Eu nem conhecia a empresa antes! || 사실이 아니에요! 그 전엔 회사를 알지도 못했어요!
+Regina: Quando publicou a reportagem, o senhor estava há poucos meses na capital, correto? || 그 보도를 냈을 때 대도시에 온 지 몇 달 안 됐지요?
+Heitor: Na capital, sim, mas eu trabalhei antes num jornal do interior, e lá a gente... || 대도시에서는요, 그런데 그 전에 지방 신문에서 일했고, 거기서는 저희가…
+Regina: Eu perguntei na capital. O senhor tinha formação em química quando leu os laudos? || 대도시를 물었습니다. 검사서를 읽을 당시 화학을 전공했습니까?
+Heitor: Não, mas eu consultei um técnico, e além disso a professora explicou os números, e a Regina... || 아니요, 하지만 기술자에게 자문했고, 게다가 교수님이 수치를 설명해 줬고, 헤지나 선배가…
+Regina: O senhor não tinha formação. E o senhor nunca gostou da Hidrovale, não é? || 전공이 없었군요. 그리고 처음부터 Hidrovale를 좋게 보지 않았죠, 그렇죠?
+Heitor: Não é verdade! Eu nem conhecia a empresa antes! || 사실이 아니에요! 그 전엔 회사를 알지도 못했어요!
 Regina: Então por que escreveu no caderno “óbvio que escondem”? || 그럼 왜 수첩에 ‘숨기는 게 뻔함’이라고 적었습니까?
-Helena: Porque... naquele dia a assessora não respondia, e eu estava cansada, e era só uma anotação, gente. || 왜냐하면… 그날 홍보 담당이 답을 안 했고, 저도 지쳤고, 그냥 메모였다니까요.
-Regina: “Gente”? A senhora está falando com um advogado. E a água, estava contaminada, sim ou não? || ‘여러분’이라고요? 지금 변호사에게 말하는 겁니다. 그리고 물은 오염됐습니까, 예, 아니오?
-Helena: Sim. Não! Quer dizer, os laudos mostravam turbidez, e turbidez... || 네. 아니요! 그러니까, 검사서에는 탁도가 나와 있었고, 탁도라는 건…
+Heitor: Porque... naquele dia a assessora não respondia, e eu estava cansado, e era só uma anotação, gente. || 왜냐하면… 그날 홍보 담당이 답을 안 했고, 저도 지쳤고, 그냥 메모였다니까요.
+Regina: “Gente”? O senhor está falando com um advogado. E a água, estava contaminada, sim ou não? || ‘여러분’이라고요? 지금 변호사에게 말하는 겁니다. 그리고 물은 오염됐습니까, 예, 아니오?
+Heitor: Sim. Não! Quer dizer, os laudos mostravam turbidez, e turbidez... || 네. 아니요! 그러니까, 검사서에는 탁도가 나와 있었고, 탁도라는 건…
 Regina: Sim ou não? || 예입니까, 아니오입니까?
-Helena: Não sei! || 몰라요!
+Heitor: Não sei! || 몰라요!
 Regina: Encerrado. Três minutos. || 신문 끝입니다. 3분 걸렸네요.
-> (Helena afunda a cabeça nos braços sobre a mesa.) || (엘레나가 탁자에 엎드려 팔에 얼굴을 묻는다.)
+> (Heitor afunda a cabeça nos braços sobre a mesa.) || (에이토르가 탁자에 엎드려 팔에 얼굴을 묻는다.)
 Yago: Nossa. Posso fingir que não vi? || 와. 못 본 걸로 해도 돼요?
-Helena: Pode. Apaga a memória de todo mundo, por favor. || 돼. 모두의 기억도 지워 줘, 제발.
+Heitor: Pode. Apaga a memória de todo mundo, por favor. || 돼. 모두의 기억도 지워 줘, 제발.
 Regina: Levanta. Foi pra isso que a gente ensaiou antes, e não depois. || 일어나요. 나중이 아니라 미리 연습한 게 바로 이래서예요.
 
 ## 5. 복기 — 회의실
-Dr. Plínio: Vamos por partes. Na primeira pergunta, o que a senhora precisava dizer? || 하나씩 봅시다. 첫 질문에 당신이 해야 했던 말은 뭡니까?
-Helena: “Cerca de seis meses.” || “여섯 달쯤 됐습니다.”
+Dr. Plínio: Vamos por partes. Na primeira pergunta, o que o senhor precisava dizer? || 하나씩 봅시다. 첫 질문에 당신이 해야 했던 말은 뭡니까?
+Heitor: “Cerca de seis meses.” || “여섯 달쯤 됐습니다.”
 Dr. Plínio: Só. O jornal do interior eu trago à tona na minha vez, com todo o brilho. || 그게 다입니다. 지방 신문 경력은 제 차례에 제가 화려하게 끌어내겠습니다.
-Cleusa: E o caderno, menina? Ali você se enrolou toda, uai. (uai = 저런) || 수첩 얘기는, 얘? 거기서 완전히 꼬였더라, 저런.
-Helena: Porque eu tenho vergonha daquela frase. || 그 문장이 부끄러워서요.
+Cleusa: E o caderno, menino? Ali você se enrolou todo, uai. (uai = 저런) || 수첩 얘기는, 얘? 거기서 완전히 꼬였더라, 저런.
+Heitor: Porque eu tenho vergonha daquela frase. || 그 문장이 부끄러워서요.
 Cleusa: Então diz: “Foi uma suspeita. Por ser suspeita, não publiquei. Fui conferir.” || 그럼 이렇게 말해. “의심이었습니다. 의심이었기에 싣지 않았고, 확인하러 갔습니다.”
-Helena: Isso é verdade e cabe num fôlego. || 사실이고 한 호흡에 들어가네요.
+Heitor: Isso é verdade e cabe num fôlego. || 사실이고 한 호흡에 들어가네요.
 Geraldo: A vergonha é que faz gaguejar. Quem assume o rascunho não precisa correr dele. || 부끄러움이 말을 더듬게 해. 자기 초안을 인정하는 사람은 거기서 도망칠 필요가 없어.
-Helena: E o sim ou não da água? || 물의 예, 아니오는요?
+Heitor: E o sim ou não da água? || 물의 예, 아니오는요?
 Dr. Plínio: Aí cabe a ressalva: “Não posso afirmar que estivesse. A reportagem apontou divergência entre o laudo e a medição.” || 거기엔 단서가 필요합니다. “오염됐다고 단정할 수 없습니다. 보도가 지적한 것은 검사서와 측정치의 불일치였습니다.”
-Helena: “Não posso afirmar” em vez de “não sei”. || “몰라요” 대신 “단정할 수 없습니다”.
-Dr. Plínio: “Não sei” diz que a senhora está perdida. “Não posso afirmar” diz que conhece o limite do que viu. || ‘모른다’는 길을 잃었다는 말이고, ‘단정할 수 없다’는 자기가 본 것의 한계를 안다는 말입니다.
+Heitor: “Não posso afirmar” em vez de “não sei”. || “몰라요” 대신 “단정할 수 없습니다”.
+Dr. Plínio: “Não sei” diz que o senhor está perdido. “Não posso afirmar” diz que conhece o limite do que viu. || ‘모른다’는 길을 잃었다는 말이고, ‘단정할 수 없다’는 자기가 본 것의 한계를 안다는 말입니다.
 Regina: E corta o “quer dizer”. Cada “quer dizer” me dá uma porta pra entrar. || 그리고 ‘그러니까’를 빼요. ‘그러니까’ 하나마다 내가 비집고 들어갈 문이 하나 생겨요.
-Helena: Anotado. Quer dizer... pronto, saiu. || 적었어요. 그러니까… 아, 나와 버렸네.
+Heitor: Anotado. Quer dizer... pronto, saiu. || 적었어요. 그러니까… 아, 나와 버렸네.
 Yago: Vou fazer um contador. Já deu onze hoje. || 내가 계수기 만들게. 오늘 벌써 열한 번이야.
 
 ## 6. 마르쿠의 차례 — 회의실, 오후
@@ -105,7 +105,7 @@ Dr. Plínio: Pelo amor de Deus, Marco. Essa resposta a juíza vai anotar com gos
 Marco Antônio: Tá bom. “Sou apresentador há trinta anos.” || 알았어요. “진행자 생활 30년입니다.”
 Regina: E em trinta anos o senhor aprendeu que “contaminada” rende mais audiência que “divergente”? || 30년 동안 ‘불일치’보다 ‘오염’이 청취율이 더 잘 나온다는 걸 배우셨죠?
 Marco Antônio: Isso é um insulto! || 그건 모욕이야!
-Helena: Marco, premissa falsa. Desarma e responde. || 선배, 틀린 전제예요. 해체하고 답하세요.
+Heitor: Marco, premissa falsa. Desarma e responde. || 선배, 틀린 전제예요. 해체하고 답하세요.
 Marco Antônio: Não escolhi a palavra pensando em audiência. Escolhi mal, na hora, e ela não correspondia aos documentos. || 청취율을 생각하고 고른 말이 아닙니다. 즉석에서 잘못 골랐고, 그 말은 자료와 맞지 않았습니다.
 Regina: O senhor então admite que mentiu? || 그럼 거짓말했다고 인정하십니까?
 Marco Antônio: Admito que errei. Mentir é dizer o que se sabe que é falso, e não foi isso. || 실수했다고 인정합니다. 거짓말은 거짓인 줄 알면서 말하는 것인데, 그건 아니었습니다.
@@ -116,59 +116,59 @@ Marco Antônio: Atrás da vinheta. E não se acostuma. || 시그널 음악 뒤�
 
 ## 7. 녹음 다시 듣기 — 편집 부스, 저녁
 Tomás: Gravei o teu primeiro ensaio. Quer ouvir ou prefere viver em paz? || 네 첫 번째 연습 녹음해 뒀어. 들을래, 아니면 맘 편히 살래?
-Helena: Bota. Do começo, sem pular os vexames. || 틀어 줘. 처음부터, 창피한 데 건너뛰지 말고.
+Heitor: Bota. Do começo, sem pular os vexames. || 틀어 줘. 처음부터, 창피한 데 건너뛰지 말고.
 Tomás: Aí vai. Tampa os ouvidos se precisar. || 간다. 필요하면 귀 막아.
-> (A própria voz de Helena sai das caixas, aguda e apressada.) || (스피커에서 엘레나 자신의 목소리가 높고 다급하게 흘러나온다.)
-Helena: Que voz é essa? Pareço um passarinho sendo interrogado. || 이게 무슨 목소리야? 취조받는 참새 같아.
+> (A própria voz de Heitor sai das caixas, aguda e apressada.) || (스피커에서 에이토르 자신의 목소리가 높고 다급하게 흘러나온다.)
+Heitor: Que voz é essa? Pareço um passarinho sendo interrogado. || 이게 무슨 목소리야? 취조받는 참새 같아.
 Tomás: Tu fala subindo no fim, como se tudo fosse pergunta. Ouve: “Era só uma anotação?” || 너는 말끝을 올려. 전부 질문처럼. 들어 봐. “그냥 메모였어요?”
-Helena: Verdade. Se eu subo, parece que estou pedindo licença pra minha própria resposta. || 진짜네. 끝을 올리면 내 대답에 허락을 구하는 것처럼 들려.
+Heitor: Verdade. Se eu subo, parece que estou pedindo licença pra minha própria resposta. || 진짜네. 끝을 올리면 내 대답에 허락을 구하는 것처럼 들려.
 Tomás: Então desce no ponto final. Deixa a frase sentar. || 그러니까 마침표에서 내려. 문장을 앉혀.
-Helena: Foi uma suspeita. Por ser suspeita, não publiquei. || 의심이었습니다. 의심이었기에 싣지 않았습니다.
+Heitor: Foi uma suspeita. Por ser suspeita, não publiquei. || 의심이었습니다. 의심이었기에 싣지 않았습니다.
 Tomás: Aí! Essa sentou. Quase caiu da cadeira, mas sentou. || 그거야! 앉았어. 의자에서 떨어질 뻔했지만 앉았어.
-Helena: Grava de novo. Quero ouvir sem sofrer. || 다시 녹음해 줘. 괴로워하지 않고 들을 수 있게.
+Heitor: Grava de novo. Quero ouvir sem sofrer. || 다시 녹음해 줘. 괴로워하지 않고 들을 수 있게.
 Tomás: Gravando. E dessa vez sem olhar pro medidor de volume, que ele não julga ninguém. || 녹음 중. 이번엔 볼륨 눈금 보지 마. 걔는 아무도 판단 안 해.
-Helena: Ele pisca vermelho quando eu me exalto. Julga, sim. || 내가 흥분하면 빨간불이 켜지잖아. 판단하는 거 맞아.
+Heitor: Ele pisca vermelho quando eu me exalto. Julga, sim. || 내가 흥분하면 빨간불이 켜지잖아. 판단하는 거 맞아.
 Tomás: Então usa ele: piscou, respira. || 그럼 써먹어. 켜지면 숨 쉬어.
-Helena: No fórum não vai ter luzinha. || 법원엔 빨간불이 없어.
+Heitor: No fórum não vai ter luzinha. || 법원엔 빨간불이 없어.
 Tomás: Vai ter a cara do advogado. Ficou vermelha, é o mesmo sinal. || 변호사 얼굴이 있잖아. 그게 빨개지면 같은 신호야.
 
 ## 8. 숨 쉬기 — 빈 스튜디오
 Sônia: Senta. Põe o fone. No ar eu falo no seu ouvido; na audiência não vai ter ninguém no ponto. || 앉아. 헤드폰 써. 방송에선 내가 귀에 대고 말해 주지만, 법정에선 인이어에 아무도 없어.
-Helena: Essa é a parte que me apavora. || 그게 제일 무서워요.
+Heitor: Essa é a parte que me apavora. || 그게 제일 무서워요.
 Sônia: Então você leva o ponto dentro. Quando a pergunta acabar, conta um, dois, antes de abrir a boca. || 그럼 인이어를 속에 넣고 가. 질문이 끝나면 입을 열기 전에 하나, 둘을 세.
-Helena: Dois segundos de silêncio no rádio é uma eternidade. || 라디오에서 2초 침묵은 영원이잖아요.
+Heitor: Dois segundos de silêncio no rádio é uma eternidade. || 라디오에서 2초 침묵은 영원이잖아요.
 Sônia: No fórum não é rádio. Ninguém muda de estação. || 법원은 라디오가 아니야. 채널 돌리는 사람 없어.
-Helena: E se me der branco? || 머리가 하얘지면요?
+Heitor: E se me der branco? || 머리가 하얘지면요?
 Sônia: “Poderia repetir a pergunta?” É a frase mais honesta e mais barata do mundo. || “질문을 다시 한 번 말씀해 주시겠습니까?” 세상에서 가장 정직하고 값싼 문장이지.
-Helena: Posso usar quantas vezes? || 몇 번까지 써도 돼요?
-Sônia: Umas duas. Na terceira, eles acham que você está surda. || 두 번쯤. 세 번째엔 귀가 안 들리는 줄 알아.
-Helena: E a pior pergunta, como é que eu sei qual é? || 제일 나쁜 질문은 어떻게 알아봐요?
+Heitor: Posso usar quantas vezes? || 몇 번까지 써도 돼요?
+Sônia: Umas duas. Na terceira, eles acham que você está surdo. || 두 번쯤. 세 번째엔 귀가 안 들리는 줄 알아.
+Heitor: E a pior pergunta, como é que eu sei qual é? || 제일 나쁜 질문은 어떻게 알아봐요?
 Sônia: É a que você está torcendo pra não fazerem. Escreve ela hoje e responde em voz alta. || 안 물어봤으면 하고 비는 게 그거야. 오늘 그걸 적고 소리 내서 대답해 봐.
-Helena: “Você ouviu a palavra ‘contaminada’ e ficou calada?” || “‘오염’이라는 말을 듣고도 가만히 있었습니까?”
+Heitor: “Você ouviu a palavra ‘contaminada’ e ficou calado?” || “‘오염’이라는 말을 듣고도 가만히 있었습니까?”
 Sônia: E a resposta? || 대답은?
-Helena: “Ouvi. Estranhei na hora, mas o programa correu e eu não avisei no intervalo.” || “들었습니다. 그 순간 이상하다고 느꼈지만, 방송이 흘러갔고 쉬는 시간에 알리지 않았습니다.”
+Heitor: “Ouvi. Estranhei na hora, mas o programa correu e eu não avisei no intervalo.” || “들었습니다. 그 순간 이상하다고 느꼈지만, 방송이 흘러갔고 쉬는 시간에 알리지 않았습니다.”
 Sônia: Agora dói menos, não dói? || 이제 덜 아프지?
-Helena: Dói igual. Mas já não me derruba. || 똑같이 아파요. 그래도 쓰러지지는 않아요.
+Heitor: Dói igual. Mas já não me derruba. || 똑같이 아파요. 그래도 쓰러지지는 않아요.
 
 ## 9. 두 번째 모의 신문 — 회의실
 Geraldo: Agora sou eu. A Regina foi muito boazinha. || 이번엔 나야. 헤지나는 너무 착했어.
-Helena: Boazinha? Eu quase chorei. || 착했다고요? 저 울 뻔했는데요.
-Geraldo: A senhora queria um furo para se firmar na capital, correto? || 대도시에서 자리를 잡으려고 특종이 필요했죠, 맞습니까?
-Helena: Eu queria fazer bem o meu trabalho. A matéria esperou até os documentos serem conferidos. || 제 일을 잘하고 싶었습니다. 그 기사는 자료 확인이 끝날 때까지 기다렸습니다.
-Geraldo: Quanto tempo esperou? A senhora nem sabe. || 얼마나 기다렸지요? 알지도 못하시죠.
-Helena: Sei, sim. Posso indicar as datas no caderno, se a juíza permitir. || 알고 있습니다. 판사님이 허락하시면 수첩의 날짜를 짚어 드리겠습니다.
-Geraldo: A senhora foi enganada pela sua fonte, que tinha raiva da empresa. || 당신은 회사에 원한이 있는 취재원에게 속은 겁니다.
-Helena: Não posso falar sobre fonte. O que afirmei se apoia em documentos que podem ser conferidos sem ela. || 취재원에 대해서는 말씀드릴 수 없습니다. 제가 보도한 것은 취재원 없이도 확인할 수 있는 자료에 근거합니다.
+Heitor: Boazinha? Eu quase chorei. || 착했다고요? 저 울 뻔했는데요.
+Geraldo: O senhor queria um furo para se firmar na capital, correto? || 대도시에서 자리를 잡으려고 특종이 필요했죠, 맞습니까?
+Heitor: Eu queria fazer bem o meu trabalho. A matéria esperou até os documentos serem conferidos. || 제 일을 잘하고 싶었습니다. 그 기사는 자료 확인이 끝날 때까지 기다렸습니다.
+Geraldo: Quanto tempo esperou? O senhor nem sabe. || 얼마나 기다렸지요? 알지도 못하시죠.
+Heitor: Sei, sim. Posso indicar as datas no caderno, se a juíza permitir. || 알고 있습니다. 판사님이 허락하시면 수첩의 날짜를 짚어 드리겠습니다.
+Geraldo: O senhor foi enganado pela sua fonte, que tinha raiva da empresa. || 당신은 회사에 원한이 있는 취재원에게 속은 겁니다.
+Heitor: Não posso falar sobre fonte. O que afirmei se apoia em documentos que podem ser conferidos sem ela. || 취재원에 대해서는 말씀드릴 수 없습니다. 제가 보도한 것은 취재원 없이도 확인할 수 있는 자료에 근거합니다.
 Geraldo: A água estava contaminada, sim ou não? || 물은 오염돼 있었습니까, 예, 아니오?
-Helena: Não consigo responder assim sem induzir a erro. Posso explicar em uma frase? || 그렇게 답하면 오해를 낳습니다. 한 문장으로 설명해도 되겠습니까?
+Heitor: Não consigo responder assim sem induzir a erro. Posso explicar em uma frase? || 그렇게 답하면 오해를 낳습니다. 한 문장으로 설명해도 되겠습니까?
 Geraldo: Uma. || 한 문장만.
-Helena: Não posso afirmar que estivesse; a reportagem apontou que o laudo divulgado não batia com a medição da Vigilância. || 오염됐다고 단정할 수 없으며, 보도가 지적한 것은 공개된 검사서가 보건 감시국 측정치와 맞지 않는다는 점이었습니다.
+Heitor: Não posso afirmar que estivesse; a reportagem apontou que o laudo divulgado não batia com a medição da Vigilância. || 오염됐다고 단정할 수 없으며, 보도가 지적한 것은 공개된 검사서가 보건 감시국 측정치와 맞지 않는다는 점이었습니다.
 Geraldo: Hum. || 흠.
-Helena: Terminei. || 끝났습니다.
+Heitor: Terminei. || 끝났습니다.
 Geraldo: Eu percebi. Estava esperando você estragar. || 알아. 망치기를 기다리고 있었지.
 Yago: Zero “quer dizer”. Recorde da casa. || ‘그러니까’ 0회. 사내 신기록이야.
 Dr. Plínio: Excelente. Agora durma, coma e não ensaie mais. Resposta decorada tem cheiro. || 훌륭합니다. 이제 주무시고, 식사하시고, 더는 연습하지 마십시오. 외운 답은 냄새가 납니다.
-Helena: Posso ao menos ensaiar o blazer? || 블레이저 입는 연습 정도는 해도 될까요?
+Heitor: Posso ao menos ensaiar o blazer? || 블레이저 입는 연습 정도는 해도 될까요?
 Cleusa: O blazer, sim. Tira a etiqueta, sô. (sô = 얘) || 블레이저는 해. 가격표나 떼고, 얘.
 
 @expressions

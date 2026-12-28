@@ -169,7 +169,7 @@
 | A senhora entra como fonte, não como palanque | B2 | [역할] 연단이 아니라 취재원으로 | 4 |
 | A senhora pode corrigir? | B1 | [정정 요청] 정정해 주시겠어요? | 9 |
 | A senhora pode dizer não | B1 | [개인 질문] 거절하셔도 됩니다 | 3 |
-| Só a conta, obrigada | A2 | [창구] 요금만 낼게요 | 8 |
+| Só a conta, obrigado | A2 | [창구] 요금만 낼게요 | 8 |
 | só as pontas | A2 | [미용실] 끝만 | 9 |
 | Só entra número que tenha origem | B2 | [속보 원칙] 출처 있는 숫자만 내보낸다 | 12 |
 | Só o factual | B1 | [속보] 사실만 | 6 |

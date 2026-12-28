@@ -5,57 +5,57 @@
 @skill: 제안과 반박 받아내기
 @daily: 빵집에서 pão de queijo와 커피 주문, 쉐어하우스 모집 메시지
 @level: B1 중심 + B2
-@summary: 엘레나는 빵집에서 아침을 사고 쉐어하우스 모집 글에 답장을 보낸다. 첫 아이템으로 산타 히타 두 발리의 병원 소문을 제안하지만, 제랄두는 각도를 바꾸라고 한다. 반박을 받아 다시 제안하는 법을 배운다.
+@summary: 에이토르는 빵집에서 아침을 사고 쉐어하우스 모집 글에 답장을 보낸다. 첫 아이템으로 산타 히타 두 발리의 병원 소문을 제안하지만, 제랄두는 각도를 바꾸라고 한다. 반박을 받아 다시 제안하는 법을 배운다.
 
 ## 1. Na padaria — 방송국 앞 빵집, 아침 7시 50분
 Atendente: Bom dia! O que vai ser hoje? || 안녕하세요! 오늘은 뭘 드릴까요?
-Helena: Bom dia. Um pão de queijo, por favor. Está quentinho? || 안녕하세요. 팡 지 케이주 하나 주세요. 따끈따끈한가요?
+Heitor: Bom dia. Um pão de queijo, por favor. Está quentinho? || 안녕하세요. 팡 지 케이주 하나 주세요. 따끈따끈한가요?
 Atendente: Saiu do forno agorinha. Vai querer só um? || 방금 오븐에서 나왔어요. 하나만요?
-Helena: Pensando bem, me vê três. || 생각해 보니 세 개 주세요.
+Heitor: Pensando bem, me vê três. || 생각해 보니 세 개 주세요.
 Atendente: E para beber? Tem café, pingado e suco de laranja. || 음료는요? 커피, 핑가두(우유 조금 넣은 커피), 오렌지 주스가 있어요.
-Helena: Um pingado, mas com pouco leite. || 핑가두 한 잔요, 우유는 조금만요.
+Heitor: Um pingado, mas com pouco leite. || 핑가두 한 잔요, 우유는 조금만요.
 Atendente: No copo americano ou na xícara? || 유리컵에 드릴까요, 커피잔에 드릴까요?
-Helena: No copo mesmo. E eu vou comer aqui no balcão. || 그냥 유리컵에요. 여기 카운터에서 먹을게요.
+Heitor: No copo mesmo. E eu vou comer aqui no balcão. || 그냥 유리컵에요. 여기 카운터에서 먹을게요.
 Atendente: Vocês são da rádio, né? Todo dia alguém de crachá aparece. || 라디오 분이죠? 매일 출입증 건 사람이 하나씩 오거든요.
-Helena: Sou nova. É o meu segundo dia. || 신입이에요. 오늘이 이틀째예요.
+Heitor: Sou novo. É o meu segundo dia. || 신입이에요. 오늘이 이틀째예요.
 Atendente: Então o primeiro café é por conta da casa. Não conta para o Marco Antônio. || 그럼 첫 커피는 가게에서 낼게요. 마르쿠 안토니우한테는 말하지 마요.
-Helena: Que gentileza! Por que não posso contar? || 정말 친절하시네요! 왜 말하면 안 돼요?
+Heitor: Que gentileza! Por que não posso contar? || 정말 친절하시네요! 왜 말하면 안 돼요?
 Atendente: Porque ele vem aqui há dez anos e nunca ganhou nenhum. || 그분은 10년째 오는데 한 번도 못 얻어먹었거든요.
-Helena: Segredo guardado, então. || 그럼 비밀 지킬게요.
+Heitor: Segredo guardado, então. || 그럼 비밀 지킬게요.
 
 ## 2. O anúncio do quarto — 빵집 카운터, 잠시 후
 > Yago se encosta no balcão com o celular na mão. || 야구가 휴대폰을 들고 카운터에 기댄다.
 Yago: Você ainda está naquela pensão? || 아직 그 하숙집에 있어요?
-Helena: Estou. O chuveiro esquenta um dia sim, um dia não. || 응. 샤워기가 하루는 뜨겁고 하루는 안 뜨거워.
+Heitor: Estou. O chuveiro esquenta um dia sim, um dia não. || 응. 샤워기가 하루는 뜨겁고 하루는 안 뜨거워.
 Yago: Olha isso aqui, apareceu num grupo de mensagens. "Divido apartamento perto do centro, quarto com janela, sem fumantes." || 이거 봐요. 단체 대화방에 올라온 거예요. "시내 근처 아파트 함께 쓸 분, 창문 있는 방, 비흡연자."
-Helena: Quanto é o aluguel? || 월세는 얼마야?
+Heitor: Quanto é o aluguel? || 월세는 얼마야?
 Yago: Novecentos reais, com condomínio incluído. Luz e internet à parte. || 관리비 포함 900헤알. 전기랑 인터넷은 별도래요.
-Helena: Está dentro do meu orçamento. Será que ainda está disponível? || 내 예산 안이야. 아직 남아 있을까?
+Heitor: Está dentro do meu orçamento. Será que ainda está disponível? || 내 예산 안이야. 아직 남아 있을까?
 Yago: Pergunta. Mas escreve como gente normal, não como editorial de jornal. || 물어봐요. 근데 신문 사설처럼 쓰지 말고 보통 사람처럼 써요.
-Helena: Vou gravar um áudio. "Oi, Bia, tudo bem? Meu nome é Helena, vi o seu anúncio. O quarto ainda está livre?" || 음성으로 보낼게. "안녕하세요 비아, 잘 지내죠? 저는 엘레나예요. 모집 글 봤어요. 방 아직 비었나요?"
+Heitor: Vou gravar um áudio. "Oi, Bia, tudo bem? Meu nome é Heitor, vi o seu anúncio. O quarto ainda está livre?" || 음성으로 보낼게. "안녕하세요 비아, 잘 지내죠? 저는 에이토르예요. 모집 글 봤어요. 방 아직 비었나요?"
 Yago: Bom. Agora diz que você trabalha e que paga em dia. || 좋아요. 이제 직장 있고 월세 제때 낸다고 해요.
-Helena: "Sou jornalista, trabalho de segunda a sexta e adoro cozinhar no fim de semana." || "기자이고 월요일부터 금요일까지 일해요. 주말에 요리하는 걸 아주 좋아해요."
+Heitor: "Sou jornalista, trabalho de segunda a sexta e adoro cozinhar no fim de semana." || "기자이고 월요일부터 금요일까지 일해요. 주말에 요리하는 걸 아주 좋아해요."
 > Alguns minutos depois, chega a resposta. || 몇 분 뒤 답장이 온다.
-Bia: Oi, Helena! Está livre, sim. Pode vir ver no sábado de manhã? || 안녕, 엘레나! 아직 비었어. 토요일 오전에 보러 올 수 있어?
-Helena: Posso! Que horas fica bom para você? || 갈 수 있어! 몇 시가 괜찮아?
+Bia: Oi, Heitor! Está livre, sim. Pode vir ver no sábado de manhã? || 안녕, 에이토르! 아직 비었어. 토요일 오전에 보러 올 수 있어?
+Heitor: Posso! Que horas fica bom para você? || 갈 수 있어! 몇 시가 괜찮아?
 Bia: Umas dez. Eu mando o endereço na sexta, tá? || 10시쯤. 금요일에 주소 보낼게, 알았지?
 Yago: Pronto. Em dois minutos você já tem vida social. || 됐네요. 2분 만에 사교 생활이 생겼어요.
 
 ## 3. Aquecimento com a Cleusa — 편집국, 오전 9시
-Cleusa: Menina, hoje o homem vai pedir pauta. Você tem alguma coisa? || 얘야, 오늘은 그 양반이 아이템을 내라고 할 거야. 뭐 있니?
-Helena: Tenho uma ideia sobre aquele zum-zum-zum de Santa Rita. || 산타 히타의 그 웅성거림에 관한 생각이 있어요.
-Cleusa: Uai, rápida você. O que você ficou sabendo? || 어머(uai), 빠르네. 뭘 알게 됐어?
-Helena: Quase nada. Você disse que falam em fechar a maternidade. || 거의 없어요. 산부인과를 닫는다는 말이 있다고 하셨죠.
+Cleusa: Menino, hoje o homem vai pedir pauta. Você tem alguma coisa? || 얘야, 오늘은 그 양반이 아이템을 내라고 할 거야. 뭐 있니?
+Heitor: Tenho uma ideia sobre aquele zum-zum-zum de Santa Rita. || 산타 히타의 그 웅성거림에 관한 생각이 있어요.
+Cleusa: Uai, rápido você. O que você ficou sabendo? || 어머(uai), 빠르네. 뭘 알게 됐어?
+Heitor: Quase nada. Você disse que falam em fechar a maternidade. || 거의 없어요. 산부인과를 닫는다는 말이 있다고 하셨죠.
 Cleusa: Falam. A minha comadre mora lá e ouviu na fila do posto. || 그런 말이 있지. 내 친한 친구가 거기 사는데 보건소 줄에서 들었대.
-Helena: Fila do posto não é fonte. || 보건소 줄은 취재원이 아니죠.
+Heitor: Fila do posto não é fonte. || 보건소 줄은 취재원이 아니죠.
 Cleusa: Não é. Mas é um ponto de partida. Como você vai propor? || 아니지. 하지만 출발점은 돼. 어떻게 제안할 거야?
-Helena: Eu diria: "O hospital de Santa Rita vai fechar a maternidade?" || "산타 히타 병원이 산부인과를 닫을 것인가?"라고 할래요.
+Heitor: Eu diria: "O hospital de Santa Rita vai fechar a maternidade?" || "산타 히타 병원이 산부인과를 닫을 것인가?"라고 할래요.
 Cleusa: Aí ele responde "não sei, você sabe?", e acabou. || 그러면 그 양반이 "모르겠는데, 자네는 아나?" 하고 끝이야.
-Helena: Então como se propõe uma pauta aqui? || 그럼 여기서는 아이템을 어떻게 제안해요?
+Heitor: Então como se propõe uma pauta aqui? || 그럼 여기서는 아이템을 어떻게 제안해요?
 Cleusa: Três coisas: o que é, por que agora e como você vai descobrir. Nessa ordem. || 세 가지야. 무엇인지, 왜 지금인지, 어떻게 알아낼 건지. 그 순서로.
-Helena: O que é, por que agora, como descobrir. || 무엇, 왜 지금, 어떻게.
+Heitor: O que é, por que agora, como descobrir. || 무엇, 왜 지금, 어떻게.
 Cleusa: E, quando ele atacar, não tenta se defender de tudo de uma vez. Primeiro você escuta até o fim. || 그리고 그가 공격하면 한꺼번에 다 방어하지 마. 먼저 끝까지 들어.
-Helena: E depois? || 그다음에는요?
+Heitor: E depois? || 그다음에는요?
 Cleusa: Depois você concorda com o que for justo e propõe o passo seguinte. || 그다음엔 맞는 말은 인정하고 다음 단계를 내놓는 거야.
 
 ## 4. As outras pautas — 회의실, 오전 10시
@@ -69,56 +69,56 @@ Geraldo: E qual é a notícia? || 그래서 뉴스가 뭔데?
 Yago: Que ele está dançando em cima de um trator. || 트랙터 위에서 춤춘다는 거요.
 Geraldo: Próximo. Sônia? || 다음. 소니아?
 Sônia: A previsão é de chuva forte a semana inteira. Quero um repórter de plantão. || 일주일 내내 큰비 예보예요. 당직 기자 한 명이 필요해요.
-Geraldo: A Cleusa fica com a chuva na segunda, o Yago na terça. E a novata? || 월요일 비는 크레우자, 화요일은 야구. 그럼 신입은?
-Helena: Eu tenho uma proposta sobre Santa Rita do Vale. || 저는 산타 히타 두 발리에 관한 제안이 있습니다.
+Geraldo: A Cleusa fica com a chuva na segunda, o Yago na terça. E o novato? || 월요일 비는 크레우자, 화요일은 야구. 그럼 신입은?
+Heitor: Eu tenho uma proposta sobre Santa Rita do Vale. || 저는 산타 히타 두 발리에 관한 제안이 있습니다.
 Marco Antônio: Santa Rita de novo? Aquilo é o fim do mundo. || 또 산타 히타? 거긴 세상 끝이잖아.
-Sônia: É o fim do mundo com trinta mil ouvintes nossos. Deixa a moça falar. || 그 세상 끝에 우리 청취자가 3만 명이야. 말하게 둬.
+Sônia: É o fim do mundo com trinta mil ouvintes nossos. Deixa o moço falar. || 그 세상 끝에 우리 청취자가 3만 명이야. 말하게 둬.
 
 ## 5. A proposta — 회의실, 이어서
 Geraldo: Pode falar. Um minuto. || 말해 봐. 1분.
-Helena: Corre em Santa Rita que o hospital municipal vai parar de fazer partos. || 산타 히타에서는 시립 병원이 분만을 중단한다는 말이 돌고 있습니다.
+Heitor: Corre em Santa Rita que o hospital municipal vai parar de fazer partos. || 산타 히타에서는 시립 병원이 분만을 중단한다는 말이 돌고 있습니다.
 Geraldo: Corre onde? || 어디서 돌아?
-Helena: Na cidade. Uma moradora ouviu na fila do posto de saúde. || 동네에서요. 한 주민이 보건소 줄에서 들었어요.
+Heitor: Na cidade. Uma moradora ouviu na fila do posto de saúde. || 동네에서요. 한 주민이 보건소 줄에서 들었어요.
 Marco Antônio: Na fila do posto também dizem que o prefeito é um extraterrestre. || 보건소 줄에서는 시장이 외계인이라는 말도 해.
-Helena: Prefeita. É uma mulher. || 시장은 여성이에요. 여자 시장이죠.
+Heitor: Prefeita. É uma mulher. || 시장은 여성이에요. 여자 시장이죠.
 Marco Antônio: Touché. Continua. || 한 방 먹었네. 계속해.
-Helena: Por que agora: se for verdade, as grávidas vão ter que ir até Vale Verde, a sessenta quilômetros. || 왜 지금이냐면, 사실이라면 임산부들이 60킬로미터 떨어진 발리 베르지까지 가야 합니다.
+Heitor: Por que agora: se for verdade, as grávidas vão ter que ir até Vale Verde, a sessenta quilômetros. || 왜 지금이냐면, 사실이라면 임산부들이 60킬로미터 떨어진 발리 베르지까지 가야 합니다.
 Regina: E na chuva, essa estrada demora o dobro. || 게다가 비가 오면 그 길은 두 배가 걸려요.
-Helena: Como descobrir: eu falaria com o hospital, a prefeitura e algumas moradoras. || 알아내는 방법은, 병원과 시청, 그리고 주민 몇 분을 취재하겠습니다.
+Heitor: Como descobrir: eu falaria com o hospital, a prefeitura e algumas moradoras. || 알아내는 방법은, 병원과 시청, 그리고 주민 몇 분을 취재하겠습니다.
 Geraldo: E qual é a sua manchete? || 그럼 자네의 헤드라인은?
-Helena: "Maternidade de Santa Rita pode fechar." || "산타 히타 산부인과, 폐쇄 가능성".
+Heitor: "Maternidade de Santa Rita pode fechar." || "산타 히타 산부인과, 폐쇄 가능성".
 Geraldo: Com base em uma fila. || 줄 서 있다 들은 말을 근거로.
-Helena: Com base em uma fila e numa comadre da Cleusa. || 줄에서 들은 말과 크레우자의 친구분을 근거로요.
+Heitor: Com base em uma fila e numa comadre da Cleusa. || 줄에서 들은 말과 크레우자의 친구분을 근거로요.
 Cleusa: Não me mete nesse trem, não. || 나는 그 일(trem, '것·일'이라는 미나스 말)에 끼우지 마.
 
 ## 6. A recusa — 회의실, 이어서
 Geraldo: Vou ser direto: do jeito que está, não vai. || 솔직히 말하지. 지금 이대로는 안 돼.
-Helena: O senhor acha que o assunto não interessa? || 이 주제가 관심거리가 아니라고 보시나요?
+Heitor: O senhor acha que o assunto não interessa? || 이 주제가 관심거리가 아니라고 보시나요?
 Geraldo: Interessa muito. Por isso mesmo não posso assustar trinta mil pessoas com um boato. || 관심거리지. 바로 그래서 뜬소문으로 3만 명을 겁줄 수 없어.
-> Helena respira fundo e olha para as anotações. || 엘레나가 숨을 깊이 들이쉬고 메모를 내려다본다.
-Helena: Entendo. O senhor tem razão sobre a manchete. || 이해합니다. 헤드라인에 대해서는 편집장님 말씀이 맞아요.
+> Heitor respira fundo e olha para as anotações. || 에이토르가 숨을 깊이 들이쉬고 메모를 내려다본다.
+Heitor: Entendo. O senhor tem razão sobre a manchete. || 이해합니다. 헤드라인에 대해서는 편집장님 말씀이 맞아요.
 Geraldo: Só sobre a manchete? || 헤드라인만?
-Helena: Sobre a manchete e sobre o boato. Mas posso sugerir outro ângulo? || 헤드라인과 소문에 대해서요. 하지만 다른 각도를 제안해도 될까요?
+Heitor: Sobre a manchete e sobre o boato. Mas posso sugerir outro ângulo? || 헤드라인과 소문에 대해서요. 하지만 다른 각도를 제안해도 될까요?
 Geraldo: Estou ouvindo. || 듣고 있네.
-Helena: Em vez de perguntar se vai fechar, a gente pergunta: como as mulheres de Santa Rita têm os seus filhos hoje? || 닫느냐고 묻는 대신 이렇게 물으면 어떨까요. 산타 히타 여성들은 지금 어떻게 아이를 낳는가?
+Heitor: Em vez de perguntar se vai fechar, a gente pergunta: como as mulheres de Santa Rita têm os seus filhos hoje? || 닫느냐고 묻는 대신 이렇게 물으면 어떨까요. 산타 히타 여성들은 지금 어떻게 아이를 낳는가?
 Regina: Isso dá para apurar. Tem número, tem gente, tem estrada. || 그건 취재할 수 있어요. 숫자도 있고 사람도 있고 길도 있어요.
-Helena: E, se a apuração confirmar o boato, a manchete aparece sozinha. || 그리고 취재에서 소문이 확인되면 헤드라인은 저절로 나오고요.
+Heitor: E, se a apuração confirmar o boato, a manchete aparece sozinha. || 그리고 취재에서 소문이 확인되면 헤드라인은 저절로 나오고요.
 Geraldo: E se não confirmar? || 확인이 안 되면?
-Helena: Aí a gente tem uma reportagem sobre o acesso ao parto no interior, sem assustar ninguém. || 그러면 아무도 겁주지 않고 지방의 분만 접근성에 관한 보도가 남습니다.
+Heitor: Aí a gente tem uma reportagem sobre o acesso ao parto no interior, sem assustar ninguém. || 그러면 아무도 겁주지 않고 지방의 분만 접근성에 관한 보도가 남습니다.
 Geraldo: Hum. Melhorou. || 음. 나아졌군.
 Marco Antônio: Melhorou? Vindo dele, isso é quase um abraço. || 나아졌다고? 저분 입에서 나오면 거의 포옹이야.
 
 ## 7. As condições — 회의실, 이어서
 Geraldo: Tem condições. Primeira: nada no ar antes de eu ler. || 조건이 있어. 첫째, 내가 읽기 전에는 아무것도 방송에 안 나가.
-Helena: De acordo. || 동의합니다.
+Heitor: De acordo. || 동의합니다.
 Geraldo: Segunda: a Cleusa acompanha a primeira viagem. || 둘째, 첫 출장에는 크레우자가 동행해.
 Cleusa: Acompanho nada. Meu joelho não sobe em ônibus de duas horas. || 동행은 무슨. 내 무릎은 두 시간짜리 버스에 못 올라가.
 Geraldo: Então o Tomás vai, para gravar. || 그럼 토마스가 녹음하러 가.
 Tomás: Eu? Tá bom. Tem pão de queijo lá? || 나요? 좋아요. 거기 팡 지 케이주 있어요?
 Geraldo: Terceira: você tem até sexta para me trazer pelo menos um número oficial. || 셋째, 금요일까지 공식 수치를 최소 하나는 가져와.
-Helena: Até sexta é pouco. Pode ser até segunda? || 금요일까지는 빠듯해요. 월요일까지는 안 될까요?
+Heitor: Até sexta é pouco. Pode ser até segunda? || 금요일까지는 빠듯해요. 월요일까지는 안 될까요?
 Geraldo: Sexta. || 금요일.
-Helena: Então, na sexta, eu entrego o que tiver e digo o que ainda falta. || 그럼 금요일에 가진 것을 드리고, 아직 빠진 게 뭔지 말씀드리겠습니다.
+Heitor: Então, na sexta, eu entrego o que tiver e digo o que ainda falta. || 그럼 금요일에 가진 것을 드리고, 아직 빠진 게 뭔지 말씀드리겠습니다.
 Geraldo: Fechado. Alguém tem mais alguma coisa? || 좋아. 더 할 말 있는 사람?
 Sônia: Só uma: a garrafa de café acabou. || 하나만요. 커피 보온병이 비었어요.
 Geraldo: Essa é a pauta mais urgente do dia. Reunião encerrada. || 그게 오늘의 가장 시급한 안건이군. 회의 끝.
@@ -126,50 +126,50 @@ Yago: Posso postar o meme do trator, então? || 그럼 트랙터 밈 올려도 �
 
 ## 8. Como se ouve um "não" — 편집국, 정오
 Regina: Você se saiu bem. || 잘했어요.
-Helena: Sério? Minha perna tremia debaixo da mesa. || 정말요? 책상 밑에서 다리가 떨렸어요.
+Heitor: Sério? Minha perna tremia debaixo da mesa. || 정말요? 책상 밑에서 다리가 떨렸어요.
 Regina: Ninguém viu a perna. Todo mundo ouviu a resposta. || 다리는 아무도 못 봤어요. 다들 대답을 들었죠.
-Helena: Quando ele disse "não vai", eu quis desistir. || "안 된다"고 하셨을 때 포기하고 싶었어요.
+Heitor: Quando ele disse "não vai", eu quis desistir. || "안 된다"고 하셨을 때 포기하고 싶었어요.
 Regina: E o que você fez em vez disso? || 그 대신 어떻게 했어요?
-Helena: Concordei com a parte justa e mudei a pergunta. || 맞는 부분은 인정하고 질문을 바꿨어요.
+Heitor: Concordei com a parte justa e mudei a pergunta. || 맞는 부분은 인정하고 질문을 바꿨어요.
 Regina: Esse é o segredo. Anota as três frases: "o senhor tem razão sobre", "posso sugerir outro ângulo?" e "e se a gente perguntasse...?" || 그게 비결이에요. 세 문장을 적어 둬요. "~에 대해서는 말씀이 맞습니다", "다른 각도를 제안해도 될까요?", "~라고 물으면 어떨까요?"
-Helena: Com você também funciona? || 당신한테도 통해요?
+Heitor: Com você também funciona? || 당신한테도 통해요?
 Regina: Comigo é diferente. Eu quero ver o papel. || 나는 달라요. 나는 문서를 봐야 해요.
-Helena: E quando ninguém tem papel nenhum? || 아무도 문서가 없으면요?
+Heitor: E quando ninguém tem papel nenhum? || 아무도 문서가 없으면요?
 Regina: Aí você diz que ainda não sabe. Não é vergonha, é informação. || 그러면 아직 모른다고 말해요. 창피한 게 아니라 그것도 정보예요.
-Helena: "Ainda não sabemos." Gostei. || "아직 알 수 없습니다." 마음에 들어요.
+Heitor: "Ainda não sabemos." Gostei. || "아직 알 수 없습니다." 마음에 들어요.
 Regina: Guarda essa. Vai usar mais do que imagina. || 간직해요. 생각보다 훨씬 자주 쓸 거예요.
 
 ## 9. O gravador — 편집실, 오후 4시
 Tomás: Vem cá, que eu vou te ensinar a usar o gravador antes da viagem. || 이리 와. 출장 가기 전에 녹음기 쓰는 법 알려 줄게.
-Helena: No jornal eu gravava com o celular. || 신문사에서는 휴대폰으로 녹음했어.
+Heitor: No jornal eu gravava com o celular. || 신문사에서는 휴대폰으로 녹음했어.
 Tomás: E no rádio o ouvinte percebe cada ventinho. Tu vai usar esse aqui, com espuma no microfone. || 라디오에서는 청취자가 작은 바람 소리까지 다 알아차려. 넌 이걸 쓸 거야. 마이크에 스펀지를 씌운 걸로.
-Helena: Onde eu aperto para começar? || 시작하려면 어디를 눌러?
+Heitor: Onde eu aperto para começar? || 시작하려면 어디를 눌러?
 Tomás: No botão vermelho, duas vezes. Uma vez só prepara, a segunda grava. || 빨간 버튼을 두 번. 한 번은 준비만 되고, 두 번째에 녹음돼.
-Helena: Ainda bem que você avisou. Eu ia apertar uma vez e conversar meia hora. || 알려 줘서 다행이다. 한 번만 누르고 30분을 떠들 뻔했어.
+Heitor: Ainda bem que você avisou. Eu ia apertar uma vez e conversar meia hora. || 알려 줘서 다행이다. 한 번만 누르고 30분을 떠들 뻔했어.
 Tomás: Todo mundo já fez isso. O Marco Antônio fez semana passada. || 다들 한 번씩은 해. 마르쿠 안토니우는 지난주에 했어.
-Helena: E a distância do entrevistado? || 인터뷰 상대와의 거리는?
+Heitor: E a distância do entrevistado? || 인터뷰 상대와의 거리는?
 Tomás: Um palmo, um pouco de lado, para o "p" não estourar. || 한 뼘, 살짝 옆으로. 그래야 'p' 소리가 터지지 않아.
-Helena: E se a pessoa não quiser ser gravada? || 상대가 녹음을 원하지 않으면?
+Heitor: E se a pessoa não quiser ser gravada? || 상대가 녹음을 원하지 않으면?
 Tomás: Aí tu desliga, mostra que desligou e anota no caderno. || 그러면 끄고, 껐다는 걸 보여 주고, 수첩에 적어.
-Helena: Mostrar que desligou. Faz toda a diferença. || 껐다는 걸 보여 준다. 그게 정말 중요하겠네.
+Heitor: Mostrar que desligou. Faz toda a diferença. || 껐다는 걸 보여 준다. 그게 정말 중요하겠네.
 Tomás: Faz. Confiança se ganha no detalhe. Agora testa: me pergunta qualquer coisa. || 그렇지. 신뢰는 디테일에서 얻는 거야. 이제 시험해 봐. 아무거나 물어봐.
-Helena: Tomás, por que o seu fone está preso com fita adesiva? || 토마스, 네 헤드폰은 왜 테이프로 붙여 놨어?
+Heitor: Tomás, por que o seu fone está preso com fita adesiva? || 토마스, 네 헤드폰은 왜 테이프로 붙여 놨어?
 
 ## 10. Véspera de estrada — 편집국, 저녁 6시
 Cleusa: Antes de ir embora, toma aqui o telefone da minha comadre. || 가기 전에 내 친구 전화번호 받아 둬.
-Helena: Obrigada. Ela aceita falar no rádio? || 고맙습니다. 방송에 나오는 걸 괜찮아하실까요?
+Heitor: Obrigado. Ela aceita falar no rádio? || 고맙습니다. 방송에 나오는 걸 괜찮아하실까요?
 Cleusa: Isso você pergunta para ela, não para mim. || 그건 나 말고 본인한테 물어봐야지.
-Helena: Verdade. E se ela quiser falar, mas sem o nome? || 그렇네요. 말은 하되 이름은 빼 달라고 하면요?
+Heitor: Verdade. E se ela quiser falar, mas sem o nome? || 그렇네요. 말은 하되 이름은 빼 달라고 하면요?
 Cleusa: Aí você respeita e explica isso para o Geraldo antes, não depois. || 그러면 존중하고, 제랄두한테는 나중이 아니라 미리 설명해.
-Helena: Cleusa, posso te perguntar uma coisa? Por que ele é tão seco? || 크레우자, 하나 여쭤봐도 돼요? 편집장님은 왜 그렇게 건조해요?
+Heitor: Cleusa, posso te perguntar uma coisa? Por que ele é tão seco? || 크레우자, 하나 여쭤봐도 돼요? 편집장님은 왜 그렇게 건조해요?
 Cleusa: Ele já teve que pedir desculpa no ar por um boato. Faz muito tempo, mas não esqueceu. || 뜬소문 때문에 방송에서 사과해야 했던 적이 있어. 오래전 일인데 잊지를 못해.
-Helena: Agora entendo melhor o "por que agora". || 이제 "왜 지금이냐"가 더 잘 이해돼요.
+Heitor: Agora entendo melhor o "por que agora". || 이제 "왜 지금이냐"가 더 잘 이해돼요.
 Cleusa: Entende, mas não conta para ele que eu contei. || 이해하되, 내가 말했다고는 하지 마.
-Helena: Segredo de redação. Mais um: a padaria me deu um café de graça. || 편집국 비밀이네요. 하나 더 있어요. 빵집에서 커피를 공짜로 줬어요.
+Heitor: Segredo de redação. Mais um: a padaria me deu um café de graça. || 편집국 비밀이네요. 하나 더 있어요. 빵집에서 커피를 공짜로 줬어요.
 Cleusa: De graça? Há trinta anos que eu vou lá, sô! || 공짜라고? 난 30년째 거길 다니는데, 세상에(sô, 말끝에 붙이는 미나스식 호칭)!
-Helena: Então esse segredo eu devia ter guardado. || 그럼 이 비밀은 지켰어야 했네요.
+Heitor: Então esse segredo eu devia ter guardado. || 그럼 이 비밀은 지켰어야 했네요.
 Cleusa: Devia. Agora corre, que o ônibus de amanhã sai às sete. || 그랬어야지. 이제 서둘러. 내일 버스는 7시에 떠나.
-Helena: Às sete em ponto. Até amanhã, Cleusa! || 7시 정각이요. 내일 봬요, 크레우자!
+Heitor: Às sete em ponto. Até amanhã, Cleusa! || 7시 정각이요. 내일 봬요, 크레우자!
 
 @expressions
 O que vai ser | A2 | [주문] 뭘 드릴까요 | 장면 1
@@ -178,7 +178,7 @@ Será que ainda está disponível | B1 | [문의] 아직 남아 있을까요 | �
 paga em dia | B1 | [계약] 제때 내다 | 장면 2
 ponto de partida | B2 | [취재] 출발점 | 장면 3
 por que agora | B1 | [기획] 왜 지금인가 | 장면 3
-Deixa a moça falar | B1 | [끼어들기 방어] 말하게 두세요 | 장면 4
+Deixa o moço falar | B1 | [끼어들기 방어] 말하게 두세요 | 장면 4
 do jeito que está, não vai | B2 | [반박] 지금 이대로는 안 돼 | 장면 6
 O senhor tem razão | B1 | [인정] 말씀이 맞습니다 | 장면 6
 posso sugerir outro ângulo | B2 | [제안] 다른 각도를 제안해도 될까요 | 장면 6

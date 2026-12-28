@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 142턴 · 장면 9개 · 핵심 표현 14개 |
 
-> 첫 공판이 열린다. 판사가 합의를 권하지만 전면 철회를 요구하는 원고 측과 라디오는 끝내 갈라선다. 원고 안셀무와 홍보 담당 프리실라의 진술을 들으며 엘레나는 법정의 격식 있는 말투를 익힌다.
+> 첫 공판이 열린다. 판사가 합의를 권하지만 전면 철회를 요구하는 원고 측과 라디오는 끝내 갈라선다. 원고 안셀무와 홍보 담당 프리실라의 진술을 들으며 에이토르는 법정의 격식 있는 말투를 익힌다.
 
 ---
 
@@ -16,13 +16,13 @@
 
 ### 장면 1. 법원 입구 — 보안 검색대, 오후 한 시
 
-**Segurança** : Boa tarde. Documento com foto, por favor. Bolsa na esteira, celular e chaves na bandeja.
+**Segurança** : Boa tarde. Documento com foto, por favor. Mochila na esteira, celular e chaves na bandeja.
 
-**Helena** : Boa tarde. Aqui está. Preciso tirar o cinto também?
+**Heitor** : Boa tarde. Aqui está. Preciso tirar o cinto também?
 
-**Segurança** : Só se apitar. A senhora vai a qual audiência?
+**Segurança** : Só se apitar. O senhor vai a qual audiência?
 
-**Helena** : Segunda Vara Cível, às duas. Eu vim como informante.
+**Heitor** : Segunda Vara Cível, às duas. Eu vim como informante.
 
 **Segurança** : Terceiro andar. O elevador da direita está em manutenção, o da esquerda demora uma vida.
 
@@ -34,11 +34,11 @@
 
 **Segurança** : Acredito, senhora, mas vidro é vidro. Anota o número do armário.
 
-**Helena** : Armário doze. E o celular, pode ficar comigo?
+**Heitor** : Armário doze. E o celular, pode ficar comigo?
 
 **Segurança** : Pode, no silencioso. Lá dentro não se grava nem se fotografa sem autorização.
 
-**Helena** : Entendido. Obrigada.
+**Heitor** : Entendido. Obrigado.
 
 **Cleusa** : Se o doce de leite sumir, eu entro com um processo.
 
@@ -48,7 +48,7 @@
 
 **Dr. Plínio** : Antes de entrarmos: os senhores se levantam quando a juíza entrar e se dirigem a ela como “Excelência” ou “doutora”.
 
-**Helena** : “Doutora” mesmo que ela não tenha doutorado?
+**Heitor** : “Doutora” mesmo que ela não tenha doutorado?
 
 **Dr. Plínio** : É o costume do foro. Não é a hora de debatê-lo.
 
@@ -56,11 +56,11 @@
 
 **Dr. Plínio** : “O senhor”, “o doutor”. Nunca “você”. Nem em voz baixa, nem de raiva.
 
-**Helena** : E se eu precisar discordar?
+**Heitor** : E se eu precisar discordar?
 
 **Dr. Plínio** : “Com a devida vênia” é a fórmula. Significa “com todo o respeito, vou dizer que não”.
 
-**Helena** : A vênia eu deixo pro senhor. Pra mim basta “com licença, não foi isso”.
+**Heitor** : A vênia eu deixo pro senhor. Pra mim basta “com licença, não foi isso”.
 
 **Dr. Plínio** : Perfeitamente suficiente. Clareza não é falta de respeito.
 
@@ -152,21 +152,21 @@
 
 **Balconista** : Próximo! O que vai ser? Coxinha saindo agora, e pão de queijo só tem os últimos.
 
-**Helena** : Um pão de queijo e um café pequeno, por favor.
+**Heitor** : Um pão de queijo e um café pequeno, por favor.
 
 **Marco Antônio** : Duas coxinhas e um refresco. Depoimento dá fome até em quem só assiste.
 
-**Balconista** : Dezoito reais, o senhor. A moça, oito e cinquenta.
+**Balconista** : Dezoito reais, o senhor. O moço, oito e cinquenta.
 
-**Helena** : Marco, você viu? Ele admitiu os ajustes.
+**Heitor** : Marco, você viu? Ele admitiu os ajustes.
 
 **Marco Antônio** : Vi. E vi também que ele tem um argumento: mais de um ano sem a gente corrigir a palavra.
 
-**Helena** : Essa acertou em cheio. A gente devia ter corrigido na mesma semana.
+**Heitor** : Essa acertou em cheio. A gente devia ter corrigido na mesma semana.
 
 **Marco Antônio** : A gente, não. Eu.
 
-**Helena** : Não vamos brigar pelo pronome na fila da coxinha.
+**Heitor** : Não vamos brigar pelo pronome na fila da coxinha.
 
 **Cleusa** : Trem gostoso essa coxinha, mas o café daqui é água de batata. (trem = 것)
 
@@ -174,11 +174,11 @@
 
 **Cleusa** : Era pra ouvir mesmo, meu bem.
 
-**Helena** : E aquela frase da fila da padaria, do envenenador... Será que aconteceu mesmo?
+**Heitor** : E aquela frase da fila da padaria, do envenenador... Será que aconteceu mesmo?
 
 **Marco Antônio** : Acho que aconteceu. Homem não inventa uma humilhação dessas com tanto detalhe.
 
-**Helena** : Isso não muda os laudos, mas é bom a gente não esquecer que é uma pessoa do outro lado.
+**Heitor** : Isso não muda os laudos, mas é bom a gente não esquecer que é uma pessoa do outro lado.
 
 **Balconista** : Senhores da segunda vara, estão chamando lá em cima.
 
@@ -198,7 +198,7 @@
 
 **Juíza** : A defesa tem perguntas?
 
-**Dr. Plínio** : Poucas. A senhora recebeu as perguntas da repórter por escrito?
+**Dr. Plínio** : Poucas. A senhora recebeu as perguntas do repórter por escrito?
 
 **Priscila** : Recebi, por e-mail, numa segunda.
 
@@ -248,7 +248,7 @@
 
 **Dr. Plínio** : Peço desculpas, Excelência.
 
-**Juíza** : A instrução prossegue na próxima quinta, com a informante e a testemunha da defesa. Está encerrada a sessão de hoje.
+**Juíza** : A instrução prossegue na próxima quinta, com o informante e a testemunha da defesa. Está encerrada a sessão de hoje.
 
 **Dr. Plínio** : Obrigado, Excelência.
 
@@ -260,17 +260,17 @@
 
 **Sônia** : O jornal das seis precisa noticiar a audiência. Quem escreve?
 
-**Yago** : Não pode ser a Helena, que ela vai depor. Nem o Marco, que é o homem daquela palavra.
+**Yago** : Não pode ser o Heitor, que ele vai depor. Nem o Marco, que é o homem daquela palavra.
 
 **Regina** : Eu escrevo e o Geraldo revisa. E o texto começa dizendo que a rádio é parte.
 
 **Geraldo** : Sem “o empresário admitiu a fraude”. Ele admitiu ajustes e disse que foi por erro de coleta.
 
-**Helena** : E a versão dele com o mesmo tamanho: os ajustes, a padaria, as reclamações.
+**Heitor** : E a versão dele com o mesmo tamanho: os ajustes, a padaria, as reclamações.
 
 **Yago** : Vocês vão dar munição pro cara no próprio jornal?
 
-**Helena** : A gente vai dar a notícia. Se só valer quando é a nosso favor, ele tem razão no resto.
+**Heitor** : A gente vai dar a notícia. Se só valer quando é a nosso favor, ele tem razão no resto.
 
 **Regina** : Frase de abertura: “A Justiça ouviu hoje o presidente da Hidrovale na ação que ele move contra esta emissora.”
 
@@ -286,39 +286,39 @@
 
 **Bia** : E aí, a Justiça foi feita ou ficou pra semana que vem?
 
-**Helena** : Semana que vem. Hoje só ouviram o dono da empresa e a assessora.
+**Heitor** : Semana que vem. Hoje só ouviram o dono da empresa e a assessora.
 
 **Bia** : Senta. Tem sopa. E aí, ele é o vilão que você imaginava?
 
-**Helena** : É um homem com uma planilha ajustada e uma mágoa de verdade. As duas coisas cabem na mesma pessoa.
+**Heitor** : É um homem com uma planilha ajustada e uma mágoa de verdade. As duas coisas cabem na mesma pessoa.
 
 **Bia** : Que complicado torcer assim.
 
-**Helena** : Por isso jornalista não devia torcer. Difícil é quando o jornalista é a notícia.
+**Heitor** : Por isso jornalista não devia torcer. Difícil é quando o jornalista é a notícia.
 
 **Bia** : E semana que vem é você na cadeira?
 
-**Helena** : Eu e mais uma pessoa. Não posso dizer quem.
+**Heitor** : Eu e mais uma pessoa. Não posso dizer quem.
 
 **Bia** : Já nem pergunto. Só quero saber se você vai dormir.
 
-**Helena** : Vou tentar. Se eu falar “Excelência” dormindo, me acorda.
+**Heitor** : Vou tentar. Se eu falar “Excelência” dormindo, me acorda.
 
 **Bia** : Se você me chamar de “Excelência”, eu vou é gostar.
 
-**Helena** : Então, Excelência, requeiro mais uma concha de sopa.
+**Heitor** : Então, Excelência, requeiro mais uma concha de sopa.
 
 **Bia** : Deferido. Mas a louça é sua, sem recurso.
 
-**Helena** : Com a devida vênia, ontem eu já lavei.
+**Heitor** : Com a devida vênia, ontem eu já lavei.
 
 **Bia** : Junte-se aos autos. Quer dizer, pendura no quadro da geladeira.
 
-**Helena** : Pendurar o quê? Não tem prova nenhuma.
+**Heitor** : Pendurar o quê? Não tem prova nenhuma.
 
-**Bia** : Então, minha filha, quem alega deve provar.
+**Bia** : Então, meu filho, quem alega deve provar.
 
-**Helena** : Ai, não. Até em casa.
+**Heitor** : Ai, não. Até em casa.
 
 ---
 
@@ -349,11 +349,11 @@
 
 **Segurança** : 안녕하십니까. 사진 있는 신분증 부탁합니다. 가방은 벨트에, 휴대폰과 열쇠는 바구니에 넣으세요.
 
-**Helena** : 안녕하세요. 여기 있어요. 벨트도 풀어야 하나요?
+**Heitor** : 안녕하세요. 여기 있어요. 벨트도 풀어야 하나요?
 
 **Segurança** : 소리가 나면요. 어느 법정에 가십니까?
 
-**Helena** : 민사 2부, 두 시요. 참고인으로 왔어요.
+**Heitor** : 민사 2부, 두 시요. 참고인으로 왔어요.
 
 **Segurança** : 3층입니다. 오른쪽 엘리베이터는 점검 중이고, 왼쪽은 한세월 걸려요.
 
@@ -365,11 +365,11 @@
 
 **Segurança** : 믿습니다, 어르신. 그래도 유리는 유리예요. 보관함 번호를 적어 두세요.
 
-**Helena** : 12번이네요. 휴대폰은 갖고 있어도 되나요?
+**Heitor** : 12번이네요. 휴대폰은 갖고 있어도 되나요?
 
 **Segurança** : 무음으로 하면 됩니다. 안에서는 허가 없이 녹음도 촬영도 못 합니다.
 
-**Helena** : 알겠습니다. 감사합니다.
+**Heitor** : 알겠습니다. 감사합니다.
 
 **Cleusa** : 우유잼이 없어지면 내가 소송 건다.
 
@@ -379,7 +379,7 @@
 
 **Dr. Plínio** : 들어가기 전에 말씀드립니다. 판사가 들어오면 일어서고, ‘재판장님(Excelência)’이나 ‘판사님(doutora)’이라고 부르십시오.
 
-**Helena** : 박사 학위가 없어도 ‘doutora(박사님)’예요?
+**Heitor** : 박사 학위가 없어도 ‘doutora(박사님)’예요?
 
 **Dr. Plínio** : 법정의 관례입니다. 지금은 그걸 토론할 때가 아니지요.
 
@@ -387,11 +387,11 @@
 
 **Dr. Plínio** : ‘귀하’, ‘변호사님’. ‘당신’은 절대 안 됩니다. 작은 소리로도, 홧김에도.
 
-**Helena** : 이의를 제기해야 하면요?
+**Heitor** : 이의를 제기해야 하면요?
 
 **Dr. Plínio** : ‘외람되오나’가 정해진 표현입니다. ‘정중하게, 아니라고 말씀드리겠습니다’라는 뜻이지요.
 
-**Helena** : 그 ‘외람되오나’는 변호사님께 맡길게요. 저는 “실례지만 그게 아닙니다”면 충분해요.
+**Heitor** : 그 ‘외람되오나’는 변호사님께 맡길게요. 저는 “실례지만 그게 아닙니다”면 충분해요.
 
 **Dr. Plínio** : 그걸로 아주 충분합니다. 명료함은 결례가 아닙니다.
 
@@ -483,21 +483,21 @@
 
 **Balconista** : 다음 분! 뭐 드려요? 코시냐는 지금 막 나오고, 치즈빵은 마지막 남은 것밖에 없어요.
 
-**Helena** : 치즈빵 하나랑 작은 커피 주세요.
+**Heitor** : 치즈빵 하나랑 작은 커피 주세요.
 
 **Marco Antônio** : 코시냐 두 개랑 음료수요. 신문은 구경만 해도 배가 고파.
 
-**Balconista** : 손님은 18헤알, 아가씨는 8헤알 50센타보요.
+**Balconista** : 손님은 18헤알, 총각은 8헤알 50센타보요.
 
-**Helena** : 선배, 봤어요? 조정했다고 인정했어요.
+**Heitor** : 선배, 봤어요? 조정했다고 인정했어요.
 
 **Marco Antônio** : 봤어. 그 사람한테 논거가 하나 있는 것도 봤지. 1년 넘게 우리가 그 말을 안 고쳤다는 거.
 
-**Helena** : 그건 정곡을 찔렀어요. 그 주에 바로 고쳤어야 했어요.
+**Heitor** : 그건 정곡을 찔렀어요. 그 주에 바로 고쳤어야 했어요.
 
 **Marco Antônio** : 우리가 아니라 내가.
 
-**Helena** : 코시냐 줄에서 대명사 가지고 싸우진 말아요.
+**Heitor** : 코시냐 줄에서 대명사 가지고 싸우진 말아요.
 
 **Cleusa** : 이 코시냐는 참 맛있는데, 커피는 감자 삶은 물이네.
 
@@ -505,11 +505,11 @@
 
 **Cleusa** : 들으라고 한 소리야, 아가씨.
 
-**Helena** : 빵집 줄에서 ‘독 타는 놈’ 소리 들었다는 거요… 정말 있었을까요?
+**Heitor** : 빵집 줄에서 ‘독 타는 놈’ 소리 들었다는 거요… 정말 있었을까요?
 
 **Marco Antônio** : 있었을 것 같아. 그런 수모를 그렇게 생생하게 지어내진 않아.
 
-**Helena** : 그렇다고 검사서가 바뀌진 않지만, 상대편도 사람이라는 걸 잊지 않아야죠.
+**Heitor** : 그렇다고 검사서가 바뀌진 않지만, 상대편도 사람이라는 걸 잊지 않아야죠.
 
 **Balconista** : 민사 2부 손님들, 위에서 부르던데요.
 
@@ -591,17 +591,17 @@
 
 **Sônia** : 여섯 시 뉴스에서 공판 소식을 다뤄야 해. 누가 쓰지?
 
-**Yago** : 엘레나는 진술할 거니까 안 되고, 마르쿠 형은 그 말의 주인공이라 안 되죠.
+**Yago** : 에이토르는 진술할 거니까 안 되고, 마르쿠 형은 그 말의 주인공이라 안 되죠.
 
 **Regina** : 제가 쓰고 제랄두 씨가 검토할 거예요. 첫머리에 방송국이 당사자라고 밝히고요.
 
 **Geraldo** : ‘대표가 조작을 인정했다’는 안 돼. 그 사람은 조정을 인정했고 채취 오류 때문이라고 했어.
 
-**Helena** : 그쪽 입장도 같은 분량으로요. 조정, 빵집, 민원 건까지.
+**Heitor** : 그쪽 입장도 같은 분량으로요. 조정, 빵집, 민원 건까지.
 
 **Yago** : 우리 뉴스에서 그 사람한테 탄약을 대 주는 거예요?
 
-**Helena** : 뉴스를 전하는 거야. 우리한테 유리할 때만 가치가 있다면, 나머지도 그 사람 말이 맞는 게 돼.
+**Heitor** : 뉴스를 전하는 거야. 우리한테 유리할 때만 가치가 있다면, 나머지도 그 사람 말이 맞는 게 돼.
 
 **Regina** : 첫 문장. “법원은 오늘, Hidrovale 대표가 본 방송국을 상대로 낸 소송에서 그의 진술을 들었습니다.”
 
@@ -617,36 +617,36 @@
 
 **Bia** : 그래서, 정의는 구현됐어, 아니면 다음 주로 미뤄졌어?
 
-**Helena** : 다음 주로. 오늘은 회사 대표랑 홍보 담당 얘기만 들었어.
+**Heitor** : 다음 주로. 오늘은 회사 대표랑 홍보 담당 얘기만 들었어.
 
 **Bia** : 앉아. 수프 있어. 그 사람, 네가 상상한 악당이었어?
 
-**Helena** : 손댄 기록표와 진짜 상처를 함께 가진 사람이야. 한 사람 안에 둘 다 들어가더라.
+**Heitor** : 손댄 기록표와 진짜 상처를 함께 가진 사람이야. 한 사람 안에 둘 다 들어가더라.
 
 **Bia** : 그러면 편들기가 복잡하겠다.
 
-**Helena** : 그래서 기자는 편을 들면 안 돼. 어려운 건 기자 자신이 뉴스일 때지.
+**Heitor** : 그래서 기자는 편을 들면 안 돼. 어려운 건 기자 자신이 뉴스일 때지.
 
 **Bia** : 다음 주엔 네가 그 의자에 앉는 거야?
 
-**Helena** : 나랑 또 한 사람. 누군지는 말 못 해.
+**Heitor** : 나랑 또 한 사람. 누군지는 말 못 해.
 
 **Bia** : 이젠 묻지도 않아. 잠은 잘 건지만 알고 싶어.
 
-**Helena** : 노력해 볼게. 내가 자면서 ‘재판장님’ 하면 깨워 줘.
+**Heitor** : 노력해 볼게. 내가 자면서 ‘재판장님’ 하면 깨워 줘.
 
 **Bia** : 네가 나한테 ‘재판장님’ 하면 난 좋아할 건데.
 
-**Helena** : 그럼 재판장님, 수프 한 국자 더 신청합니다.
+**Heitor** : 그럼 재판장님, 수프 한 국자 더 신청합니다.
 
 **Bia** : 받아들입니다. 다만 설거지는 네 몫이고, 항소는 불가.
 
-**Helena** : 외람되오나, 어제도 제가 설거지했습니다.
+**Heitor** : 외람되오나, 어제도 제가 설거지했습니다.
 
 **Bia** : 증거로 첨부하세요. 그러니까 냉장고 게시판에 붙여 둬.
 
-**Helena** : 뭘 붙여? 증거가 하나도 없는데.
+**Heitor** : 뭘 붙여? 증거가 하나도 없는데.
 
 **Bia** : 그럼 얘야, 주장하는 사람이 입증해야지.
 
-**Helena** : 아, 안 돼. 집에서까지.
+**Heitor** : 아, 안 돼. 집에서까지.

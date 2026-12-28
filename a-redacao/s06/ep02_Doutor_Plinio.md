@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 140턴 · 장면 9개 · 핵심 표현 15개 |
 
-> 변호사 플리니우 박사가 소장의 쟁점을 하나씩 풀어 준다. 엘레나는 질문과 요약으로 소송의 구조를 파악하고, 뉴스룸은 방송에서 나온 ‘오염된 물’이라는 표현이 약점임을 확인한다.
+> 변호사 플리니우 박사가 소장의 쟁점을 하나씩 풀어 준다. 에이토르는 질문과 요약으로 소송의 구조를 파악하고, 뉴스룸은 방송에서 나온 ‘오염된 물’이라는 표현이 약점임을 확인한다.
 
 ---
 
@@ -28,7 +28,7 @@
 
 **Regina** : E a nossa prova mostra o quê? Que os laudos publicados não batiam com as planilhas e que, no Alto da Serrinha, a Vigilância mediu um valor acima do limite um dia depois de um laudo normal.
 
-**Helena** : No mesmo ponto: o laudo do dia doze de março marcava zero vírgula nove; a medição do dia treze, seis vírgula quatro. O parâmetro era a turbidez.
+**Heitor** : No mesmo ponto: o laudo do dia doze de março marcava zero vírgula nove; a medição do dia treze, seis vírgula quatro. O parâmetro era a turbidez.
 
 **Dr. Plínio** : Um ponto, duas datas, um parâmetro. Guardem bem esses números, porque são a fronteira do que se pode afirmar.
 
@@ -50,23 +50,23 @@
 
 **Dr. Plínio** : Vamos à peça. O autor alega que a reportagem é falsa, que houve negligência na apuração e que a intenção era prejudicá-lo.
 
-**Helena** : Posso perguntar enquanto o senhor explica, ou prefere que eu guarde tudo pro final?
+**Heitor** : Posso perguntar enquanto o senhor explica, ou prefere que eu guarde tudo pro final?
 
 **Dr. Plínio** : Interrompa. Dúvida guardada azeda.
 
-**Helena** : Então: ele precisa provar que é mentira, ou a gente é que precisa provar que é verdade?
+**Heitor** : Então: ele precisa provar que é mentira, ou a gente é que precisa provar que é verdade?
 
 **Dr. Plínio** : Em tese, quem alega deve provar. Na prática, um veículo que não consegue mostrar de onde tirou o que disse fica em péssima posição.
 
-**Helena** : E a intenção de prejudicar? Como é que alguém prova o que eu tinha na cabeça?
+**Heitor** : E a intenção de prejudicar? Como é que alguém prova o que eu tinha na cabeça?
 
-**Dr. Plínio** : Pelos rastros. Se a senhora ouviu a empresa, esperou a resposta, corrigiu o que estava errado. Isso fala mais alto que qualquer juramento.
+**Dr. Plínio** : Pelos rastros. Se o senhor ouviu a empresa, esperou a resposta, corrigiu o que estava errado. Isso fala mais alto que qualquer juramento.
 
 **Regina** : A gente ouviu. A Priscila Amorim mandou uma nota, e o trecho principal foi lido no ar.
 
 **Dr. Plínio** : Lido por inteiro?
 
-**Helena** : Não. Cortamos o parágrafo sobre os investimentos, porque não respondia à pergunta sobre os laudos.
+**Heitor** : Não. Cortamos o parágrafo sobre os investimentos, porque não respondia à pergunta sobre os laudos.
 
 **Dr. Plínio** : Decisão defensável, desde que possamos mostrar a nota completa e explicar o critério.
 
@@ -74,37 +74,37 @@
 
 **Dr. Plínio** : É o nosso alicerce. Água que a cidade bebe não é assunto privado de ninguém. Mas alicerce não segura parede mal levantada.
 
-**Helena** : E a parede mal levantada seria a palavra “contaminada”.
+**Heitor** : E a parede mal levantada seria a palavra “contaminada”.
 
-**Dr. Plínio** : A senhora disse, não eu. Mas não vou contradizê-la.
+**Dr. Plínio** : O senhor disse, não eu. Mas não vou contradizê-lo.
 
-**Helena** : E as contas pela média, que a gente também noticiou?
+**Heitor** : E as contas pela média, que a gente também noticiou?
 
 **Dr. Plínio** : A petição mal toca nelas. Concentra-se na água, que é onde dói e onde há uma palavra para atacar.
 
 ### 장면 3. 요약해 보기 — 화이트보드 앞
 
-**Geraldo** : Helena, levanta. Explica pro Yago o que o Plínio acabou de dizer. Se ele entender, qualquer um entende.
+**Geraldo** : Heitor, levanta. Explica pro Yago o que o Plínio acabou de dizer. Se ele entender, qualquer um entende.
 
 **Yago** : Ei! Eu tô aqui, viu?
 
-**Helena** : Se eu entendi bem, o Anselmo ataca três coisas: se o que dissemos é verdade, se apuramos direito e se quisemos prejudicar.
+**Heitor** : Se eu entendi bem, o Anselmo ataca três coisas: se o que dissemos é verdade, se apuramos direito e se quisemos prejudicar.
 
 **Yago** : E a gente responde com o quê?
 
-**Helena** : Com os documentos, com o registro da apuração e com a nota da empresa. Certo, doutor?
+**Heitor** : Com os documentos, com o registro da apuração e com a nota da empresa. Certo, doutor?
 
 **Dr. Plínio** : Quase. Acrescente o interesse público. Sem ele, o resto vira briga particular.
 
 **Yago** : E onde a gente pode escorregar?
 
-**Helena** : Numa frase dita no ar que vai além do que os documentos mostram. A gente pode mostrar que o laudo e a medição não contam a mesma história; não pode mostrar água contaminada.
+**Heitor** : Numa frase dita no ar que vai além do que os documentos mostram. A gente pode mostrar que o laudo e a medição não contam a mesma história; não pode mostrar água contaminada.
 
 **Yago** : Peraí, turva não é contaminada?
 
 **Regina** : Não necessariamente. Turbidez alta é um alerta, mas quem afirma contaminação precisa de análise que encontre o agente.
 
-**Helena** : Então, resumindo: temos registro de uma divergência, temos o direito de publicar e temos uma palavra pela qual responder.
+**Heitor** : Então, resumindo: temos registro de uma divergência, temos o direito de publicar e temos uma palavra pela qual responder.
 
 **Dr. Plínio** : Três orações, meu Deus. Eu levo três páginas para dizer o mesmo.
 
@@ -122,7 +122,7 @@
 
 **Regina** : Pra mim o frango, sem pimenta. E um suco de maracujá, que eu preciso ficar calma.
 
-**Helena** : O mesmo, mas com pimenta à parte, por favor.
+**Heitor** : O mesmo, mas com pimenta à parte, por favor.
 
 **Dr. Plínio** : Para mim, o bife. Bem passado, se não for incômodo, e o arroz à parte.
 
@@ -132,21 +132,21 @@
 
 *((O garçom se afasta sem entender a piada.))*
 
-**Helena** : Doutor, posso aproveitar o almoço? Essa audiência, como é que ela começa?
+**Heitor** : Doutor, posso aproveitar o almoço? Essa audiência, como é que ela começa?
 
 **Dr. Plínio** : Em regra, o juiz começa tentando um acordo. Depois se ouvem as partes e as testemunhas, e cada lado sustenta o seu.
 
-**Helena** : E eu entro como testemunha? Mas eu trabalho na rádio.
+**Heitor** : E eu entro como testemunha? Mas eu trabalho na rádio.
 
-**Dr. Plínio** : Bem observado. Provavelmente a juíza vai ouvi-la como informante, justamente pelo seu interesse no resultado. Sua palavra conta, mas é pesada com cautela.
+**Dr. Plínio** : Bem observado. Provavelmente a juíza vai ouvi-lo como informante, justamente pelo seu interesse no resultado. Sua palavra conta, mas é pesada com cautela.
 
 **Regina** : E o sigilo da fonte? Se perguntarem quem nos procurou de dentro da empresa?
 
-**Dr. Plínio** : A Constituição protege o sigilo quando necessário à profissão. A senhora responde que não vai informar, com educação e sem pedir desculpas.
+**Dr. Plínio** : A Constituição protege o sigilo quando necessário à profissão. O senhor responde que não vai informar, com educação e sem pedir desculpas.
 
-**Helena** : Sem pedir desculpas. Essa parte eu preciso treinar.
+**Heitor** : Sem pedir desculpas. Essa parte eu preciso treinar.
 
-**Regina** : Ela pede desculpa até pra cadeira quando esbarra.
+**Regina** : Ele pede desculpa até pra cadeira quando esbarra.
 
 **Garçom** : Aqui está o frango. O bife sai em cinco minutinhos, doutor.
 
@@ -160,7 +160,7 @@
 
 **Benedito** : E se a gente negociar o texto? Uma nota morna, que não diz nem que sim nem que não.
 
-**Helena** : Se eu entendi, você quer encerrar o processo sem afirmar que a reportagem estava errada. Mas o ouvinte vai ler como recuo.
+**Heitor** : Se eu entendi, você quer encerrar o processo sem afirmar que a reportagem estava errada. Mas o ouvinte vai ler como recuo.
 
 **Benedito** : O ouvinte esquece em uma semana. A folha de pagamento eu tenho que assinar todo mês.
 
@@ -174,7 +174,7 @@
 
 **Dr. Plínio** : Em honorários, o de sempre. Em orgulho, um pouco mais.
 
-**Helena** : E quando a gente faria essa correção? Hoje?
+**Heitor** : E quando a gente faria essa correção? Hoje?
 
 **Dr. Plínio** : Eu preferiria propor o texto na audiência. Uma nota solta hoje seria lida pelo outro lado como confissão de tudo.
 
@@ -192,29 +192,29 @@
 
 ### 장면 6. 청취자 창구 — 시우비아의 자리
 
-**Sílvia** : Helena, chegaram dezessete mensagens desde o meio-dia. Metade apoia a rádio, a outra metade quer saber se a água ainda faz mal.
+**Sílvia** : Heitor, chegaram dezessete mensagens desde o meio-dia. Metade apoia a rádio, a outra metade quer saber se a água ainda faz mal.
 
-**Helena** : A segunda pergunta me preocupa mais. O que você está respondendo?
+**Heitor** : A segunda pergunta me preocupa mais. O que você está respondendo?
 
 **Sílvia** : Que a rádio não tem resultado recente que permita afirmar isso e que os exames atuais podem ser pedidos à prefeitura.
 
-**Helena** : Então você já está separando o que foi provado do que ficou parecendo.
+**Heitor** : Então você já está separando o que foi provado do que ficou parecendo.
 
 **Sílvia** : É o meu trabalho. O ouvinte não é juiz, mas também merece saber onde termina a certeza.
 
-**Helena** : Posso incluir uma dessas perguntas no relatório pro doutor Plínio? Sem nome de ninguém.
+**Heitor** : Posso incluir uma dessas perguntas no relatório pro doutor Plínio? Sem nome de ninguém.
 
 **Sílvia** : Pode. Tem uma senhora que disse que comprou galão de água por três meses por causa da chamada.
 
-**Helena** : Três meses... Isso dói mais que o processo.
+**Heitor** : Três meses... Isso dói mais que o processo.
 
 **Sílvia** : Pois leva essa dor pra reunião. Ela ajuda a decidir melhor que o medo da multa.
 
-**Helena** : Você acha que a gente devia responder a essa senhora?
+**Heitor** : Você acha que a gente devia responder a essa senhora?
 
 **Sílvia** : Devia, mas sem prometer o que a Justiça ainda vai decidir. Eu ligo, escuto e anoto. Explicar o processo por telefone não cabe a mim.
 
-**Helena** : E se ela ficar brava?
+**Heitor** : E se ela ficar brava?
 
 **Sílvia** : Deixa ficar. Ouvinte bravo que ainda liga é ouvinte que ainda acredita que a gente escuta.
 
@@ -228,67 +228,67 @@
 
 **Chaveiro** : Pode ir, mas não demora que eu fecho às sete em ponto.
 
-**Helena** : E se a cópia não girar na fechadura? Minha última ficava presa.
+**Heitor** : E se a cópia não girar na fechadura? Minha última ficava presa.
 
 **Chaveiro** : Traz de volta que eu acerto sem cobrar nada. Cópia de cópia é que costuma falhar. Tem a original aí?
 
-**Helena** : Essa é a original. Quer dizer, é a que o seu Arlindo jura que é a original.
+**Heitor** : Essa é a original. Quer dizer, é a que o seu Arlindo jura que é a original.
 
-**Bia** : Você agora confere até a origem da chave, Helena?
+**Bia** : Você agora confere até a origem da chave, Heitor?
 
-**Helena** : Passei o dia ouvindo que cópia precisa bater com o original. Não me provoca.
+**Heitor** : Passei o dia ouvindo que cópia precisa bater com o original. Não me provoca.
 
 **Bia** : E o advogado, é bom?
 
-**Helena** : É ótimo. Fala devagar, pede o bife bem passado e não deixa passar uma vírgula.
+**Heitor** : É ótimo. Fala devagar, pede o bife bem passado e não deixa passar uma vírgula.
 
-**Chaveiro** : Advogado que fala devagar é caro, moça.
+**Chaveiro** : Advogado que fala devagar é caro, moço.
 
-**Helena** : Esse, por sorte, é da rádio. A conta não vem pra mim.
+**Heitor** : Esse, por sorte, é da rádio. A conta não vem pra mim.
 
 ### 장면 8. 선배의 경험 — 복도 끝 창가
 
-**Cleusa** : Senta aqui, menina. Você tá com cara de quem engoliu um código de processo.
+**Cleusa** : Senta aqui, menino. Você tá com cara de quem engoliu um código de processo.
 
-**Helena** : Quase isso. Contestação, informante, sigilo, alegação... Eu anoto tudo e depois não sei o que é o quê.
+**Heitor** : Quase isso. Contestação, informante, sigilo, alegação... Eu anoto tudo e depois não sei o que é o quê.
 
 **Cleusa** : Então pergunta até caber numa frase. Advogado bom gosta; advogado ruim se irrita.
 
-**Helena** : A senhora já teve que depor?
+**Heitor** : A senhora já teve que depor?
 
 **Cleusa** : Três vezes, uai. Na primeira eu falei quarenta minutos e o advogado da outra parte agradeceu. (uai = 그럼)
 
-**Helena** : Agradeceu por quê?
+**Heitor** : Agradeceu por quê?
 
 **Cleusa** : Porque no minuto trinta eu dei a ele tudo que ele não tinha. Ninguém tinha perguntado.
 
-**Helena** : Então a regra é falar pouco?
+**Heitor** : Então a regra é falar pouco?
 
 **Cleusa** : A regra é responder o que perguntaram. Se perguntarem as horas, não me venha explicar o relógio.
 
-**Helena** : E quando a pergunta vem torta? Tipo: “a senhora sempre quis atacar a empresa, não é?”
+**Heitor** : E quando a pergunta vem torta? Tipo: “o senhor sempre quis atacar a empresa, não é?”
 
 **Cleusa** : Aí você pede pra repetir, respira e desfaz o nó. “Não, senhor. Quis saber se os laudos batiam.”
 
-**Helena** : Curto, sem raiva e sem “de jeito nenhum”.
+**Heitor** : Curto, sem raiva e sem “de jeito nenhum”.
 
 **Cleusa** : Isso. E se não souber, diz que não sabe. Essa frase nunca levou ninguém pra cadeia.
 
-**Helena** : Posso gravar isso e ouvir no metrô?
+**Heitor** : Posso gravar isso e ouvir no metrô?
 
 **Cleusa** : Grava nada, sô. Aprende de ouvido, que é assim que se aprende rádio. (sô = 얘)
 
-**Helena** : Então repete a parte do relógio. Devagar.
+**Heitor** : Então repete a parte do relógio. Devagar.
 
 ### 장면 9. 저녁 회의 — 편집장실
 
-**Marco Antônio** : Geraldo, pensei o dia todo. Aquela palavra saiu da minha boca. Não estava no roteiro da Helena.
+**Marco Antônio** : Geraldo, pensei o dia todo. Aquela palavra saiu da minha boca. Não estava no roteiro do Heitor.
 
-**Helena** : Não estava, mas eu ouvi ao vivo e não te avisei no intervalo. Isso também conta.
+**Heitor** : Não estava, mas eu ouvi ao vivo e não te avisei no intervalo. Isso também conta.
 
 **Marco Antônio** : Não precisa dividir a conta comigo.
 
-**Helena** : Não é gentileza. É o que aconteceu.
+**Heitor** : Não é gentileza. É o que aconteceu.
 
 **Geraldo** : Guardem os dois essa franqueza pra audiência, sem enfeite. Juiz fareja discurso ensaiado.
 
@@ -308,13 +308,13 @@
 
 **Sônia** : Pronto, voltou ao normal. Podemos ir embora.
 
-**Helena** : Eu pego os arquivos. Se eu entendi a ordem: primeiro o material, depois o quadro, depois a petição de defesa.
+**Heitor** : Eu pego os arquivos. Se eu entendi a ordem: primeiro o material, depois o quadro, depois a petição de defesa.
 
 **Geraldo** : Entendeu. Agora vai pra casa e testa a chave nova antes que o chaveiro feche.
 
-**Helena** : Como é que você sabe da chave?
+**Heitor** : Como é que você sabe da chave?
 
-**Geraldo** : Você deixou o recibo em cima da minha mesa. Jornalista atenta, hein?
+**Geraldo** : Você deixou o recibo em cima da minha mesa. Jornalista atento, hein?
 
 ---
 
@@ -356,7 +356,7 @@
 
 **Regina** : 그럼 우리 증거가 보여 주는 건 뭐죠? 공개된 검사서가 작업 기록지와 맞지 않았고, 아우투 다 세히냐에서는 정상이라는 검사서가 나온 하루 뒤에 보건 감시국이 기준 초과 수치를 쟀다는 거예요.
 
-**Helena** : 같은 지점에서요. 3월 12일 검사서는 0.9였고, 13일 측정치는 6.4였어요. 항목은 탁도고요.
+**Heitor** : 같은 지점에서요. 3월 12일 검사서는 0.9였고, 13일 측정치는 6.4였어요. 항목은 탁도고요.
 
 **Dr. Plínio** : 한 지점, 두 날짜, 한 가지 항목. 이 숫자를 잘 기억해 두십시오. 주장할 수 있는 범위의 경계선입니다.
 
@@ -378,15 +378,15 @@
 
 **Dr. Plínio** : 소장을 봅시다. 원고는 보도가 허위이고, 확인 과정에 태만이 있었으며, 자신에게 해를 끼칠 의도였다고 주장합니다.
 
-**Helena** : 설명하시는 중간에 여쭤봐도 될까요, 아니면 끝까지 모아 둘까요?
+**Heitor** : 설명하시는 중간에 여쭤봐도 될까요, 아니면 끝까지 모아 둘까요?
 
 **Dr. Plínio** : 끊고 물으십시오. 묵혀 둔 의문은 쉬어 버립니다.
 
-**Helena** : 그럼요, 거짓이라는 걸 그쪽이 입증해야 하나요, 아니면 사실이라는 걸 우리가 입증해야 하나요?
+**Heitor** : 그럼요, 거짓이라는 걸 그쪽이 입증해야 하나요, 아니면 사실이라는 걸 우리가 입증해야 하나요?
 
 **Dr. Plínio** : 원칙적으로는 주장하는 쪽이 입증해야 합니다. 현실에서는, 자기 말의 출처를 보여 주지 못하는 언론사는 아주 불리해지지요.
 
-**Helena** : 해를 끼칠 의도라는 건요? 제 머릿속을 누가 어떻게 증명해요?
+**Heitor** : 해를 끼칠 의도라는 건요? 제 머릿속을 누가 어떻게 증명해요?
 
 **Dr. Plínio** : 흔적으로 합니다. 회사 말을 들었는지, 답변을 기다렸는지, 틀린 것을 바로잡았는지. 그것이 어떤 맹세보다 크게 말합니다.
 
@@ -394,7 +394,7 @@
 
 **Dr. Plínio** : 전문을 읽었습니까?
 
-**Helena** : 아니요. 투자에 관한 단락은 검사 결과 질문에 대한 답이 아니어서 잘라 냈어요.
+**Heitor** : 아니요. 투자에 관한 단락은 검사 결과 질문에 대한 답이 아니어서 잘라 냈어요.
 
 **Dr. Plínio** : 방어 가능한 결정입니다. 입장문 전문을 제시하고 편집 기준을 설명할 수 있다면 말이지요.
 
@@ -402,37 +402,37 @@
 
 **Dr. Plínio** : 그게 우리의 기초일세. 도시가 마시는 물은 누구의 사적인 일이 아니니까. 하지만 기초가 잘못 쌓은 벽까지 받쳐 주지는 않네.
 
-**Helena** : 잘못 쌓은 벽이 ‘오염된’이라는 말이겠네요.
+**Heitor** : 잘못 쌓은 벽이 ‘오염된’이라는 말이겠네요.
 
-**Dr. Plínio** : 제가 아니라 엘레나 씨가 말한 겁니다. 다만 반박하지는 않겠습니다.
+**Dr. Plínio** : 제가 아니라 에이토르 씨가 말한 겁니다. 다만 반박하지는 않겠습니다.
 
-**Helena** : 저희가 같이 보도한 평균치 요금 고지서 건은요?
+**Heitor** : 저희가 같이 보도한 평균치 요금 고지서 건은요?
 
 **Dr. Plínio** : 소장은 거의 건드리지 않습니다. 물에 집중하지요. 그쪽이 아프고, 공격할 단어가 있으니까요.
 
 ### 장면 3. 요약해 보기 — 화이트보드 앞
 
-**Geraldo** : 엘레나, 일어나. 플리니우가 방금 한 말을 야구한테 설명해 봐. 야구가 알아들으면 누구든 알아듣겠지.
+**Geraldo** : 에이토르, 일어나. 플리니우가 방금 한 말을 야구한테 설명해 봐. 야구가 알아들으면 누구든 알아듣겠지.
 
 **Yago** : 저기요! 저 여기 있거든요?
 
-**Helena** : 제가 제대로 이해했다면, 안셀무는 세 가지를 공격해요. 우리가 한 말이 사실인지, 제대로 확인했는지, 해를 끼치려 했는지요.
+**Heitor** : 제가 제대로 이해했다면, 안셀무는 세 가지를 공격해요. 우리가 한 말이 사실인지, 제대로 확인했는지, 해를 끼치려 했는지요.
 
 **Yago** : 그럼 우리는 뭘로 대답해?
 
-**Helena** : 자료하고, 취재 기록하고, 회사 입장문으로요. 맞나요, 변호사님?
+**Heitor** : 자료하고, 취재 기록하고, 회사 입장문으로요. 맞나요, 변호사님?
 
 **Dr. Plínio** : 거의 맞습니다. 공익성을 덧붙이세요. 그게 빠지면 나머지는 사적인 다툼이 됩니다.
 
 **Yago** : 그럼 우리가 삐끗할 수 있는 데는 어디야?
 
-**Helena** : 방송에서 나간, 자료가 보여 주는 것보다 더 나아간 한 문장이야. 검사서와 측정치가 서로 다른 말을 한다는 건 보여 줄 수 있어도 물이 오염됐다는 건 못 해.
+**Heitor** : 방송에서 나간, 자료가 보여 주는 것보다 더 나아간 한 문장이야. 검사서와 측정치가 서로 다른 말을 한다는 건 보여 줄 수 있어도 물이 오염됐다는 건 못 해.
 
 **Yago** : 잠깐, 뿌연 거랑 오염된 거는 다른 거야?
 
 **Regina** : 꼭 같은 건 아니에요. 탁도가 높은 건 경고 신호지만, 오염을 단정하려면 오염원을 찾아낸 분석이 있어야 해요.
 
-**Helena** : 그럼 요약하면, 수치 불일치의 기록이 있고, 보도할 권리가 있고, 해명해야 할 단어가 하나 있다는 거네요.
+**Heitor** : 그럼 요약하면, 수치 불일치의 기록이 있고, 보도할 권리가 있고, 해명해야 할 단어가 하나 있다는 거네요.
 
 **Dr. Plínio** : 세 마디라니, 세상에. 저는 같은 말을 하는 데 세 쪽이 걸리는데요.
 
@@ -450,7 +450,7 @@
 
 **Regina** : 전 닭 요리요, 고추는 빼고요. 그리고 패션프루트 주스요. 좀 진정해야 해서요.
 
-**Helena** : 같은 걸로요. 고추는 따로 주세요.
+**Heitor** : 같은 걸로요. 고추는 따로 주세요.
 
 **Dr. Plínio** : 저는 스테이크로 하겠습니다. 번거롭지 않다면 바싹 구워 주시고, 밥은 따로 부탁합니다.
 
@@ -460,19 +460,19 @@
 
 *((종업원은 농담을 못 알아듣고 물러간다.))*
 
-**Helena** : 변호사님, 점심 시간 좀 빌려도 될까요? 그 공판은 어떻게 시작해요?
+**Heitor** : 변호사님, 점심 시간 좀 빌려도 될까요? 그 공판은 어떻게 시작해요?
 
 **Dr. Plínio** : 보통은 판사가 먼저 합의를 시도합니다. 그다음에 당사자와 증인을 듣고, 양측이 각자 주장을 폅니다.
 
-**Helena** : 저는 증인으로 들어가요? 그런데 저는 라디오 직원이잖아요.
+**Heitor** : 저는 증인으로 들어가요? 그런데 저는 라디오 직원이잖아요.
 
-**Dr. Plínio** : 잘 짚었습니다. 결과에 이해관계가 있으니 판사는 아마 당신을 참고인으로 들을 겁니다. 엘레나 씨의 말은 반영되지만 신중하게 저울질되지요.
+**Dr. Plínio** : 잘 짚었습니다. 결과에 이해관계가 있으니 판사는 아마 당신을 참고인으로 들을 겁니다. 에이토르 씨의 말은 반영되지만 신중하게 저울질되지요.
 
 **Regina** : 취재원 보호는요? 회사 내부에서 누가 우리를 찾아왔느냐고 물으면요?
 
 **Dr. Plínio** : 직업상 필요한 경우 취재원 비밀은 헌법이 보호합니다. 정중하게, 사과하지 말고, 밝히지 않겠다고 답하면 됩니다.
 
-**Helena** : 사과하지 말고요. 그 부분은 연습이 필요해요.
+**Heitor** : 사과하지 말고요. 그 부분은 연습이 필요해요.
 
 **Regina** : 얘는 의자에 부딪혀도 의자한테 사과해요.
 
@@ -488,7 +488,7 @@
 
 **Benedito** : 문구를 협상하면? 맞다고도 아니라고도 안 하는 미지근한 입장문으로.
 
-**Helena** : 제 이해가 맞다면, 보도가 틀렸다고는 하지 않고 소송을 끝내고 싶으신 거죠. 그런데 청취자는 물러선 걸로 읽을 거예요.
+**Heitor** : 제 이해가 맞다면, 보도가 틀렸다고는 하지 않고 소송을 끝내고 싶으신 거죠. 그런데 청취자는 물러선 걸로 읽을 거예요.
 
 **Benedito** : 청취자는 일주일이면 잊어. 급여 명세서는 내가 매달 결재해야 하고.
 
@@ -502,7 +502,7 @@
 
 **Dr. Plínio** : 수임료는 평소대로입니다. 자존심 값은 조금 더 들고요.
 
-**Helena** : 그럼 정정은 언제 하나요? 오늘요?
+**Heitor** : 그럼 정정은 언제 하나요? 오늘요?
 
 **Dr. Plínio** : 저는 공판에서 문구를 제안하고 싶습니다. 오늘 불쑥 입장문을 내면 상대는 전부를 자백한 것으로 읽을 겁니다.
 
@@ -520,29 +520,29 @@
 
 ### 장면 6. 청취자 창구 — 시우비아의 자리
 
-**Sílvia** : 엘레나, 점심 이후로 메시지가 열일곱 개 왔어. 반은 라디오를 응원하고, 나머지 반은 물이 아직도 해로운지 묻고 있어.
+**Sílvia** : 에이토르, 점심 이후로 메시지가 열일곱 개 왔어. 반은 라디오를 응원하고, 나머지 반은 물이 아직도 해로운지 묻고 있어.
 
-**Helena** : 두 번째 질문이 더 걱정돼요. 뭐라고 답하고 계세요?
+**Heitor** : 두 번째 질문이 더 걱정돼요. 뭐라고 답하고 계세요?
 
 **Sílvia** : 라디오에는 그렇게 단정할 만한 최근 결과가 없고, 현재 검사 결과는 시청에 요청할 수 있다고 해.
 
-**Helena** : 벌써 입증된 것과 그렇게 비친 것을 나누고 계시네요.
+**Heitor** : 벌써 입증된 것과 그렇게 비친 것을 나누고 계시네요.
 
 **Sílvia** : 그게 내 일이야. 청취자는 판사가 아니지만, 확실한 게 어디까지인지는 알 자격이 있어.
 
-**Helena** : 그 질문 중 하나를 플리니우 변호사님께 드릴 보고에 넣어도 될까요? 이름은 빼고요.
+**Heitor** : 그 질문 중 하나를 플리니우 변호사님께 드릴 보고에 넣어도 될까요? 이름은 빼고요.
 
 **Sílvia** : 그래. 예고 멘트를 듣고 석 달 동안 생수통을 사다 마셨다는 아주머니가 계셔.
 
-**Helena** : 석 달이라니… 소송보다 그게 더 아프네요.
+**Heitor** : 석 달이라니… 소송보다 그게 더 아프네요.
 
 **Sílvia** : 그럼 그 아픔을 회의에 가져가. 벌금 걱정보다 결정에 도움이 될 거야.
 
-**Helena** : 그 아주머니께 답을 드려야 할까요?
+**Heitor** : 그 아주머니께 답을 드려야 할까요?
 
 **Sílvia** : 드려야지. 다만 법원이 아직 결정할 일을 약속하면 안 돼. 전화해서 듣고 적을게. 전화로 소송을 설명하는 건 내 몫이 아니야.
 
-**Helena** : 화를 내시면요?
+**Heitor** : 화를 내시면요?
 
 **Sílvia** : 그러게 두지. 화를 내면서도 전화하는 청취자는 우리가 들어 준다고 아직 믿는 사람이야.
 
@@ -556,67 +556,67 @@
 
 **Chaveiro** : 다녀와요. 근데 7시 정각에 문 닫으니까 늦지 말고.
 
-**Helena** : 복사한 게 자물쇠에서 안 돌아가면요? 지난번 건 자꾸 걸렸어요.
+**Heitor** : 복사한 게 자물쇠에서 안 돌아가면요? 지난번 건 자꾸 걸렸어요.
 
 **Chaveiro** : 다시 가져오면 공짜로 맞춰 드려요. 복사본을 또 복사하면 보통 말썽이에요. 원본 있어요?
 
-**Helena** : 이게 원본이에요. 그러니까, 아를린두 아저씨가 원본이라고 맹세한 거요.
+**Heitor** : 이게 원본이에요. 그러니까, 아를린두 아저씨가 원본이라고 맹세한 거요.
 
-**Bia** : 엘레나, 이제 열쇠 출처까지 확인해?
+**Bia** : 에이토르, 이제 열쇠 출처까지 확인해?
 
-**Helena** : 온종일 사본은 원본과 일치해야 한다는 소리를 들었어. 건드리지 마.
+**Heitor** : 온종일 사본은 원본과 일치해야 한다는 소리를 들었어. 건드리지 마.
 
 **Bia** : 변호사는 잘해?
 
-**Helena** : 아주 잘해. 말은 느리고, 스테이크는 바싹 구워 달라고 하고, 쉼표 하나도 그냥 안 넘어가.
+**Heitor** : 아주 잘해. 말은 느리고, 스테이크는 바싹 구워 달라고 하고, 쉼표 하나도 그냥 안 넘어가.
 
-**Chaveiro** : 말 느린 변호사는 비싸요, 아가씨.
+**Chaveiro** : 말 느린 변호사는 비싸요, 총각.
 
-**Helena** : 다행히 방송국 변호사예요. 청구서가 저한테 오진 않아요.
+**Heitor** : 다행히 방송국 변호사예요. 청구서가 저한테 오진 않아요.
 
 ### 장면 8. 선배의 경험 — 복도 끝 창가
 
 **Cleusa** : 여기 좀 앉아 봐. 꼭 소송법 책을 통째로 삼킨 얼굴이네.
 
-**Helena** : 비슷해요. 답변서, 참고인, 취재원 비밀, 주장… 다 받아 적고 나면 뭐가 뭔지 모르겠어요.
+**Heitor** : 비슷해요. 답변서, 참고인, 취재원 비밀, 주장… 다 받아 적고 나면 뭐가 뭔지 모르겠어요.
 
 **Cleusa** : 그럼 한 문장에 담길 때까지 물어. 좋은 변호사는 좋아하고, 나쁜 변호사는 짜증 내.
 
-**Helena** : 선배님도 진술해 보셨어요?
+**Heitor** : 선배님도 진술해 보셨어요?
 
 **Cleusa** : 세 번이나 했지, 그럼. 처음엔 40분을 떠들었더니 상대편 변호사가 고맙다고 하더라.
 
-**Helena** : 왜 고맙대요?
+**Heitor** : 왜 고맙대요?
 
 **Cleusa** : 30분쯤에 그쪽이 갖고 있지 않던 걸 전부 내줬거든. 아무도 안 물어봤는데.
 
-**Helena** : 그럼 말을 적게 하는 게 원칙이에요?
+**Heitor** : 그럼 말을 적게 하는 게 원칙이에요?
 
 **Cleusa** : 원칙은 물은 것에만 답하는 거야. 몇 시냐고 물으면 시계 원리를 설명하지 마.
 
-**Helena** : 질문이 삐딱하게 오면요? 예를 들어 “당신은 처음부터 회사를 공격하고 싶었죠?”처럼요.
+**Heitor** : 질문이 삐딱하게 오면요? 예를 들어 “당신은 처음부터 회사를 공격하고 싶었죠?”처럼요.
 
 **Cleusa** : 그러면 다시 말해 달라고 하고, 숨 쉬고, 매듭을 풀어. “아닙니다. 검사서가 일치하는지 알고 싶었습니다.”
 
-**Helena** : 짧게, 화내지 말고, “절대 아니거든요” 같은 말 없이요.
+**Heitor** : 짧게, 화내지 말고, “절대 아니거든요” 같은 말 없이요.
 
 **Cleusa** : 그렇지. 모르면 모른다고 해. 그 말 했다고 감옥 간 사람은 없어.
 
-**Helena** : 이거 녹음해서 지하철에서 들어도 돼요?
+**Heitor** : 이거 녹음해서 지하철에서 들어도 돼요?
 
 **Cleusa** : 녹음은 무슨, 얘. 귀로 익혀. 라디오는 그렇게 배우는 거야.
 
-**Helena** : 그럼 시계 얘기 다시 해 주세요. 천천히요.
+**Heitor** : 그럼 시계 얘기 다시 해 주세요. 천천히요.
 
 ### 장면 9. 저녁 회의 — 편집장실
 
-**Marco Antônio** : 제랄두, 온종일 생각했어. 그 말은 내 입에서 나왔어. 엘레나의 원고에는 없었어.
+**Marco Antônio** : 제랄두, 온종일 생각했어. 그 말은 내 입에서 나왔어. 에이토르의 원고에는 없었어.
 
-**Helena** : 없었죠. 하지만 저는 생방송으로 듣고도 쉬는 시간에 말씀드리지 않았어요. 그것도 책임이에요.
+**Heitor** : 없었죠. 하지만 저는 생방송으로 듣고도 쉬는 시간에 말씀드리지 않았어요. 그것도 책임이에요.
 
 **Marco Antônio** : 나눠 지지 않아도 돼.
 
-**Helena** : 배려해서 하는 말이 아니에요. 실제로 그랬으니까요.
+**Heitor** : 배려해서 하는 말이 아니에요. 실제로 그랬으니까요.
 
 **Geraldo** : 둘 다 그 솔직함을 꾸미지 말고 법정까지 가져가. 판사는 외운 말을 냄새로 알아.
 
@@ -636,10 +636,10 @@
 
 **Sônia** : 됐다, 정상으로 돌아왔네. 퇴근해도 되겠어.
 
-**Helena** : 자료는 제가 챙길게요. 순서가 맞다면, 먼저 원자료, 그다음 표, 그다음 답변서죠.
+**Heitor** : 자료는 제가 챙길게요. 순서가 맞다면, 먼저 원자료, 그다음 표, 그다음 답변서죠.
 
 **Geraldo** : 맞아. 이제 집에 가서 열쇠 가게 문 닫기 전에 새 열쇠부터 시험해 봐.
 
-**Helena** : 열쇠는 어떻게 아세요?
+**Heitor** : 열쇠는 어떻게 아세요?
 
 **Geraldo** : 영수증을 내 책상에 두고 갔잖아. 참 꼼꼼한 기자야.

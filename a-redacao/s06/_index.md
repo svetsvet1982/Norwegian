@@ -67,7 +67,7 @@
 | está na sua mão | B2 | [한계] 네 손에 달려 있다 | 4 |
 | está por combinar | C1 | [미정] 아직 정해야 한다 | 12 |
 | está previsto | C1 | [제도] 예정되어 있다 | 9 |
-| estou aliviada | B2 | [감정] 안도했어요 | 10 |
+| estou aliviado | B2 | [감정] 안도했어요 | 10 |
 | se eu entendi bem | B2 | [이해 확인] 제가 제대로 이해했다면 | 2 |
 | extraoficialmente | C1 | [발언 조건] 비공식으로 | 12 |
 | **F** | | | |
@@ -165,7 +165,7 @@
 | resumindo | B2 | [요약] 요약하면 | 2 |
 | rodeio | C1 | [말하기] 빙빙 돌려 말하기 | 3 |
 | **S** | | | |
-| saiu inteira | B2 | [관용] 무사히 빠져나오다 | 7 |
+| saiu inteiro | B2 | [관용] 무사히 빠져나오다 | 7 |
 | segundo os registros | C1 | [출처] 기록에 따르면 | 11 |
 | seja qual for | C1 | [양보] 무엇이든 간에 | 12 |
 | sem cobrar nada | B1 | [서비스] 돈을 안 받고 | 2 |

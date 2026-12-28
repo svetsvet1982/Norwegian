@@ -49,10 +49,10 @@
 | de três maneiras | B1 | [준비] 세 가지 방식으로 | 5 |
 | de um jeito mais simples | B1 | [재질문] 더 간단하게 | 5 |
 | debaixo d'água | B1 | [재난] 물에 잠긴 | 7 |
-| Deixa a moça falar | B1 | [끼어들기 방어] 말하게 두세요 | 2 |
 | deixa a volta em aberto | B2 | [교통] 돌아오는 시간은 미정으로 | 3 |
-| deixa a voz da menina em paz | B2 | [가족] 가만 내버려 둬 | 12 |
+| deixa a voz do menino em paz | B2 | [가족] 가만 내버려 둬 | 12 |
 | Deixa eu ver | A2 | [확인] 어디 좀 볼게요 | 1 |
+| Deixa o moço falar | B1 | [끼어들기 방어] 말하게 두세요 | 2 |
 | deu o que falar | B2 | [반응] 화제가 되다 | 8 |
 | Deus me livre | B1 | [거절] 절대 싫어, 큰일 날 소리 | 3 |
 | um dia útil | B1 | [은행] 영업일 하루 | 9 |
@@ -75,7 +75,7 @@
 | entra em vigor | B2 | [법·협정] 발효되다 | 10 |
 | entre aspas | B2 | [인용] 따옴표를 붙여 | 10 |
 | O erro foi meu | B1 | [사과] 제 실수입니다 | 8 |
-| Está contratada | B1 | [채용] 채용이에요 | 12 |
+| Está contratado | B1 | [채용] 채용이에요 | 12 |
 | está em análise | B2 | [행정] 검토 중이다 | 9 |
 | está quase | A2 | [격려] 거의 다 됐어 | 7 |
 | Estamos confirmando | B1 | [불확실성] 확인 중입니다 | 7 |
@@ -131,7 +131,7 @@
 | neste momento, eu não sei | B1 | [불확실성] 지금은 저도 모릅니다 | 7 |
 | nosso tempo acabou | A2 | [진행] 시간이 다 됐습니다 | 9 |
 | **O** | | | |
-| obrigada pela coragem | B1 | [방송] 용기 내 주셔서 감사합니다 | 9 |
+| obrigado pela coragem | B1 | [방송] 용기 내 주셔서 감사합니다 | 9 |
 | **P** | | | |
 | paga em dia | B1 | [계약] 제때 내다 | 2 |
 | para você ver | B2 | [권유] 어디 한번 해 봐 | 5 |
@@ -171,7 +171,7 @@
 | **S** | | | |
 | sai mais em conta | B1 | [가격] 더 싸게 먹히다 | 6 |
 | Segundo o diretor | B1 | [출처] 책임자에 따르면 | 6 |
-| Seja bem-vinda | A2 | [환영] 환영해요 | 1 |
+| Seja bem-vindo | A2 | [환영] 환영해요 | 1 |
 | O senhor tem razão | B1 | [인정] 말씀이 맞습니다 | 2 |
 | a senhora está em segurança | B1 | [안전] 안전하신가요 | 7 |
 | Senhora está no céu | B2 | [호칭] 존칭 안 써도 돼(관용적 농담) | 1 |
@@ -189,6 +189,6 @@
 | Vamos separar | B1 | [정리] 나눠 봅시다 | 11 |
 | vira do avesso | B2 | [날씨] 뒤집어지다 | 7 |
 | Você se saiu bem | B1 | [칭찬] 잘 해냈어요 | 2 |
-| Você veio sozinha | A2 | [만남] 혼자 왔어요? | 4 |
+| Você veio sozinho | A2 | [만남] 혼자 왔어요? | 4 |
 | **Z** | | | |
 | zum-zum-zum | B2 | [소문] 웅성거림, 뜬소문 | 1 |

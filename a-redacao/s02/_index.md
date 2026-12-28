@@ -113,7 +113,7 @@
 | No seu lugar, eu também perguntaria | B1 | [공감] 저라도 물었을 거예요 | 1 |
 | no seu ritmo | B1 | [배려] 편한 속도로 | 1 |
 | **O** | | | |
-| Obrigada por dizer | B1 | [반응] 말해 줘서 고마워 | 3 |
+| Obrigado por dizer | B1 | [반응] 말해 줘서 고마워 | 3 |
 | O orçamento fica em | B1 | [견적] 견적은 ~입니다 | 6 |
 | Ou a gente vai | B2 | [선택] 가든지 아니면 | 10 |
 | **P** | | | |
@@ -135,7 +135,7 @@
 | Posso juntar os dois lados? | B2 | [중재] 양쪽을 합쳐 봐도 될까요? | 10 |
 | Posso ler o termo antes de assinar? | B2 | [조서] 서명 전에 읽어도 될까요? | 7 |
 | Posso repetir para ter certeza? | B2 | [확인] 확실히 하려고 다시 말해도 될까요? | 8 |
-| Posso ser direta? | B1 | [솔직] 직설적으로 말해도 될까요? | 6 |
+| Posso ser direto? | B1 | [솔직] 직설적으로 말해도 될까요? | 6 |
 | Precisa de jejum? | B1 | [병원] 금식해야 하나요? | 3 |
 | prefere não se manifestar | B2 | [방송] 입장을 밝히지 않기로 하다 | 3 |
 | Prefiro fazer a pergunta direito | B2 | [신중] 제대로 묻고 싶어요 | 9 |
@@ -199,4 +199,4 @@
 | venho, por meio desta | C1 | [공문] 본 서면을 통해 ~합니다 | 11 |
 | Você ia dizer que | B2 | [이어 묻기] ~라고 하려던 거였죠 | 8 |
 | você tem um minutinho? | A2 | [말 걸기] 잠깐 시간 있어요? | 1 |
-| Vou ser franca | B2 | [솔직함] 솔직히 말할게요 | 1 |
+| Vou ser franco | B2 | [솔직함] 솔직히 말할게요 | 1 |
