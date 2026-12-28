@@ -48,9 +48,9 @@
 
 ### 장면 2. 구두 수선점 — 다음 날 아침
 
-**Sapateiro** : Bom dia. Que foi que aconteceu com esse salto?
+**Sapateiro** : Bom dia. Que foi que aconteceu com o salto desse sapato social?
 
-**Heitor** : Prendi numa grade saindo do fórum. Dá pra arrumar até a uma?
+**Heitor** : Enganchou numa grade na saída do fórum e quase arrancou. Dá pra arrumar até a uma?
 
 **Sapateiro** : A uma? Depende. Colar é rápido, mas cola sozinha não aguenta. O certo é pregar e colar.
 
@@ -373,9 +373,9 @@
 
 ### 장면 2. 구두 수선점 — 다음 날 아침
 
-**Sapateiro** : 안녕하세요. 이 굽은 어쩌다 이랬어요?
+**Sapateiro** : 안녕하세요. 이 구두 뒷굽은 어쩌다 이랬어요?
 
-**Heitor** : 법원에서 나오다가 배수구 격자에 걸렸어요. 한 시까지 될까요?
+**Heitor** : 법원에서 나오다가 배수구 격자에 걸려서 거의 떨어져 나갔어요. 한 시까지 될까요?
 
 **Sapateiro** : 한 시요? 봐야죠. 붙이는 건 금방인데, 접착제만으로는 못 버텨요. 제대로 하려면 못 박고 붙여야 해요.
 

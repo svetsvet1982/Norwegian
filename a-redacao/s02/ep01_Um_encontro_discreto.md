@@ -20,7 +20,7 @@
 
 **Geraldo** : Da mesma pessoa que escreveu na noite da matéria da maternidade?
 
-**Heitor** : Acho que sim. Ela diz que trabalha na Hidrovale e que quer conversar pessoalmente.
+**Heitor** : Acho que sim. A pessoa diz que trabalha na Hidrovale e que quer conversar pessoalmente.
 
 **Geraldo** : "Diz que trabalha". Por enquanto é só isso que a gente sabe.
 

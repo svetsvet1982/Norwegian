@@ -264,9 +264,9 @@
 
 **Heitor** : Acrescenta: "por escrito e com prazo".
 
-**Bia** : Pode deixar. E hoje você dorme no meu quarto, tem colchão.
+**Bia** : Pode deixar. E hoje, se quiser, eu fico na sala até você pegar no sono.
 
-**Heitor** : Aceito. Só não ronca.
+**Heitor** : Aceito. Só não ronca no sofá.
 
 **Bia** : Isso eu não posso prometer.
 
@@ -580,9 +580,9 @@
 
 **Heitor** : 덧붙여. "서면으로, 기한을 정해서."
 
-**Bia** : 맡겨 둬. 그리고 오늘은 내 방에서 자, 매트리스 있어.
+**Bia** : 맡겨 둬. 그리고 오늘은 원하면 네가 잠들 때까지 거실에 있어 줄게.
 
-**Heitor** : 그럴게. 코만 골지 마.
+**Heitor** : 그럴게. 소파에서 코만 골지 마.
 
 **Bia** : 그건 약속 못 해.
 

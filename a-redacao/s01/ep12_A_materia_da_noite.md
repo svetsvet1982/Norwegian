@@ -262,7 +262,7 @@
 
 **Heitor** : Pai! Você ouviu mesmo?
 
-**Seu Jorge** : Ouvi. Você falou devagar, sem gaguejar. Só achei a voz meio fina.
+**Seu Jorge** : Ouvi. Você falou devagar, sem gaguejar. Só achei a voz meio tremida.
 
 **Heitor** : É o nervoso.
 
@@ -591,7 +591,7 @@
 
 **Heitor** : 아빠! 정말 들었어?
 
-**Seu Jorge** : 들었지. 천천히, 더듬지 않고 말하더라. 목소리가 좀 가늘긴 했지만.
+**Seu Jorge** : 들었지. 천천히, 더듬지 않고 말하더라. 목소리가 좀 떨리긴 했지만.
 
 **Heitor** : 긴장해서 그래.
 

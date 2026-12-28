@@ -26,7 +26,7 @@
 
 **Regina** : Terceira: como chegou até nós?
 
-**Heitor** : Pela nossa fonte, em envelope fechado, direto da mão dela para a minha.
+**Heitor** : Pela nossa fonte, em envelope fechado, entregue direto na minha mão.
 
 **Regina** : E a quarta, a que ninguém gosta de fazer: o que faria este documento estar errado?
 
