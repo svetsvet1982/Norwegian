@@ -228,7 +228,7 @@
 
 **Regina** : Registra o horário e deixa o doutor Plínio pedir o que for legal pedir.
 
-**Yago** : Vocês são tão corretas que dá agonia.
+**Yago** : Vocês são tão corretos que dá agonia.
 
 **Heitor** : A agonia passa. Processo demora.
 
@@ -252,7 +252,7 @@
 
 **Heitor** : Um homem mandou eu parar uma reportagem. Sem grito, mas não gostei.
 
-**Bia** : E você está calma assim?
+**Bia** : E você está calmo assim?
 
 **Heitor** : Estou por fora. Por dentro estou fazendo lista de tudo que deixo aberto.
 
@@ -482,7 +482,7 @@
 
 **Heitor** : 안녕하세요, 안셀무 대표님. 에이토르 두아르테입니다. 제가 도울 일이 있을까요?
 
-**Anselmo** : 그럼 질문을 보낸 청년가 당신이군요. 반가운 우연이네요.
+**Anselmo** : 그럼 질문을 보낸 청년이 당신이군요. 반가운 우연이네요.
 
 **Heitor** : 성적서에 관한 질문을 보낸 사람, 맞습니다. 세 가지에는 회사가 아직 답하지 않았습니다.
 
@@ -618,4 +618,4 @@
 
 **Heitor** : 그 직책 받겠습니다. 서면 계약서에 기한도 적어 주세요.
 
-**Cleusa** : 이 청년가 월급 협상까지 배우네. 아이고! (uai, sô: 미나스식 감탄)
+**Cleusa** : 이 청년이 월급 협상까지 배우네. 아이고! (uai, sô: 미나스식 감탄)

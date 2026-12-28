@@ -174,7 +174,7 @@
 
 **Freitas** : Bom dia. O senhor é Heitor Duarte, repórter da Rádio Candeeiro?
 
-**Heitor** : Sim, sou. Estou acompanhada do meu advogado.
+**Heitor** : Sim, sou. Estou acompanhado do meu advogado.
 
 **Freitas** : A empresa relata a saída de documentos internos. O senhor tem esses documentos?
 

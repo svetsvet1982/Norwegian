@@ -134,7 +134,7 @@
 
 **Heitor** : Se o amanhã for quando a gente confirmar, sim.
 
-**Benedito** : Engraçada. O problema é sério: a audiência do site caiu um quarto em três dias.
+**Benedito** : Engraçadinho. O problema é sério: a audiência do site caiu um quarto em três dias.
 
 **Heitor** : Caiu porque a gente não tem o áudio?
 
@@ -618,7 +618,7 @@
 
 **Heitor** : 내일? 누구랑?
 
-**Yago** : 형랑. 제랄두 씨가 벌써 표 샀어.
+**Yago** : 형이랑. 제랄두 씨가 벌써 표 샀어.
 
 **Heitor** : 나한테 묻지도 않고?
 

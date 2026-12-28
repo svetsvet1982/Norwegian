@@ -300,7 +300,7 @@
 
 **Heitor** : É. Sessenta reais, por favor. No débito.
 
-**Atendente** : Sessenta. Aproxima aqui. A senhora já usou bastante esse cartão, hein? Está todo riscado.
+**Atendente** : Sessenta. Aproxima aqui. O senhor já usou bastante esse cartão, hein? Está todo riscado.
 
 **Heitor** : Ele me acompanhou num processo, num hospital, numa rodoviária e numa delegacia.
 

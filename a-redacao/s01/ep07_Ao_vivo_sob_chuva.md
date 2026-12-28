@@ -180,7 +180,7 @@
 
 *(Heitor olha para Sônia, que balança a cabeça: não chute.)*
 
-**Heitor** : Seu Nivaldo, eu vou ser honesta com o senhor: neste momento, eu não sei.
+**Heitor** : Seu Nivaldo, eu vou ser honesto com o senhor: neste momento, eu não sei.
 
 **Seu Nivaldo** : Como não sabe? O senhor é da rádio!
 

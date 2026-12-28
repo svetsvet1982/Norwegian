@@ -230,7 +230,7 @@
 
 **Jussara** : Você veio sozinho?
 
-**Heitor** : Sozinho e sem gravador ligado. Obrigada por vir.
+**Heitor** : Sozinho e sem gravador ligado. Obrigado por vir.
 
 *(Jussara mostra a foto no celular, sem soltar o aparelho.)*
 

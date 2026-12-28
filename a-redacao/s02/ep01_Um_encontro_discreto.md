@@ -266,7 +266,7 @@
 
 **Heitor** : Nem isso. Se eu contar "só um pouquinho" para você, já não é mais segredo.
 
-**Bia** : Que séria! Quando você chegou na cidade, contava até o que comia no almoço.
+**Bia** : Que sério! Quando você chegou na cidade, contava até o que comia no almoço.
 
 **Heitor** : Isso eu ainda conto. Hoje foi um pão de queijo e meio café.
 
