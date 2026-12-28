@@ -88,7 +88,7 @@
 
 **Dra. Iara** : Posto de correspondente em Brasília.
 
-**Valadares** : Mantida até junho, com metade do custo dividida com a agência do grupo.
+**Valadares** : Mantido até junho, com metade do custo dividida com a agência do grupo.
 
 **Marta** : E a condição: o Júlio não vira repórter da agência. Ele responde à Candeeiro.
 

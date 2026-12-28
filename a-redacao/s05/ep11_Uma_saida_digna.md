@@ -194,7 +194,7 @@
 
 **Sônia** : Não vim convencer. Vim dizer obrigada antes que vire discurso.
 
-**Geraldo** : Obrigada de quê?
+**Geraldo** : Agradecer o quê?
 
 **Sônia** : De ter me chamado de volta, há anos, quando eu dosei uma matéria e passei uma semana sem te olhar.
 
