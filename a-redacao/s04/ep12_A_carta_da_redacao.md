@@ -8,7 +8,7 @@
 | 난이도 | B2 중심 + C1 |
 | 분량 | 대사 136턴 · 장면 11개 · 핵심 표현 15개 |
 
-> 가짜 음성 사건을 겪은 뉴스룸이 새 원칙 "뉴스룸 헌장"을 함께 쓴다. 속보 속도, 정정, 광고주와의 거리를 놓고 의견이 갈리지만, 엘레나는 공통점을 먼저 짚고 문장을 고쳐 가며 합의를 이끈다.
+> 가짜 음성 사건을 겪은 뉴스룸이 새 원칙 "뉴스룸 헌장"을 함께 쓴다. 속보 속도, 정정, 광고주와의 거리를 놓고 의견이 갈리지만, 에이토르는 공통점을 먼저 짚고 문장을 고쳐 가며 합의를 이끈다.
 
 ---
 
@@ -58,7 +58,7 @@
 
 **Sônia** : Ninguém entra no ar sem saber o que não sabe.
 
-**Helena** : Quem confiou na gente não pode ser exposto pra dar audiência.
+**Heitor** : Quem confiou na gente não pode ser exposto pra dar audiência.
 
 **Sílvia** : Viram? Oito frases e nenhuma contradiz a outra. Começamos bem.
 
@@ -70,7 +70,7 @@
 
 **Marco Antônio** : Meu problema com a primeira frase: às vezes o ouvinte precisa saber já, como no fogo.
 
-**Helena** : Concordo com o "já". E no fogo foi por falar já sem dizer a hora que a gente errou.
+**Heitor** : Concordo com o "já". E no fogo foi por falar já sem dizer a hora que a gente errou.
 
 **Marco Antônio** : Então proponho: em emergência, fala-se com o que se tem, avisando o que falta.
 
@@ -86,7 +86,7 @@
 
 **Marco Antônio** : Aí, no incêndio, a gente fica mudo até checar tudo.
 
-**Helena** : E se for "o que já sabemos e de quem veio"? Sem fingir que está tudo checado.
+**Heitor** : E se for "o que já sabemos e de quem veio"? Sem fingir que está tudo checado.
 
 **Geraldo** : Aceito. Melhor que o meu.
 
@@ -102,11 +102,11 @@
 
 **Yago** : E nas redes? Lá a primeira linha é o título.
 
-**Helena** : Então a primeira linha é o desmentido: "É falso o áudio atribuído ao ministro". Depois, o contexto.
+**Heitor** : Então a primeira linha é o desmentido: "É falso o áudio atribuído ao ministro". Depois, o contexto.
 
 **Yago** : Sem colocar a frase dele?
 
-**Helena** : Sem a frase falsa. Quem já ouviu reconhece; quem não ouviu não precisa aprender.
+**Heitor** : Sem a frase falsa. Quem já ouviu reconhece; quem não ouviu não precisa aprender.
 
 **Tomás** : E o arquivo? A gente nunca toca no ar, nem pra mostrar?
 
@@ -128,7 +128,7 @@
 
 **Marco Antônio** : E se quem errou não estiver no estúdio?
 
-**Helena** : Lê quem está, dizendo que o erro foi da redação. Sem jogar o colega na fogueira.
+**Heitor** : Lê quem está, dizendo que o erro foi da redação. Sem jogar o colega na fogueira.
 
 **Geraldo** : Aceito. Mas o responsável assina a nota no site.
 
@@ -150,11 +150,11 @@
 
 **Entregador** : Boa noite. Quatro grandes, duzentos e doze reais. Dinheiro, cartão ou pix?
 
-**Helena** : Pix. O senhor mostra o código?
+**Heitor** : Pix. O senhor mostra o código?
 
 **Entregador** : Está aqui na maquininha. Confere o nome: Pizzaria Forno Velho.
 
-**Helena** : Confere. Desculpa, depois de um mês de golpe eu leio tudo duas vezes.
+**Heitor** : Confere. Desculpa, depois de um mês de golpe eu leio tudo duas vezes.
 
 **Entregador** : Melhor assim. Na semana passada trocaram o adesivo de um colega meu.
 
@@ -174,7 +174,7 @@
 
 **Benedito** : Agora a minha frase. O nosso dinheiro vem de anúncio, e parte é da prefeitura.
 
-**Helena** : Com o fim dos anúncios de aposta, sobrou menos ainda.
+**Heitor** : Com o fim dos anúncios de aposta, sobrou menos ainda.
 
 **Benedito** : Exato. Então não me venham escrever que anunciante não existe.
 
@@ -190,11 +190,11 @@
 
 **Benedito** : E se eu pedir pra adiar um dia?
 
-**Helena** : A redação ouve o motivo, decide e registra quem pediu e por quê.
+**Heitor** : A redação ouve o motivo, decide e registra quem pediu e por quê.
 
 **Benedito** : Registra. Isso dói.
 
-**Helena** : Dói menos que explicar depois por que ninguém anotou.
+**Heitor** : Dói menos que explicar depois por que ninguém anotou.
 
 **Benedito** : Fica. Mas quero reler quando a situação apertar.
 
@@ -202,7 +202,7 @@
 
 **Marta** : Li o rascunho. Sugiro um ponto sobre pessoas vulneráveis e quem se diz autor de um boato.
 
-**Helena** : Como o Davi.
+**Heitor** : Como o Davi.
 
 **Marta** : Isso. Confissão também é alegação: se checa, e não se expõe quem é frágil.
 
@@ -220,7 +220,7 @@
 
 **Marta** : É medo saudável. Só não deixem a carta virar um mural bonito que ninguém lê.
 
-**Helena** : Então proponho uma revisão a cada seis meses, com os erros que a gente cometeu.
+**Heitor** : Então proponho uma revisão a cada seis meses, com os erros que a gente cometeu.
 
 ### 장면 9. 회의실 — 낭독과 합의
 
@@ -232,21 +232,21 @@
 
 **Yago** : Combinado: corrige em cima e explica o que mudou.
 
-**Sílvia** : Entrou. Alguém mais? Não? Então, última rodada: Helena, lê o texto inteiro. Quem tiver objeção, levanta a mão.
+**Sílvia** : Entrou. Alguém mais? Não? Então, última rodada: Heitor, lê o texto inteiro. Quem tiver objeção, levanta a mão.
 
-**Helena** : "Carta da Redação. Não transmitimos aquilo cuja origem não sabemos explicar. Em emergência, dizemos o que sabemos, de quem veio, a que horas e o que falta confirmar."
+**Heitor** : "Carta da Redação. Não transmitimos aquilo cuja origem não sabemos explicar. Em emergência, dizemos o que sabemos, de quem veio, a que horas e o que falta confirmar."
 
 **Cleusa** : Segue.
 
-**Helena** : "Conteúdo falso não vira título nem vinheta. Erro nosso se corrige no mesmo destaque, por quem responde pelo programa ou pela redação."
+**Heitor** : "Conteúdo falso não vira título nem vinheta. Erro nosso se corrige no mesmo destaque, por quem responde pelo programa ou pela redação."
 
 **Geraldo** : Segue.
 
-**Helena** : "Alegação se checa, venha de quem vier. Quem é vulnerável não é exposto pra dar audiência."
+**Heitor** : "Alegação se checa, venha de quem vier. Quem é vulnerável não é exposto pra dar audiência."
 
 **Sônia** : Essa eu quero bordada.
 
-**Helena** : "Anunciante e poder público não decidem pauta, correção nem silêncio. Pedido de adiamento fica registrado."
+**Heitor** : "Anunciante e poder público não decidem pauta, correção nem silêncio. Pedido de adiamento fica registrado."
 
 **Benedito** : Eu disse que ia reler. Não disse que ia gostar.
 
@@ -260,17 +260,17 @@
 
 **Cleusa** : Assinei. Agora esse trem vai ficar aí, mesmo quando eu não estiver.
 
-**Helena** : A senhora fala como se já estivesse indo embora.
+**Heitor** : A senhora fala como se já estivesse indo embora.
 
 **Cleusa** : Falo como quem sabe que tudo passa. Menos a carta e o seu jeito de perguntar "como?".
 
-**Helena** : Vou chorar no corredor.
+**Heitor** : Vou chorar no corredor.
 
 **Cleusa** : Chora depois. O Benedito está ali com cara de quem tem segredo.
 
-**Benedito** : Helena, Cleusa, aproveitando que estão juntas: semana que vem a gente precisa conversar sobre o futuro da casa.
+**Benedito** : Heitor, Cleusa, aproveitando que estão juntos: semana que vem a gente precisa conversar sobre o futuro da casa.
 
-**Helena** : É sobre dinheiro?
+**Heitor** : É sobre dinheiro?
 
 **Benedito** : É sobre quem vai pagar as contas. Uma coisa leva à outra.
 
@@ -278,7 +278,7 @@
 
 **Benedito** : Eu sei. Por isso vim dizer antes de vocês descobrirem.
 
-**Helena** : Isso já é um bom começo pra carta.
+**Heitor** : Isso já é um bom começo pra carta.
 
 **Benedito** : Não se anime. O resto é difícil.
 
@@ -286,7 +286,7 @@
 
 **Geraldo** : Última da noite: o Júlio confirmou que o ministro assinou o pedido de investigação.
 
-**Helena** : Então um dia a gente descobre quem fez?
+**Heitor** : Então um dia a gente descobre quem fez?
 
 **Geraldo** : Talvez. Ou talvez fiquem só a perícia e a dúvida. A carta vale nos dois casos.
 
@@ -298,13 +298,13 @@
 
 **Tomás** : Bah, guri. A gente grava tudo.
 
-**Helena** : Só não esquece a hora, Yago. A hora da postagem.
+**Heitor** : Só não esquece a hora, Yago. A hora da postagem.
 
 **Yago** : Vinte e três e sete. Fonte: eu. Falta confirmar se alguém vai ler.
 
 **Geraldo** : Aprovado. Vão dormir.
 
-**Helena** : Boa noite, seu Geraldo. E guarda a última calabresa, que amanhã eu quero.
+**Heitor** : Boa noite, seu Geraldo. E guarda a última calabresa, que amanhã eu quero.
 
 **Geraldo** : A cebola eu garanto que não tem. O resto é comigo.
 
@@ -378,7 +378,7 @@
 
 **Sônia** : 모르는 게 뭔지 모른 채 방송에 들어가지 않는다.
 
-**Helena** : 우리를 믿어 준 사람을 청취율을 위해 노출하지 않는다.
+**Heitor** : 우리를 믿어 준 사람을 청취율을 위해 노출하지 않는다.
 
 **Sílvia** : 보셨죠? 여덟 문장인데 서로 어긋나는 게 하나도 없어요. 출발이 좋네요.
 
@@ -390,7 +390,7 @@
 
 **Marco Antônio** : 첫 문장에 대한 내 문제는 이거야. 때로는 청취자가 당장 알아야 해. 불이 났을 때처럼.
 
-**Helena** : "당장"에는 동의해요. 그리고 그 불 때는 당장 말하면서 시각을 안 밝혀서 틀렸죠.
+**Heitor** : "당장"에는 동의해요. 그리고 그 불 때는 당장 말하면서 시각을 안 밝혀서 틀렸죠.
 
 **Marco Antônio** : 그럼 제안할게. 비상 상황에선 가진 것으로 말하되 빠진 게 뭔지 알린다.
 
@@ -406,7 +406,7 @@
 
 **Marco Antônio** : 그러면 산불 땐 전부 확인할 때까지 입 다물게 돼.
 
-**Helena** : "이미 아는 것과 누구에게서 나왔는지"는 어때요? 다 검증했다는 척은 안 하고요.
+**Heitor** : "이미 아는 것과 누구에게서 나왔는지"는 어때요? 다 검증했다는 척은 안 하고요.
 
 **Geraldo** : 받아들이지. 내 것보다 낫군.
 
@@ -422,11 +422,11 @@
 
 **Yago** : SNS에선요? 거기선 첫 줄이 곧 제목이에요.
 
-**Helena** : 그럼 첫 줄이 반박이 되게 해. "장관의 것으로 지목된 음성은 가짜입니다." 그다음에 맥락.
+**Heitor** : 그럼 첫 줄이 반박이 되게 해. "장관의 것으로 지목된 음성은 가짜입니다." 그다음에 맥락.
 
 **Yago** : 그 말은 안 넣고요?
 
-**Helena** : 가짜 문장은 빼고. 들은 사람은 알아보고, 못 들은 사람은 배울 필요가 없어.
+**Heitor** : 가짜 문장은 빼고. 들은 사람은 알아보고, 못 들은 사람은 배울 필요가 없어.
 
 **Tomás** : 파일은요? 보여 주려는 목적으로도 방송에서 절대 안 트나요?
 
@@ -448,7 +448,7 @@
 
 **Marco Antônio** : 틀린 사람이 스튜디오에 없으면?
 
-**Helena** : 있는 사람이 읽고 편집부의 실수라고 말하면 돼요. 동료를 불구덩이에 던지지 않고요.
+**Heitor** : 있는 사람이 읽고 편집부의 실수라고 말하면 돼요. 동료를 불구덩이에 던지지 않고요.
 
 **Geraldo** : 받아들이지. 단, 사이트의 정정문에는 책임자가 서명해.
 
@@ -470,11 +470,11 @@
 
 **Entregador** : 안녕하세요. 라지 네 판에 212헤알입니다. 현금, 카드, 즉시이체 중에요?
 
-**Helena** : 즉시이체요. 코드 보여 주시겠어요?
+**Heitor** : 즉시이체요. 코드 보여 주시겠어요?
 
 **Entregador** : 여기 결제기에 있어요. 이름 확인하세요. 포르누 벨류 피자예요.
 
-**Helena** : 맞네요. 죄송해요, 한 달 내내 사기를 다루다 보니 전부 두 번 읽어요.
+**Heitor** : 맞네요. 죄송해요, 한 달 내내 사기를 다루다 보니 전부 두 번 읽어요.
 
 **Entregador** : 그게 나아요. 지난주에 제 동료의 결제 스티커가 바꿔치기됐거든요.
 
@@ -494,7 +494,7 @@
 
 **Benedito** : 이제 내 차례. 우리 돈은 광고에서 오고, 일부는 시청 광고야.
 
-**Helena** : 베팅 광고가 끝나면서 더 줄었고요.
+**Heitor** : 베팅 광고가 끝나면서 더 줄었고요.
 
 **Benedito** : 그렇지. 그러니 광고주가 존재하지 않는다고 쓰지 마.
 
@@ -510,11 +510,11 @@
 
 **Benedito** : 하루 미뤄 달라고 하면?
 
-**Helena** : 편집부가 이유를 듣고 결정하되 누가 왜 요청했는지 기록하는 거예요.
+**Heitor** : 편집부가 이유를 듣고 결정하되 누가 왜 요청했는지 기록하는 거예요.
 
 **Benedito** : 기록한다. 그건 아프군.
 
-**Helena** : 나중에 왜 아무도 안 적었는지 설명하는 것보다는 덜 아파요.
+**Heitor** : 나중에 왜 아무도 안 적었는지 설명하는 것보다는 덜 아파요.
 
 **Benedito** : 넣어. 대신 사정이 빠듯해지면 다시 읽어 볼 거야.
 
@@ -522,7 +522,7 @@
 
 **Marta** : 초안 읽었어요. 취약한 사람과, 소문의 제작자를 자칭하는 사람에 관한 항목을 제안해요.
 
-**Helena** : 다비 같은 경우요.
+**Heitor** : 다비 같은 경우요.
 
 **Marta** : 맞아요. 자백도 주장이에요. 검증하고, 약한 사람을 노출하지 않는다.
 
@@ -540,7 +540,7 @@
 
 **Marta** : 건강한 두려움이에요. 헌장이 아무도 안 읽는 예쁜 벽보가 되지 않게만 해요.
 
-**Helena** : 그럼 6개월마다 우리가 저지른 실수를 놓고 검토하자고 제안할게요.
+**Heitor** : 그럼 6개월마다 우리가 저지른 실수를 놓고 검토하자고 제안할게요.
 
 ### 장면 9. 회의실 — 낭독과 합의
 
@@ -552,21 +552,21 @@
 
 **Yago** : 좋아요. 위에 정정을 붙이고 뭐가 바뀌었는지 설명하기.
 
-**Sílvia** : 넣었습니다. 또 있나요? 없죠? 그럼 마지막 차례예요. 엘레나, 전문을 읽어 주세요. 반대 있는 분은 손 들고요.
+**Sílvia** : 넣었습니다. 또 있나요? 없죠? 그럼 마지막 차례예요. 에이토르, 전문을 읽어 주세요. 반대 있는 분은 손 들고요.
 
-**Helena** : "뉴스룸 헌장. 출처를 설명할 수 없는 것은 내보내지 않는다. 비상시에는 아는 것과 누구에게서, 몇 시에 나왔는지, 빠진 것을 밝힌다."
+**Heitor** : "뉴스룸 헌장. 출처를 설명할 수 없는 것은 내보내지 않는다. 비상시에는 아는 것과 누구에게서, 몇 시에 나왔는지, 빠진 것을 밝힌다."
 
 **Cleusa** : 계속해.
 
-**Helena** : "가짜 내용은 제목이나 예고음이 되지 않는다. 우리의 실수는 프로그램이나 편집부의 책임자가 같은 비중으로 바로잡는다."
+**Heitor** : "가짜 내용은 제목이나 예고음이 되지 않는다. 우리의 실수는 프로그램이나 편집부의 책임자가 같은 비중으로 바로잡는다."
 
 **Geraldo** : 계속.
 
-**Helena** : "어떤 주장이든 누가 했든 검증한다. 취약한 사람을 청취율을 위해 노출하지 않는다."
+**Heitor** : "어떤 주장이든 누가 했든 검증한다. 취약한 사람을 청취율을 위해 노출하지 않는다."
 
 **Sônia** : 그건 자수로 놓고 싶다.
 
-**Helena** : "광고주와 공권력은 취재 아이템, 정정, 침묵을 결정하지 않는다. 연기 요청은 기록으로 남긴다."
+**Heitor** : "광고주와 공권력은 취재 아이템, 정정, 침묵을 결정하지 않는다. 연기 요청은 기록으로 남긴다."
 
 **Benedito** : 다시 읽겠다고 했지 좋아하겠다곤 안 했어.
 
@@ -580,17 +580,17 @@
 
 **Cleusa** : 서명했다. 이제 이 물건(trem)은 내가 없어도 여기 남겠지.
 
-**Helena** : 벌써 떠나시는 것처럼 말씀하시네요.
+**Heitor** : 벌써 떠나시는 것처럼 말씀하시네요.
 
 **Cleusa** : 모든 게 지나간다는 걸 아는 사람처럼 말하는 거야. 헌장과, "어떻게요?" 하고 묻는 네 버릇만 빼고.
 
-**Helena** : 복도에서 울 것 같아요.
+**Heitor** : 복도에서 울 것 같아요.
 
 **Cleusa** : 나중에 울어. 저기 베네지투가 비밀 있는 얼굴로 서 있다.
 
-**Benedito** : 엘레나, 크레우자, 둘이 같이 있는 김에. 다음 주에 방송국의 앞날에 대해 얘기 좀 해야 해.
+**Benedito** : 에이토르, 크레우자, 둘이 같이 있는 김에. 다음 주에 방송국의 앞날에 대해 얘기 좀 해야 해.
 
-**Helena** : 돈 얘기인가요?
+**Heitor** : 돈 얘기인가요?
 
 **Benedito** : 누가 청구서를 낼 거냐는 얘기야. 결국 같은 얘기지.
 
@@ -598,7 +598,7 @@
 
 **Benedito** : 알아. 그래서 자네들이 알아내기 전에 미리 말하러 온 거야.
 
-**Helena** : 헌장의 좋은 출발이네요.
+**Heitor** : 헌장의 좋은 출발이네요.
 
 **Benedito** : 너무 들뜨지 마. 나머지는 어려워.
 
@@ -606,7 +606,7 @@
 
 **Geraldo** : 오늘 마지막 소식. 줄리우가 장관이 수사 요청서에 서명했다고 확인했어.
 
-**Helena** : 그럼 언젠가는 만든 사람이 밝혀질까요?
+**Heitor** : 그럼 언젠가는 만든 사람이 밝혀질까요?
 
 **Geraldo** : 그럴지도. 아니면 감정 결과와 의문만 남을지도. 헌장은 두 경우 모두에 유효해.
 
@@ -618,12 +618,12 @@
 
 **Tomás** : 그럼, 꼬맹아. 우린 전부 녹음해.
 
-**Helena** : 시각만 잊지 마, 야구. 게시 시각.
+**Heitor** : 시각만 잊지 마, 야구. 게시 시각.
 
 **Yago** : 23시 7분. 출처: 나. 미확인 사항: 누가 읽을지.
 
 **Geraldo** : 승인. 가서들 자.
 
-**Helena** : 안녕히 주무세요, 제랄두 씨. 마지막 칼라브레사는 남겨 두세요, 내일 먹게요.
+**Heitor** : 안녕히 주무세요, 제랄두 씨. 마지막 칼라브레사는 남겨 두세요, 내일 먹게요.
 
 **Geraldo** : 양파 없는 건 보장해. 나머지는 내 마음이야.

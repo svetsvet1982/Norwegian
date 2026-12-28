@@ -18,31 +18,31 @@
 
 **Sílvia** : Bom dia. Sou a Sílvia Lorenzo, a nova ouvidora. Disseram que você conhece a caixa de entrada por dentro.
 
-**Helena** : Conheço o suficiente pra ter medo. Sou a Helena. Bem-vinda.
+**Heitor** : Conheço o suficiente pra ter medo. Sou o Heitor. Bem-vinda.
 
 **Sílvia** : Medo do quê?
 
-**Helena** : De abrir e ter xingamento de manhã cedo.
+**Heitor** : De abrir e ter xingamento de manhã cedo.
 
 **Sílvia** : Xingamento também é informação. Só não é a primeira coisa que eu respondo.
 
-**Helena** : E o que a senhora responde primeiro?
+**Heitor** : E o que a senhora responde primeiro?
 
 **Sílvia** : Pode me chamar de você, não precisa de "senhora". Primeiro, quem está sofrendo alguma consequência agora.
 
-**Helena** : Então tem uma mensagem que não me sai da cabeça.
+**Heitor** : Então tem uma mensagem que não me sai da cabeça.
 
 **Sílvia** : Mostra.
 
-**Helena** : "Chegou aqui em casa um áudio do Marco Antônio ensinando a ganhar dinheiro certo. Meu filho perdeu oitocentos reais."
+**Heitor** : "Chegou aqui em casa um áudio do Marco Antônio ensinando a ganhar dinheiro certo. Meu filho perdeu oitocentos reais."
 
 **Sílvia** : Esta é a primeira. Quem assina?
 
-**Helena** : Dona Neide, de um bairro aqui perto. Deixou telefone.
+**Heitor** : Dona Neide, de um bairro aqui perto. Deixou telefone.
 
 **Sílvia** : Antes de ligar, ouve o áudio com o Tomás. E não fala com o Marco no corredor.
 
-**Helena** : Por que não no corredor?
+**Heitor** : Por que não no corredor?
 
 **Sílvia** : Porque o Marco, no corredor, tem uma opinião antes de ter a informação.
 
@@ -52,31 +52,31 @@
 
 **Tomás** : Bah. É a voz dele, o jeito dele, até o "minha gente boa" do fim.
 
-**Helena** : E ele nunca gravou isso?
+**Heitor** : E ele nunca gravou isso?
 
 **Tomás** : Jamais. Desde que os anúncios de aposta saíram do ar, a gente nem grava isso.
 
-**Helena** : A aposta está proibida. Então esse anúncio já nasce fora da lei?
+**Heitor** : A aposta está proibida. Então esse anúncio já nasce fora da lei?
 
 **Tomás** : Sobre lei quem fala é o doutor. O que eu posso dizer é que o arquivo tem cara de montado.
 
-**Helena** : Parece com o do ministro?
+**Heitor** : Parece com o do ministro?
 
 **Tomás** : Em uma coisa: respiração quase igual, sempre no mesmo lugar. Mas não é prova de nada entre os dois.
 
-**Helena** : Então não digo que é a mesma fábrica.
+**Heitor** : Então não digo que é a mesma fábrica.
 
 **Tomás** : Não diz. Fábrica é palavra que o Marco adora e a Regina corta.
 
 **Marco Antônio** : Falaram de mim? Ouvi "fábrica" e "Marco" na mesma frase.
 
-**Helena** : Marco, senta. Precisamos que você ouça uma coisa e não grite.
+**Heitor** : Marco, senta. Precisamos que você ouça uma coisa e não grite.
 
 *((Marco ouve o áudio até o fim e perde o sorriso.))*
 
 **Marco Antônio** : Essa voz não é minha e esse convite é uma armadilha. Quantos ouvintes caíram?
 
-**Helena** : Ainda não sabemos. Temos uma reclamação e três mensagens parecidas.
+**Heitor** : Ainda não sabemos. Temos uma reclamação e três mensagens parecidas.
 
 ### 장면 3. 중재실 — 첫 통화
 
@@ -112,27 +112,27 @@
 
 ### 장면 4. 중재실 — 방법 설명
 
-**Helena** : Você pediu desculpa por uma coisa que a rádio não fez. Não é assumir culpa?
+**Heitor** : Você pediu desculpa por uma coisa que a rádio não fez. Não é assumir culpa?
 
 **Sílvia** : Pedi desculpa pelo que é nosso: a demora em alertar. Não pedi pelo golpe, que não é nosso.
 
-**Helena** : E como você separa uma coisa da outra na hora?
+**Heitor** : E como você separa uma coisa da outra na hora?
 
 **Sílvia** : Quatro passos. Ouvir sem interromper, repetir o que entendi, dizer o que é nosso, e prometer só o que cumpro.
 
-**Helena** : E "sinto muito" é a mesma coisa que "peço desculpas"?
+**Heitor** : E "sinto muito" é a mesma coisa que "peço desculpas"?
 
 **Sílvia** : Não. "Sinto muito" é empatia pelo que aconteceu. "Peço desculpas" é reconhecer uma falha.
 
-**Helena** : Então misturar os dois confunde.
+**Heitor** : Então misturar os dois confunde.
 
 **Sílvia** : Confunde e desgasta. Quem pede desculpa por tudo não está pedindo desculpa por nada.
 
-**Helena** : E nunca "se alguém se ofendeu"?
+**Heitor** : E nunca "se alguém se ofendeu"?
 
 **Sílvia** : Nunca. "Se" joga a culpa de volta em quem reclama.
 
-**Helena** : Essa eu uso em casa. Minha colega de quarto vai adorar.
+**Heitor** : Essa eu uso em casa. Minha colega de quarto vai adorar.
 
 **Sílvia** : Cuidado. Colega de quarto também reclama na ouvidoria.
 
@@ -156,7 +156,7 @@
 
 **Marco Antônio** : E se copiarem a voz dizendo "não fui eu"?
 
-**Helena** : Então a gente dá um jeito de conferir: o aviso oficial fica no site e é repetido no nosso programa.
+**Heitor** : Então a gente dá um jeito de conferir: o aviso oficial fica no site e é repetido no nosso programa.
 
 **Geraldo** : E uma regra da casa: a Candeeiro nunca pede depósito por mensagem. Nunca.
 
@@ -168,27 +168,27 @@
 
 **Yago** : Você já reparou que, desde que a aposta sumiu dos anúncios, o golpe mudou de roupa?
 
-**Helena** : Reparei. Agora é "renda extra", "método seguro", "só convidados".
+**Heitor** : Reparei. Agora é "renda extra", "método seguro", "só convidados".
 
 **Yago** : E sempre com urgência: "últimas vagas".
 
-**Helena** : E um QR code pra pagar antes de pensar.
+**Heitor** : E um QR code pra pagar antes de pensar.
 
 **Yago** : Vou montar um guia curto: pressa, promessa de ganho certo e pagamento antecipado. Três sinais.
 
 **Cleusa** : Urgência é a irmã mais velha do golpe.
 
-**Helena** : A senhora está com uma cara estranha, Cleusa. Está bem?
+**Heitor** : A senhora está com uma cara estranha, Cleusa. Está bem?
 
 **Cleusa** : Uma tontura boba. Deve ser a pressão.
 
 **Yago** : Boba não, que a senhora nem terminou a marmita.
 
-**Helena** : Vamos pra UPA. Eu levo.
+**Heitor** : Vamos pra UPA. Eu levo.
 
 **Cleusa** : E o bloco da ouvidoria?
 
-**Helena** : A Sílvia segura até eu voltar. Trem de saúde não se adia, a senhora mesma diria.
+**Heitor** : A Sílvia segura até eu voltar. Trem de saúde não se adia, a senhora mesma diria.
 
 **Cleusa** : Uai, roubando meu vocabulário. Então vamos.
 
@@ -202,11 +202,11 @@
 
 **Cleusa** : Pressão alta, há dez anos. Tomo remédio quando lembro.
 
-**Helena** : Ela quer dizer: toma todo dia, mas hoje talvez tenha esquecido.
+**Heitor** : Ela quer dizer: toma todo dia, mas hoje talvez tenha esquecido.
 
 **Recepcionista** : Sem problema. Vou abrir a ficha e a enfermeira chama pela triagem.
 
-**Helena** : A espera está longa?
+**Heitor** : A espera está longa?
 
 **Recepcionista** : Depende da cor. Se for amarelo, costuma ser menos de uma hora.
 
@@ -220,25 +220,25 @@
 
 ### 장면 8. UPA 대기실 — 오후 1시 40분
 
-**Cleusa** : Menina, me conta. Como foi com a mulher do filho?
+**Cleusa** : Menino, me conta. Como foi com a mulher do filho?
 
-**Helena** : Ela começou brava e terminou agradecendo. Sem a gente ter devolvido um centavo.
+**Heitor** : Ela começou brava e terminou agradecendo. Sem a gente ter devolvido um centavo.
 
 **Cleusa** : Porque ninguém tinha falado com ela como gente.
 
-**Helena** : Fiquei pensando no do ministro. Quem foi enganado também pode ter vergonha de admitir.
+**Heitor** : Fiquei pensando no do ministro. Quem foi enganado também pode ter vergonha de admitir.
 
 **Cleusa** : Por isso a gente nunca ri de quem caiu.
 
-**Helena** : Nem o Marco?
+**Heitor** : Nem o Marco?
 
 **Cleusa** : O Marco ri de si mesmo quando ninguém está olhando.
 
 **Enfermeira** : Dona Cleusa Fontoura? Triagem, sala dois.
 
-**Cleusa** : Já vou, filha. Helena, avisa a Sílvia que o velho trem ainda anda.
+**Cleusa** : Já vou, filha. Heitor, avisa a Sílvia que o velho trem ainda anda.
 
-**Helena** : Aviso. E a senhora obedece a enfermeira.
+**Heitor** : Aviso. E a senhora obedece a enfermeira.
 
 ### 장면 9. 스튜디오 — 오후 5시
 
@@ -264,15 +264,15 @@
 
 ### 장면 10. 편집실 — 밤
 
-**Helena** : A Cleusa ligou: pressão alta, soro, e ordem de repouso até sexta.
+**Heitor** : A Cleusa ligou: pressão alta, soro, e ordem de repouso até sexta.
 
 **Sílvia** : Ainda bem. E ela vai obedecer?
 
-**Helena** : Ela disse que "repouso" é ler jornal no sofá.
+**Heitor** : Ela disse que "repouso" é ler jornal no sofá.
 
 **Sílvia** : A ouvidoria vai abrir um processo contra ela.
 
-**Geraldo** : Vocês duas, ainda aqui? Sílvia, primeira semana e já saiu no ar.
+**Geraldo** : Vocês dois, ainda aqui? Sílvia, primeira semana e já saiu no ar.
 
 **Sílvia** : Fiz o que o cargo pede: dizer a verdade, inclusive a nossa parte.
 
@@ -288,7 +288,7 @@
 
 **Sílvia** : E quantas viraram correção no ar. Essa coluna eu também quero.
 
-**Helena** : Três colunas. A Regina vai adorar.
+**Heitor** : Três colunas. A Regina vai adorar.
 
 **Geraldo** : A Regina vai pedir quatro.
 
@@ -310,7 +310,7 @@
 
 **Sílvia** : Eu que agradeço a paciência. Boa noite, dona Neide.
 
-**Helena** : Você tem uma voz que desarma.
+**Heitor** : Você tem uma voz que desarma.
 
 **Sílvia** : Não é a voz. É não fingir que sei o que não sei.
 
@@ -344,31 +344,31 @@
 
 **Sílvia** : 좋은 아침이에요. 새 청취자 중재자 시우비아 로렌주입니다. 메일함 속사정을 잘 아신다면서요.
 
-**Helena** : 겁낼 만큼은 알아요. 엘레나예요. 환영합니다.
+**Heitor** : 겁낼 만큼은 알아요. 에이토르예요. 환영합니다.
 
 **Sílvia** : 뭐가 겁나요?
 
-**Helena** : 아침 일찍 열었는데 욕설이 있을까 봐요.
+**Heitor** : 아침 일찍 열었는데 욕설이 있을까 봐요.
 
 **Sílvia** : 욕설도 정보예요. 다만 제일 먼저 답하는 건 아니죠.
 
-**Helena** : 그럼 뭐부터 답하세요?
+**Heitor** : 그럼 뭐부터 답하세요?
 
 **Sílvia** : "a senhora"라고 하지 말고 편하게 "você"라고 해요. 제일 먼저는 지금 실제 피해를 보고 있는 사람이에요.
 
-**Helena** : 그럼 머릿속을 안 떠나는 메시지가 하나 있어요.
+**Heitor** : 그럼 머릿속을 안 떠나는 메시지가 하나 있어요.
 
 **Sílvia** : 보여 줘요.
 
-**Helena** : "마르쿠 안토니우가 확실히 돈 버는 법을 가르쳐 주는 음성이 우리 집에 왔어요. 우리 아들이 800헤알을 잃었어요."
+**Heitor** : "마르쿠 안토니우가 확실히 돈 버는 법을 가르쳐 주는 음성이 우리 집에 왔어요. 우리 아들이 800헤알을 잃었어요."
 
 **Sílvia** : 이게 1순위네요. 보낸 사람이 누구예요?
 
-**Helena** : 근처 동네의 네이지 아주머니예요. 전화번호를 남겼어요.
+**Heitor** : 근처 동네의 네이지 아주머니예요. 전화번호를 남겼어요.
 
 **Sílvia** : 전화하기 전에 토마스랑 음성을 들어 봐요. 복도에서 마르쿠에게는 말하지 말고.
 
-**Helena** : 왜 복도는 안 돼요?
+**Heitor** : 왜 복도는 안 돼요?
 
 **Sílvia** : 마르쿠는 복도에서는 정보보다 의견이 먼저 나오거든요.
 
@@ -378,31 +378,31 @@
 
 **Tomás** : 아이고. 목소리도 말투도 똑같아. 끝의 "우리 좋은 분들"까지.
 
-**Helena** : 마르쿠 씨는 이걸 녹음한 적 없지?
+**Heitor** : 마르쿠 씨는 이걸 녹음한 적 없지?
 
 **Tomás** : 절대 없지. 베팅 광고가 방송에서 빠진 뒤론 그런 건 녹음조차 안 해.
 
-**Helena** : 베팅은 금지됐잖아. 그럼 이 광고는 태생부터 불법인 거야?
+**Heitor** : 베팅은 금지됐잖아. 그럼 이 광고는 태생부터 불법인 거야?
 
 **Tomás** : 법 얘기는 변호사님 몫이야. 내가 말할 수 있는 건 조립한 티가 난다는 것.
 
-**Helena** : 장관 음성이랑 비슷해?
+**Heitor** : 장관 음성이랑 비슷해?
 
 **Tomás** : 한 가지는 같아. 숨소리가 거의 똑같이, 늘 같은 자리에서. 하지만 둘이 관련 있다는 증거는 아니야.
 
-**Helena** : 그럼 같은 공장이라고는 말 안 할게.
+**Heitor** : 그럼 같은 공장이라고는 말 안 할게.
 
 **Tomás** : 하지 마. "공장"은 마르쿠 씨가 좋아하고 헤지나 씨가 잘라 버리는 단어야.
 
 **Marco Antônio** : 내 얘기 했어? "공장"이랑 "마르쿠"가 한 문장에 들리던데.
 
-**Helena** : 마르쿠 씨, 앉으세요. 들어 보셔야 하는데 소리 지르지 마세요.
+**Heitor** : 마르쿠 씨, 앉으세요. 들어 보셔야 하는데 소리 지르지 마세요.
 
 *((마르쿠가 음성을 끝까지 듣고 웃음기를 잃는다.))*
 
 **Marco Antônio** : 저건 내 목소리가 아니고, 저 초대는 함정이야. 청취자가 몇이나 걸렸어?
 
-**Helena** : 아직 몰라요. 항의 한 건과 비슷한 메시지 세 건이 있어요.
+**Heitor** : 아직 몰라요. 항의 한 건과 비슷한 메시지 세 건이 있어요.
 
 ### 장면 3. 중재실 — 첫 통화
 
@@ -438,27 +438,27 @@
 
 ### 장면 4. 중재실 — 방법 설명
 
-**Helena** : 방송국이 하지 않은 일에 사과하셨잖아요. 책임을 떠안는 것 아닌가요?
+**Heitor** : 방송국이 하지 않은 일에 사과하셨잖아요. 책임을 떠안는 것 아닌가요?
 
 **Sílvia** : 우리 몫에 대해 사과한 거예요. 경고가 늦은 것. 사기는 우리 것이 아니니 그에 대해선 사과 안 했고요.
 
-**Helena** : 순간에 그걸 어떻게 갈라요?
+**Heitor** : 순간에 그걸 어떻게 갈라요?
 
 **Sílvia** : 네 단계예요. 끊지 않고 듣고, 내가 이해한 걸 되짚고, 우리 몫을 말하고, 지킬 수 있는 것만 약속하기.
 
-**Helena** : "안타깝습니다"와 "사과드립니다"는 같은 건가요?
+**Heitor** : "안타깝습니다"와 "사과드립니다"는 같은 건가요?
 
 **Sílvia** : 아니요. "안타깝습니다"는 벌어진 일에 대한 공감이고, "사과드립니다"는 잘못의 인정이에요.
 
-**Helena** : 그럼 섞으면 헷갈리겠네요.
+**Heitor** : 그럼 섞으면 헷갈리겠네요.
 
 **Sílvia** : 헷갈리고 닳아 버려요. 뭐든 사과하는 사람은 아무것도 사과하지 않는 셈이에요.
 
-**Helena** : "혹시 기분 상한 분이 있다면"은 절대 안 되고요?
+**Heitor** : "혹시 기분 상한 분이 있다면"은 절대 안 되고요?
 
 **Sílvia** : 절대 안 돼요. "만약"은 책임을 항의하는 쪽으로 도로 던지거든요.
 
-**Helena** : 그건 집에서도 써야겠어요. 룸메이트가 좋아하겠네요.
+**Heitor** : 그건 집에서도 써야겠어요. 룸메이트가 좋아하겠네요.
 
 **Sílvia** : 조심해요. 룸메이트도 중재실에 항의할 수 있어요.
 
@@ -482,7 +482,7 @@
 
 **Marco Antônio** : "저는 아닙니다"까지 복제하면?
 
-**Helena** : 그래서 확인할 방법을 주는 거예요. 공식 경고를 사이트에 올려 두고 방송에서도 되풀이하고요.
+**Heitor** : 그래서 확인할 방법을 주는 거예요. 공식 경고를 사이트에 올려 두고 방송에서도 되풀이하고요.
 
 **Geraldo** : 우리 집 규칙도 하나. 칸데에이루는 메시지로 절대 입금을 요청하지 않는다. 절대로.
 
@@ -494,27 +494,27 @@
 
 **Yago** : 베팅이 광고에서 사라진 뒤로 사기가 옷을 갈아입은 거 눈치챘어?
 
-**Helena** : 눈치챘어. 이젠 "부업 수입", "안전한 방법", "초대받은 분만"이야.
+**Heitor** : 눈치챘어. 이젠 "부업 수입", "안전한 방법", "초대받은 분만"이야.
 
 **Yago** : 게다가 늘 급해. "마지막 자리".
 
-**Helena** : 그리고 생각하기 전에 내라는 QR 코드.
+**Heitor** : 그리고 생각하기 전에 내라는 QR 코드.
 
 **Yago** : 짧은 안내문을 만들게. 재촉, 확실한 수익 약속, 선입금. 신호 세 개.
 
 **Cleusa** : 급함은 사기의 큰언니지.
 
-**Helena** : 선배님, 안색이 이상해요. 괜찮으세요?
+**Heitor** : 선배님, 안색이 이상해요. 괜찮으세요?
 
 **Cleusa** : 별거 아닌 어지럼이야. 혈압 때문일 거야.
 
 **Yago** : 별거 아니긴요, 도시락도 다 안 드셨잖아요.
 
-**Helena** : UPA(응급 진료소)에 가요. 제가 모시고 갈게요.
+**Heitor** : UPA(응급 진료소)에 가요. 제가 모시고 갈게요.
 
 **Cleusa** : 중재실 코너는 어쩌고?
 
-**Helena** : 제가 올 때까지 시우비아 씨가 맡아 주실 거예요. 건강 문제는 미루는 게 아니라고, 선배님이라면 그러셨을 거예요.
+**Heitor** : 제가 올 때까지 시우비아 씨가 맡아 주실 거예요. 건강 문제는 미루는 게 아니라고, 선배님이라면 그러셨을 거예요.
 
 **Cleusa** : 어머(uai), 내 말투를 훔치네. 그럼 가자.
 
@@ -528,11 +528,11 @@
 
 **Cleusa** : 고혈압 10년 됐어. 약은 생각날 때 먹고.
 
-**Helena** : 매일 드시는데 오늘은 깜빡하셨을 수도 있다는 뜻이에요.
+**Heitor** : 매일 드시는데 오늘은 깜빡하셨을 수도 있다는 뜻이에요.
 
 **Recepcionista** : 괜찮습니다. 접수해 드리면 간호사가 분류 검사로 부를 거예요.
 
-**Helena** : 대기가 긴가요?
+**Heitor** : 대기가 긴가요?
 
 **Recepcionista** : 색 등급에 따라 달라요. 노란색이면 보통 한 시간 안이에요.
 
@@ -548,23 +548,23 @@
 
 **Cleusa** : 얘야, 말해 봐. 그 아들 둔 아주머니는 어땠니?
 
-**Helena** : 화내면서 시작했는데 고맙다고 하며 끝났어요. 돈 한 푼 돌려드리지 않았는데도요.
+**Heitor** : 화내면서 시작했는데 고맙다고 하며 끝났어요. 돈 한 푼 돌려드리지 않았는데도요.
 
 **Cleusa** : 아무도 사람 대접 하며 말해 주지 않았으니까.
 
-**Helena** : 장관 음성이 생각났어요. 속은 사람도 인정하기 창피할 수 있잖아요.
+**Heitor** : 장관 음성이 생각났어요. 속은 사람도 인정하기 창피할 수 있잖아요.
 
 **Cleusa** : 그래서 걸려든 사람을 절대 비웃지 않는 거야.
 
-**Helena** : 마르쿠 씨도요?
+**Heitor** : 마르쿠 씨도요?
 
 **Cleusa** : 마르쿠는 아무도 안 볼 때 자기를 비웃지.
 
 **Enfermeira** : 크레우자 폰투라 님? 2번 분류실입니다.
 
-**Cleusa** : 갈게, 아가. 엘레나, 시우비아한테 낡은 기차(trem)가 아직 굴러간다고 전해.
+**Cleusa** : 갈게, 아가. 에이토르, 시우비아한테 낡은 기차(trem)가 아직 굴러간다고 전해.
 
-**Helena** : 전할게요. 선배님은 간호사 말 잘 들으세요.
+**Heitor** : 전할게요. 선배님은 간호사 말 잘 들으세요.
 
 ### 장면 9. 스튜디오 — 오후 5시
 
@@ -590,11 +590,11 @@
 
 ### 장면 10. 편집실 — 밤
 
-**Helena** : 크레우자 선배가 전화하셨어요. 고혈압이라 수액 맞고, 금요일까지 쉬라는 지시래요.
+**Heitor** : 크레우자 선배가 전화하셨어요. 고혈압이라 수액 맞고, 금요일까지 쉬라는 지시래요.
 
 **Sílvia** : 다행이네요. 말은 들으실까요?
 
-**Helena** : "휴식"이란 소파에서 신문 보는 거라고 하시던데요.
+**Heitor** : "휴식"이란 소파에서 신문 보는 거라고 하시던데요.
 
 **Sílvia** : 중재실이 그분을 정식으로 제소해야겠네요.
 
@@ -614,7 +614,7 @@
 
 **Sílvia** : 방송 정정으로 이어진 게 몇 건인지도요. 그 칸도 있어야겠어요.
 
-**Helena** : 세 칸이네요. 헤지나 씨가 좋아하시겠어요.
+**Heitor** : 세 칸이네요. 헤지나 씨가 좋아하시겠어요.
 
 **Geraldo** : 헤지나는 네 칸을 달라고 할걸.
 
@@ -636,6 +636,6 @@
 
 **Sílvia** : 기다려 주셔서 제가 감사하죠. 안녕히 주무세요, 네이지 아주머니.
 
-**Helena** : 당신 목소리는 사람을 무장 해제시켜요.
+**Heitor** : 당신 목소리는 사람을 무장 해제시켜요.
 
 **Sílvia** : 목소리가 아니에요. 모르는 걸 아는 척하지 않는 거죠.
