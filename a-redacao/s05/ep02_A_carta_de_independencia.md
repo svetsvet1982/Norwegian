@@ -2,13 +2,13 @@
 
 | 항목 | 내용 |
 |---|---|
-| 무대 | 벨루오리존치 — 엘레나의 셰어하우스, Rádio Candeeiro 회의실·대표실, 시내버스 |
+| 무대 | 벨루오리존치 — 에이토르의 셰어하우스, Rádio Candeeiro 회의실·대표실, 시내버스 |
 | 말하기 기술 | 조건 요구 |
 | 일상 장면 | 월세 계약 갱신 |
 | 난이도 | C1 |
 | 분량 | 대사 137턴 · 장면 10개 · 핵심 표현 14개 |
 
-> 직원들은 인수 계약에 편집권 보장 조항을 넣을 것을 요구하기로 하고 조건을 문장으로 다듬는다. 엘레나는 집주인과 월세 계약을 갱신하면서도 같은 방식으로 조건을 협상한다. 베네지투 대표는 요구안을 인수자 측에 전달하겠다고 하지만 결과는 장담하지 않는다.
+> 직원들은 인수 계약에 편집권 보장 조항을 넣을 것을 요구하기로 하고 조건을 문장으로 다듬는다. 에이토르는 집주인과 월세 계약을 갱신하면서도 같은 방식으로 조건을 협상한다. 베네지투 대표는 요구안을 인수자 측에 전달하겠다고 하지만 결과는 장담하지 않는다.
 
 ---
 
@@ -16,69 +16,69 @@
 
 ### 장면 1. 갱신 통보 — 셰어하우스 부엌, 오전 7시
 
-**Bia** : Helena, o seu Arlindo passou aqui ontem. O contrato vence no fim do mês e ele quer conversar sobre o reajuste.
+**Bia** : Heitor, o seu Arlindo passou aqui ontem. O contrato vence no fim do mês e ele quer conversar sobre o reajuste.
 
-**Helena** : Justo agora? Com a rádio nesse limbo, eu não queria assumir nada por trinta meses.
+**Heitor** : Justo agora? Com a rádio nesse limbo, eu não queria assumir nada por trinta meses.
 
 **Bia** : Ele falou em um aumento de doze por cento. Quase caí da cadeira.
 
-**Helena** : Doze? Isso tá bem acima do índice do contrato. A gente precisa olhar a cláusula antes de responder.
+**Heitor** : Doze? Isso tá bem acima do índice do contrato. A gente precisa olhar a cláusula antes de responder.
 
 **Bia** : Eu fico com o contrato e você fala. Na última vez que eu negociei, acabei concordando em pintar o prédio.
 
 *((Batem à porta.))*
 
-**Seu Arlindo** : Bom dia, meninas! Cheguei cedo para não atrapalhar o serviço de vocês.
+**Seu Arlindo** : Bom dia, meninos! Cheguei cedo para não atrapalhar o serviço de vocês.
 
-**Helena** : Bom dia, seu Arlindo. Entra, o café acabou de passar. A gente queria entender o reajuste.
+**Heitor** : Bom dia, seu Arlindo. Entra, o café acabou de passar. A gente queria entender o reajuste.
 
 **Seu Arlindo** : Ora, tudo sobe: o condomínio, o imposto, a manutenção. Doze por cento é até camarada.
 
-**Helena** : Entendo os custos. Mas o contrato prevê reajuste pelo índice anual, que deu pouco mais de cinco.
+**Heitor** : Entendo os custos. Mas o contrato prevê reajuste pelo índice anual, que deu pouco mais de cinco.
 
 **Seu Arlindo** : Isso vale para o contrato velho. No novo, a gente começa do zero.
 
 **Bia** : Na cláusula oito está escrito que a renovação mantém o mesmo índice, salvo acordo entre as partes.
 
-**Seu Arlindo** : Vocês leram o contrato inteiro? Que inquilinas perigosas.
+**Seu Arlindo** : Vocês leram o contrato inteiro? Que inquilinos perigosos.
 
-**Helena** : Vamos fazer assim: a gente aceita o índice, e um pouco mais, desde que o senhor conserte a janela do quarto e a pia.
+**Heitor** : Vamos fazer assim: a gente aceita o índice, e um pouco mais, desde que o senhor conserte a janela do quarto e a pia.
 
 **Seu Arlindo** : Um pouco mais quanto?
 
-**Helena** : Um ponto percentual, com os consertos feitos até o dia quinze. Se não ficarem prontos, vale só o índice.
+**Heitor** : Um ponto percentual, com os consertos feitos até o dia quinze. Se não ficarem prontos, vale só o índice.
 
 ### 장면 2. 버스 안 — 시내버스, 오전 8시 20분
 
-*((No ônibus, Helena encontra Regina, que guarda um lugar.))*
+*((No ônibus, Heitor encontra Regina, que guarda um lugar.))*
 
 **Regina** : Senta aqui. Você tá com cara de quem já brigou antes das oito.
 
-**Helena** : Negociei o aluguel. Aceitei um pouco acima do índice, mas amarrei aos consertos.
+**Heitor** : Negociei o aluguel. Aceitei um pouco acima do índice, mas amarrei aos consertos.
 
 **Regina** : Olha só. “Desde que”, com prazo e consequência. É exatamente o que a gente vai precisar hoje.
 
-**Helena** : Vai ter reunião sobre a cláusula editorial?
+**Heitor** : Vai ter reunião sobre a cláusula editorial?
 
 **Regina** : Às dez. O Geraldo quer sair dela com um texto, não com um desabafo coletivo.
 
-**Helena** : A Carta da Redação já não diz tudo isso?
+**Heitor** : A Carta da Redação já não diz tudo isso?
 
 **Regina** : A Carta diz o que a gente faz. Um contrato precisa dizer o que o dono não pode fazer, e o que acontece se fizer.
 
-**Helena** : Então princípio sem sanção é só enfeite de parede.
+**Heitor** : Então princípio sem sanção é só enfeite de parede.
 
 **Regina** : Enfeite bonito, mas enfeite. Desce no próximo ponto, senão a gente vai parar na rodoviária.
 
-**Helena** : Então deixa eu aproveitar esse restinho de caminho. Eu levo alguma coisa escrita?
+**Heitor** : Então deixa eu aproveitar esse restinho de caminho. Eu levo alguma coisa escrita?
 
 **Regina** : Leva uma frase só, e que caiba num guardanapo. Se não couber, você ainda não sabe o que quer.
 
-**Helena** : “A redação decide o que vai ao ar.” Cabe e sobra.
+**Heitor** : “A redação decide o que vai ao ar.” Cabe e sobra.
 
 **Regina** : Cabe. Agora pensa em quem vai tentar furar essa frase, e por onde.
 
-**Helena** : Pelo orçamento, pela nomeação do chefe e pelo “só uma sugestãozinha”.
+**Heitor** : Pelo orçamento, pela nomeação do chefe e pelo “só uma sugestãozinha”.
 
 **Regina** : Aí estão as três próximas cláusulas. Pronto, chegamos.
 
@@ -104,7 +104,7 @@
 
 **Geraldo** : Essa eu não vou comentar, por motivos óbvios.
 
-**Helena** : A quinta seria a ouvidora manter autonomia e orçamento próprio, para que a crítica interna não dependa de favor.
+**Heitor** : A quinta seria a ouvidora manter autonomia e orçamento próprio, para que a crítica interna não dependa de favor.
 
 **Sílvia** : Agradeço. Sem orçamento, ouvidoria vira caixa de sugestão.
 
@@ -120,7 +120,7 @@
 
 **Regina** : Na prática, usa “desde que” e “contanto que” com o subjuntivo presente: “Apoiamos, desde que a cláusula seja incluída.”
 
-**Helena** : E, quando a coisa ainda é futura, o “se” pede o futuro do subjuntivo: “Se o grupo aceitar, assinamos.”
+**Heitor** : E, quando a coisa ainda é futura, o “se” pede o futuro do subjuntivo: “Se o grupo aceitar, assinamos.”
 
 **Geraldo** : E existe a versão dura: “é condição sem a qual não há acordo”. Só use quando for verdade.
 
@@ -128,7 +128,7 @@
 
 **Cleusa** : Aí o outro lado descobre, menino, e nunca mais acredita num “inegociável” seu.
 
-**Helena** : Então a gente precisa separar o que é inegociável do que é desejável.
+**Heitor** : Então a gente precisa separar o que é inegociável do que é desejável.
 
 **Regina** : Isso. Vamos pôr no quadro: de quais das cinco a gente não abre mão?
 
@@ -136,7 +136,7 @@
 
 **Sílvia** : Eu incluiria o direito de resposta e a correção pública. Sem isso, independência vira licença para errar impune.
 
-**Helena** : Gostei disso. Pedimos autonomia e, ao mesmo tempo, oferecemos prestação de contas.
+**Heitor** : Gostei disso. Pedimos autonomia e, ao mesmo tempo, oferecemos prestação de contas.
 
 **Geraldo** : É a parte que convence. Quem só pede poder soa como quem quer poder.
 
@@ -144,33 +144,33 @@
 
 ### 장면 5. 문안 다듬기 — 팩트체크 데스크, 오후 1시
 
-**Helena** : Sílvia, li em voz alta e achei a frase do editor-chefe muito longa para um contrato.
+**Heitor** : Sílvia, li em voz alta e achei a frase do editor-chefe muito longa para um contrato.
 
 **Sílvia** : Lê para mim.
 
-**Helena** : “A palavra final sobre o conteúdo jornalístico caberá ao editor-chefe, sem interferência de sócios, anunciantes ou do poder público.”
+**Heitor** : “A palavra final sobre o conteúdo jornalístico caberá ao editor-chefe, sem interferência de sócios, anunciantes ou do poder público.”
 
 **Sílvia** : Está quase boa. “Interferência” é vaga. O que conta como interferir? Ligar? Sugerir pauta?
 
-**Helena** : Sugerir pode. Qualquer ouvinte sugere. O problema é condicionar dinheiro ao resultado.
+**Heitor** : Sugerir pode. Qualquer ouvinte sugere. O problema é condicionar dinheiro ao resultado.
 
 **Sílvia** : Então escreve isso: “vedado condicionar investimento, publicidade ou cargo a uma linha de cobertura”.
 
 **Regina** : E precisa de um mecanismo: quem julga se houve violação?
 
-**Helena** : Um conselho com a ouvidora, um jornalista eleito pela redação e um membro externo?
+**Heitor** : Um conselho com a ouvidora, um jornalista eleito pela redação e um membro externo?
 
 **Regina** : Três é bom. Número par empata, e empate costuma favorecer quem tem dinheiro.
 
 **Sílvia** : Só não me façam de juíza e parte. Se a queixa for contra mim, eu me afasto.
 
-**Helena** : Então acrescento: “o membro envolvido no caso fica impedido de votar”.
+**Heitor** : Então acrescento: “o membro envolvido no caso fica impedido de votar”.
 
 **Regina** : Ótimo. Agora imprime três cópias, porque o seu Benedito só lê no papel.
 
 ### 장면 6. 대표실 — 베네지투의 방, 오후 3시
 
-**Benedito** : Sentem-se. Geraldo, Helena, Sônia. Vejo que vieram armados de papel.
+**Benedito** : Sentem-se. Geraldo, Heitor, Sônia. Vejo que vieram armados de papel.
 
 **Geraldo** : Viemos com condições, Benedito. A redação apoia a negociação, contanto que o contrato traga uma cláusula de independência editorial.
 
@@ -180,7 +180,7 @@
 
 **Benedito** : Isso soa como um ultimato.
 
-**Helena** : Não é um ultimato. É o mínimo para que o ouvinte continue acreditando no que ouve. E é o que torna a rádio valiosa para quem compra.
+**Heitor** : Não é um ultimato. É o mínimo para que o ouvinte continue acreditando no que ouve. E é o que torna a rádio valiosa para quem compra.
 
 *((Benedito lê em silêncio e tira os óculos.))*
 
@@ -196,7 +196,7 @@
 
 **Geraldo** : Amarra mesmo. É para isso que serve.
 
-**Helena** : Eles continuam podendo demitir, seu Benedito. Só não podem fazer isso em silêncio.
+**Heitor** : Eles continuam podendo demitir, seu Benedito. Só não podem fazer isso em silêncio.
 
 ### 장면 7. 베네지투의 사정 — 대표실, 잠시 후
 
@@ -210,7 +210,7 @@
 
 **Benedito** : Quais? Me diga uma que pague a conta em abril.
 
-**Helena** : Uma participação menor, sem controle, somada a apoio de ouvintes. Não sei se fecha, mas ninguém fez a conta.
+**Heitor** : Uma participação menor, sem controle, somada a apoio de ouvintes. Não sei se fecha, mas ninguém fez a conta.
 
 **Benedito** : Apoio de ouvinte não paga nem a conta de luz.
 
@@ -222,7 +222,7 @@
 
 **Benedito** : Mais uma condição? Vocês pegaram gosto.
 
-**Helena** : Essa é pequena. Sem planilha, a nossa conta vira chute.
+**Heitor** : Essa é pequena. Sem planilha, a nossa conta vira chute.
 
 **Benedito** : Está bem. Sob sigilo, e só para duas pessoas.
 
@@ -230,7 +230,7 @@
 
 **Yago** : E aí? Ele topou ou enrolou?
 
-**Helena** : Topou levar o texto. Aceitar é outra conversa.
+**Heitor** : Topou levar o texto. Aceitar é outra conversa.
 
 **Marco Antônio** : Me escalem para as planilhas. Sou ótimo com números.
 
@@ -256,31 +256,31 @@
 
 **Regina** : O seu Benedito liberou as planilhas para duas pessoas: você e eu. Nada sai desta sala em foto.
 
-**Helena** : Nem para o Geraldo?
+**Heitor** : Nem para o Geraldo?
 
 **Regina** : Para ele, só as conclusões. Salário de colega não é curiosidade, é dado sigiloso.
 
-**Helena** : Tá aqui a linha das apostas. Em um ano, ela pulou de dez para vinte e quatro por cento da receita.
+**Heitor** : Tá aqui a linha das apostas. Em um ano, ela pulou de dez para vinte e quatro por cento da receita.
 
 **Regina** : E ninguém fez um plano para o dia em que ela sumisse. Olha os custos fixos.
 
-**Helena** : Aluguel, transmissor, energia, folha. A folha é a maior fatia, de longe.
+**Heitor** : Aluguel, transmissor, energia, folha. A folha é a maior fatia, de longe.
 
 **Regina** : É onde qualquer comprador vai passar a tesoura primeiro. Melhor a gente saber disso antes dele.
 
-**Helena** : E o dinheiro dos ouvintes? Se dois mil contribuíssem com vinte reais por mês, daria quarenta mil.
+**Heitor** : E o dinheiro dos ouvintes? Se dois mil contribuíssem com vinte reais por mês, daria quarenta mil.
 
 **Regina** : Se. São dois mil que a gente ainda não tem. Coloca numa coluna separada, com a palavra “hipótese”.
 
-**Helena** : Mesmo com a hipótese, falta. Cobre um terço do buraco, no máximo.
+**Heitor** : Mesmo com a hipótese, falta. Cobre um terço do buraco, no máximo.
 
 **Regina** : Um terço é a diferença entre vender o controle e vender uma fatia. Não despreza.
 
-**Helena** : Então a nossa contraproposta não é “não vendam”. É “vendam menos e com cláusula”.
+**Heitor** : Então a nossa contraproposta não é “não vendam”. É “vendam menos e com cláusula”.
 
 **Regina** : É a primeira frase realista que ouço hoje. Fecha o computador, que amanhã a gente refaz a conta.
 
-**Helena** : Refazer por quê? Você encontrou algum erro?
+**Heitor** : Refazer por quê? Você encontrou algum erro?
 
 **Regina** : Nenhum ainda. É por isso que a gente refaz.
 
@@ -288,31 +288,31 @@
 
 **Bia** : O seu Arlindo mandou mensagem. Aceitou o índice mais um ponto, mas quer os consertos só no fim do mês.
 
-**Helena** : Já negociando o prazo. Aprendeu rápido.
+**Heitor** : Já negociando o prazo. Aprendeu rápido.
 
 **Bia** : A gente topa?
 
-**Helena** : Topa, desde que o reajuste extra só comece depois do conserto pronto.
+**Heitor** : Topa, desde que o reajuste extra só comece depois do conserto pronto.
 
 **Bia** : Você anda insuportável com esses “desde que”. Ontem só topou lavar a louça desde que eu cozinhasse.
 
-**Helena** : E funcionou. Você cozinhou.
+**Heitor** : E funcionou. Você cozinhou.
 
 **Bia** : Falando sério: e a rádio? Você tá com medo?
 
-**Helena** : Um pouco. Mas ter um texto na mão acalma. Antes era só angústia; agora dá para discutir palavra por palavra.
+**Heitor** : Um pouco. Mas ter um texto na mão acalma. Antes era só angústia; agora dá para discutir palavra por palavra.
 
 **Bia** : E se eles recusarem tudo?
 
-**Helena** : Aí eu vou precisar decidir se fico. Mas isso é para outro dia.
+**Heitor** : Aí eu vou precisar decidir se fico. Mas isso é para outro dia.
 
 **Bia** : Então assina aqui o nosso contrato, que o de lá ainda vai demorar.
 
-**Helena** : Deixa eu ler antes. Hoje eu não assino nada sem ler a letra miúda.
+**Heitor** : Deixa eu ler antes. Hoje eu não assino nada sem ler a letra miúda.
 
 **Bia** : Nem o recado da geladeira?
 
-**Helena** : Principalmente o recado da geladeira. Ali tem cláusula sobre o meu iogurte.
+**Heitor** : Principalmente o recado da geladeira. Ali tem cláusula sobre o meu iogurte.
 
 ---
 
@@ -322,7 +322,7 @@
 |---|---|---|---|---|
 | 1 | desde que o senhor conserte | B2 | [조건] 고쳐 주신다면 | 장면 1 |
 | 2 | salvo acordo entre as partes | C1 | [계약] 당사자 간 합의가 없는 한 | 장면 1 |
-| 3 | Que inquilinas perigosas | B1 | [농담] 무서운 세입자들 | 장면 1 |
+| 3 | Que inquilinos perigosos | B1 | [농담] 무서운 세입자들 | 장면 1 |
 | 4 | enfeite de parede | B2 | [비유] 있으나 마나 한 장식 | 장면 2 |
 | 5 | cabe ao editor-chefe | C1 | [권한] 편집장의 소관이다 | 장면 3 |
 | 6 | contanto que o contrato traga | C1 | [조건] 계약에 담긴다면 | 장면 6 |
@@ -341,25 +341,25 @@
 
 ### 장면 1. 갱신 통보 — 셰어하우스 부엌, 오전 7시
 
-**Bia** : 엘레나, 어제 아를린두 아저씨가 들렀어. 계약이 이달 말에 끝나니까 임대료 인상 얘기를 하고 싶대.
+**Bia** : 에이토르, 어제 아를린두 아저씨가 들렀어. 계약이 이달 말에 끝나니까 임대료 인상 얘기를 하고 싶대.
 
-**Helena** : 하필 지금? 방송국이 이렇게 어정쩡한데 30개월짜리 약속은 하고 싶지 않아.
+**Heitor** : 하필 지금? 방송국이 이렇게 어정쩡한데 30개월짜리 약속은 하고 싶지 않아.
 
 **Bia** : 12퍼센트 올리겠대. 의자에서 떨어질 뻔했어.
 
-**Helena** : 12퍼센트? 계약서에 정한 지수보다 한참 높잖아. 대답하기 전에 조항부터 봐야 해.
+**Heitor** : 12퍼센트? 계약서에 정한 지수보다 한참 높잖아. 대답하기 전에 조항부터 봐야 해.
 
 **Bia** : 계약서는 내가 챙길 테니 말은 네가 해. 지난번에 내가 협상했다가 건물 칠까지 해 주기로 했잖아.
 
 *((문 두드리는 소리가 난다.))*
 
-**Seu Arlindo** : 좋은 아침, 아가씨들! 출근에 지장 없게 일찍 왔어요.
+**Seu Arlindo** : 좋은 아침, 젊은이들! 출근에 지장 없게 일찍 왔어요.
 
-**Helena** : 좋은 아침이에요, 아를린두 아저씨. 들어오세요, 커피 막 내렸어요. 인상분이 어떻게 된 건지 알고 싶었어요.
+**Heitor** : 좋은 아침이에요, 아를린두 아저씨. 들어오세요, 커피 막 내렸어요. 인상분이 어떻게 된 건지 알고 싶었어요.
 
 **Seu Arlindo** : 아, 다 오르잖아요. 관리비, 세금, 수리비. 12퍼센트면 봐주는 거예요.
 
-**Helena** : 비용 사정은 이해해요. 그런데 계약서에는 연간 지수에 따른 인상으로 되어 있고, 그게 5퍼센트를 조금 넘었어요.
+**Heitor** : 비용 사정은 이해해요. 그런데 계약서에는 연간 지수에 따른 인상으로 되어 있고, 그게 5퍼센트를 조금 넘었어요.
 
 **Seu Arlindo** : 그건 옛 계약 얘기고요. 새 계약은 처음부터 다시 정하는 거예요.
 
@@ -367,43 +367,43 @@
 
 **Seu Arlindo** : 계약서를 끝까지 읽었어요? 무서운 세입자들이네.
 
-**Helena** : 이렇게 해요. 지수만큼, 그리고 조금 더 드릴게요. 대신 방 창문과 싱크대를 고쳐 주시는 조건으로요.
+**Heitor** : 이렇게 해요. 지수만큼, 그리고 조금 더 드릴게요. 대신 방 창문과 싱크대를 고쳐 주시는 조건으로요.
 
 **Seu Arlindo** : 조금 더라면 얼마나?
 
-**Helena** : 1퍼센트포인트요. 15일까지 수리해 주셔야 하고, 안 되면 지수만 적용하는 걸로요.
+**Heitor** : 1퍼센트포인트요. 15일까지 수리해 주셔야 하고, 안 되면 지수만 적용하는 걸로요.
 
 ### 장면 2. 버스 안 — 시내버스, 오전 8시 20분
 
-*((버스에서 엘레나가 자리를 맡아 둔 헤지나를 만난다.))*
+*((버스에서 에이토르가 자리를 맡아 둔 헤지나를 만난다.))*
 
 **Regina** : 여기 앉아. 8시 전에 한판 싸운 얼굴이네.
 
-**Helena** : 월세 협상했어요. 지수보다 조금 더 주기로 했는데, 수리를 조건으로 묶었어요.
+**Heitor** : 월세 협상했어요. 지수보다 조금 더 주기로 했는데, 수리를 조건으로 묶었어요.
 
 **Regina** : 이것 봐라. "~하는 조건으로"에 기한과 불이행 결과까지. 오늘 우리한테 필요한 게 딱 그거야.
 
-**Helena** : 편집권 조항 회의가 있어요?
+**Heitor** : 편집권 조항 회의가 있어요?
 
 **Regina** : 10시에. 제랄두는 집단 하소연이 아니라 문안을 들고 나오고 싶어 해.
 
-**Helena** : 뉴스룸 헌장에 이미 다 있지 않나요?
+**Heitor** : 뉴스룸 헌장에 이미 다 있지 않나요?
 
 **Regina** : 헌장은 우리가 뭘 하는지를 말해. 계약서는 소유주가 뭘 해선 안 되는지, 했을 때 어떻게 되는지를 말해야 해.
 
-**Helena** : 그럼 제재 없는 원칙은 벽 장식일 뿐이네요.
+**Heitor** : 그럼 제재 없는 원칙은 벽 장식일 뿐이네요.
 
 **Regina** : 예쁜 장식이지만 장식이야. 다음 정류장에서 내려. 안 그러면 버스터미널까지 가.
 
-**Helena** : 그럼 남은 길 써먹을게요. 뭔가 적어 갈까요?
+**Heitor** : 그럼 남은 길 써먹을게요. 뭔가 적어 갈까요?
 
 **Regina** : 냅킨에 들어갈 한 문장만 가져와. 안 들어가면 아직 뭘 원하는지 모르는 거야.
 
-**Helena** : "무엇을 방송할지는 뉴스룸이 정한다." 들어가고도 남아요.
+**Heitor** : "무엇을 방송할지는 뉴스룸이 정한다." 들어가고도 남아요.
 
 **Regina** : 들어가네. 이제 누가, 어디로 그 문장에 구멍을 내려 할지 생각해 봐.
 
-**Helena** : 예산, 책임자 임명, 그리고 "그냥 작은 제안 하나"로요.
+**Heitor** : 예산, 책임자 임명, 그리고 "그냥 작은 제안 하나"로요.
 
 **Regina** : 그게 다음 조항 세 개야. 자, 다 왔다.
 
@@ -429,7 +429,7 @@
 
 **Geraldo** : 그건 내가 의견 안 낼게. 이유야 뻔하니까.
 
-**Helena** : 다섯째는 청취자 중재자가 자율성과 자체 예산을 유지하는 거예요. 내부 비판이 누구의 호의에 기대지 않도록요.
+**Heitor** : 다섯째는 청취자 중재자가 자율성과 자체 예산을 유지하는 거예요. 내부 비판이 누구의 호의에 기대지 않도록요.
 
 **Sílvia** : 고마워요. 예산 없는 중재실은 건의함이 돼 버려요.
 
@@ -445,7 +445,7 @@
 
 **Regina** : 실제로는 접속법 현재와 함께 "desde que"나 "contanto que"를 써. "조항이 포함된다면 지지합니다."
 
-**Helena** : 그리고 아직 일어나지 않은 일이면 "se" 뒤에 접속법 미래를 써요. "그룹이 받아들이면 서명하겠습니다."
+**Heitor** : 그리고 아직 일어나지 않은 일이면 "se" 뒤에 접속법 미래를 써요. "그룹이 받아들이면 서명하겠습니다."
 
 **Geraldo** : 강경한 버전도 있어. "이것 없이는 합의도 없는 조건입니다." 진짜일 때만 써.
 
@@ -453,7 +453,7 @@
 
 **Cleusa** : 그러면 상대가 알아채고, 네가 말하는 "협상 불가"는 두 번 다시 안 믿어.
 
-**Helena** : 그럼 협상 불가인 것과 바라는 것을 나눠야겠네요.
+**Heitor** : 그럼 협상 불가인 것과 바라는 것을 나눠야겠네요.
 
 **Regina** : 맞아. 칠판에 쓰자. 다섯 개 중 어느 걸 절대 못 내놓지?
 
@@ -461,7 +461,7 @@
 
 **Sílvia** : 저는 반론권과 공개 정정을 넣고 싶어요. 그게 없으면 독립은 벌 안 받고 틀릴 면허가 돼요.
 
-**Helena** : 그거 좋네요. 자율성을 요구하면서 동시에 책임 설명을 내놓는 거잖아요.
+**Heitor** : 그거 좋네요. 자율성을 요구하면서 동시에 책임 설명을 내놓는 거잖아요.
 
 **Geraldo** : 설득되는 게 바로 그 대목이야. 권한만 요구하면 권력을 원하는 사람처럼 들려.
 
@@ -469,33 +469,33 @@
 
 ### 장면 5. 문안 다듬기 — 팩트체크 데스크, 오후 1시
 
-**Helena** : 시우비아 선배, 소리 내 읽어 보니까 편집장 조항이 계약서치고 너무 길어요.
+**Heitor** : 시우비아 선배, 소리 내 읽어 보니까 편집장 조항이 계약서치고 너무 길어요.
 
 **Sílvia** : 읽어 봐.
 
-**Helena** : "보도 내용에 관한 최종 결정권은 주주, 광고주, 공권력의 간섭 없이 편집장에게 있다."
+**Heitor** : "보도 내용에 관한 최종 결정권은 주주, 광고주, 공권력의 간섭 없이 편집장에게 있다."
 
 **Sílvia** : 거의 좋아. "간섭"이 모호해. 뭐가 간섭이지? 전화하는 거? 취재거리 제안하는 거?
 
-**Helena** : 제안은 괜찮아요. 청취자도 누구나 하니까요. 문제는 돈을 결과에 거는 거예요.
+**Heitor** : 제안은 괜찮아요. 청취자도 누구나 하니까요. 문제는 돈을 결과에 거는 거예요.
 
 **Sílvia** : 그럼 그렇게 써. "투자, 광고, 직위를 특정 보도 방향의 조건으로 삼는 것을 금지한다."
 
 **Regina** : 장치도 필요해. 위반이 있었는지는 누가 판단하지?
 
-**Helena** : 중재자, 뉴스룸에서 뽑은 기자 한 명, 외부 위원 한 명으로 된 위원회는 어때요?
+**Heitor** : 중재자, 뉴스룸에서 뽑은 기자 한 명, 외부 위원 한 명으로 된 위원회는 어때요?
 
 **Regina** : 셋이 좋아. 짝수는 비기고, 비기면 대개 돈 있는 쪽이 유리해.
 
 **Sílvia** : 다만 나를 심판이자 당사자로 만들진 마. 진정이 나를 향한 거면 나는 빠질게.
 
-**Helena** : 그럼 추가할게요. "사안에 관련된 위원은 표결에서 제외한다."
+**Heitor** : 그럼 추가할게요. "사안에 관련된 위원은 표결에서 제외한다."
 
 **Regina** : 좋아. 이제 세 부 뽑아. 대표님은 종이로만 읽으시거든.
 
 ### 장면 6. 대표실 — 베네지투의 방, 오후 3시
 
-**Benedito** : 앉으세요. 제랄두, 엘레나, 소니아. 종이로 무장하고 왔군요.
+**Benedito** : 앉으세요. 제랄두, 에이토르, 소니아. 종이로 무장하고 왔군요.
 
 **Geraldo** : 조건을 가져왔습니다, 대표님. 계약에 편집권 독립 조항이 들어간다면 뉴스룸은 협상을 지지합니다.
 
@@ -505,7 +505,7 @@
 
 **Benedito** : 최후통첩처럼 들리는군요.
 
-**Helena** : 최후통첩이 아닙니다. 청취자가 들은 것을 계속 믿기 위한 최소한이에요. 사는 쪽에게 방송국을 값지게 만드는 것도 그거고요.
+**Heitor** : 최후통첩이 아닙니다. 청취자가 들은 것을 계속 믿기 위한 최소한이에요. 사는 쪽에게 방송국을 값지게 만드는 것도 그거고요.
 
 *((베네지투가 말없이 읽다가 안경을 벗는다.))*
 
@@ -521,7 +521,7 @@
 
 **Geraldo** : 옭아매는 거 맞습니다. 그러라고 있는 거고요.
 
-**Helena** : 해임은 여전히 할 수 있어요, 대표님. 다만 조용히는 못 하는 거예요.
+**Heitor** : 해임은 여전히 할 수 있어요, 대표님. 다만 조용히는 못 하는 거예요.
 
 ### 장면 7. 베네지투의 사정 — 대표실, 잠시 후
 
@@ -535,7 +535,7 @@
 
 **Benedito** : 뭐가 있지요? 4월 청구서를 낼 수 있는 방법을 하나만 대 보세요.
 
-**Helena** : 경영권 없는 더 작은 지분에 청취자 후원을 더하는 거요. 계산이 맞을지는 모르지만, 아직 아무도 계산해 보지 않았어요.
+**Heitor** : 경영권 없는 더 작은 지분에 청취자 후원을 더하는 거요. 계산이 맞을지는 모르지만, 아직 아무도 계산해 보지 않았어요.
 
 **Benedito** : 청취자 후원으로는 전기료도 못 냅니다.
 
@@ -547,7 +547,7 @@
 
 **Benedito** : 조건이 또 있어요? 맛을 들였군.
 
-**Helena** : 이건 작은 거예요. 장부 없이는 우리 계산이 어림짐작이 되거든요.
+**Heitor** : 이건 작은 거예요. 장부 없이는 우리 계산이 어림짐작이 되거든요.
 
 **Benedito** : 좋습니다. 비밀 유지를 전제로, 두 사람에게만.
 
@@ -555,7 +555,7 @@
 
 **Yago** : 어떻게 됐어요? 받아들였어요, 아니면 얼버무렸어요?
 
-**Helena** : 문안은 가져가겠대. 수락은 또 다른 얘기고.
+**Heitor** : 문안은 가져가겠대. 수락은 또 다른 얘기고.
 
 **Marco Antônio** : 장부는 나한테 맡겨. 내가 숫자에 강해.
 
@@ -581,31 +581,31 @@
 
 **Regina** : 대표님이 장부를 두 사람에게 열어 주셨어. 너랑 나. 이 방에서 사진으로 나가는 건 아무것도 없어.
 
-**Helena** : 제랄두 씨께도요?
+**Heitor** : 제랄두 씨께도요?
 
 **Regina** : 결론만 전해. 동료 월급은 호기심거리가 아니라 비밀 정보야.
 
-**Helena** : 베팅 항목이 여기 있어요. 1년 만에 수입의 10퍼센트에서 24퍼센트로 뛰었네요.
+**Heitor** : 베팅 항목이 여기 있어요. 1년 만에 수입의 10퍼센트에서 24퍼센트로 뛰었네요.
 
 **Regina** : 그게 사라지는 날에 대한 계획은 아무도 안 세웠고. 고정비를 봐.
 
-**Helena** : 임차료, 송신기, 전기, 급여. 급여가 압도적으로 큰 몫이에요.
+**Heitor** : 임차료, 송신기, 전기, 급여. 급여가 압도적으로 큰 몫이에요.
 
 **Regina** : 어떤 인수자든 제일 먼저 가위를 댈 곳이지. 그쪽보다 우리가 먼저 아는 게 나아.
 
-**Helena** : 청취자 돈은요? 2천 명이 한 달에 20헤알씩 내면 4만 헤알이 돼요.
+**Heitor** : 청취자 돈은요? 2천 명이 한 달에 20헤알씩 내면 4만 헤알이 돼요.
 
 **Regina** : "~면"이지. 아직 없는 2천 명이야. "가정"이라고 써서 따로 칸을 만들어.
 
-**Helena** : 가정을 넣어도 모자라요. 구멍의 많아야 3분의 1을 메워요.
+**Heitor** : 가정을 넣어도 모자라요. 구멍의 많아야 3분의 1을 메워요.
 
 **Regina** : 3분의 1이면 경영권을 파느냐 한 조각을 파느냐의 차이야. 우습게 보지 마.
 
-**Helena** : 그럼 우리의 역제안은 "팔지 마세요"가 아니네요. "덜 팔고, 조항을 넣으세요"예요.
+**Heitor** : 그럼 우리의 역제안은 "팔지 마세요"가 아니네요. "덜 팔고, 조항을 넣으세요"예요.
 
 **Regina** : 오늘 처음 듣는 현실적인 문장이네. 노트북 덮어. 내일 다시 계산하자.
 
-**Helena** : 왜 다시 해요? 틀린 데가 있었어요?
+**Heitor** : 왜 다시 해요? 틀린 데가 있었어요?
 
 **Regina** : 아직 없어. 그래서 다시 하는 거야.
 
@@ -613,28 +613,28 @@
 
 **Bia** : 아를린두 아저씨한테서 메시지 왔어. 지수에 1퍼센트포인트 더하는 건 받겠는데, 수리는 월말에 하겠대.
 
-**Helena** : 벌써 기한을 협상하시네. 빨리 배우셨다.
+**Heitor** : 벌써 기한을 협상하시네. 빨리 배우셨다.
 
 **Bia** : 받아 줄까?
 
-**Helena** : 받아. 대신 추가 인상분은 수리가 끝난 다음부터 적용하는 조건으로.
+**Heitor** : 받아. 대신 추가 인상분은 수리가 끝난 다음부터 적용하는 조건으로.
 
 **Bia** : 너 요즘 그 "~하는 조건으로" 때문에 못 살겠어. 어제도 내가 요리하면 설거지하겠다며.
 
-**Helena** : 그리고 통했잖아. 네가 요리했어.
+**Heitor** : 그리고 통했잖아. 네가 요리했어.
 
 **Bia** : 진지하게, 방송국은? 너 무서워?
 
-**Helena** : 조금. 그래도 손에 문안이 있으니까 마음이 놓여. 전엔 막연히 불안하기만 했는데, 이제는 단어 하나하나를 따질 수 있으니까.
+**Heitor** : 조금. 그래도 손에 문안이 있으니까 마음이 놓여. 전엔 막연히 불안하기만 했는데, 이제는 단어 하나하나를 따질 수 있으니까.
 
 **Bia** : 다 거절하면?
 
-**Helena** : 그럼 남을지 말지 정해야겠지. 하지만 그건 다른 날 일이야.
+**Heitor** : 그럼 남을지 말지 정해야겠지. 하지만 그건 다른 날 일이야.
 
 **Bia** : 그럼 여기 우리 계약서에 서명해. 저쪽 계약은 아직 멀었으니까.
 
-**Helena** : 먼저 읽어 볼게. 오늘은 작은 글씨 안 읽고는 아무것도 서명 안 해.
+**Heitor** : 먼저 읽어 볼게. 오늘은 작은 글씨 안 읽고는 아무것도 서명 안 해.
 
 **Bia** : 냉장고에 붙은 쪽지도?
 
-**Helena** : 특히 냉장고 쪽지. 거기 내 요거트에 관한 조항이 있거든.
+**Heitor** : 특히 냉장고 쪽지. 거기 내 요거트에 관한 조항이 있거든.

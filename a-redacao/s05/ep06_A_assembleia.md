@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 137턴 · 장면 10개 · 핵심 표현 14개 |
 
-> 인수자 측 초안에 직무 통합과 주 6일 근무 유지가 담기자 직원 총회가 열린다. 노조 대표의 중재 속에 열띤 토론과 표결이 이어지고, 엘레나는 발언 순서를 지키고 서로의 말을 공정하게 요약하는 법을 익힌다.
+> 인수자 측 초안에 직무 통합과 주 6일 근무 유지가 담기자 직원 총회가 열린다. 노조 대표의 중재 속에 열띤 토론과 표결이 이어지고, 에이토르는 발언 순서를 지키고 서로의 말을 공정하게 요약하는 법을 익힌다.
 
 ---
 
@@ -28,7 +28,7 @@
 
 **Dona Cida** : Eu moro no quarto andar e tenho sessenta e oito anos. Para mim, é o primeiro.
 
-**Helena** : Posso sugerir inverter a ordem? Quem concorda pode só levantar a mão.
+**Heitor** : Posso sugerir inverter a ordem? Quem concorda pode só levantar a mão.
 
 **Síndico** : Sugestão aceita para votação. Quem é a favor? … Pronto, ganhou. Elevador primeiro.
 
@@ -38,13 +38,13 @@
 
 **Seu Arlindo** : Tenho um primo que entende.
 
-**Helena** : Então a gente fecha assim: três orçamentos por escrito até sexta, e o primo pode mandar um.
+**Heitor** : Então a gente fecha assim: três orçamentos por escrito até sexta, e o primo pode mandar um.
 
 **Bia** : Você veio morar aqui ou presidir a reunião?
 
-**Helena** : É treino. Amanhã a rádio faz assembleia.
+**Heitor** : É treino. Amanhã a rádio faz assembleia.
 
-**Dona Cida** : Pois leve o elevador na conta, menina. Quem não aguenta subir escada vota com mais pressa.
+**Dona Cida** : Pois leve o elevador na conta, menino. Quem não aguenta subir escada vota com mais pressa.
 
 ### 장면 2. 총회 전야의 소식 — 뉴스룸, 다음 날 오전 9시
 
@@ -58,7 +58,7 @@
 
 **Sônia** : E a minha função continua na lista. Agora com data: fim do semestre.
 
-**Helena** : Sônia, na assembleia, a gente pode falar do seu caso? Você decide.
+**Heitor** : Sônia, na assembleia, a gente pode falar do seu caso? Você decide.
 
 **Sônia** : Pode. Já tá na proposta, não é mais segredo da impressora. Mas falo eu primeiro.
 
@@ -86,9 +86,9 @@
 
 **Marco Antônio** : Três? Nem a previsão do tempo cabe em três.
 
-**Wagner** : Então resuma o tempo e vá direto às nuvens. Helena, pode anotar as inscrições?
+**Wagner** : Então resuma o tempo e vá direto às nuvens. Heitor, pode anotar as inscrições?
 
-**Helena** : Posso. Já tenho Sônia, Tomás, Regina, Yago, Benedito e Marco, nessa ordem.
+**Heitor** : Posso. Já tenho Sônia, Tomás, Regina, Yago, Benedito e Marco, nessa ordem.
 
 **Benedito** : Se me permitem, eu preferia falar por último, para ouvir antes.
 
@@ -126,9 +126,9 @@
 
 **Cleusa** : Então me inscreve, que eu já comecei.
 
-**Wagner** : Inscrita. Depois do Marco. Helena, anota.
+**Wagner** : Inscrita. Depois do Marco. Heitor, anota.
 
-**Helena** : Anotado. Yago, você quer usar o resto do seu tempo?
+**Heitor** : Anotado. Yago, você quer usar o resto do seu tempo?
 
 **Yago** : Quero. Se a gente só conversar, eles esperam a gente cansar. Precisa ter um prazo, pelo menos.
 
@@ -138,53 +138,53 @@
 
 ### 장면 5. 요약하는 법 — 휴식 시간, 강당 뒤편
 
-**Wagner** : Vamos fazer dez minutos de intervalo. Helena, você resume o que foi dito quando a gente voltar?
+**Wagner** : Vamos fazer dez minutos de intervalo. Heitor, você resume o que foi dito quando a gente voltar?
 
-**Helena** : Eu? Vão achar que puxei para o meu lado.
+**Heitor** : Eu? Vão achar que puxei para o meu lado.
 
 **Wagner** : Só vão se você puxar. A regra do resumo é: cada um se reconhece na sua frase.
 
-**Helena** : Então não vale “os radicais querem parar” e “os sensatos querem negociar”.
+**Heitor** : Então não vale “os radicais querem parar” e “os sensatos querem negociar”.
 
 **Wagner** : Nem pensar. Troca o adjetivo pela razão: “quem quer parar teme perder força; quem quer negociar teme perder o salário”.
 
-**Helena** : As duas frases são sobre medo de perder.
+**Heitor** : As duas frases são sobre medo de perder.
 
 **Wagner** : E aí as pessoas percebem que discordam do remédio, não da doença.
 
-**Helena** : Primeiro os pontos em comum, depois as divergências, por último o que falta decidir?
+**Heitor** : Primeiro os pontos em comum, depois as divergências, por último o que falta decidir?
 
 **Wagner** : Nessa ordem. E termina perguntando: “Fui fiel? Alguém quer corrigir a sua parte?”
 
 **Sônia** : Posso te dar uma dica de produção? Frase curta, sem olhar para mim quando falar do meu caso.
 
-**Helena** : Por quê?
+**Heitor** : Por quê?
 
 **Sônia** : Porque, se você olhar, a sala inteira olha, e aí deixa de ser resumo. Vira homenagem.
 
 **Tomás** : E se eu achar que tu resumiu mal?
 
-**Helena** : Aí você corrige, e eu agradeço. Melhor ouvir agora do que depois da votação.
+**Heitor** : Aí você corrige, e eu agradeço. Melhor ouvir agora do que depois da votação.
 
 ### 장면 6. 요약 — 대강당
 
-**Helena** : Há três pontos em comum: queremos prazo, queremos a cláusula editorial e ninguém aceita decidir sobre uma pessoa sem ouvi-la.
+**Heitor** : Há três pontos em comum: queremos prazo, queremos a cláusula editorial e ninguém aceita decidir sobre uma pessoa sem ouvi-la.
 
-*((Helena respira e olha para as anotações.))*
+*((Heitor respira e olha para as anotações.))*
 
-**Wagner** : Pode continuar, Helena. A sala tá quieta.
+**Wagner** : Pode continuar, Heitor. A sala tá quieta.
 
-**Helena** : A divergência é o momento. Quem defende parar já teme que a gente perca força; quem defende negociar teme perder salário e razão.
+**Heitor** : A divergência é o momento. Quem defende parar já teme que a gente perca força; quem defende negociar teme perder salário e razão.
 
 **Tomás** : Acrescenta que tem sábado nessa história.
 
-**Helena** : Acrescentado: a escala de transição também está em disputa. Falta decidir quem negocia e o que acontece se o prazo estourar. Fui fiel?
+**Heitor** : Acrescentado: a escala de transição também está em disputa. Falta decidir quem negocia e o que acontece se o prazo estourar. Fui fiel?
 
 **Wagner** : Alguém quer corrigir a sua parte?
 
 **Yago** : Eu só diria “desconfia” em vez de “teme”. A gente não tem medo, tem desconfiança.
 
-**Helena** : Aceito. Quem quer parar desconfia do prazo. Mais alguém?
+**Heitor** : Aceito. Quem quer parar desconfia do prazo. Mais alguém?
 
 **Regina** : Por mim, está justo. E olha que eu procurei erro.
 
@@ -222,7 +222,7 @@
 
 **Benedito** : Dez. O grupo tem reunião na semana que vem.
 
-**Wagner** : Dez dias. Anota, Helena, que vai ser a próxima briga.
+**Wagner** : Dez dias. Anota, Heitor, que vai ser a próxima briga.
 
 ### 장면 8. 마르쿠와 크레우자 — 대강당
 
@@ -252,23 +252,23 @@
 
 **Wagner** : Boa. Isso entra na proposta, caso o caminho dois passe.
 
-**Helena** : Anotado: se houver paralisação, o plantão de emergência continua.
+**Heitor** : Anotado: se houver paralisação, o plantão de emergência continua.
 
 ### 장면 9. 표결 — 대강당, 밤 8시 30분
 
-**Wagner** : Vamos votar. Braço levantado, e a Helena e a Regina contam juntas.
+**Wagner** : Vamos votar. Braço levantado, e o Heitor e a Regina contam juntos.
 
 *((Wagner consulta o papel.))*
 
 **Regina** : Caminho um, aceitar com emendas: três braços.
 
-**Helena** : Confirmo três.
+**Heitor** : Confirmo três.
 
 **Wagner** : Caminho três, parar já.
 
 **Regina** : Onze braços.
 
-**Helena** : Confirmo onze. O Tomás levantou as duas mãos, mas contei uma vez só.
+**Heitor** : Confirmo onze. O Tomás levantou as duas mãos, mas contei uma vez só.
 
 **Tomás** : Achei que tu tava contando entusiasmo.
 
@@ -276,45 +276,45 @@
 
 **Regina** : Vinte e sete.
 
-**Helena** : Vinte e sete. Abstenções: quatro.
+**Heitor** : Vinte e sete. Abstenções: quatro.
 
 **Wagner** : Aprovado o caminho dois. Comissão de negociação: três nomes.
 
-**Sônia** : Indico a Regina, o Tomás e a Helena.
+**Sônia** : Indico a Regina, o Tomás e o Heitor.
 
-**Helena** : Eu? Eu sou das mais novas da casa.
+**Heitor** : Eu? Eu sou dos mais novos da casa.
 
-**Sônia** : É a única que resumiu o que os outros disseram sem apanhar de ninguém.
+**Sônia** : É o único que resumiu o que os outros disseram sem apanhar de ninguém.
 
 ### 장면 10. 끝난 뒤 — 방송국 앞, 밤 10시
 
 **Bia** : Vim te buscar. O elevador do prédio voltou.
 
-**Helena** : Milagre. E o meu, aqui, acabou de subir para a comissão de negociação.
+**Heitor** : Milagre. E o meu, aqui, acabou de subir para a comissão de negociação.
 
 **Bia** : Parabéns ou pêsames?
 
-**Helena** : Os dois. Dez dias para conseguir o que ninguém garante.
+**Heitor** : Os dois. Dez dias para conseguir o que ninguém garante.
 
 **Bia** : E se não conseguir?
 
-**Helena** : Aí a gente para um dia, com plantão para emergência. Já tá escrito.
+**Heitor** : Aí a gente para um dia, com plantão para emergência. Já tá escrito.
 
-**Bia** : Você, numa greve. Quem diria. A menina que pedia desculpa para o caixa eletrônico.
+**Bia** : Você, numa greve. Quem diria. O menino que pedia desculpa para o caixa eletrônico.
 
-**Helena** : Ele não respondia, mas eu pedia.
+**Heitor** : Ele não respondia, mas eu pedia.
 
 *((Yago passa correndo pela porta.))*
 
-**Yago** : Helena! O Benedito recebeu uma ligação. O grupo quer adiantar a reunião para sexta.
+**Yago** : Heitor! O Benedito recebeu uma ligação. O grupo quer adiantar a reunião para sexta.
 
-**Helena** : Então os dez dias viraram quantos?
+**Heitor** : Então os dez dias viraram quantos?
 
 **Yago** : Três.
 
 **Bia** : Sobe no carro. Você vai precisar dormir antes de negociar.
 
-**Helena** : Vou. Mas antes me empresta o orçamento do primo do seu Arlindo. Quero ver como ele apresentou.
+**Heitor** : Vou. Mas antes me empresta o orçamento do primo do seu Arlindo. Quero ver como ele apresentou.
 
 ---
 
@@ -355,7 +355,7 @@
 
 **Dona Cida** : 나는 4층에 살고 예순여덟이에요. 나한테는 첫 번째 안건이에요.
 
-**Helena** : 순서를 바꾸자고 제안해도 될까요? 동의하시는 분은 손만 들어 주세요.
+**Heitor** : 순서를 바꾸자고 제안해도 될까요? 동의하시는 분은 손만 들어 주세요.
 
 **Síndico** : 제안을 표결에 부칩니다. 찬성하시는 분? … 네, 가결. 승강기 먼저입니다.
 
@@ -365,13 +365,13 @@
 
 **Seu Arlindo** : 잘 아는 사촌이 있어요.
 
-**Helena** : 그럼 이렇게 정리해요. 금요일까지 서면 견적 세 개. 사촌분도 하나 내시고요.
+**Heitor** : 그럼 이렇게 정리해요. 금요일까지 서면 견적 세 개. 사촌분도 하나 내시고요.
 
 **Bia** : 너 여기 살러 왔어, 회의 사회 보러 왔어?
 
-**Helena** : 연습이야. 내일 방송국 총회가 있거든.
+**Heitor** : 연습이야. 내일 방송국 총회가 있거든.
 
-**Dona Cida** : 그럼 승강기를 염두에 둬요, 아가씨. 계단 못 오르는 사람은 급하게 표를 던지는 법이니까.
+**Dona Cida** : 그럼 승강기를 염두에 둬요, 총각. 계단 못 오르는 사람은 급하게 표를 던지는 법이니까.
 
 ### 장면 2. 총회 전야의 소식 — 뉴스룸, 다음 날 오전 9시
 
@@ -385,7 +385,7 @@
 
 **Sônia** : 내 직무는 여전히 명단에 있고. 이번엔 날짜까지 붙었어. 반기 말.
 
-**Helena** : 소니아 선배, 총회에서 선배 사안을 말해도 될까요? 선배가 정하세요.
+**Heitor** : 소니아 선배, 총회에서 선배 사안을 말해도 될까요? 선배가 정하세요.
 
 **Sônia** : 해. 이젠 제안서에 있으니 프린터의 비밀도 아니야. 다만 내가 먼저 말할게.
 
@@ -413,9 +413,9 @@
 
 **Marco Antônio** : 3분? 일기예보도 3분에 안 들어가요.
 
-**Wagner** : 그럼 날씨를 요약해서 바로 구름으로 가시죠. 엘레나 씨, 발언 신청을 적어 주시겠어요?
+**Wagner** : 그럼 날씨를 요약해서 바로 구름으로 가시죠. 에이토르 씨, 발언 신청을 적어 주시겠어요?
 
-**Helena** : 네. 지금 소니아, 토마스, 헤지나, 야구, 베네지투, 마르쿠 순으로 있어요.
+**Heitor** : 네. 지금 소니아, 토마스, 헤지나, 야구, 베네지투, 마르쿠 순으로 있어요.
 
 **Benedito** : 괜찮다면 저는 먼저 듣고 마지막에 말하고 싶습니다.
 
@@ -453,9 +453,9 @@
 
 **Cleusa** : 그럼 적어요, 벌써 시작했으니까.
 
-**Wagner** : 접수. 마르쿠 씨 다음으로. 엘레나 씨, 적어 주세요.
+**Wagner** : 접수. 마르쿠 씨 다음으로. 에이토르 씨, 적어 주세요.
 
-**Helena** : 적었어요. 야구, 남은 시간 쓸래?
+**Heitor** : 적었어요. 야구, 남은 시간 쓸래?
 
 **Yago** : 쓸게요. 얘기만 하면 저쪽은 우리가 지치길 기다릴 거예요. 적어도 기한은 있어야 해요.
 
@@ -465,53 +465,53 @@
 
 ### 장면 5. 요약하는 법 — 휴식 시간, 강당 뒤편
 
-**Wagner** : 10분 휴식하겠습니다. 엘레나 씨, 돌아오면 지금까지 나온 얘기를 요약해 주시겠어요?
+**Wagner** : 10분 휴식하겠습니다. 에이토르 씨, 돌아오면 지금까지 나온 얘기를 요약해 주시겠어요?
 
-**Helena** : 제가요? 제 쪽으로 끌었다고들 할 거예요.
+**Heitor** : 제가요? 제 쪽으로 끌었다고들 할 거예요.
 
 **Wagner** : 끌면 그렇게 보겠지요. 요약의 규칙은 각자가 자기 문장에서 자신을 알아볼 수 있어야 한다는 겁니다.
 
-**Helena** : 그럼 "강경파는 멈추자고 하고, 분별 있는 쪽은 협상하자고 한다"는 안 되겠네요.
+**Heitor** : 그럼 "강경파는 멈추자고 하고, 분별 있는 쪽은 협상하자고 한다"는 안 되겠네요.
 
 **Wagner** : 절대 안 되죠. 형용사를 이유로 바꾸세요. "멈추자는 쪽은 힘을 잃을까 걱정하고, 협상하자는 쪽은 월급을 잃을까 걱정합니다."
 
-**Helena** : 두 문장 다 잃는 것에 대한 두려움이네요.
+**Heitor** : 두 문장 다 잃는 것에 대한 두려움이네요.
 
 **Wagner** : 그러면 사람들은 병이 아니라 처방이 다르다는 걸 알게 되죠.
 
-**Helena** : 먼저 공통점, 그다음 차이, 마지막에 남은 결정 사항인가요?
+**Heitor** : 먼저 공통점, 그다음 차이, 마지막에 남은 결정 사항인가요?
 
 **Wagner** : 그 순서로. 그리고 "제가 정확했나요? 자기 부분을 고치고 싶은 분 있나요?"라고 물으며 끝내세요.
 
 **Sônia** : 연출 쪽 팁 하나 줄까? 문장은 짧게, 그리고 내 얘기할 땐 나를 보지 마.
 
-**Helena** : 왜요?
+**Heitor** : 왜요?
 
 **Sônia** : 네가 보면 온 강당이 보고, 그럼 요약이 아니게 돼. 헌정식이 되지.
 
 **Tomás** : 내 말을 잘못 요약했다고 생각하면?
 
-**Helena** : 고쳐 주면 고맙다고 할게. 표결 뒤보다 지금 듣는 게 나으니까.
+**Heitor** : 고쳐 주면 고맙다고 할게. 표결 뒤보다 지금 듣는 게 나으니까.
 
 ### 장면 6. 요약 — 대강당
 
-**Helena** : 공통점이 세 가지예요. 기한이 필요하고, 편집권 조항이 필요하며, 당사자 말을 듣지 않고 사람의 거취를 정하는 건 누구도 받아들이지 않습니다.
+**Heitor** : 공통점이 세 가지예요. 기한이 필요하고, 편집권 조항이 필요하며, 당사자 말을 듣지 않고 사람의 거취를 정하는 건 누구도 받아들이지 않습니다.
 
-*((엘레나가 숨을 고르며 메모를 본다.))*
+*((에이토르가 숨을 고르며 메모를 본다.))*
 
-**Wagner** : 계속하세요, 엘레나 씨. 다들 조용해요.
+**Wagner** : 계속하세요, 에이토르 씨. 다들 조용해요.
 
-**Helena** : 차이는 시점이에요. 지금 멈추자는 쪽은 힘을 잃을까 걱정하고, 협상하자는 쪽은 월급과 명분을 잃을까 걱정합니다.
+**Heitor** : 차이는 시점이에요. 지금 멈추자는 쪽은 힘을 잃을까 걱정하고, 협상하자는 쪽은 월급과 명분을 잃을까 걱정합니다.
 
 **Tomás** : 토요일 얘기가 걸려 있다는 것도 넣어.
 
-**Helena** : 넣었어요. 전환기 근무표도 다툼거리입니다. 남은 결정은 누가 협상하고, 기한을 넘기면 어떻게 할지예요. 제가 정확히 옮겼나요?
+**Heitor** : 넣었어요. 전환기 근무표도 다툼거리입니다. 남은 결정은 누가 협상하고, 기한을 넘기면 어떻게 할지예요. 제가 정확히 옮겼나요?
 
 **Wagner** : 자기 부분을 고치고 싶은 분 있나요?
 
 **Yago** : "두려워한다"보다 "의심한다"가 나을 것 같아요. 겁나는 게 아니라 못 믿는 거예요.
 
-**Helena** : 받아들일게요. 멈추자는 쪽은 기한을 못 믿습니다. 또 있나요?
+**Heitor** : 받아들일게요. 멈추자는 쪽은 기한을 못 믿습니다. 또 있나요?
 
 **Regina** : 내 쪽은 공정해. 그것도 틀린 데를 찾으면서 들었어.
 
@@ -549,7 +549,7 @@
 
 **Benedito** : 열흘입니다. 그룹이 다음 주에 회의를 합니다.
 
-**Wagner** : 열흘. 적어 두세요, 엘레나 씨. 그게 다음 싸움이 될 겁니다.
+**Wagner** : 열흘. 적어 두세요, 에이토르 씨. 그게 다음 싸움이 될 겁니다.
 
 ### 장면 8. 마르쿠와 크레우자 — 대강당
 
@@ -579,23 +579,23 @@
 
 **Wagner** : 좋습니다. 두 번째 길이 통과되면 그것도 제안에 넣죠.
 
-**Helena** : 적었어요. 파업해도 긴급 당직은 유지.
+**Heitor** : 적었어요. 파업해도 긴급 당직은 유지.
 
 ### 장면 9. 표결 — 대강당, 밤 8시 30분
 
-**Wagner** : 표결하겠습니다. 손을 들면 엘레나 씨와 헤지나 씨가 함께 셉니다.
+**Wagner** : 표결하겠습니다. 손을 들면 에이토르 씨와 헤지나 씨가 함께 셉니다.
 
 *((바기네르가 종이를 확인한다.))*
 
 **Regina** : 첫 번째, 수정 조건부 수용. 세 명.
 
-**Helena** : 세 명 맞아요.
+**Heitor** : 세 명 맞아요.
 
 **Wagner** : 세 번째, 즉시 파업.
 
 **Regina** : 열한 명.
 
-**Helena** : 열한 명 맞아요. 토마스는 두 손을 들었지만 한 번만 셌고요.
+**Heitor** : 열한 명 맞아요. 토마스는 두 손을 들었지만 한 번만 셌고요.
 
 **Tomás** : 열정을 세는 줄 알았지.
 
@@ -603,13 +603,13 @@
 
 **Regina** : 스물일곱 명.
 
-**Helena** : 스물일곱. 기권 넷이에요.
+**Heitor** : 스물일곱. 기권 넷이에요.
 
 **Wagner** : 두 번째 안 가결입니다. 협상 위원 세 명을 뽑겠습니다.
 
-**Sônia** : 헤지나, 토마스, 엘레나를 추천합니다.
+**Sônia** : 헤지나, 토마스, 에이토르를 추천합니다.
 
-**Helena** : 저요? 저는 신참 축에 드는데요.
+**Heitor** : 저요? 저는 신참 축에 드는데요.
 
 **Sônia** : 아무한테도 얻어맞지 않고 남의 말을 요약한 사람은 너뿐이야.
 
@@ -617,28 +617,28 @@
 
 **Bia** : 데리러 왔어. 건물 승강기 다시 돌아가.
 
-**Helena** : 기적이네. 그리고 난 방금 협상 위원으로 승강기 타고 올라갔어.
+**Heitor** : 기적이네. 그리고 난 방금 협상 위원으로 승강기 타고 올라갔어.
 
 **Bia** : 축하야, 위로야?
 
-**Helena** : 둘 다. 누구도 보장 못 하는 걸 열흘 안에 얻어야 해.
+**Heitor** : 둘 다. 누구도 보장 못 하는 걸 열흘 안에 얻어야 해.
 
 **Bia** : 못 얻으면?
 
-**Helena** : 그럼 긴급 당직은 두고 하루 멈춰. 벌써 문서에 있어.
+**Heitor** : 그럼 긴급 당직은 두고 하루 멈춰. 벌써 문서에 있어.
 
 **Bia** : 네가 파업이라니. 누가 알았겠어. 현금 지급기에도 사과하던 애가.
 
-**Helena** : 대답은 안 했지만 난 사과했지.
+**Heitor** : 대답은 안 했지만 난 사과했지.
 
 *((야구가 문 앞을 뛰어 지나간다.))*
 
-**Yago** : 누나! 대표님이 전화를 받았는데, 그룹이 회의를 금요일로 당기겠대요.
+**Yago** : 형! 대표님이 전화를 받았는데, 그룹이 회의를 금요일로 당기겠대요.
 
-**Helena** : 그럼 열흘이 며칠이 된 거야?
+**Heitor** : 그럼 열흘이 며칠이 된 거야?
 
 **Yago** : 사흘이요.
 
 **Bia** : 차에 타. 협상하기 전에 잠부터 자야겠다.
 
-**Helena** : 갈게. 그 전에 아를린두 아저씨 사촌이 낸 견적서 좀 빌려줘. 어떻게 내밀었는지 보고 싶어.
+**Heitor** : 갈게. 그 전에 아를린두 아저씨 사촌이 낸 견적서 좀 빌려줘. 어떻게 내밀었는지 보고 싶어.

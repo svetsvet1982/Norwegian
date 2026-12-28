@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 135턴 · 장면 10개 · 핵심 표현 13개 |
 
-> 베네지투 대표가 Grupo Meridiano의 인수 제안을 직원들에게 알린다. 인수 자금 일부가 청산된 은행 Banco Pedra Lavrada와 닿아 있다는 소문이 돌지만, 헤지나는 입증 전에는 방송할 수 없다고 선을 긋는다. 엘레나는 큰 소식을 전하고 받아들이는 법을 배운다.
+> 베네지투 대표가 Grupo Meridiano의 인수 제안을 직원들에게 알린다. 인수 자금 일부가 청산된 은행 Banco Pedra Lavrada와 닿아 있다는 소문이 돌지만, 헤지나는 입증 전에는 방송할 수 없다고 선을 긋는다. 에이토르는 큰 소식을 전하고 받아들이는 법을 배운다.
 
 ---
 
@@ -18,31 +18,31 @@
 
 **Atendente** : Bom dia! O de sempre? Café coado e pão de queijo quentinho?
 
-**Helena** : Hoje põe um café duplo, por favor. Dormi mal e tenho um pressentimento esquisito sobre esta segunda-feira.
+**Heitor** : Hoje põe um café duplo, por favor. Dormi mal e tenho um pressentimento esquisito sobre esta segunda-feira.
 
 **Atendente** : Pressentimento de jornalista é coisa séria. É para tomar aqui ou para viagem?
 
-**Helena** : Para viagem. Ah, e me vê mais dois pães de queijo, que hoje eu vou precisar fazer média na redação.
+**Heitor** : Para viagem. Ah, e me vê mais dois pães de queijo, que hoje eu vou precisar fazer média na redação.
 
 *((Yago entra apressado, com o celular na mão.))*
 
-**Yago** : Helena, você viu? O Benedito marcou reunião geral às nove, sem pauta nenhuma no convite.
+**Yago** : Heitor, você viu? O Benedito marcou reunião geral às nove, sem pauta nenhuma no convite.
 
-**Helena** : Vi a notificação no ônibus. Pensei que fosse sobre o ar-condicionado do estúdio.
+**Heitor** : Vi a notificação no ônibus. Pensei que fosse sobre o ar-condicionado do estúdio.
 
 **Yago** : Ninguém convoca a rádio inteira por causa de ar-condicionado. O Tomás acha que é demissão em massa.
 
-**Helena** : Calma. Enquanto ninguém disser nada, a gente não sabe nada. Não vamos espalhar pânico na fila do café.
+**Heitor** : Calma. Enquanto ninguém disser nada, a gente não sabe nada. Não vamos espalhar pânico na fila do café.
 
 **Atendente** : Aqui está. Café duplo, três pães de queijo no total. Vai pagar no QR code?
 
-**Helena** : Isso. Pronto, já foi. Caiu aí para você?
+**Heitor** : Isso. Pronto, já foi. Caiu aí para você?
 
 **Atendente** : Caiu, sim. Boa sorte na reunião, hein.
 
 **Yago** : Até a moça do café sabe que a coisa tá feia.
 
-**Helena** : Ela sabe porque você falou alto, Yago. Anda, toma um pão de queijo e respira.
+**Heitor** : Ela sabe porque você falou alto, Yago. Anda, toma um pão de queijo e respira.
 
 ### 장면 2. 술렁이는 뉴스룸 — 뉴스룸, 오전 8시 40분
 
@@ -56,7 +56,7 @@
 
 **Regina** : Gente, já fecharam o roteiro? Seja qual for a notícia, a gente continua no ar.
 
-**Helena** : Falta só a nota da feira. Regina, você sabe de alguma coisa?
+**Heitor** : Falta só a nota da feira. Regina, você sabe de alguma coisa?
 
 **Regina** : Sei que o seu Benedito passou o fim de semana inteiro com o contador. Mais que isso, eu estaria chutando.
 
@@ -68,7 +68,7 @@
 
 **Marco Antônio** : Bom dia, plebe! Alguém pode me explicar por que estragaram o meu intervalo com uma reunião?
 
-**Helena** : Pelo visto, nem o âncora foi avisado. Isso já é um sinal.
+**Heitor** : Pelo visto, nem o âncora foi avisado. Isso já é um sinal.
 
 **Marco Antônio** : Um sinal gravíssimo. Há vinte anos eu sou o primeiro a saber de tudo nesta casa.
 
@@ -98,7 +98,7 @@
 
 **Benedito** : A responsabilidade é minha. Além disso, a prefeitura atrasou os pagamentos de publicidade, e o banco não renovou o crédito.
 
-**Helena** : Seu Benedito, a folha de pagamento está em risco?
+**Heitor** : Seu Benedito, a folha de pagamento está em risco?
 
 **Benedito** : Sem um aporte, eu consigo honrar os salários até março. Depois disso, não posso prometer nada.
 
@@ -126,7 +126,7 @@
 
 **Benedito** : Sessenta dias. E peço sigilo até a assinatura de uma carta de intenções.
 
-**Helena** : Com todo o respeito, o senhor está pedindo a uma redação que guarde segredo sobre uma notícia que afeta os ouvintes.
+**Heitor** : Com todo o respeito, o senhor está pedindo a uma redação que guarde segredo sobre uma notícia que afeta os ouvintes.
 
 **Benedito** : É um pedido, não uma ordem. Mas, se vazar antes da hora, o grupo pode recuar.
 
@@ -138,33 +138,33 @@
 
 ### 장면 5. 크레우자의 수업 — 뉴스룸 한쪽, 오전 10시
 
-**Cleusa** : Menina, reparou como o Benedito deu a notícia? Ele fez duas coisas certas e uma torta.
+**Cleusa** : Menino, reparou como o Benedito deu a notícia? Ele fez duas coisas certas e uma torta.
 
-**Helena** : Reparei que ele foi direto. Isso eu contaria como certo.
+**Heitor** : Reparei que ele foi direto. Isso eu contaria como certo.
 
 **Cleusa** : Foi a primeira: o fato logo na frente. A segunda foi dizer o que não sabia, sem enrolar.
 
-**Helena** : E a torta?
+**Heitor** : E a torta?
 
 **Cleusa** : Deixou para o final o que mais dói: que os empregos podem mudar. O povo saiu imaginando o pior.
 
-**Helena** : Então, para dar uma notícia difícil, é fato, impacto e só depois o resto?
+**Heitor** : Então, para dar uma notícia difícil, é fato, impacto e só depois o resto?
 
 **Cleusa** : Isso. O fato, o que muda para quem ouve e o que ainda não se sabe. Nessa ordem, sem pressa.
 
-**Helena** : Deixa eu testar. “Recebemos uma proposta de venda; até março os salários estão garantidos; o futuro da equipe ainda não foi definido.”
+**Heitor** : Deixa eu testar. “Recebemos uma proposta de venda; até março os salários estão garantidos; o futuro da equipe ainda não foi definido.”
 
 **Cleusa** : Ficou redondinho. Agora, quem recebe a notícia também tem seu papel.
 
-**Helena** : Como assim? Reagir não é espontâneo?
+**Heitor** : Como assim? Reagir não é espontâneo?
 
 **Cleusa** : O susto é. A resposta, não. Primeiro você mostra que ouviu: “Puxa, imagino como deve ser difícil.” Depois pergunta.
 
-**Helena** : E evitar o “eu já sabia”, né?
+**Heitor** : E evitar o “eu já sabia”, né?
 
 **Cleusa** : Fuja disso como o diabo foge da cruz. Quem diz “eu já sabia” encerra a conversa e ainda irrita.
 
-**Helena** : Vou anotar. Vai me servir hoje à noite, quando eu ligar para casa.
+**Heitor** : Vou anotar. Vai me servir hoje à noite, quando eu ligar para casa.
 
 ### 장면 6. 야구가 물고 온 소문 — 팩트체크 데스크, 오전 11시
 
@@ -180,7 +180,7 @@
 
 **Regina** : “Gente de dentro” é o apelido preferido de quem não tem documento.
 
-**Helena** : Mas o Pedra Lavrada não é de todo estranho para a gente. Ele apareceu nos documentos da Hidrovale.
+**Heitor** : Mas o Pedra Lavrada não é de todo estranho para a gente. Ele apareceu nos documentos da Hidrovale.
 
 **Regina** : Apareceu como um vestígio que nós não conseguimos confirmar. E não foi ao ar exatamente por isso.
 
@@ -198,57 +198,57 @@
 
 ### 장면 7. 확인할 수 있는 것 — 헤지나의 자리, 정오
 
-**Helena** : Regina, se não podemos publicar, podemos pelo menos investigar?
+**Heitor** : Regina, se não podemos publicar, podemos pelo menos investigar?
 
 **Regina** : Podemos e devemos. A questão é quem investiga, porque nós temos um interesse direto no resultado.
 
-**Helena** : É o que chamam de conflito de interesses. Mesmo que a gente aja de boa-fé.
+**Heitor** : É o que chamam de conflito de interesses. Mesmo que a gente aja de boa-fé.
 
 **Regina** : Justamente. Boa-fé não dispensa método. Eu proponho separar o que é público do que é boato.
 
-**Helena** : Público: o contrato social do grupo, os sócios registrados e o processo de liquidação do banco.
+**Heitor** : Público: o contrato social do grupo, os sócios registrados e o processo de liquidação do banco.
 
 **Regina** : E o que é boato: a origem do aporte, qualquer ligação pessoal e a intenção de quem postou.
 
-**Helena** : Se aparecer um sócio em comum, já dá para dizer que há uma ligação?
+**Heitor** : Se aparecer um sócio em comum, já dá para dizer que há uma ligação?
 
 **Regina** : Dá para dizer que há um sócio em comum. Ligação financeira é outra história, e exige outro documento.
 
-**Helena** : Entendi. Cada frase só vai até onde o papel vai.
+**Heitor** : Entendi. Cada frase só vai até onde o papel vai.
 
 **Regina** : Você aprendeu direitinho. No seu primeiro mês, você teria corrido para o microfone.
 
-**Helena** : No meu primeiro mês, eu não conseguia nem falar no microfone.
+**Heitor** : No meu primeiro mês, eu não conseguia nem falar no microfone.
 
 **Regina** : Verdade. Agora vai almoçar, que jornalista com fome confirma qualquer coisa.
 
 ### 장면 8. 집에 거는 전화 — 방송국 근처 벤치, 점심시간
 
-*((Helena liga para os pais em Pouso das Acácias.))*
+*((Heitor liga para os pais em Pouso das Acácias.))*
 
-**Dona Lúcia** : Filha! Ligando ao meio-dia de uma segunda? Aconteceu alguma coisa?
+**Dona Lúcia** : Filho! Ligando ao meio-dia de uma segunda? Aconteceu alguma coisa?
 
-**Helena** : Aconteceu, mãe, mas ninguém se machucou. Querem comprar a rádio.
+**Heitor** : Aconteceu, mãe, mas ninguém se machucou. Querem comprar a rádio.
 
 **Dona Lúcia** : Nossa! E você, como fica?
 
-**Helena** : Por enquanto, igual. O salário tá garantido até março, e o resto ainda vai ser negociado.
+**Heitor** : Por enquanto, igual. O salário tá garantido até março, e o resto ainda vai ser negociado.
 
-**Seu Jorge** : Passa para mim, Lúcia. Helena, eu falei que rádio de cidade grande era um barco furado.
+**Seu Jorge** : Passa para mim, Lúcia. Heitor, eu falei que rádio de cidade grande era um barco furado.
 
-**Helena** : Pai, o “eu já sabia” não me ajuda muito agora.
+**Heitor** : Pai, o “eu já sabia” não me ajuda muito agora.
 
-**Seu Jorge** : Tá bom, tá bom. Puxa, filha, imagino a apreensão. O que dá para fazer?
+**Seu Jorge** : Tá bom, tá bom. Puxa, filho, imagino a apreensão. O que dá para fazer?
 
-**Helena** : Agora sim. Dá para acompanhar, perguntar e não decidir nada no susto.
+**Heitor** : Agora sim. Dá para acompanhar, perguntar e não decidir nada no susto.
 
 **Dona Lúcia** : E a Tribuna perguntou de você na padaria. Disseram que a porta continua aberta.
 
-**Helena** : Manda um abraço. Mas eu quero ver essa história até o fim.
+**Heitor** : Manda um abraço. Mas eu quero ver essa história até o fim.
 
-**Seu Jorge** : Teimosa igual à mãe. Então se alimenta direito, pelo menos.
+**Seu Jorge** : Teimoso igual à mãe. Então se alimenta direito, pelo menos.
 
-**Dona Lúcia** : Igual à mãe, sei. Beijo, filha, e me conta as novidades antes da cidade inteira.
+**Dona Lúcia** : Igual à mãe, sei. Beijo, filho, e me conta as novidades antes da cidade inteira.
 
 ### 장면 9. 방송에 무엇을 말할까 — 스튜디오 조정실, 오후 4시
 
@@ -258,15 +258,15 @@
 
 **Geraldo** : Além disso, o Benedito pediu sigilo. Mas um concorrente já publicou que há uma negociação em curso.
 
-**Helena** : Então silenciar ficou pior. Os ouvintes vão saber pelos outros que nós escondemos.
+**Heitor** : Então silenciar ficou pior. Os ouvintes vão saber pelos outros que nós escondemos.
 
-**Sônia** : O Benedito concordou com uma nota curta. Helena, você redige?
+**Sônia** : O Benedito concordou com uma nota curta. Heitor, você redige?
 
-**Helena** : “A Rádio Candeeiro confirma que recebeu uma proposta de participação societária. Nada foi assinado.”
+**Heitor** : “A Rádio Candeeiro confirma que recebeu uma proposta de participação societária. Nada foi assinado.”
 
 **Geraldo** : Falta o que muda para o ouvinte.
 
-**Helena** : “A programação segue normal, e informaremos cada passo que puder ser confirmado.”
+**Heitor** : “A programação segue normal, e informaremos cada passo que puder ser confirmado.”
 
 **Marco Antônio** : Sem drama nenhum. O povo vai achar que é aviso de manutenção da antena.
 
@@ -282,33 +282,33 @@
 
 ### 장면 10. 저녁의 편집장실 — 제랄두의 방, 오후 7시
 
-**Helena** : Seu Geraldo, posso entrar? Você passou o dia inteiro com cara de quem não almoçou.
+**Heitor** : Seu Geraldo, posso entrar? Você passou o dia inteiro com cara de quem não almoçou.
 
 **Geraldo** : Entra. Não almocei mesmo. Sobrou algum daqueles pães de queijo diplomáticos?
 
-**Helena** : Um só, meio murcho. É seu. Você acha que a venda sai?
+**Heitor** : Um só, meio murcho. É seu. Você acha que a venda sai?
 
 **Geraldo** : Acho que alguma coisa sai, porque a conta não fecha. A forma é que vai decidir quem a gente vai ser depois.
 
-**Helena** : E se quiserem mexer na redação?
+**Heitor** : E se quiserem mexer na redação?
 
 **Geraldo** : Aí a gente briga com argumentos, contrato e paciência. Nessa ordem, de preferência.
 
-**Helena** : Você parece cansado desta vez. Não é só a fome.
+**Heitor** : Você parece cansado desta vez. Não é só a fome.
 
 **Geraldo** : Já atravessei duas crises nesta casa. Na terceira, a gente começa a fazer as contas da própria idade.
 
-**Helena** : Puxa, imagino como deve pesar. Quer falar sobre isso ou prefere só comer em silêncio?
+**Heitor** : Puxa, imagino como deve pesar. Quer falar sobre isso ou prefere só comer em silêncio?
 
 **Geraldo** : A Cleusa andou te dando aula, não foi?
 
-**Helena** : Uma aula rápida. Primeiro mostrar que ouvi, depois perguntar.
+**Heitor** : Uma aula rápida. Primeiro mostrar que ouvi, depois perguntar.
 
 **Geraldo** : Funcionou. Então anota a minha: antes de defender a carta, a gente precisa decidir o que ela exige, na prática.
 
-**Helena** : Isso vira pauta da próxima reunião?
+**Heitor** : Isso vira pauta da próxima reunião?
 
-**Geraldo** : Vira a única pauta. Vai descansar, Helena. Amanhã a gente começa pelas condições.
+**Geraldo** : Vira a única pauta. Vai descansar, Heitor. Amanhã a gente começa pelas condições.
 
 ---
 
@@ -338,31 +338,31 @@
 
 **Atendente** : 좋은 아침이에요! 늘 드시던 걸로요? 드립 커피랑 갓 구운 팡지케이주?
 
-**Helena** : 오늘은 커피를 더블로 주세요. 잠을 설쳤는데, 이번 월요일은 왠지 느낌이 이상해요.
+**Heitor** : 오늘은 커피를 더블로 주세요. 잠을 설쳤는데, 이번 월요일은 왠지 느낌이 이상해요.
 
 **Atendente** : 기자의 예감은 예사롭지 않죠. 드시고 가세요, 가져가세요?
 
-**Helena** : 가져갈게요. 아, 팡지케이주 두 개 더 주세요. 오늘은 뉴스룸에서 점수 좀 따야 할 것 같아요.
+**Heitor** : 가져갈게요. 아, 팡지케이주 두 개 더 주세요. 오늘은 뉴스룸에서 점수 좀 따야 할 것 같아요.
 
 *((야구가 휴대폰을 든 채 급히 들어온다.))*
 
-**Yago** : 누나, 봤어요? 베네지투 대표님이 9시에 전체 회의를 잡았는데, 초대장에 안건이 하나도 없어요.
+**Yago** : 형, 봤어요? 베네지투 대표님이 9시에 전체 회의를 잡았는데, 초대장에 안건이 하나도 없어요.
 
-**Helena** : 버스에서 알림 봤어. 난 스튜디오 에어컨 얘긴 줄 알았는데.
+**Heitor** : 버스에서 알림 봤어. 난 스튜디오 에어컨 얘긴 줄 알았는데.
 
 **Yago** : 에어컨 때문에 방송국 전체를 부르는 사람은 없어요. 토마스 형은 대량 해고 아니냐던데요.
 
-**Helena** : 진정해. 누가 말하기 전까진 우린 아무것도 모르는 거야. 커피 줄에서 공포를 퍼뜨리진 말자.
+**Heitor** : 진정해. 누가 말하기 전까진 우린 아무것도 모르는 거야. 커피 줄에서 공포를 퍼뜨리진 말자.
 
 **Atendente** : 여기 있습니다. 더블 커피, 팡지케이주 총 세 개요. QR코드로 결제하세요?
 
-**Helena** : 네. 됐어요, 보냈어요. 들어왔나요?
+**Heitor** : 네. 됐어요, 보냈어요. 들어왔나요?
 
 **Atendente** : 들어왔어요. 회의 잘하세요.
 
 **Yago** : 카페 직원분까지 상황 심각한 걸 아시네요.
 
-**Helena** : 네가 큰 소리로 말해서 아시는 거야, 야구. 자, 팡지케이주 하나 먹고 숨 좀 쉬어.
+**Heitor** : 네가 큰 소리로 말해서 아시는 거야, 야구. 자, 팡지케이주 하나 먹고 숨 좀 쉬어.
 
 ### 장면 2. 술렁이는 뉴스룸 — 뉴스룸, 오전 8시 40분
 
@@ -376,7 +376,7 @@
 
 **Regina** : 여러분, 대본 마감했어요? 무슨 소식이든 우리 방송은 계속돼요.
 
-**Helena** : 시장 소식 단신만 남았어요. 헤지나 선배, 뭐 아는 거 있어요?
+**Heitor** : 시장 소식 단신만 남았어요. 헤지나 선배, 뭐 아는 거 있어요?
 
 **Regina** : 베네지투 대표님이 주말 내내 회계사랑 계셨다는 건 알아. 그 이상은 추측이야.
 
@@ -388,7 +388,7 @@
 
 **Marco Antônio** : 좋은 아침, 백성들! 누가 내 휴식 시간을 회의로 망쳤는지 설명 좀 해 줄래?
 
-**Helena** : 앵커한테도 미리 안 알린 모양이네요. 그것부터가 신호예요.
+**Heitor** : 앵커한테도 미리 안 알린 모양이네요. 그것부터가 신호예요.
 
 **Marco Antônio** : 아주 심각한 신호지. 20년 동안 이 회사 일은 내가 제일 먼저 알았는데.
 
@@ -418,7 +418,7 @@
 
 **Benedito** : 책임은 제게 있습니다. 게다가 시청은 광고비 지급을 미뤘고, 은행은 대출을 연장해 주지 않았습니다.
 
-**Helena** : 대표님, 급여 지급이 위태로운 건가요?
+**Heitor** : 대표님, 급여 지급이 위태로운 건가요?
 
 **Benedito** : 자금 투입이 없으면 3월까지는 월급을 드릴 수 있습니다. 그 뒤로는 아무것도 약속할 수 없습니다.
 
@@ -446,7 +446,7 @@
 
 **Benedito** : 60일입니다. 그리고 의향서에 서명할 때까지는 비밀을 지켜 주시길 부탁합니다.
 
-**Helena** : 외람되지만 대표님, 청취자에게 영향을 주는 뉴스를 뉴스룸더러 비밀로 하라는 말씀이에요.
+**Heitor** : 외람되지만 대표님, 청취자에게 영향을 주는 뉴스를 뉴스룸더러 비밀로 하라는 말씀이에요.
 
 **Benedito** : 부탁이지 명령은 아닙니다. 다만 때 이르게 새면 그쪽이 발을 뺄 수 있어요.
 
@@ -460,31 +460,31 @@
 
 **Cleusa** : 애야, 베네지투가 소식 전하는 방식 봤니? 잘한 게 두 개, 비뚤어진 게 하나였어.
 
-**Helena** : 바로 본론을 말씀하신 건 봤어요. 그건 잘한 쪽이겠죠.
+**Heitor** : 바로 본론을 말씀하신 건 봤어요. 그건 잘한 쪽이겠죠.
 
 **Cleusa** : 그게 첫 번째야. 사실을 맨 앞에 둔 거. 두 번째는 모르는 걸 빙빙 돌리지 않고 모른다고 한 거.
 
-**Helena** : 그럼 비뚤어진 건요?
+**Heitor** : 그럼 비뚤어진 건요?
 
 **Cleusa** : 제일 아픈 걸 끝까지 미뤘어. 일자리가 달라질 수 있다는 거. 그래서 다들 최악을 상상하면서 나갔지.
 
-**Helena** : 그럼 어려운 소식은 사실, 영향, 그다음에 나머지 순서인가요?
+**Heitor** : 그럼 어려운 소식은 사실, 영향, 그다음에 나머지 순서인가요?
 
 **Cleusa** : 그래. 사실, 듣는 사람에게 뭐가 달라지는지, 그리고 아직 모르는 것. 이 순서대로 서두르지 말고.
 
-**Helena** : 한번 해 볼게요. "매각 제안이 들어왔고, 3월까지 급여는 보장되며, 직원들의 앞날은 아직 정해지지 않았습니다."
+**Heitor** : 한번 해 볼게요. "매각 제안이 들어왔고, 3월까지 급여는 보장되며, 직원들의 앞날은 아직 정해지지 않았습니다."
 
 **Cleusa** : 매끈하게 됐네. 이제 소식 받는 사람에게도 할 일이 있어.
 
-**Helena** : 무슨 말씀이세요? 반응은 그냥 저절로 나오는 거 아니에요?
+**Heitor** : 무슨 말씀이세요? 반응은 그냥 저절로 나오는 거 아니에요?
 
 **Cleusa** : 놀라는 건 저절로지. 대답은 아니야. 먼저 들었다는 걸 보여 줘. "저런, 얼마나 힘들지 짐작이 가요." 그다음에 물어.
 
-**Helena** : 그리고 "그럴 줄 알았어"는 피하고요?
+**Heitor** : 그리고 "그럴 줄 알았어"는 피하고요?
 
 **Cleusa** : 악마가 십자가 피하듯 피해. "그럴 줄 알았다"는 말은 대화를 끝내 버리고 짜증까지 돋워.
 
-**Helena** : 적어 둘게요. 오늘 밤 집에 전화할 때 쓰겠네요.
+**Heitor** : 적어 둘게요. 오늘 밤 집에 전화할 때 쓰겠네요.
 
 ### 장면 6. 야구가 물고 온 소문 — 팩트체크 데스크, 오전 11시
 
@@ -500,7 +500,7 @@
 
 **Regina** : "내부 사람"은 문서 없는 사람들이 제일 좋아하는 별명이지.
 
-**Helena** : 그래도 Pedra Lavrada가 우리한테 아주 낯선 건 아니에요. Hidrovale 문서에도 나왔잖아요.
+**Heitor** : 그래도 Pedra Lavrada가 우리한테 아주 낯선 건 아니에요. Hidrovale 문서에도 나왔잖아요.
 
 **Regina** : 우리가 확인하지 못한 흔적으로 나왔지. 그래서 방송에 안 나간 거고.
 
@@ -518,57 +518,57 @@
 
 ### 장면 7. 확인할 수 있는 것 — 헤지나의 자리, 정오
 
-**Helena** : 헤지나 선배, 발표는 못 해도 조사는 할 수 있죠?
+**Heitor** : 헤지나 선배, 발표는 못 해도 조사는 할 수 있죠?
 
 **Regina** : 할 수 있고 해야 해. 문제는 누가 하느냐야. 우리는 결과에 직접 이해관계가 있으니까.
 
-**Helena** : 그게 이해 상충이라는 거군요. 우리가 선의로 움직여도요.
+**Heitor** : 그게 이해 상충이라는 거군요. 우리가 선의로 움직여도요.
 
 **Regina** : 바로 그거야. 선의가 있다고 방법론이 필요 없어지는 건 아니야. 공개된 것과 뜬소문을 나누자.
 
-**Helena** : 공개된 것: 그룹의 정관, 등록된 출자자, 그리고 은행 청산 절차요.
+**Heitor** : 공개된 것: 그룹의 정관, 등록된 출자자, 그리고 은행 청산 절차요.
 
 **Regina** : 소문인 것: 투자금의 출처, 개인적인 연결 고리, 그리고 글 올린 사람의 의도.
 
-**Helena** : 공통 출자자가 한 명 나오면, 연결 고리가 있다고 말해도 될까요?
+**Heitor** : 공통 출자자가 한 명 나오면, 연결 고리가 있다고 말해도 될까요?
 
 **Regina** : 공통 출자자가 있다고는 말할 수 있어. 자금상의 연결은 다른 얘기고 다른 문서가 필요해.
 
-**Helena** : 알겠어요. 문장 하나하나는 서류가 가는 데까지만 가는 거네요.
+**Heitor** : 알겠어요. 문장 하나하나는 서류가 가는 데까지만 가는 거네요.
 
 **Regina** : 제대로 배웠네. 첫 달의 너였으면 마이크로 달려갔을 거야.
 
-**Helena** : 첫 달의 저는 마이크 앞에서 말도 못 했는데요.
+**Heitor** : 첫 달의 저는 마이크 앞에서 말도 못 했는데요.
 
 **Regina** : 맞아. 이제 점심 먹으러 가. 배고픈 기자는 아무거나 확인됐다고 하거든.
 
 ### 장면 8. 집에 거는 전화 — 방송국 근처 벤치, 점심시간
 
-*((엘레나가 Pouso das Acácias의 부모님께 전화를 건다.))*
+*((에이토르가 Pouso das Acácias의 부모님께 전화를 건다.))*
 
-**Dona Lúcia** : 딸! 월요일 한낮에 전화를 다 하고? 무슨 일 있어?
+**Dona Lúcia** : 아들! 월요일 한낮에 전화를 다 하고? 무슨 일 있어?
 
-**Helena** : 일이 있긴 한데 다친 사람은 없어, 엄마. 방송국을 사겠다는 데가 있어.
+**Heitor** : 일이 있긴 한데 다친 사람은 없어, 엄마. 방송국을 사겠다는 데가 있어.
 
 **Dona Lúcia** : 어머나! 그럼 너는 어떻게 되는 거야?
 
-**Helena** : 당분간은 그대로야. 월급은 3월까지 보장되고, 나머지는 앞으로 협상해.
+**Heitor** : 당분간은 그대로야. 월급은 3월까지 보장되고, 나머지는 앞으로 협상해.
 
-**Seu Jorge** : 나 좀 바꿔 봐, 루시아. 엘레나, 대도시 라디오는 침몰하는 배라고 내가 말했지.
+**Seu Jorge** : 나 좀 바꿔 봐, 루시아. 에이토르, 대도시 라디오는 침몰하는 배라고 내가 말했지.
 
-**Helena** : 아빠, "그럴 줄 알았다"는 지금 별로 도움이 안 돼.
+**Heitor** : 아빠, "그럴 줄 알았다"는 지금 별로 도움이 안 돼.
 
-**Seu Jorge** : 알았다, 알았어. 저런, 딸, 얼마나 조마조마할지 알겠다. 뭘 할 수 있는데?
+**Seu Jorge** : 알았다, 알았어. 저런, 아들, 얼마나 조마조마할지 알겠다. 뭘 할 수 있는데?
 
-**Helena** : 이제 됐네. 지켜보고, 묻고, 놀란 김에 아무것도 결정하지 않는 거.
+**Heitor** : 이제 됐네. 지켜보고, 묻고, 놀란 김에 아무것도 결정하지 않는 거.
 
 **Dona Lúcia** : 그리고 빵집에서 Tribuna 사람들이 네 안부 묻더라. 문은 계속 열려 있대.
 
-**Helena** : 안부 전해 줘. 그래도 나는 이 일을 끝까지 보고 싶어.
+**Heitor** : 안부 전해 줘. 그래도 나는 이 일을 끝까지 보고 싶어.
 
 **Seu Jorge** : 고집은 제 엄마를 쏙 뺐어. 그럼 밥이라도 제대로 챙겨 먹어라.
 
-**Dona Lúcia** : 엄마를 닮았다고? 그래 알겠다. 뽀뽀, 딸. 새 소식은 온 동네보다 나한테 먼저 알려 줘.
+**Dona Lúcia** : 엄마를 닮았다고? 그래 알겠다. 뽀뽀, 아들. 새 소식은 온 동네보다 나한테 먼저 알려 줘.
 
 ### 장면 9. 방송에 무엇을 말할까 — 스튜디오 조정실, 오후 4시
 
@@ -578,15 +578,15 @@
 
 **Geraldo** : 게다가 대표님이 비밀을 부탁하셨지. 그런데 경쟁사가 이미 협상이 진행 중이라고 냈어.
 
-**Helena** : 그럼 침묵이 더 나빠졌네요. 청취자들이 우리가 숨겼다는 걸 남을 통해 알게 되잖아요.
+**Heitor** : 그럼 침묵이 더 나빠졌네요. 청취자들이 우리가 숨겼다는 걸 남을 통해 알게 되잖아요.
 
-**Sônia** : 대표님이 짧은 공지에는 동의하셨어. 엘레나, 네가 써 볼래?
+**Sônia** : 대표님이 짧은 공지에는 동의하셨어. 에이토르, 네가 써 볼래?
 
-**Helena** : "라디우 칸데에이루는 지분 참여 제안을 받았음을 확인합니다. 서명된 것은 없습니다."
+**Heitor** : "라디우 칸데에이루는 지분 참여 제안을 받았음을 확인합니다. 서명된 것은 없습니다."
 
 **Geraldo** : 청취자에게 뭐가 달라지는지가 빠졌어.
 
-**Helena** : "방송 편성은 정상적으로 유지되며, 확인 가능한 진행 상황은 단계마다 알려 드리겠습니다."
+**Heitor** : "방송 편성은 정상적으로 유지되며, 확인 가능한 진행 상황은 단계마다 알려 드리겠습니다."
 
 **Marco Antônio** : 드라마가 하나도 없잖아. 사람들이 안테나 점검 안내인 줄 알겠어.
 
@@ -602,30 +602,30 @@
 
 ### 장면 10. 저녁의 편집장실 — 제랄두의 방, 오후 7시
 
-**Helena** : 제랄두 씨, 들어가도 돼요? 하루 종일 점심 거른 사람 얼굴이셨어요.
+**Heitor** : 제랄두 씨, 들어가도 돼요? 하루 종일 점심 거른 사람 얼굴이셨어요.
 
 **Geraldo** : 들어와. 진짜 안 먹었어. 그 외교용 팡지케이주 남은 거 있나?
 
-**Helena** : 딱 하나, 좀 눅눅해졌어요. 드세요. 매각이 성사될까요?
+**Heitor** : 딱 하나, 좀 눅눅해졌어요. 드세요. 매각이 성사될까요?
 
 **Geraldo** : 뭔가는 성사될 거라고 봐. 계산이 안 맞으니까. 그 형태가 앞으로 우리가 어떤 곳이 될지를 정하겠지.
 
-**Helena** : 뉴스룸에 손대려고 하면요?
+**Heitor** : 뉴스룸에 손대려고 하면요?
 
 **Geraldo** : 그럼 논리와 계약과 인내로 싸워야지. 되도록 그 순서로.
 
-**Helena** : 이번엔 지쳐 보이세요. 배고파서만은 아닌 것 같아요.
+**Heitor** : 이번엔 지쳐 보이세요. 배고파서만은 아닌 것 같아요.
 
 **Geraldo** : 이 회사에서 위기를 두 번 넘겼어. 세 번째쯤 되면 자기 나이를 셈하게 돼.
 
-**Helena** : 저런, 얼마나 무거우실지 짐작이 가요. 얘기하고 싶으세요, 아니면 그냥 조용히 드실래요?
+**Heitor** : 저런, 얼마나 무거우실지 짐작이 가요. 얘기하고 싶으세요, 아니면 그냥 조용히 드실래요?
 
 **Geraldo** : 크레우자가 너한테 수업 좀 했지?
 
-**Helena** : 속성 수업이요. 먼저 들었다는 걸 보여 주고, 그다음에 묻기.
+**Heitor** : 속성 수업이요. 먼저 들었다는 걸 보여 주고, 그다음에 묻기.
 
 **Geraldo** : 통했네. 그럼 내 수업도 적어. 헌장을 지키기 전에, 그게 실제로 뭘 요구하는지부터 정해야 해.
 
-**Helena** : 그럼 다음 회의 안건이 되는 건가요?
+**Heitor** : 그럼 다음 회의 안건이 되는 건가요?
 
-**Geraldo** : 유일한 안건이지. 가서 쉬어, 엘레나. 내일은 조건부터 시작하자.
+**Geraldo** : 유일한 안건이지. 가서 쉬어, 에이토르. 내일은 조건부터 시작하자.

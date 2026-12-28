@@ -28,15 +28,15 @@
 
 **Geraldo** : Uns quinze metros de estante.
 
-*((A porta se abre. Helena entra, meio sem jeito.))*
+*((A porta se abre. Heitor entra, meio sem jeito.))*
 
-**Helena** : Desculpa. Você deixou o endereço no quadro de recados, junto do plantão.
+**Heitor** : Desculpa. Você deixou o endereço no quadro de recados, junto do plantão.
 
 **Geraldo** : Deixei para mim. Repórter lê tudo.
 
-**Helena** : A culpa é de quem me ensinou.
+**Heitor** : A culpa é de quem me ensinou.
 
-**Atendente** : A senhora é da família?
+**Atendente** : O senhor é da família?
 
 **Geraldo** : É da redação, que às vezes é pior. Me diga, quanto sai?
 
@@ -50,35 +50,35 @@
 
 ### 장면 2. 걸으며 — 거리, 오전 11시
 
-**Helena** : O sul de Minas. A casa da sua irmã. Você tá falando sério?
+**Heitor** : O sul de Minas. A casa da sua irmã. Você tá falando sério?
 
-**Geraldo** : Tô considerando. Considerar é diferente de decidir. Você mesma me ensinou a separar.
+**Geraldo** : Tô considerando. Considerar é diferente de decidir. Você mesmo me ensinou a separar.
 
-**Helena** : O que tem lá que não tem aqui?
+**Heitor** : O que tem lá que não tem aqui?
 
 **Geraldo** : Um quintal, uma irmã que cozinha e nenhum ponto no ouvido de ninguém.
 
-**Helena** : E uma rádio?
+**Heitor** : E uma rádio?
 
 **Geraldo** : Uma comunitária, pequena. Já me convidaram para dar oficina de reportagem.
 
-**Helena** : Então não é fuga.
+**Heitor** : Então não é fuga.
 
 **Geraldo** : Pode ser os dois. A gente gosta de dar nome bonito para o cansaço.
 
-**Helena** : Você tá cansado de quê, exatamente?
+**Heitor** : Você tá cansado de quê, exatamente?
 
 **Geraldo** : De negociar o que não devia ser negociável. E de ser o último a ir para casa há vinte anos.
 
-**Helena** : Isso é motivo suficiente, se for verdade. Eu não vou discutir o seu cansaço.
+**Heitor** : Isso é motivo suficiente, se for verdade. Eu não vou discutir o seu cansaço.
 
 **Geraldo** : Mas vai discutir outra coisa.
 
-**Helena** : Vou discutir o resto: se você quer sair ou se quer que a conta feche.
+**Heitor** : Vou discutir o resto: se você quer sair ou se quer que a conta feche.
 
 **Geraldo** : Essa pergunta é boa demais para um sábado.
 
-**Helena** : Segunda-feira você responde.
+**Heitor** : Segunda-feira você responde.
 
 ### 장면 3. 작별 연습 — 헤지나의 자리, 월요일 오전 9시
 
@@ -90,7 +90,7 @@
 
 **Sílvia** : Já fiz muita despedida nesta casa. As ruins têm três defeitos: cobrança, ressentimento ou exagero.
 
-**Helena** : E as boas?
+**Heitor** : E as boas?
 
 **Sílvia** : Agradecem coisas concretas, reconhecem o que custou e deixam os outros livres para continuar.
 
@@ -106,13 +106,13 @@
 
 **Marco Antônio** : É afeto com recurso sonoro.
 
-**Regina** : Helena, você quer treinar? Faz de conta que eu sou ele.
+**Regina** : Heitor, você quer treinar? Faz de conta que eu sou ele.
 
-**Helena** : "Seu Geraldo, obrigada por ter me feito refazer a primeira nota seis vezes."
+**Heitor** : "Seu Geraldo, obrigado por ter me feito refazer a primeira nota seis vezes."
 
 **Regina** : "De nada. Ainda estava ruim na sexta vez." Viu? Ele desvia. Aí você não desvia junto.
 
-**Helena** : "Estava ruim, sim. E você ficou até as dez para eu entender por quê."
+**Heitor** : "Estava ruim, sim. E você ficou até as dez para eu entender por quê."
 
 **Regina** : Agora eu não sei o que responder. É assim que tem que ser.
 
@@ -200,11 +200,11 @@
 
 **Geraldo** : A gente combinou nunca falar disso.
 
-**Sônia** : Combinamos. Estou quebrando o combinado porque a despedida pede. E porque a Helena sabe.
+**Sônia** : Combinamos. Estou quebrando o combinado porque a despedida pede. E porque o Heitor sabe.
 
-**Geraldo** : A Helena sabe tudo. Por que você contou?
+**Geraldo** : O Heitor sabe tudo. Por que você contou?
 
-**Sônia** : Porque ela ia ter de aprender que quem erra pode continuar. Você me ensinou.
+**Sônia** : Porque ele ia ter de aprender que quem erra pode continuar. Você me ensinou.
 
 **Geraldo** : Você quer que eu fique?
 
@@ -228,7 +228,7 @@
 
 **Yago** : E se o Geraldo quiser sair de qualquer jeito?
 
-**Helena** : Aí a regra da cláusula vale igual: quem assume é escolhido aqui, com consulta escrita.
+**Heitor** : Aí a regra da cláusula vale igual: quem assume é escolhido aqui, com consulta escrita.
 
 **Cleusa** : A decisão de ficar ou ir é dele, uai. A de quem senta na cadeira é de todo mundo.
 
@@ -236,7 +236,7 @@
 
 **Regina** : Unanimidade, pelo que contei.
 
-**Helena** : Confirmo. Até a Sílvia.
+**Heitor** : Confirmo. Até a Sílvia.
 
 **Sílvia** : Neste caso, a ouvidora não é neutra. A independência é condição do meu trabalho.
 
@@ -248,39 +248,39 @@
 
 ### 장면 8. 작별 편지 — 제랄두의 아파트, 밤 9시
 
-*((Caixas vazias encostadas na parede. Helena trouxe pizza.))*
+*((Caixas vazias encostadas na parede. Heitor trouxe pizza.))*
 
 **Geraldo** : Pizza e uma cara de interrogação. Só aceito a pizza.
 
-**Helena** : A cara vem de brinde. As caixas já chegaram?
+**Heitor** : A cara vem de brinde. As caixas já chegaram?
 
 **Geraldo** : A empresa manda antes de fechar o contrato. É uma armadilha psicológica.
 
-**Helena** : E a carta?
+**Heitor** : E a carta?
 
 **Geraldo** : Tá no terceiro rascunho. Lê, se quiser, e me diz onde tá falso.
 
-*((Helena lê em voz baixa e para no meio.))*
+*((Heitor lê em voz baixa e para no meio.))*
 
-**Helena** : "Saio com a certeza de que a redação está pronta." Você tem essa certeza?
+**Heitor** : "Saio com a certeza de que a redação está pronta." Você tem essa certeza?
 
 **Geraldo** : Não.
 
-**Helena** : Então essa frase é a falsa.
+**Heitor** : Então essa frase é a falsa.
 
 **Geraldo** : A redação tá quase pronta.
 
-**Helena** : "Quase" é outra carta. Uma que diz que alguém precisa de um ano ao lado da Regina.
+**Heitor** : "Quase" é outra carta. Uma que diz que alguém precisa de um ano ao lado da Regina.
 
 **Geraldo** : Um ano. A Regina não quer ser editora-chefe.
 
-**Helena** : Você perguntou?
+**Heitor** : Você perguntou?
 
 *((Silêncio. Geraldo pega um pedaço de pizza.))*
 
 **Geraldo** : Não perguntei. Supus. Isso dá demissão na minha própria redação.
 
-**Helena** : Então liga.
+**Heitor** : Então liga.
 
 ### 장면 9. 헤지나의 대답 — 제랄두의 아파트, 밤 9시 40분
 
@@ -306,7 +306,7 @@
 
 **Regina** : Uma e meia, e a meia é por e-mail.
 
-**Helena** : Isso é um sim?
+**Heitor** : Isso é um sim?
 
 **Regina** : É um sim com contrapartida. E, Geraldo, se for para ficar, fica por vontade, não por culpa.
 
@@ -322,31 +322,31 @@
 
 **Geraldo** : As caixas voltam amanhã.
 
-**Helena** : Isso é a resposta?
+**Heitor** : Isso é a resposta?
 
 **Geraldo** : É a resposta de hoje. O orçamento vale trinta dias; a minha irmã, mais que isso.
 
-**Helena** : Ela vai ficar triste?
+**Heitor** : Ela vai ficar triste?
 
 **Geraldo** : Vai dizer que já sabia. A minha família não fez o curso da Cleusa.
 
-**Helena** : E a carta de despedida?
+**Heitor** : E a carta de despedida?
 
 **Geraldo** : Guardo. Um dia vou precisar, e vai ter de ser mais honesta que esta.
 
-**Helena** : Quando esse dia chegar, eu reviso.
+**Heitor** : Quando esse dia chegar, eu reviso.
 
 **Geraldo** : Quando esse dia chegar, talvez você esteja no meu lugar.
 
-**Helena** : Deus me livre. Eu ainda fico vermelha no microfone.
+**Heitor** : Deus me livre. Eu ainda fico vermelho no microfone.
 
 **Geraldo** : Fica. E fala assim mesmo, que é o que importa.
 
-**Helena** : Obrigada por ficar, seu Geraldo. Falei uma vez, com o motivo.
+**Heitor** : Obrigado por ficar, seu Geraldo. Falei uma vez, com o motivo.
 
 **Geraldo** : Qual motivo?
 
-**Helena** : Porque eu ainda não terminei de aprender.
+**Heitor** : Porque eu ainda não terminei de aprender.
 
 **Geraldo** : Nem eu. Come a última fatia e vai para casa.
 
@@ -390,13 +390,13 @@
 
 **Geraldo** : 책장으로 15미터쯤.
 
-*((문이 열리고 엘레나가 겸연쩍게 들어온다.))*
+*((문이 열리고 에이토르가 겸연쩍게 들어온다.))*
 
-**Helena** : 죄송해요. 당직표 옆 메모판에 주소를 남기셨더라고요.
+**Heitor** : 죄송해요. 당직표 옆 메모판에 주소를 남기셨더라고요.
 
 **Geraldo** : 나 보라고 둔 거야. 기자는 뭐든 읽는다니까.
 
-**Helena** : 가르친 사람 탓이에요.
+**Heitor** : 가르친 사람 탓이에요.
 
 **Atendente** : 가족이신가요?
 
@@ -412,35 +412,35 @@
 
 ### 장면 2. 걸으며 — 거리, 오전 11시
 
-**Helena** : 미나스 남부, 동생분 댁. 진심이세요?
+**Heitor** : 미나스 남부, 동생분 댁. 진심이세요?
 
 **Geraldo** : 고려 중이야. 고려와 결정은 다르지. 나누는 법은 네가 나한테 가르쳤잖아.
 
-**Helena** : 거기엔 여기 없는 게 뭐가 있어요?
+**Heitor** : 거기엔 여기 없는 게 뭐가 있어요?
 
 **Geraldo** : 마당, 요리하는 동생, 그리고 누구 귀에도 인이어가 없는 곳.
 
-**Helena** : 라디오는요?
+**Heitor** : 라디오는요?
 
 **Geraldo** : 작은 공동체 라디오가 하나. 취재 워크숍을 해 달라고 벌써 초대했어.
 
-**Helena** : 그럼 도망은 아니네요.
+**Heitor** : 그럼 도망은 아니네요.
 
 **Geraldo** : 둘 다일 수 있지. 사람은 지친 것에 근사한 이름 붙이기를 좋아하거든.
 
-**Helena** : 정확히 뭐에 지치신 거예요?
+**Heitor** : 정확히 뭐에 지치신 거예요?
 
 **Geraldo** : 협상 대상이 아니어야 할 걸 협상하는 것. 그리고 20년째 맨 마지막에 퇴근하는 것.
 
-**Helena** : 사실이라면 충분한 이유예요. 편집장님의 피로는 제가 따지지 않을게요.
+**Heitor** : 사실이라면 충분한 이유예요. 편집장님의 피로는 제가 따지지 않을게요.
 
 **Geraldo** : 그런데 다른 건 따지겠지.
 
-**Helena** : 나머지를 따질 거예요. 나가고 싶으신 건지, 계산을 맞추고 싶으신 건지요.
+**Heitor** : 나머지를 따질 거예요. 나가고 싶으신 건지, 계산을 맞추고 싶으신 건지요.
 
 **Geraldo** : 토요일에 받기엔 너무 좋은 질문이군.
 
-**Helena** : 월요일에 답하세요.
+**Heitor** : 월요일에 답하세요.
 
 ### 장면 3. 작별 연습 — 헤지나의 자리, 월요일 오전 9시
 
@@ -452,7 +452,7 @@
 
 **Sílvia** : 이 회사에서 작별을 많이 겪었어요. 나쁜 작별에는 세 가지 흠이 있어요. 따지는 것, 앙금, 과장.
 
-**Helena** : 좋은 작별은요?
+**Heitor** : 좋은 작별은요?
 
 **Sílvia** : 구체적인 것에 감사하고, 치른 값을 인정하고, 남은 사람이 계속 가도록 놓아 줘요.
 
@@ -468,13 +468,13 @@
 
 **Marco Antônio** : 음향 효과가 있는 애정이지.
 
-**Regina** : 엘레나, 연습해 볼래? 내가 그 사람인 척할게.
+**Regina** : 에이토르, 연습해 볼래? 내가 그 사람인 척할게.
 
-**Helena** : "제랄두 씨, 제 첫 단신을 여섯 번 다시 쓰게 해 주셔서 감사합니다."
+**Heitor** : "제랄두 씨, 제 첫 단신을 여섯 번 다시 쓰게 해 주셔서 감사합니다."
 
 **Regina** : "천만에. 여섯 번째도 별로였어." 봤지? 그 사람은 슬쩍 피해. 그때 같이 피하면 안 돼.
 
-**Helena** : "별로였죠. 그런데 이유를 알려 주시려고 10시까지 남아 계셨잖아요."
+**Heitor** : "별로였죠. 그런데 이유를 알려 주시려고 10시까지 남아 계셨잖아요."
 
 **Regina** : 이제 나도 할 말이 없네. 그래야 하는 거야.
 
@@ -562,9 +562,9 @@
 
 **Geraldo** : 그 얘기는 절대 안 하기로 했잖아.
 
-**Sônia** : 그랬지. 작별에는 필요하니까 약속을 깨는 거야. 그리고 엘레나도 알아.
+**Sônia** : 그랬지. 작별에는 필요하니까 약속을 깨는 거야. 그리고 에이토르도 알아.
 
-**Geraldo** : 엘레나는 모르는 게 없군. 왜 말했어?
+**Geraldo** : 에이토르는 모르는 게 없군. 왜 말했어?
 
 **Sônia** : 틀린 사람도 계속 갈 수 있다는 걸 그 애가 배워야 했으니까. 네가 나한테 가르쳐 준 거야.
 
@@ -590,7 +590,7 @@
 
 **Yago** : 편집장님이 그래도 나가시겠다면요?
 
-**Helena** : 그래도 조항의 규칙은 똑같이 적용돼요. 후임은 여기서, 서면 의견 수렴을 거쳐 정해요.
+**Heitor** : 그래도 조항의 규칙은 똑같이 적용돼요. 후임은 여기서, 서면 의견 수렴을 거쳐 정해요.
 
 **Cleusa** : 남든 가든은 그 사람이 정하는 거야. 그 의자에 누가 앉을지는 모두의 일이고. (uai: '당연히')
 
@@ -598,7 +598,7 @@
 
 **Regina** : 내가 세기로는 만장일치야.
 
-**Helena** : 확인했어요. 시우비아 선배까지요.
+**Heitor** : 확인했어요. 시우비아 선배까지요.
 
 **Sílvia** : 이 건에서 청취자 중재자는 중립이 아니에요. 독립은 내 일의 전제니까요.
 
@@ -610,39 +610,39 @@
 
 ### 장면 8. 작별 편지 — 제랄두의 아파트, 밤 9시
 
-*((빈 상자들이 벽에 기대어 있다. 엘레나가 피자를 들고 왔다.))*
+*((빈 상자들이 벽에 기대어 있다. 에이토르가 피자를 들고 왔다.))*
 
 **Geraldo** : 피자에 물음표 얼굴까지 들고 왔군. 피자만 받지.
 
-**Helena** : 얼굴은 덤이에요. 상자는 벌써 왔어요?
+**Heitor** : 얼굴은 덤이에요. 상자는 벌써 왔어요?
 
 **Geraldo** : 업체가 계약 전에 보내 줘. 심리적 함정이지.
 
-**Helena** : 편지는요?
+**Heitor** : 편지는요?
 
 **Geraldo** : 세 번째 초안이야. 원하면 읽고, 어디가 거짓 같은지 말해.
 
-*((엘레나가 낮은 소리로 읽다가 중간에 멈춘다.))*
+*((에이토르가 낮은 소리로 읽다가 중간에 멈춘다.))*
 
-**Helena** : "뉴스룸이 준비되었다고 확신하며 떠납니다." 그 확신이 있으세요?
+**Heitor** : "뉴스룸이 준비되었다고 확신하며 떠납니다." 그 확신이 있으세요?
 
 **Geraldo** : 없어.
 
-**Helena** : 그럼 이 문장이 거짓이에요.
+**Heitor** : 그럼 이 문장이 거짓이에요.
 
 **Geraldo** : 거의 준비됐어.
 
-**Helena** : "거의"면 다른 편지예요. 누군가 헤지나 선배 옆에서 1년은 있어야 한다는 편지요.
+**Heitor** : "거의"면 다른 편지예요. 누군가 헤지나 선배 옆에서 1년은 있어야 한다는 편지요.
 
 **Geraldo** : 1년이라. 헤지나는 편집장을 원치 않아.
 
-**Helena** : 물어보셨어요?
+**Heitor** : 물어보셨어요?
 
 *((정적. 제랄두가 피자 한 조각을 집는다.))*
 
 **Geraldo** : 안 물었어. 짐작했지. 우리 뉴스룸에선 해고감이야.
 
-**Helena** : 그럼 전화하세요.
+**Heitor** : 그럼 전화하세요.
 
 ### 장면 9. 헤지나의 대답 — 제랄두의 아파트, 밤 9시 40분
 
@@ -668,7 +668,7 @@
 
 **Regina** : 한 번 반, 반은 메일로.
 
-**Helena** : 그거 수락이에요?
+**Heitor** : 그거 수락이에요?
 
 **Regina** : 대가가 붙은 수락이지. 그리고 제랄두, 남을 거면 죄책감 말고 원해서 남아.
 
@@ -684,30 +684,30 @@
 
 **Geraldo** : 상자는 내일 돌려보낼 거야.
 
-**Helena** : 그게 답이에요?
+**Heitor** : 그게 답이에요?
 
 **Geraldo** : 오늘의 답이야. 견적은 30일 유효하고, 동생은 그보다 오래 유효해.
 
-**Helena** : 동생분이 서운해하시지 않을까요?
+**Heitor** : 동생분이 서운해하시지 않을까요?
 
 **Geraldo** : 그럴 줄 알았다고 할 거야. 우리 집은 크레우자 수업을 안 들었거든.
 
-**Helena** : 작별 편지는요?
+**Heitor** : 작별 편지는요?
 
 **Geraldo** : 넣어 둘 거야. 언젠가 필요할 테고, 이것보다는 정직해야겠지.
 
-**Helena** : 그날이 오면 제가 교정할게요.
+**Heitor** : 그날이 오면 제가 교정할게요.
 
 **Geraldo** : 그날이 오면 네가 내 자리에 있을지도 모르지.
 
-**Helena** : 말도 안 돼요. 저 아직도 마이크 앞에서 얼굴 빨개져요.
+**Heitor** : 말도 안 돼요. 저 아직도 마이크 앞에서 얼굴 빨개져요.
 
 **Geraldo** : 빨개지지. 그런데도 말하잖아, 그게 중요한 거야.
 
-**Helena** : 남아 주셔서 고마워요, 제랄두 씨. 이유와 함께 한 번 말했어요.
+**Heitor** : 남아 주셔서 고마워요, 제랄두 씨. 이유와 함께 한 번 말했어요.
 
 **Geraldo** : 무슨 이유?
 
-**Helena** : 제가 아직 다 못 배웠으니까요.
+**Heitor** : 제가 아직 다 못 배웠으니까요.
 
 **Geraldo** : 나도 그래. 마지막 조각 먹고 집에 가.

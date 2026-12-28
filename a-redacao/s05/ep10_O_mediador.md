@@ -18,33 +18,33 @@
 
 **Atendente** : Bom dia! Ontem vocês sumiram. Achei que tinham trocado de cafeteria.
 
-**Helena** : Que isso! Ontem a gente tava de greve e hoje voltou. Um café coado e um pão na chapa.
+**Heitor** : Que isso! Ontem a gente tava de greve e hoje voltou. Um café coado e um pão na chapa.
 
 **Atendente** : E para a senhora?
 
 **Dra. Iara** : Um cappuccino sem canela e um pedaço daquele bolo de fubá, por favor.
 
-*((Helena percebe quem está ao lado.))*
+*((Heitor percebe quem está ao lado.))*
 
-**Helena** : A senhora é a doutora Iara? Sou da comissão. Que coincidência.
+**Heitor** : A senhora é a doutora Iara? Sou da comissão. Que coincidência.
 
 **Dra. Iara** : Que coincidência, sim. E por isso mesmo a gente não vai falar do caso aqui.
 
-**Helena** : Nem uma perguntinha sobre como funciona?
+**Heitor** : Nem uma perguntinha sobre como funciona?
 
 **Dra. Iara** : Sobre o método, pode. Sobre quem tá certo, nem com bolo de fubá.
 
-**Helena** : O método, então. A senhora decide alguma coisa?
+**Heitor** : O método, então. A senhora decide alguma coisa?
 
 **Dra. Iara** : Não decido nada. Ajudo cada lado a ouvir o que o outro disse, que quase nunca é o que ele pensou que ouviu.
 
-**Helena** : E se um lado mentir?
+**Heitor** : E se um lado mentir?
 
 **Dra. Iara** : A mediação não é polígrafo. Mas quem precisa explicar o próprio interesse se contradiz mais cedo.
 
 **Atendente** : Cappuccino sem canela e bolo de fubá.
 
-**Dra. Iara** : Obrigada. Até as dez, Helena. Leva o que você quer, não só o que você exige.
+**Dra. Iara** : Obrigada. Até as dez, Heitor. Leva o que você quer, não só o que você exige.
 
 ### 장면 2. 첫 회의 — 조정 회의실, 오전 10시
 
@@ -72,9 +72,9 @@
 
 **Valadares** : Saber que o dinheiro não vai para um buraco sem fundo. Controle de custo e previsibilidade.
 
-**Dra. Iara** : Helena, repita para ele.
+**Dra. Iara** : Heitor, repita para ele.
 
-**Helena** : O grupo precisa saber quanto vai gastar e ter como corrigir se o gasto escapar. Sem isso, não investe.
+**Heitor** : O grupo precisa saber quanto vai gastar e ter como corrigir se o gasto escapar. Sem isso, não investe.
 
 ### 장면 3. 입장과 이해관계 — 조정 회의실, 잠시 후
 
@@ -98,7 +98,7 @@
 
 **Regina** : Se a produtora acumular a formação, o grupo economiza um treinamento externo.
 
-**Helena** : E a gente não perde o controle no ar.
+**Heitor** : E a gente não perde o controle no ar.
 
 **Dra. Iara** : Coloco no quadro como opção, não como acordo. A diferença é importante.
 
@@ -128,7 +128,7 @@
 
 **Benedito** : Agradeço que o senhor tenha dito.
 
-**Helena** : E, daqui em diante, vale como regra: mudança de cargo, só depois de conversa.
+**Heitor** : E, daqui em diante, vale como regra: mudança de cargo, só depois de conversa.
 
 **Dra. Iara** : Os dois lados concordam?
 
@@ -144,7 +144,7 @@
 
 **Dra. Iara** : Pode. Não levo para a outra sala sem autorização.
 
-**Helena** : A Sônia precisa de pelo menos doze meses, com avaliação. O Júlio, de um contrato até o meio do ano.
+**Heitor** : A Sônia precisa de pelo menos doze meses, com avaliação. O Júlio, de um contrato até o meio do ano.
 
 **Dra. Iara** : E se vocês tiverem que escolher entre os dois?
 
@@ -158,7 +158,7 @@
 
 **Dra. Iara** : O que dão?
 
-**Helena** : Dois pacotes comerciais produzidos pela própria equipe, com venda no bairro, para reduzir a dependência.
+**Heitor** : Dois pacotes comerciais produzidos pela própria equipe, com venda no bairro, para reduzir a dependência.
 
 **Cleusa** : E eu me aposento em julho, uai. É um salário a menos na conta deles, já tava previsto.
 
@@ -170,31 +170,31 @@
 
 **Sônia** : Como foi lá dentro?
 
-**Helena** : Estranho. Ela não toma partido, mas a cada dez minutos alguém cede um milímetro sem perceber.
+**Heitor** : Estranho. Ela não toma partido, mas a cada dez minutos alguém cede um milímetro sem perceber.
 
 **Sônia** : Qual foi a frase que mais funcionou?
 
-**Helena** : "Me ajude a entender o que o senhor teme que aconteça." Ele falou quase cinco minutos.
+**Heitor** : "Me ajude a entender o que o senhor teme que aconteça." Ele falou quase cinco minutos.
 
 **Sônia** : E o que ele teme?
 
-**Helena** : Perder dinheiro e ser o homem que matou uma rádio antiga. A segunda ele não queria dizer.
+**Heitor** : Perder dinheiro e ser o homem que matou uma rádio antiga. A segunda ele não queria dizer.
 
 **Sônia** : Isso vale ouro. Cuidado para não usar contra ele.
 
-**Helena** : Por que não?
+**Heitor** : Por que não?
 
 **Sônia** : Porque, se a confissão vira arma, ninguém mais confessa nada.
 
-**Helena** : A Iara falou quase a mesma coisa.
+**Heitor** : A Iara falou quase a mesma coisa.
 
 **Sônia** : Ela leu o meu caderno.
 
-**Helena** : Você deu para ela?
+**Heitor** : Você deu para ela?
 
 **Sônia** : Dei. Sem os nomes, como combinado.
 
-**Helena** : E então?
+**Heitor** : E então?
 
 **Sônia** : Ela disse que ninguém mede o que não aconteceu, mas que dá para contar as vezes em que quase aconteceu.
 
@@ -218,7 +218,7 @@
 
 **Dra. Iara** : "Renovação negociada a partir de avaliação escrita, com critérios definidos antes." Serve?
 
-**Helena** : Se os critérios forem definidos com a gente, sim.
+**Heitor** : Se os critérios forem definidos com a gente, sim.
 
 **Valadares** : Com vocês.
 
@@ -236,7 +236,7 @@
 
 **Valadares** : Para o seu Geraldo, propomos um conselho consultivo, com remuneração.
 
-**Helena** : Isso é tirar o editor-chefe. A cláusula diz que a decisão é dele.
+**Heitor** : Isso é tirar o editor-chefe. A cláusula diz que a decisão é dele.
 
 **Valadares** : A cláusula diz "o editor-chefe". Não diz quem.
 
@@ -260,31 +260,31 @@
 
 ### 장면 9. 편집장실 — 제랄두의 방, 오후 6시
 
-**Helena** : Seu Geraldo, você vai aceitar?
+**Heitor** : Seu Geraldo, você vai aceitar?
 
 **Geraldo** : Não sei. Pela primeira vez em muito tempo, eu não sei.
 
-**Helena** : Me ajude a entender o que o senhor teme.
+**Heitor** : Me ajude a entender o que o senhor teme.
 
 **Geraldo** : Voltou ao "senhor", e com a frase da mediadora. Que arsenal.
 
-**Helena** : Saiu sozinho. O que você teme?
+**Heitor** : Saiu sozinho. O que você teme?
 
 **Geraldo** : Que eu vire o preço do acordo. Que, se eu ficar, a Sônia saia; e, se eu sair, a Sônia fique.
 
-**Helena** : Eles não disseram isso.
+**Heitor** : Eles não disseram isso.
 
 **Geraldo** : Não precisaram. Em toda mesa, a conta fecha em algum lugar.
 
-**Helena** : Então a gente separa o que sabe do que teme. Você me ensinou.
+**Heitor** : Então a gente separa o que sabe do que teme. Você me ensinou.
 
 **Geraldo** : Quem ensinou foi a Sônia. Eu só copiei no quadro.
 
-**Helena** : Você ia embora sem falar com a gente?
+**Heitor** : Você ia embora sem falar com a gente?
 
 **Geraldo** : Não. Mas talvez eu vá embora depois de falar.
 
-**Helena** : A gente não vai deixar você decidir sozinho.
+**Heitor** : A gente não vai deixar você decidir sozinho.
 
 **Geraldo** : Deixem, sim. A decisão é minha. O que eu aceito é companhia enquanto penso.
 
@@ -296,11 +296,11 @@
 
 **Cleusa** : Ele vai querer ir, uai. Aquele homem pensa que se sacrificar resolve tudo.
 
-**Helena** : Você conhece ele há quanto tempo?
+**Heitor** : Você conhece ele há quanto tempo?
 
 **Cleusa** : Vinte e sete anos. Na última crise, ele quase saiu para salvar o meu emprego.
 
-**Helena** : E o que o fez ficar?
+**Heitor** : E o que o fez ficar?
 
 **Cleusa** : Eu disse que, se ele saísse, eu saía junto, e aí o sacrifício dele não servia para nada.
 
@@ -312,11 +312,11 @@
 
 **Yago** : A gente faz o quê?
 
-**Helena** : Amanhã, assembleia. Hoje, a gente não transforma o susto em abaixo-assinado.
+**Heitor** : Amanhã, assembleia. Hoje, a gente não transforma o susto em abaixo-assinado.
 
 **Cleusa** : Hoje, a gente vai para casa. Amanhã a teimosia dele encontra a nossa.
 
-**Helena** : Combinado. A minha é nova, mas é boa.
+**Heitor** : Combinado. A minha é nova, mas é boa.
 
 ---
 
@@ -347,33 +347,33 @@
 
 **Atendente** : 좋은 아침이에요! 어제는 다들 안 보이시더라고요. 카페를 바꾸신 줄 알았어요.
 
-**Helena** : 무슨 말씀을요! 어제는 파업이었고 오늘 돌아왔어요. 드립 커피랑 버터 구운 빵 하나요.
+**Heitor** : 무슨 말씀을요! 어제는 파업이었고 오늘 돌아왔어요. 드립 커피랑 버터 구운 빵 하나요.
 
 **Atendente** : 손님은요?
 
 **Dra. Iara** : 계피 뺀 카푸치노랑 저 옥수수 케이크 한 조각 주세요.
 
-*((엘레나가 옆에 앉은 사람이 누구인지 알아본다.))*
+*((에이토르가 옆에 앉은 사람이 누구인지 알아본다.))*
 
-**Helena** : 이아라 박사님이세요? 저는 협상 위원이에요. 이런 우연이.
+**Heitor** : 이아라 박사님이세요? 저는 협상 위원이에요. 이런 우연이.
 
 **Dra. Iara** : 정말 우연이네요. 그래서 더더욱 여기서는 사건 얘기를 하면 안 되고요.
 
-**Helena** : 어떻게 진행되는지 살짝 여쭤보는 것도요?
+**Heitor** : 어떻게 진행되는지 살짝 여쭤보는 것도요?
 
 **Dra. Iara** : 방식은 괜찮아요. 누가 옳은지는 옥수수 케이크를 줘도 안 돼요.
 
-**Helena** : 그럼 방식이요. 박사님이 뭔가 결정하시나요?
+**Heitor** : 그럼 방식이요. 박사님이 뭔가 결정하시나요?
 
 **Dra. Iara** : 아무것도 결정 안 해요. 양쪽이 상대가 한 말을 듣도록 도울 뿐이에요. 대개 들었다고 생각한 것과 다르거든요.
 
-**Helena** : 한쪽이 거짓말하면요?
+**Heitor** : 한쪽이 거짓말하면요?
 
 **Dra. Iara** : 조정은 거짓말 탐지기가 아니에요. 다만 자기 이해관계를 설명해야 하는 사람은 더 빨리 모순을 드러내죠.
 
 **Atendente** : 계피 뺀 카푸치노랑 옥수수 케이크 나왔습니다.
 
-**Dra. Iara** : 고마워요. 10시에 봐요, 엘레나 씨. 요구하는 것만이 아니라 원하는 것을 가져오세요.
+**Dra. Iara** : 고마워요. 10시에 봐요, 에이토르 씨. 요구하는 것만이 아니라 원하는 것을 가져오세요.
 
 ### 장면 2. 첫 회의 — 조정 회의실, 오전 10시
 
@@ -401,9 +401,9 @@
 
 **Valadares** : 돈이 밑 빠진 독에 들어가지 않는다는 확신이요. 비용 통제와 예측 가능성.
 
-**Dra. Iara** : 엘레나 씨, 이사님 말을 되풀이해 보세요.
+**Dra. Iara** : 에이토르 씨, 이사님 말을 되풀이해 보세요.
 
-**Helena** : 그룹은 얼마를 쓸지 알아야 하고, 지출이 새면 바로잡을 방법이 있어야 한다. 그게 없으면 투자하지 않는다.
+**Heitor** : 그룹은 얼마를 쓸지 알아야 하고, 지출이 새면 바로잡을 방법이 있어야 한다. 그게 없으면 투자하지 않는다.
 
 ### 장면 3. 입장과 이해관계 — 조정 회의실, 잠시 후
 
@@ -427,7 +427,7 @@
 
 **Regina** : 프로듀서가 교육을 겸하면 그룹은 외부 교육비를 아낍니다.
 
-**Helena** : 그리고 저희는 방송 통제를 잃지 않고요.
+**Heitor** : 그리고 저희는 방송 통제를 잃지 않고요.
 
 **Dra. Iara** : 선택지로 칠판에 적겠습니다. 합의가 아니라요. 그 차이가 중요해요.
 
@@ -457,7 +457,7 @@
 
 **Benedito** : 말씀해 주셔서 감사합니다.
 
-**Helena** : 그럼 앞으로는 규칙으로 해요. 직위 변경은 대화 뒤에만.
+**Heitor** : 그럼 앞으로는 규칙으로 해요. 직위 변경은 대화 뒤에만.
 
 **Dra. Iara** : 양쪽 다 동의하세요?
 
@@ -473,7 +473,7 @@
 
 **Dra. Iara** : 하세요. 허락 없이는 저쪽 방으로 안 가져갑니다.
 
-**Helena** : 소니아 선배는 평가를 포함해 최소 12개월이 필요하고, 줄리우 선배는 6월까지의 계약이요.
+**Heitor** : 소니아 선배는 평가를 포함해 최소 12개월이 필요하고, 줄리우 선배는 6월까지의 계약이요.
 
 **Dra. Iara** : 둘 중 하나를 골라야 한다면요?
 
@@ -487,7 +487,7 @@
 
 **Dra. Iara** : 뭘 내놓나요?
 
-**Helena** : 직원들이 직접 만드는 광고 상품 두 가지를 동네에 팔아 의존을 줄이는 거요.
+**Heitor** : 직원들이 직접 만드는 광고 상품 두 가지를 동네에 팔아 의존을 줄이는 거요.
 
 **Cleusa** : 그리고 난 7월에 은퇴해. 그쪽 계산에서 월급 하나가 빠지지. 이미 예정된 거야. (uai: 미나스 말의 감탄사)
 
@@ -499,31 +499,31 @@
 
 **Sônia** : 안에서 어땠어?
 
-**Helena** : 신기했어요. 편은 안 드는데 10분마다 누가 자기도 모르게 1밀리씩 물러나요.
+**Heitor** : 신기했어요. 편은 안 드는데 10분마다 누가 자기도 모르게 1밀리씩 물러나요.
 
 **Sônia** : 제일 잘 먹힌 말이 뭐였어?
 
-**Helena** : "어떤 일이 일어날까 걱정하시는지 이해하게 도와주세요." 이사가 거의 5분을 말했어요.
+**Heitor** : "어떤 일이 일어날까 걱정하시는지 이해하게 도와주세요." 이사가 거의 5분을 말했어요.
 
 **Sônia** : 뭘 걱정한대?
 
-**Helena** : 돈을 잃는 것, 그리고 오래된 라디오를 죽인 사람이 되는 것. 두 번째는 말하고 싶지 않았던 것 같아요.
+**Heitor** : 돈을 잃는 것, 그리고 오래된 라디오를 죽인 사람이 되는 것. 두 번째는 말하고 싶지 않았던 것 같아요.
 
 **Sônia** : 그건 금덩어리야. 그 사람 상대로 쓰지 않게 조심해.
 
-**Helena** : 왜요?
+**Heitor** : 왜요?
 
 **Sônia** : 고백이 무기가 되면 아무도 다시는 고백을 안 하니까.
 
-**Helena** : 이아라 박사님도 거의 같은 말씀을 하셨어요.
+**Heitor** : 이아라 박사님도 거의 같은 말씀을 하셨어요.
 
 **Sônia** : 내 수첩을 읽었나 보네.
 
-**Helena** : 선배가 드렸어요?
+**Heitor** : 선배가 드렸어요?
 
 **Sônia** : 드렸지. 약속대로 이름은 빼고.
 
-**Helena** : 그래서요?
+**Heitor** : 그래서요?
 
 **Sônia** : 일어나지 않은 일은 아무도 못 재지만, 일어날 뻔한 횟수는 셀 수 있다고 하시더라.
 
@@ -547,7 +547,7 @@
 
 **Dra. Iara** : "미리 정한 기준에 따른 서면 평가를 바탕으로 갱신을 협의한다." 괜찮습니까?
 
-**Helena** : 기준을 저희와 함께 정한다면요.
+**Heitor** : 기준을 저희와 함께 정한다면요.
 
 **Valadares** : 함께 정하죠.
 
@@ -565,7 +565,7 @@
 
 **Valadares** : 제랄두 씨께는 보수를 드리는 자문 위원직을 제안합니다.
 
-**Helena** : 그건 편집장을 내보내는 거예요. 조항에 결정권은 편집장에게 있다고 돼 있어요.
+**Heitor** : 그건 편집장을 내보내는 거예요. 조항에 결정권은 편집장에게 있다고 돼 있어요.
 
 **Valadares** : 조항에는 "편집장"이라고만 있지, 누구라고는 안 돼 있습니다.
 
@@ -589,31 +589,31 @@
 
 ### 장면 9. 편집장실 — 제랄두의 방, 오후 6시
 
-**Helena** : 제랄두 씨, 받아들이실 거예요?
+**Heitor** : 제랄두 씨, 받아들이실 거예요?
 
 **Geraldo** : 모르겠어. 오랜만에 처음으로 모르겠어.
 
-**Helena** : 무엇이 걱정되시는지 이해하게 도와주세요.
+**Heitor** : 무엇이 걱정되시는지 이해하게 도와주세요.
 
 **Geraldo** : 다시 "senhor"로 돌아갔네, 그것도 조정자 말투로. 무기고가 화려하군.
 
-**Helena** : 저절로 나왔어요. 뭐가 두려우세요?
+**Heitor** : 저절로 나왔어요. 뭐가 두려우세요?
 
 **Geraldo** : 내가 합의의 값이 되는 것. 내가 남으면 소니아가 나가고, 내가 나가면 소니아가 남을까 봐.
 
-**Helena** : 그쪽은 그런 말 안 했어요.
+**Heitor** : 그쪽은 그런 말 안 했어요.
 
 **Geraldo** : 할 필요가 없지. 어느 테이블에서든 계산은 어딘가에서 맞춰지니까.
 
-**Helena** : 그럼 아는 것과 두려운 것을 나눠요. 편집장님이 가르쳐 주셨잖아요.
+**Heitor** : 그럼 아는 것과 두려운 것을 나눠요. 편집장님이 가르쳐 주셨잖아요.
 
 **Geraldo** : 가르친 건 소니아야. 난 칠판에 베꼈을 뿐이고.
 
-**Helena** : 저희한테 말도 없이 떠날 생각이셨어요?
+**Heitor** : 저희한테 말도 없이 떠날 생각이셨어요?
 
 **Geraldo** : 아니. 다만 말하고 나서 떠날 수는 있지.
 
-**Helena** : 혼자 정하시게 두지 않을 거예요.
+**Heitor** : 혼자 정하시게 두지 않을 거예요.
 
 **Geraldo** : 두어야 해. 결정은 내 거야. 내가 받아들이는 건 생각하는 동안의 동무야.
 
@@ -625,11 +625,11 @@
 
 **Cleusa** : 그 양반은 가겠다고 할 거야. 희생하면 다 풀린다고 생각하는 사람이거든. (uai: '내 참')
 
-**Helena** : 편집장님을 안 지 얼마나 되셨어요?
+**Heitor** : 편집장님을 안 지 얼마나 되셨어요?
 
 **Cleusa** : 27년. 지난 위기 때 내 자리를 살리겠다고 거의 나갈 뻔했어.
 
-**Helena** : 뭐 때문에 남으셨어요?
+**Heitor** : 뭐 때문에 남으셨어요?
 
 **Cleusa** : 당신이 나가면 나도 나간다고 했지. 그러면 그 양반의 희생은 아무 소용이 없어지거든.
 
@@ -641,8 +641,8 @@
 
 **Yago** : 우리는 뭘 해요?
 
-**Helena** : 내일 총회. 오늘은 놀란 마음을 서명 운동으로 만들지 말자.
+**Heitor** : 내일 총회. 오늘은 놀란 마음을 서명 운동으로 만들지 말자.
 
 **Cleusa** : 오늘은 집에 가. 내일 그 양반 고집이 우리 고집을 만나는 거야.
 
-**Helena** : 좋아요. 제 고집은 신품이지만 튼튼해요.
+**Heitor** : 좋아요. 제 고집은 신품이지만 튼튼해요.

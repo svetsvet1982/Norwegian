@@ -8,7 +8,7 @@
 | 난이도 | C1 |
 | 분량 | 대사 137턴 · 장면 10개 · 핵심 표현 14개 |
 
-> 주 6일 근무제 폐지와 근로시간 단축에 맞춰 교대표를 다시 짜는 문제를 놓고 협상 위원과 사측, 그룹 이사가 마주 앉는다. 엘레나 일행은 양보의 순서와 대가를 정해 하나씩 주고받지만, 사람 자리 문제에서 협상은 벽에 부딪힌다.
+> 주 6일 근무제 폐지와 근로시간 단축에 맞춰 교대표를 다시 짜는 문제를 놓고 협상 위원과 사측, 그룹 이사가 마주 앉는다. 에이토르 일행은 양보의 순서와 대가를 정해 하나씩 주고받지만, 사람 자리 문제에서 협상은 벽에 부딪힌다.
 
 ---
 
@@ -16,37 +16,37 @@
 
 ### 장면 1. 중고 책상 — 지하철역 출구, 아침 7시 40분
 
-*((Helena foi ver uma escrivaninha anunciada na internet.))*
+*((Heitor foi ver uma escrivaninha anunciada na internet.))*
 
-**Helena** : Bom dia! Você é o Caio, do anúncio?
+**Heitor** : Bom dia! Você é o Caio, do anúncio?
 
 **Caio** : Eu mesmo. A escrivaninha tá no carro. Cento e cinquenta, como tá no anúncio.
 
-**Helena** : Tem um risco grande aqui no tampo. Na foto não aparecia.
+**Heitor** : Tem um risco grande aqui no tampo. Na foto não aparecia.
 
 **Caio** : É charme de móvel usado. Fiz a foto pelo lado bonito.
 
-**Helena** : Cento e dez eu levo.
+**Heitor** : Cento e dez eu levo.
 
 **Caio** : Cento e quarenta. E olha que a gaveta nem emperra.
 
-**Helena** : Cento e vinte, e você me ajuda a levar até o prédio, que são três quarteirões.
+**Heitor** : Cento e vinte, e você me ajuda a levar até o prédio, que são três quarteirões.
 
 **Caio** : Cento e trinta e eu carrego.
 
-**Helena** : Cento e vinte e cinco, carregando, e a cadeira velha que tá no banco de trás vai junto.
+**Heitor** : Cento e vinte e cinco, carregando, e a cadeira velha que tá no banco de trás vai junto.
 
 **Caio** : A cadeira era para doar. Tá bem, leva. Mas ela range.
 
-**Helena** : E rangendo, continua cento e vinte e cinco no total?
+**Heitor** : E rangendo, continua cento e vinte e cinco no total?
 
-**Caio** : Fechado. A senhora negocia para quem, para um banco?
+**Caio** : Fechado. O senhor negocia para quem, para um banco?
 
-**Helena** : Para uma rádio, e hoje à tarde. Obrigada por servir de ensaio.
+**Heitor** : Para uma rádio, e hoje à tarde. Obrigado por servir de ensaio.
 
 **Caio** : Então me deve uma menção no ar.
 
-**Helena** : Isso não tá no preço.
+**Heitor** : Isso não tá no preço.
 
 ### 장면 2. 작전 회의 — 뉴스룸, 오전 9시
 
@@ -56,11 +56,11 @@
 
 **Regina** : Se a gente começa pelo que não pode perder, não sobra nada para trocar.
 
-**Helena** : Hoje de manhã, na negociação da cadeira, eu pedi primeiro o que valia menos para mim.
+**Heitor** : Hoje de manhã, na negociação da cadeira, eu pedi primeiro o que valia menos para mim.
 
-**Cleusa** : Cadeira, menina? Que negociação de cadeira?
+**Cleusa** : Cadeira, menino? Que negociação de cadeira?
 
-**Helena** : Longa história. O princípio é: ceder devagar, e nunca de graça.
+**Heitor** : Longa história. O princípio é: ceder devagar, e nunca de graça.
 
 **Regina** : Chama-se concessão em degraus. Antes de entrar, a gente escreve três degraus para cada ponto: o ideal, o aceitável e o limite.
 
@@ -68,13 +68,13 @@
 
 **Regina** : Nunca. Quem revela o limite ganha exatamente o limite.
 
-**Helena** : E cada passo nosso vem com um “se”: “Se vocês garantirem isto, nós aceitamos aquilo.”
+**Heitor** : E cada passo nosso vem com um “se”: “Se vocês garantirem isto, nós aceitamos aquilo.”
 
 **Regina** : Exato. Concessão sem contrapartida não é generosidade, é ensinar o outro a pedir mais.
 
 **Tomás** : Bah, então o meu sábado é o primeiro degrau?
 
-**Helena** : É o ponto onde a gente tem mais folga. O que você aceita, de verdade?
+**Heitor** : É o ponto onde a gente tem mais folga. O que você aceita, de verdade?
 
 **Tomás** : Um sábado por mês, com folga na semana. Menos que isso, eu vou vender coco na praia.
 
@@ -94,11 +94,11 @@
 
 **Valadares** : De acordo. E eu também não mando no orçamento. Contratar gente para cobrir folga custa caro.
 
-**Helena** : Podemos olhar a escala por outro lado? O fim de semana tem menos programas. Dá para redistribuir antes de contratar.
+**Heitor** : Podemos olhar a escala por outro lado? O fim de semana tem menos programas. Dá para redistribuir antes de contratar.
 
-**Valadares** : A senhora fez essa conta?
+**Valadares** : O senhor fez essa conta?
 
-**Helena** : Fizemos. Com rodízio, seis pessoas cobrem o fim de semana, cada uma um sábado por mês.
+**Heitor** : Fizemos. Com rodízio, seis pessoas cobrem o fim de semana, cada uma um sábado por mês.
 
 **Tomás** : Com folga compensatória na semana seguinte.
 
@@ -122,11 +122,11 @@
 
 **Valadares** : Um conselho em que o sócio não tem voto pode travar qualquer decisão comercial.
 
-**Helena** : Ele não julga decisão comercial. Julga se o dinheiro foi usado para mudar a cobertura.
+**Heitor** : Ele não julga decisão comercial. Julga se o dinheiro foi usado para mudar a cobertura.
 
 **Valadares** : A redação do texto é larga. “Condicionar publicidade”, por exemplo. Se eu deixar de anunciar, violei?
 
-**Helena** : Se deixar de anunciar, não. Se disser que só volta se tal reportagem sair do ar, sim.
+**Heitor** : Se deixar de anunciar, não. Se disser que só volta se tal reportagem sair do ar, sim.
 
 **Valadares** : Então escrevam assim, com o exemplo.
 
@@ -134,11 +134,11 @@
 
 **Valadares** : Três, mas o externo é escolhido em comum acordo.
 
-**Helena** : Comum acordo pode virar veto. Se não houver acordo em trinta dias, o que acontece?
+**Heitor** : Comum acordo pode virar veto. Se não houver acordo em trinta dias, o que acontece?
 
-**Valadares** : O que a senhora sugere?
+**Valadares** : O que o senhor sugere?
 
-**Helena** : Cada lado indica três nomes, e sorteia-se um entre os que ninguém vetou. Um veto por lado, no máximo.
+**Heitor** : Cada lado indica três nomes, e sorteia-se um entre os que ninguém vetou. Um veto por lado, no máximo.
 
 **Valadares** : Engenhoso. Vou levar aos sócios, sem promessa.
 
@@ -154,7 +154,7 @@
 
 **Tomás** : Bah, tu é perigosa.
 
-**Helena** : A cláusula andou. Eu não esperava que ele pedisse exemplo. Exemplo é sinal de que vai assinar alguma coisa.
+**Heitor** : A cláusula andou. Eu não esperava que ele pedisse exemplo. Exemplo é sinal de que vai assinar alguma coisa.
 
 **Regina** : Ou de que quer uma lista de exceções. Cuidado com o entusiasmo.
 
@@ -164,13 +164,13 @@
 
 **Benedito** : A função da Sônia é o osso. Eles acham que a coordenação do grupo resolve.
 
-**Helena** : O senhor mostrou o caderno?
+**Heitor** : O senhor mostrou o caderno?
 
 **Benedito** : Mostrei. Ele folheou e disse: “Impressionante. Mas é passado.”
 
 **Tomás** : E os erros do ano que vem, ele conhece?
 
-**Helena** : Essa é boa. Posso usar lá dentro?
+**Heitor** : Essa é boa. Posso usar lá dentro?
 
 **Tomás** : Pode, se me der o crédito.
 
@@ -180,11 +180,11 @@
 
 **Valadares** : A função de produtora-executiva é duplicada no grupo. É dinheiro pago duas vezes.
 
-**Helena** : A coordenação do grupo vai estar no ponto do Marco às sete da manhã, todos os dias?
+**Heitor** : A coordenação do grupo vai estar no ponto do Marco às sete da manhã, todos os dias?
 
 **Valadares** : Haverá um sistema de apoio remoto.
 
-**Helena** : E os erros do ano que vem, o sistema remoto vai saber quais são?
+**Heitor** : E os erros do ano que vem, o sistema remoto vai saber quais são?
 
 **Valadares** : Ninguém sabe.
 
@@ -196,7 +196,7 @@
 
 **Valadares** : Não posso. Três meses de transição e encerra.
 
-**Helena** : Se o custo é o problema, e se ela acumulasse a formação dos repórteres? Isso o grupo não tem.
+**Heitor** : Se o custo é o problema, e se ela acumulasse a formação dos repórteres? Isso o grupo não tem.
 
 **Valadares** : Seis meses.
 
@@ -222,11 +222,11 @@
 
 **Valadares** : Até o fim do mês.
 
-**Helena** : Justamente quando começa a cúpula de comércio e clima. O senhor sabe o que é cobrir isso por agência?
+**Heitor** : Justamente quando começa a cúpula de comércio e clima. O senhor sabe o que é cobrir isso por agência?
 
 **Valadares** : Sei que é mais barato.
 
-**Helena** : É o mesmo texto que os concorrentes vão ler.
+**Heitor** : É o mesmo texto que os concorrentes vão ler.
 
 **Benedito** : Eu não concordo com essa parte, e disse isso ao grupo.
 
@@ -244,7 +244,7 @@
 
 **Júlio** : Pela cara de vocês, a reunião sobrou para mim.
 
-**Helena** : Colocaram a sua vaga em análise. Ainda não decidiram.
+**Heitor** : Colocaram a sua vaga em análise. Ainda não decidiram.
 
 **Júlio** : Em análise. Já cobri três ministros que ficaram “em análise” e nenhum voltou.
 
@@ -252,9 +252,9 @@
 
 **Júlio** : Reunião de tarifas, o impasse com o parceiro comercial, a cláusula ambiental e três deputados que só falam em corredor.
 
-**Marta** : Coisas que agência não vê. Anota isso, Helena.
+**Marta** : Coisas que agência não vê. Anota isso, Heitor.
 
-**Helena** : Júlio, se te cortarem, você volta para cá?
+**Heitor** : Júlio, se te cortarem, você volta para cá?
 
 **Júlio** : Minha filha estuda aqui. Não volto. Vou para onde pagarem.
 
@@ -266,7 +266,7 @@
 
 **Tomás** : Três, dois, um, caiu. Ele avisa melhor que o provedor.
 
-**Helena** : Regina, o que a gente leva para a assembleia?
+**Heitor** : Regina, o que a gente leva para a assembleia?
 
 **Regina** : O que andou, o que travou e o que apareceu. Três colunas, sem adjetivo.
 
@@ -274,7 +274,7 @@
 
 **Sônia** : Me contem sem poupar.
 
-**Helena** : Escala: rodízio no terceiro mês, cinco dias no quarto. Cláusula: resposta até segunda. A sua função: três meses, seis no melhor lance deles.
+**Heitor** : Escala: rodízio no terceiro mês, cinco dias no quarto. Cláusula: resposta até segunda. A sua função: três meses, seis no melhor lance deles.
 
 **Sônia** : Seis meses. Dá para procurar emprego com calma, pelo menos.
 
@@ -288,7 +288,7 @@
 
 **Sônia** : Tá bom. E o dia da paralisação?
 
-**Helena** : Se segunda não vier resposta sobre as pessoas, a assembleia marca. Foi o que se votou.
+**Heitor** : Se segunda não vier resposta sobre as pessoas, a assembleia marca. Foi o que se votou.
 
 **Sônia** : E o plantão?
 
@@ -296,27 +296,27 @@
 
 **Sônia** : Tomara que não precise de nenhum dos dois.
 
-**Helena** : Tomara. Mas vou escrever o plantão hoje, caso precise.
+**Heitor** : Tomara. Mas vou escrever o plantão hoje, caso precise.
 
 **Sônia** : Escreve com letra grande. Na hora do susto, ninguém lê letra miúda.
 
-### 장면 10. 밤, 셰어하우스 — 엘레나의 방, 밤 10시
+### 장면 10. 밤, 셰어하우스 — 에이토르의 방, 밤 10시
 
 **Bia** : Gostei da escrivaninha. Quanto foi?
 
-**Helena** : Cento e vinte e cinco, com a cadeira e o carreto.
+**Heitor** : Cento e vinte e cinco, com a cadeira e o carreto.
 
-**Bia** : Pechincheira. E na rádio, pechinchou também?
+**Bia** : Pechincheiro. E na rádio, pechinchou também?
 
-**Helena** : Na rádio não dá para pechinchar gente. Essa parte foi a que deu errado.
+**Heitor** : Na rádio não dá para pechinchar gente. Essa parte foi a que deu errado.
 
 **Bia** : Deu errado ou ainda não deu certo?
 
-**Helena** : Olha só, falando como a Regina. Ainda não deu certo.
+**Heitor** : Olha só, falando como a Regina. Ainda não deu certo.
 
 **Bia** : A cadeira range.
 
-**Helena** : Ele avisou. É o preço da contrapartida.
+**Heitor** : Ele avisou. É o preço da contrapartida.
 
 **Bia** : Vai dormir rangendo, então.
 
@@ -339,7 +339,7 @@
 | 11 | sobrou para mim | B2 | [구어] 불똥이 나한테 튀었다 | 장면 8 |
 | 12 | sem poupar | C1 | [요청] 봐주지 말고 | 장면 9 |
 | 13 | Tomara que não precise | B2 | [바람] 필요 없었으면 | 장면 9 |
-| 14 | Pechincheira | B2 | [구어] 흥정 잘하는 사람 | 장면 10 |
+| 14 | Pechincheiro | B2 | [구어] 흥정 잘하는 사람 | 장면 10 |
 
 ---
 
@@ -347,37 +347,37 @@
 
 ### 장면 1. 중고 책상 — 지하철역 출구, 아침 7시 40분
 
-*((엘레나가 인터넷에 올라온 중고 책상을 보러 왔다.))*
+*((에이토르가 인터넷에 올라온 중고 책상을 보러 왔다.))*
 
-**Helena** : 안녕하세요! 게시글의 카이우 씨죠?
+**Heitor** : 안녕하세요! 게시글의 카이우 씨죠?
 
 **Caio** : 네, 접니다. 책상은 차에 있어요. 게시글대로 150이에요.
 
-**Helena** : 상판에 크게 긁힌 데가 있네요. 사진엔 안 보였는데요.
+**Heitor** : 상판에 크게 긁힌 데가 있네요. 사진엔 안 보였는데요.
 
 **Caio** : 중고 가구의 멋이죠. 예쁜 쪽으로 찍었어요.
 
-**Helena** : 110이면 가져갈게요.
+**Heitor** : 110이면 가져갈게요.
 
 **Caio** : 140이요. 서랍이 뻑뻑하지도 않은데.
 
-**Helena** : 120에, 집까지 같이 들어다 주세요. 세 블록이에요.
+**Heitor** : 120에, 집까지 같이 들어다 주세요. 세 블록이에요.
 
 **Caio** : 130이면 들어다 줄게요.
 
-**Helena** : 125에 들어다 주시고, 뒷좌석의 낡은 의자도 같이요.
+**Heitor** : 125에 들어다 주시고, 뒷좌석의 낡은 의자도 같이요.
 
 **Caio** : 의자는 기부하려던 건데. 좋아요, 가져가요. 근데 삐걱거려요.
 
-**Helena** : 삐걱거려도 합쳐서 125죠?
+**Heitor** : 삐걱거려도 합쳐서 125죠?
 
 **Caio** : 낙찰. 어디서 협상 일 해요, 은행?
 
-**Helena** : 라디오요, 오늘 오후에요. 연습 상대가 돼 줘서 고마워요.
+**Heitor** : 라디오요, 오늘 오후에요. 연습 상대가 돼 줘서 고마워요.
 
 **Caio** : 그럼 방송에서 한 번 언급해 줘야죠.
 
-**Helena** : 그건 가격에 없어요.
+**Heitor** : 그건 가격에 없어요.
 
 ### 장면 2. 작전 회의 — 뉴스룸, 오전 9시
 
@@ -387,11 +387,11 @@
 
 **Regina** : 절대 못 잃을 것부터 시작하면 맞바꿀 게 안 남아.
 
-**Helena** : 오늘 아침 의자 협상에서는 저한테 덜 중요한 것부터 달라고 했어요.
+**Heitor** : 오늘 아침 의자 협상에서는 저한테 덜 중요한 것부터 달라고 했어요.
 
 **Cleusa** : 의자라니, 얘야? 무슨 의자 협상?
 
-**Helena** : 긴 얘기예요. 원칙은 천천히 내주고, 공짜로는 안 준다는 거예요.
+**Heitor** : 긴 얘기예요. 원칙은 천천히 내주고, 공짜로는 안 준다는 거예요.
 
 **Regina** : 계단식 양보라고 해. 들어가기 전에 사안마다 세 계단을 적어. 이상, 수용선, 한계선.
 
@@ -399,13 +399,13 @@
 
 **Regina** : 절대 안 돼. 한계선을 드러내면 딱 그 선만 얻어.
 
-**Helena** : 그리고 우리의 한 발마다 "만약"을 붙여요. "이것을 보장하면 저것을 받겠습니다."
+**Heitor** : 그리고 우리의 한 발마다 "만약"을 붙여요. "이것을 보장하면 저것을 받겠습니다."
 
 **Regina** : 바로 그거야. 대가 없는 양보는 너그러움이 아니라 상대에게 더 달라고 가르치는 거야.
 
 **Tomás** : 와, 그럼 내 토요일이 첫 번째 계단이야?
 
-**Helena** : 여유가 제일 있는 부분이야. 솔직히 뭘 받아들일 수 있어?
+**Heitor** : 여유가 제일 있는 부분이야. 솔직히 뭘 받아들일 수 있어?
 
 **Tomás** : 한 달에 토요일 한 번, 주중 휴무 조건. 그보다 못하면 해변에 가서 코코넛 팔 거야.
 
@@ -425,11 +425,11 @@
 
 **Valadares** : 동의합니다. 그리고 저도 예산을 마음대로 못 합니다. 휴일을 메울 인력을 뽑는 건 비쌉니다.
 
-**Helena** : 근무표를 다른 쪽에서 볼 수 있을까요? 주말은 프로그램이 더 적어요. 채용하기 전에 재배치가 가능해요.
+**Heitor** : 근무표를 다른 쪽에서 볼 수 있을까요? 주말은 프로그램이 더 적어요. 채용하기 전에 재배치가 가능해요.
 
 **Valadares** : 계산해 보셨습니까?
 
-**Helena** : 해 봤습니다. 순환제를 하면 여섯 명이 주말을 맡고, 각자 한 달에 토요일 한 번이에요.
+**Heitor** : 해 봤습니다. 순환제를 하면 여섯 명이 주말을 맡고, 각자 한 달에 토요일 한 번이에요.
 
 **Tomás** : 다음 주에 대체 휴무를 주고요.
 
@@ -453,11 +453,11 @@
 
 **Valadares** : 동업자에게 표가 없는 위원회는 어떤 영업 결정이든 막을 수 있습니다.
 
-**Helena** : 영업 결정을 심사하는 게 아니에요. 돈이 보도를 바꾸는 데 쓰였는지를 심사합니다.
+**Heitor** : 영업 결정을 심사하는 게 아니에요. 돈이 보도를 바꾸는 데 쓰였는지를 심사합니다.
 
 **Valadares** : 문구가 넓습니다. 예컨대 "광고를 조건으로". 내가 광고를 끊으면 위반입니까?
 
-**Helena** : 끊는 것은 아니에요. 어떤 기사가 내려가면 돌아오겠다고 하면 위반입니다.
+**Heitor** : 끊는 것은 아니에요. 어떤 기사가 내려가면 돌아오겠다고 하면 위반입니다.
 
 **Valadares** : 그럼 그렇게 쓰세요, 예시까지 넣어서.
 
@@ -465,11 +465,11 @@
 
 **Valadares** : 3인, 다만 외부 위원은 합의로 선임.
 
-**Helena** : 합의 선임은 거부권이 될 수 있어요. 30일 안에 합의가 안 되면 어떻게 되죠?
+**Heitor** : 합의 선임은 거부권이 될 수 있어요. 30일 안에 합의가 안 되면 어떻게 되죠?
 
 **Valadares** : 어떤 안을 내시겠습니까?
 
-**Helena** : 양쪽이 이름 셋을 내고, 거부되지 않은 사람 중에서 추첨합니다. 거부는 한쪽당 최대 한 번.
+**Heitor** : 양쪽이 이름 셋을 내고, 거부되지 않은 사람 중에서 추첨합니다. 거부는 한쪽당 최대 한 번.
 
 **Valadares** : 기발하군요. 주주들에게 가져가겠습니다. 약속은 못 합니다.
 
@@ -485,7 +485,7 @@
 
 **Tomás** : 와, 선배 무서운 사람이네.
 
-**Helena** : 조항이 움직였어요. 예시를 요청할 줄은 몰랐어요. 예시는 뭔가 서명하겠다는 신호예요.
+**Heitor** : 조항이 움직였어요. 예시를 요청할 줄은 몰랐어요. 예시는 뭔가 서명하겠다는 신호예요.
 
 **Regina** : 아니면 예외 목록을 원한다는 신호거나. 들뜨지 마.
 
@@ -495,13 +495,13 @@
 
 **Benedito** : 소니아의 직무가 제일 딱딱한 뼈입니다. 그쪽은 그룹 총괄부로 해결된다고 봐요.
 
-**Helena** : 수첩은 보여 주셨어요?
+**Heitor** : 수첩은 보여 주셨어요?
 
 **Benedito** : 보여 줬어요. 넘겨 보더니 "인상적이군요. 하지만 지난 일이죠"라고 하더군요.
 
 **Tomás** : 내년에 생길 실수는 그분이 아시고요?
 
-**Helena** : 그거 좋다. 안에서 써도 돼?
+**Heitor** : 그거 좋다. 안에서 써도 돼?
 
 **Tomás** : 써, 출처만 밝히면.
 
@@ -511,11 +511,11 @@
 
 **Valadares** : 프로듀서 직무는 그룹 안에서 중복됩니다. 돈이 두 번 나가는 거죠.
 
-**Helena** : 그룹 총괄부가 매일 아침 7시에 마르쿠의 인이어에 들어오나요?
+**Heitor** : 그룹 총괄부가 매일 아침 7시에 마르쿠의 인이어에 들어오나요?
 
 **Valadares** : 원격 지원 체계를 둘 겁니다.
 
-**Helena** : 내년에 생길 실수가 뭔지 그 원격 체계가 압니까?
+**Heitor** : 내년에 생길 실수가 뭔지 그 원격 체계가 압니까?
 
 **Valadares** : 그건 아무도 모르죠.
 
@@ -527,7 +527,7 @@
 
 **Valadares** : 못 합니다. 3개월 과도기 후 종료.
 
-**Helena** : 비용이 문제라면, 기자 교육까지 겸하면 어떨까요? 그건 그룹에도 없어요.
+**Heitor** : 비용이 문제라면, 기자 교육까지 겸하면 어떨까요? 그건 그룹에도 없어요.
 
 **Valadares** : 6개월.
 
@@ -553,11 +553,11 @@
 
 **Valadares** : 이달 말까지.
 
-**Helena** : 하필 통상·기후 협상 회의가 시작될 때네요. 그걸 통신사로 취재한다는 게 어떤 건지 아세요?
+**Heitor** : 하필 통상·기후 협상 회의가 시작될 때네요. 그걸 통신사로 취재한다는 게 어떤 건지 아세요?
 
 **Valadares** : 더 싸다는 건 압니다.
 
-**Helena** : 경쟁사들이 읽는 것과 똑같은 기사를 읽게 돼요.
+**Heitor** : 경쟁사들이 읽는 것과 똑같은 기사를 읽게 돼요.
 
 **Benedito** : 저는 이 부분에 동의하지 않고, 그룹에도 그렇게 말했습니다.
 
@@ -575,7 +575,7 @@
 
 **Júlio** : 얼굴들 보니 회의 불똥이 나한테 튀었구먼.
 
-**Helena** : 선배 자리를 검토 대상에 올렸어요. 아직 결정은 아니에요.
+**Heitor** : 선배 자리를 검토 대상에 올렸어요. 아직 결정은 아니에요.
 
 **Júlio** : 검토 중이라. "검토 중"이던 장관을 셋 취재했는데 한 명도 안 돌아왔어.
 
@@ -583,9 +583,9 @@
 
 **Júlio** : 관세 회의, 무역 상대국과의 교착, 환경 조항, 그리고 복도에서만 말하는 의원 셋.
 
-**Marta** : 통신사는 못 보는 것들이야. 적어 둬, 엘레나.
+**Marta** : 통신사는 못 보는 것들이야. 적어 둬, 에이토르.
 
-**Helena** : 선배, 자리가 없어지면 여기로 돌아올 거예요?
+**Heitor** : 선배, 자리가 없어지면 여기로 돌아올 거예요?
 
 **Júlio** : 딸이 여기서 학교 다녀. 안 돌아가. 월급 주는 데로 가야지.
 
@@ -597,7 +597,7 @@
 
 **Tomás** : 3, 2, 1, 끊겼다. 인터넷 업체보다 예고를 잘하네.
 
-**Helena** : 헤지나 선배, 총회에 뭘 가져가요?
+**Heitor** : 헤지나 선배, 총회에 뭘 가져가요?
 
 **Regina** : 움직인 것, 막힌 것, 새로 튀어나온 것. 세 칸, 형용사 없이.
 
@@ -605,7 +605,7 @@
 
 **Sônia** : 봐주지 말고 말해.
 
-**Helena** : 근무표는 셋째 달 순환 시험, 넷째 달 주 5일. 조항은 월요일까지 답. 선배 직무는 3개월, 그쪽 최대치가 6개월이에요.
+**Heitor** : 근무표는 셋째 달 순환 시험, 넷째 달 주 5일. 조항은 월요일까지 답. 선배 직무는 3개월, 그쪽 최대치가 6개월이에요.
 
 **Sônia** : 6개월이라. 적어도 천천히 일자리는 알아보겠네.
 
@@ -619,7 +619,7 @@
 
 **Sônia** : 알았어. 파업 날은?
 
-**Helena** : 월요일에 사람 문제의 답이 안 오면 총회가 날짜를 정해요. 표결한 대로요.
+**Heitor** : 월요일에 사람 문제의 답이 안 오면 총회가 날짜를 정해요. 표결한 대로요.
 
 **Sônia** : 당직은?
 
@@ -627,26 +627,26 @@
 
 **Sônia** : 둘 다 필요 없었으면 좋겠다.
 
-**Helena** : 그러게요. 그래도 혹시 모르니 당직표는 오늘 쓸게요.
+**Heitor** : 그러게요. 그래도 혹시 모르니 당직표는 오늘 쓸게요.
 
 **Sônia** : 큰 글씨로 써. 놀란 순간엔 아무도 작은 글씨를 안 읽어.
 
-### 장면 10. 밤, 셰어하우스 — 엘레나의 방, 밤 10시
+### 장면 10. 밤, 셰어하우스 — 에이토르의 방, 밤 10시
 
 **Bia** : 책상 마음에 든다. 얼마 줬어?
 
-**Helena** : 125, 의자랑 운반 포함.
+**Heitor** : 125, 의자랑 운반 포함.
 
 **Bia** : 흥정꾼 다 됐네. 방송국에서도 깎았어?
 
-**Helena** : 방송국에선 사람을 흥정할 수가 없어. 그 부분이 어긋났어.
+**Heitor** : 방송국에선 사람을 흥정할 수가 없어. 그 부분이 어긋났어.
 
 **Bia** : 어긋난 거야, 아직 안 풀린 거야?
 
-**Helena** : 어머, 헤지나 선배처럼 말하네. 아직 안 풀린 거야.
+**Heitor** : 이야, 헤지나 선배처럼 말하네. 아직 안 풀린 거야.
 
 **Bia** : 의자 삐걱거려.
 
-**Helena** : 미리 말해 줬어. 대가가 있는 거지.
+**Heitor** : 미리 말해 줬어. 대가가 있는 거지.
 
 **Bia** : 그럼 삐걱거리면서 자.

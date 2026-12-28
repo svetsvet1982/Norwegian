@@ -16,7 +16,7 @@
 
 ### 장면 1. 마지막 협상의 아침 — 뉴스룸, 금요일 오전 8시
 
-**Helena** : Regina, dormiu?
+**Heitor** : Regina, dormiu?
 
 **Regina** : Três horas e um cochilo no ônibus. O Meridiano mandou a contraproposta à meia-noite.
 
@@ -30,7 +30,7 @@
 
 **Sônia** : A dona Neide, a loja da Marlene e mais dezenove. Não é fortuna, mas é nosso.
 
-**Helena** : E o editor indicado?
+**Heitor** : E o editor indicado?
 
 **Regina** : Retirado, ontem à tarde. Depois que o Valadares soube da votação unânime.
 
@@ -50,11 +50,11 @@
 
 **Valadares** : Antes, uma ressalva. Não aceito que a origem do nosso capital vire assunto de contrato.
 
-**Helena** : Há um boato ligando parte dele ao Banco Pedra Lavrada. Não publicamos porque não provamos.
+**Heitor** : Há um boato ligando parte dele ao Banco Pedra Lavrada. Não publicamos porque não provamos.
 
 **Valadares** : Então por que mencionar?
 
-**Helena** : Porque não provar não é o mesmo que descartar. Pedimos declaração de origem e auditoria independente, para os dois investidores.
+**Heitor** : Porque não provar não é o mesmo que descartar. Pedimos declaração de origem e auditoria independente, para os dois investidores.
 
 **Regina** : E, se a auditoria apontar irregularidade, a rádio pode desfazer o negócio sem multa.
 
@@ -118,11 +118,11 @@
 
 **Regina** : E dois contratos temporários não vão ser renovados. A Lia, da produção, e o Beto, do site.
 
-**Helena** : Eu não vou fingir que isso é pouca coisa. São duas pessoas.
+**Heitor** : Eu não vou fingir que isso é pouca coisa. São duas pessoas.
 
 **Benedito** : Não é pouco. Vão receber aviso com antecedência, e a produção tem prioridade para chamá-los de volta.
 
-**Helena** : Posso pedir que isso entre no texto, e não só na intenção?
+**Heitor** : Posso pedir que isso entre no texto, e não só na intenção?
 
 **Dra. Iara** : Pode. "Terão prioridade de recontratação por doze meses."
 
@@ -134,23 +134,23 @@
 
 **Yago** : E o que eu digo?
 
-**Helena** : O fato, o que muda para eles e o que ainda não se sabe. Nessa ordem.
+**Heitor** : O fato, o que muda para eles e o que ainda não se sabe. Nessa ordem.
 
-**Cleusa** : Essa menina aprendeu comigo e agora tá ensinando o menino. A coisa se espalha.
+**Cleusa** : Esse menino aprendeu comigo e agora tá ensinando o outro. A coisa se espalha.
 
 ### 장면 5. 총회 — 대강당, 오후 4시
 
-**Wagner** : Está na mesa o texto completo. Helena, a comissão resume antes da votação?
+**Wagner** : Está na mesa o texto completo. Heitor, a comissão resume antes da votação?
 
-**Helena** : Resumo. O que ganhamos: cláusula editorial com conselho, verificação de capital, regra de aviso e escala de cinco dias no quarto mês.
+**Heitor** : Resumo. O que ganhamos: cláusula editorial com conselho, verificação de capital, regra de aviso e escala de cinco dias no quarto mês.
 
 **Wagner** : E o que perdemos?
 
-**Helena** : A reposição salarial, o programa de sábado e dois contratos. A Sônia e o Júlio ficam com prazo, não com garantia.
+**Heitor** : A reposição salarial, o programa de sábado e dois contratos. A Sônia e o Júlio ficam com prazo, não com garantia.
 
 **Yago** : Então é vitória ou derrota?
 
-**Helena** : É um acordo incompleto. Se eu chamar de vitória, a Lia e o Beto têm razão para não acreditar em nada.
+**Heitor** : É um acordo incompleto. Se eu chamar de vitória, a Lia e o Beto têm razão para não acreditar em nada.
 
 **Tomás** : Eu voto contra. Não é que esteja ruim; é que os dois contratos me doem.
 
@@ -188,7 +188,7 @@
 
 **Valadares** : E o que o fez ficar?
 
-**Geraldo** : Uma repórter que aparece com pizza e uma adjunta que impõe condições.
+**Geraldo** : Um repórter que aparece com pizza e uma adjunta que impõe condições.
 
 **Valadares** : Não posso orçar isso.
 
@@ -198,23 +198,23 @@
 
 ### 장면 7. 방송 — 스튜디오, 저녁 6시
 
-**Sônia** : Trinta segundos. Marco, sem choro. Helena, sem pressa.
+**Sônia** : Trinta segundos. Marco, sem choro. Heitor, sem pressa.
 
 **Marco Antônio** : Boa noite. Hoje temos uma notícia sobre a própria Candeeiro, e por isso o cuidado vai em dobro.
 
-**Helena** : A rádio assinou um acordo com o Grupo Meridiano, que passa a ter quarenta por cento. O diretor-presidente continua sendo Benedito Rangel.
+**Heitor** : A rádio assinou um acordo com o Grupo Meridiano, que passa a ter quarenta por cento. O diretor-presidente continua sendo Benedito Rangel.
 
 **Marco Antônio** : E o que muda para quem ouve?
 
-**Helena** : O contrato inclui a Carta da Redação: quem anuncia ou investe não decide o que vai ao ar.
+**Heitor** : O contrato inclui a Carta da Redação: quem anuncia ou investe não decide o que vai ao ar.
 
 **Marco Antônio** : E está tudo resolvido?
 
-**Helena** : Não. Há funções com prazo, um programa que termina e dois colegas que não vão ter o contrato renovado.
+**Heitor** : Não. Há funções com prazo, um programa que termina e dois colegas que não vão ter o contrato renovado.
 
 **Marco Antônio** : A origem do dinheiro?
 
-**Helena** : Será verificada por auditoria independente. Até agora, não temos prova de irregularidade, e não vamos afirmar o contrário.
+**Heitor** : Será verificada por auditoria independente. Até agora, não temos prova de irregularidade, e não vamos afirmar o contrário.
 
 **Marco Antônio** : Temos o seu Zé, da borracharia. Pode falar.
 
@@ -232,9 +232,9 @@
 
 **Cleusa** : Cada um traz um prato e uma história. Vou começar pelo prato, que é pão de queijo.
 
-**Bia** : Posso entrar? A Helena disse que é confraternização aberta a namorados, família e colega de casa.
+**Bia** : Posso entrar? O Heitor disse que é confraternização aberta a namorados, família e colega de casa.
 
-**Helena** : Vem, Bia. Trouxe o refrigerante?
+**Heitor** : Vem, Bia. Trouxe o refrigerante?
 
 **Bia** : Trouxe, e o seu Arlindo mandou um bolo. Disse que é reajuste em forma de açúcar.
 
@@ -260,13 +260,13 @@
 
 ### 장면 9. 작은 인사들 — 옥상 구석, 밤 9시
 
-**Lia** : Helena, vim porque o Yago me ligou. Não foi mensagem. Ele gaguejou, mas ligou.
+**Lia** : Heitor, vim porque o Yago me ligou. Não foi mensagem. Ele gaguejou, mas ligou.
 
-**Helena** : Obrigada por ter vindo. Imagino como deve estar sendo difícil.
+**Heitor** : Obrigado por ter vindo. Imagino como deve estar sendo difícil.
 
 **Lia** : Tá. Mas prefiro saber antes. E essa prioridade, vale mesmo?
 
-**Helena** : Tá no contrato, com prazo de doze meses. Posso te mandar a página.
+**Heitor** : Tá no contrato, com prazo de doze meses. Posso te mandar a página.
 
 **Lia** : Manda. Promessa boa eu já ouvi muitas; página, nunca.
 
@@ -302,7 +302,7 @@
 
 **Regina** : A meia é por e-mail.
 
-**Helena** : E a gente brinda a quê, então?
+**Heitor** : E a gente brinda a quê, então?
 
 **Geraldo** : A quem parou, a quem ficou no plantão, a quem votou contra e a quem não está aqui.
 
@@ -318,7 +318,7 @@
 
 **Geraldo** : À Candeeiro. Que continue incomodando quem paga, quem manda e, de vez em quando, quem faz.
 
-**Helena** : E que a gente continue disposto a corrigir.
+**Heitor** : E que a gente continue disposto a corrigir.
 
 ---
 
@@ -348,7 +348,7 @@
 
 ### 장면 1. 마지막 협상의 아침 — 뉴스룸, 금요일 오전 8시
 
-**Helena** : 선배, 잠은 주무셨어요?
+**Heitor** : 선배, 잠은 주무셨어요?
 
 **Regina** : 세 시간, 그리고 버스에서 졸기. Meridiano가 자정에 역제안을 보냈어.
 
@@ -362,7 +362,7 @@
 
 **Sônia** : 네이지 아주머니, 마를레니 가게, 그리고 열아홉 곳 더. 큰돈은 아니지만 우리 거야.
 
-**Helena** : 지명 편집장은요?
+**Heitor** : 지명 편집장은요?
 
 **Regina** : 어제 오후에 철회. 발라다리스가 만장일치 표결을 알고 나서.
 
@@ -382,11 +382,11 @@
 
 **Valadares** : 시작 전에 단서 하나요. 우리 자본의 출처가 계약 사항이 되는 건 못 받아들입니다.
 
-**Helena** : 그 일부가 Banco Pedra Lavrada와 닿아 있다는 소문이 있어요. 입증을 못 해서 보도하지 않았고요.
+**Heitor** : 그 일부가 Banco Pedra Lavrada와 닿아 있다는 소문이 있어요. 입증을 못 해서 보도하지 않았고요.
 
 **Valadares** : 그럼 왜 꺼냅니까?
 
-**Helena** : 입증 못 한 것과 아닌 걸로 결론 난 건 다르니까요. 두 투자자 모두에게 출처 신고와 독립 감사를 요청합니다.
+**Heitor** : 입증 못 한 것과 아닌 걸로 결론 난 건 다르니까요. 두 투자자 모두에게 출처 신고와 독립 감사를 요청합니다.
 
 **Regina** : 감사에서 문제가 드러나면 방송국은 위약금 없이 거래를 무를 수 있고요.
 
@@ -450,11 +450,11 @@
 
 **Regina** : 그리고 임시 계약 두 건은 갱신 안 돼. 제작팀 리아랑 사이트 담당 베투.
 
-**Helena** : 그게 작은 일인 척은 안 할래요. 두 사람이에요.
+**Heitor** : 그게 작은 일인 척은 안 할래요. 두 사람이에요.
 
 **Benedito** : 작지 않습니다. 미리 통지하고, 자리가 나면 제작팀이 우선 다시 부를 수 있게 하겠습니다.
 
-**Helena** : 그걸 의향이 아니라 문안에 넣어 달라고 해도 될까요?
+**Heitor** : 그걸 의향이 아니라 문안에 넣어 달라고 해도 될까요?
 
 **Dra. Iara** : 됩니다. "12개월간 재고용 우선권을 가진다."
 
@@ -466,23 +466,23 @@
 
 **Yago** : 뭐라고 해요?
 
-**Helena** : 사실, 그들에게 달라지는 것, 아직 모르는 것. 그 순서로.
+**Heitor** : 사실, 그들에게 달라지는 것, 아직 모르는 것. 그 순서로.
 
 **Cleusa** : 저 애가 나한테 배우더니 이젠 이 녀석을 가르치네. 번지는구먼.
 
 ### 장면 5. 총회 — 대강당, 오후 4시
 
-**Wagner** : 전문이 올라와 있습니다. 엘레나 씨, 표결 전에 위원회가 요약해 주시겠어요?
+**Wagner** : 전문이 올라와 있습니다. 에이토르 씨, 표결 전에 위원회가 요약해 주시겠어요?
 
-**Helena** : 요약할게요. 얻은 것: 위원회를 둔 편집권 조항, 자본 검증, 통보 규칙, 넷째 달부터 주 5일제.
+**Heitor** : 요약할게요. 얻은 것: 위원회를 둔 편집권 조항, 자본 검증, 통보 규칙, 넷째 달부터 주 5일제.
 
 **Wagner** : 그리고 잃은 것은요?
 
-**Helena** : 임금 보전, 토요일 방송, 계약 두 건. 소니아 선배와 줄리우 선배는 보장이 아니라 기한부로 남습니다.
+**Heitor** : 임금 보전, 토요일 방송, 계약 두 건. 소니아 선배와 줄리우 선배는 보장이 아니라 기한부로 남습니다.
 
 **Yago** : 그럼 이긴 거예요, 진 거예요?
 
-**Helena** : 불완전한 합의예요. 승리라고 부르면 리아와 베투는 아무것도 안 믿을 이유가 생겨요.
+**Heitor** : 불완전한 합의예요. 승리라고 부르면 리아와 베투는 아무것도 안 믿을 이유가 생겨요.
 
 **Tomás** : 난 반대표를 던질게. 나쁘다는 게 아니라 그 두 계약이 마음 아파.
 
@@ -530,23 +530,23 @@
 
 ### 장면 7. 방송 — 스튜디오, 저녁 6시
 
-**Sônia** : 30초 전. 마르쿠, 울지 말고. 엘레나, 서두르지 말고.
+**Sônia** : 30초 전. 마르쿠, 울지 말고. 에이토르, 서두르지 말고.
 
 **Marco Antônio** : 안녕하십니까. 오늘은 칸데에이루 자신에 관한 뉴스라서 두 배로 조심하겠습니다.
 
-**Helena** : 방송국은 Grupo Meridiano와 합의에 서명했고, Meridiano는 40퍼센트 지분을 갖게 됩니다. 대표는 계속 베네지투 한젤입니다.
+**Heitor** : 방송국은 Grupo Meridiano와 합의에 서명했고, Meridiano는 40퍼센트 지분을 갖게 됩니다. 대표는 계속 베네지투 한젤입니다.
 
 **Marco Antônio** : 청취자에게 달라지는 것은요?
 
-**Helena** : 계약에는 뉴스룸 헌장이 포함됩니다. 광고주나 투자자는 방송 내용을 정하지 못합니다.
+**Heitor** : 계약에는 뉴스룸 헌장이 포함됩니다. 광고주나 투자자는 방송 내용을 정하지 못합니다.
 
 **Marco Antônio** : 다 해결됐나요?
 
-**Helena** : 아니요. 기한부로 남는 직무가 있고, 끝나는 방송이 있으며, 계약이 갱신되지 않는 동료가 두 명 있습니다.
+**Heitor** : 아니요. 기한부로 남는 직무가 있고, 끝나는 방송이 있으며, 계약이 갱신되지 않는 동료가 두 명 있습니다.
 
 **Marco Antônio** : 자금 출처는요?
 
-**Helena** : 독립 감사로 검증됩니다. 현재까지 위법의 증거는 없으며, 그 반대를 주장하지 않겠습니다.
+**Heitor** : 독립 감사로 검증됩니다. 현재까지 위법의 증거는 없으며, 그 반대를 주장하지 않겠습니다.
 
 **Marco Antônio** : 타이어집 제(Zé) 아저씨 연결됐습니다. 말씀하세요.
 
@@ -564,9 +564,9 @@
 
 **Cleusa** : 각자 음식 하나와 이야기 하나 가져오기. 난 음식부터. 팡지케이주야.
 
-**Bia** : 들어가도 돼요? 엘레나가 애인, 가족, 룸메이트까지 환영하는 파티래서요.
+**Bia** : 들어가도 돼요? 에이토르가 애인, 가족, 룸메이트까지 환영하는 파티래서요.
 
-**Helena** : 와, 비아. 음료수 가져왔어?
+**Heitor** : 와, 비아. 음료수 가져왔어?
 
 **Bia** : 가져왔지. 그리고 아를린두 아저씨가 케이크를 보내셨어. 설탕 모양의 인상분이래.
 
@@ -592,13 +592,13 @@
 
 ### 장면 9. 작은 인사들 — 옥상 구석, 밤 9시
 
-**Lia** : 엘레나 씨, 야구가 전화해서 왔어요. 메시지가 아니라. 더듬긴 해도 전화를 했어요.
+**Lia** : 에이토르 씨, 야구가 전화해서 왔어요. 메시지가 아니라. 더듬긴 해도 전화를 했어요.
 
-**Helena** : 와 줘서 고마워요. 얼마나 힘들지 짐작이 가요.
+**Heitor** : 와 줘서 고마워요. 얼마나 힘들지 짐작이 가요.
 
 **Lia** : 힘들어요. 그래도 미리 아는 게 나아요. 그 우선권, 진짜예요?
 
-**Helena** : 계약서에 12개월 기한으로 있어요. 그 쪽을 보내 드릴게요.
+**Heitor** : 계약서에 12개월 기한으로 있어요. 그 쪽을 보내 드릴게요.
 
 **Lia** : 보내 주세요. 근사한 약속은 많이 들었어도 계약서 쪽을 받는 건 처음이에요.
 
@@ -634,7 +634,7 @@
 
 **Regina** : 반은 메일로.
 
-**Helena** : 그럼 뭘 위해 건배해요?
+**Heitor** : 그럼 뭘 위해 건배해요?
 
 **Geraldo** : 파업한 사람, 당직을 선 사람, 반대표를 던진 사람, 그리고 여기 없는 사람을 위해.
 
@@ -650,4 +650,4 @@
 
 **Geraldo** : 칸데에이루를 위하여. 돈 내는 사람, 지휘하는 사람, 가끔은 만드는 사람까지 계속 불편하게 하기를.
 
-**Helena** : 그리고 우리가 계속 바로잡을 마음을 갖기를.
+**Heitor** : 그리고 우리가 계속 바로잡을 마음을 갖기를.
