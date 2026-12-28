@@ -22,11 +22,11 @@
 
 **Sônia** : Tem mais: um deputado, parente dele, foi preso hoje cedo. A defesa diz que a prisão é ilegal.
 
-**Helena** : Temos mais de uma fonte?
+**Heitor** : Temos mais de uma fonte?
 
 **Regina** : A nota do Congresso confirma a votação. A prisão está confirmada pela própria defesa e por duas agências.
 
-**Helena** : E o motivo da prisão? Já dá pra dizer?
+**Heitor** : E o motivo da prisão? Já dá pra dizer?
 
 **Regina** : Há versões diferentes. Até o documento oficial chegar, a gente diz só que ele foi preso e que a defesa contesta.
 
@@ -42,7 +42,7 @@
 
 **Marco Antônio** : Mas... a gente volta já, depois dos comerciais.
 
-**Helena** : Ele tomou um lado sem dizer qual. Todo mundo vai achar que é o seu.
+**Heitor** : Ele tomou um lado sem dizer qual. Todo mundo vai achar que é o seu.
 
 **Sônia** : Ou o contrário do seu. Liga pro seu Geraldo.
 
@@ -60,11 +60,11 @@
 
 **Marco Antônio** : Eu não disse o lado!
 
-**Helena** : Disse que só tinha um certo. Isso fecha a porta pro outro.
+**Heitor** : Disse que só tinha um certo. Isso fecha a porta pro outro.
 
-**Marco Antônio** : Até você, Helena?
+**Marco Antônio** : Até você, Heitor?
 
-**Helena** : Não tô dizendo que você não pode ter opinião. Estou dizendo que no microfone ela muda de peso.
+**Heitor** : Não tô dizendo que você não pode ter opinião. Estou dizendo que no microfone ela muda de peso.
 
 **Geraldo** : Na próxima edição, você abre corrigindo. Sem autoflagelo e sem contra-ataque.
 
@@ -78,33 +78,33 @@
 
 ### 장면 3. 마르쿠의 억울함 — 복도, 잠시 뒤
 
-**Marco Antônio** : Trinta anos de rádio e uma estagiária... quer dizer, uma repórter me dá lição.
+**Marco Antônio** : Trinta anos de rádio e um estagiário... quer dizer, um repórter me dá lição.
 
-**Helena** : Não foi lição. Foi preocupação. Posso falar uma coisa sem briga?
+**Heitor** : Não foi lição. Foi preocupação. Posso falar uma coisa sem briga?
 
 **Marco Antônio** : Fala. Mas rapidinho, que eu tô de mau humor.
 
-**Helena** : O que você queria que o ouvinte sentisse quando disse aquilo?
+**Heitor** : O que você queria que o ouvinte sentisse quando disse aquilo?
 
 **Marco Antônio** : Que eu não sou um boneco lendo nota. Que aquilo me importa.
 
-**Helena** : Isso dá pra dizer sem escolher lado. “É uma notícia que mexe com o país, e por isso vamos com calma.”
+**Heitor** : Isso dá pra dizer sem escolher lado. “É uma notícia que mexe com o país, e por isso vamos com calma.”
 
 **Marco Antônio** : Parece coisa de quem não tem coragem.
 
-**Helena** : Coragem também é aguentar os dois lados te ligando bravos porque você não comprou o deles.
+**Heitor** : Coragem também é aguentar os dois lados te ligando bravos porque você não comprou o deles.
 
 **Marco Antônio** : Você aprendeu essa frase onde?
 
-**Helena** : Com o ouvinte. Já teve três áudios esta manhã, um dizendo que você é de um lado e dois dizendo que é do outro.
+**Heitor** : Com o ouvinte. Já teve três áudios esta manhã, um dizendo que você é de um lado e dois dizendo que é do outro.
 
 **Marco Antônio** : Os dois lados me xingando ao mesmo tempo. Isso é quase um recorde.
 
-**Helena** : Eu não comemoraria.
+**Heitor** : Eu não comemoraria.
 
 **Marco Antônio** : Tá bom. Eu corrijo. Mas você escreve a primeira frase, que eu não sei pedir desculpa sozinho.
 
-**Helena** : Escrevo, mas você muda as palavras. Senão soa como texto meu na sua boca.
+**Heitor** : Escrevo, mas você muda as palavras. Senão soa como texto meu na sua boca.
 
 ### 장면 4. 같은 분량 원칙 — 회의실, 정오
 
@@ -118,17 +118,17 @@
 
 **Cleusa** : E convidado? Se vem um jurista de um lado e um ativista do outro, já desequilibrou, sô. (sô = 얘들아)
 
-**Helena** : Então convidados do mesmo tipo: um jurista que apoia e um que critica.
+**Heitor** : Então convidados do mesmo tipo: um jurista que apoia e um que critica.
 
 **Geraldo** : E se só um aceitar?
 
-**Helena** : A gente não coloca só um no ar. Lê os argumentos dos dois lados e avisa que o outro não pôde.
+**Heitor** : A gente não coloca só um no ar. Lê os argumentos dos dois lados e avisa que o outro não pôde.
 
 **Marco Antônio** : E quem resume os argumentos? Porque um resumo mal feito já é um voto.
 
 **Geraldo** : Primeira coisa inteligente que você disse hoje.
 
-**Helena** : Eu escrevo os dois, e a Regina e o Marco leem, cada um, o lado que menos combina com eles.
+**Heitor** : Eu escrevo os dois, e a Regina e o Marco leem, cada um, o lado que menos combina com eles.
 
 **Regina** : Se a gente conseguir defender o lado que menos gosta, o resumo está justo.
 
@@ -136,65 +136,65 @@
 
 **Cleusa** : E tenham o bom senso de deixar o ouvinte terminar de pensar. Menos eco, mais fato.
 
-**Helena** : “Menos eco, mais fato.” Posso pôr na parede?
+**Heitor** : “Menos eco, mais fato.” Posso pôr na parede?
 
 ### 장면 5. 두 논거 쓰기 — 편집실, 오후
 
-**Helena** : Vou ler o primeiro. “Quem apoia o projeto diz que as penas eram desproporcionais e que o Congresso tem o direito de revê-las.”
+**Heitor** : Vou ler o primeiro. “Quem apoia o projeto diz que as penas eram desproporcionais e que o Congresso tem o direito de revê-las.”
 
 **Tomás** : Faltou a parte da pacificação. Eles insistem nisso.
 
-**Helena** : “Argumentam ainda que isso pode reduzir a tensão no país.” Agora o segundo.
+**Heitor** : “Argumentam ainda que isso pode reduzir a tensão no país.” Agora o segundo.
 
 **Tomás** : Manda. Tô com o cronômetro aberto.
 
-**Helena** : “Quem critica diz que a lei foi feita com um beneficiário em vista e que mexe numa sentença já dada.”
+**Heitor** : “Quem critica diz que a lei foi feita com um beneficiário em vista e que mexe numa sentença já dada.”
 
 **Tomás** : E o medo de precedente?
 
-**Helena** : “Alertam ainda que isso pode enfraquecer a responsabilização em casos futuros.”
+**Heitor** : “Alertam ainda que isso pode enfraquecer a responsabilização em casos futuros.”
 
 **Regina** : Contei as palavras. O primeiro tem vinte e nove, o segundo trinta e uma.
 
-**Helena** : Tiro “já” do segundo e ficam trinta contra vinte e nove.
+**Heitor** : Tiro “já” do segundo e ficam trinta contra vinte e nove.
 
 **Regina** : Não tira. O “já” é informação: a sentença existe. Acrescenta no primeiro uma palavra que informe.
 
-**Helena** : “As penas aplicadas eram desproporcionais.” “Aplicadas” informa.
+**Heitor** : “As penas aplicadas eram desproporcionais.” “Aplicadas” informa.
 
-**Tomás** : Trinta a trinta e uma. Tu tá ficando um pouco maluca, sabia?
+**Tomás** : Trinta a trinta e uma. Tu tá ficando um pouco maluco, sabia?
 
-**Regina** : Ela está ficando boa. Às vezes é a mesma coisa.
+**Regina** : Ele está ficando bom. Às vezes é a mesma coisa.
 
 ### 장면 6. 헬스장 등록 — 동네 헬스장, 저녁
 
 **Recepcionista** : Boa noite! Vai fazer matrícula?
 
-**Helena** : Vou, sim. Quais são os planos?
+**Heitor** : Vou, sim. Quais são os planos?
 
 **Recepcionista** : Mensal, trimestral ou anual. O anual sai mais barato por mês, mas tem multa se cancelar.
 
-**Helena** : Quanto é a multa?
+**Heitor** : Quanto é a multa?
 
 **Recepcionista** : Vinte por cento do que falta pagar.
 
-**Helena** : Então vou de mensal. Trabalho numa área em que o plano muda sem avisar.
+**Heitor** : Então vou de mensal. Trabalho numa área em que o plano muda sem avisar.
 
 **Recepcionista** : Preciso do CPF, um documento com foto e o exame médico.
 
-**Helena** : O exame tem que ser novo?
+**Heitor** : O exame tem que ser novo?
 
 **Recepcionista** : Até seis meses, mas na falta você preenche um questionário e assume a responsabilidade.
 
-**Helena** : Prefiro marcar o exame. Qual horário é mais vazio?
+**Heitor** : Prefiro marcar o exame. Qual horário é mais vazio?
 
 **Recepcionista** : Depois das nove da noite. Antes disso é a cidade inteira na esteira.
 
-**Helena** : Então é o meu horário. Posso pagar no débito?
+**Heitor** : Então é o meu horário. Posso pagar no débito?
 
-**Recepcionista** : Pode. E o primeiro mês sai com desconto pra quem traz uma amiga.
+**Recepcionista** : Pode. E o primeiro mês sai com desconto pra quem traz um amigo.
 
-**Helena** : Então vou trazer a Bia. Ela precisa mais de exercício do que eu.
+**Heitor** : Então vou trazer a Bia. Ela precisa mais de exercício do que eu.
 
 **Recepcionista** : Pode trazer. Só não prometa nada por ela; isso é contrato dela.
 
@@ -208,17 +208,17 @@
 
 **Marco Antônio** : Hoje a gente apresenta os fatos e os dois conjuntos de argumentos, com o mesmo tempo.
 
-**Sônia** : No ponto: muito bom. Entra a Helena.
+**Sônia** : No ponto: muito bom. Entra o Heitor.
 
-**Helena** : O fato primeiro: o Congresso derrubou o veto, e a redução de pena segue para aplicação pela Justiça.
+**Heitor** : O fato primeiro: o Congresso derrubou o veto, e a redução de pena segue para aplicação pela Justiça.
 
 **Marco Antônio** : E o deputado preso?
 
-**Helena** : A prisão foi confirmada ontem. A defesa a contesta, e ainda não há julgamento sobre a acusação.
+**Heitor** : A prisão foi confirmada ontem. A defesa a contesta, e ainda não há julgamento sobre a acusação.
 
 **Marco Antônio** : Vamos aos argumentos. Primeiro, quem apoia.
 
-**Helena** : Depois, quem critica, com a mesma duração.
+**Heitor** : Depois, quem critica, com a mesma duração.
 
 **Sônia** : Trinta e dois segundos cada. Tomás, confere.
 
@@ -232,11 +232,11 @@
 
 **Ouvinte** : Que isso é um absurdo. Ora, um absurdo de um lado ou de outro.
 
-**Helena** : Seu Antero, a sua indignação é legítima. O que o senhor não entendeu da explicação?
+**Heitor** : Seu Antero, a sua indignação é legítima. O que o senhor não entendeu da explicação?
 
-**Ouvinte** : O que acontece com a pena, moça? Sai na rua amanhã?
+**Ouvinte** : O que acontece com a pena, moço? Sai na rua amanhã?
 
-**Helena** : Não. A lei muda o cálculo, mas quem aplica é a Justiça, caso a caso. Não há data que a gente possa afirmar.
+**Heitor** : Não. A lei muda o cálculo, mas quem aplica é a Justiça, caso a caso. Não há data que a gente possa afirmar.
 
 **Ouvinte** : Tá. Isso eu não sabia.
 
@@ -256,23 +256,23 @@
 
 **Yago** : Os comentários dobraram. Metade chama a gente de vendido pra um lado, metade pro outro.
 
-**Helena** : E o que dizem sobre o conteúdo?
+**Heitor** : E o que dizem sobre o conteúdo?
 
 **Yago** : Quase nada sobre os argumentos. Muito sobre o nome do Marco.
 
-**Helena** : Então a gente não responde cada insulto. Responde quem faz pergunta de verdade.
+**Heitor** : Então a gente não responde cada insulto. Responde quem faz pergunta de verdade.
 
 **Yago** : Tem um que pergunta por que não chamamos o partido dele.
 
-**Helena** : Responde que não chamamos partido nenhum: chamamos dois juristas. E diz o nome deles.
+**Heitor** : Responde que não chamamos partido nenhum: chamamos dois juristas. E diz o nome deles.
 
 **Yago** : E esse aqui: “vocês só falam disso pra esquecer a água de Santa Rita”.
 
-**Helena** : Essa é boa pergunta. A gente fala das duas, e o quadro da água vai pro ar na segunda.
+**Heitor** : Essa é boa pergunta. A gente fala das duas, e o quadro da água vai pro ar na segunda.
 
-**Geraldo** : Helena, você ontem foi a única que discordou do Marco sem brigar com ele.
+**Geraldo** : Heitor, você ontem foi o único que discordou do Marco sem brigar com ele.
 
-**Helena** : Acho que eu briguei um pouco por dentro.
+**Heitor** : Acho que eu briguei um pouco por dentro.
 
 **Geraldo** : Por dentro é permitido. Por fora você perguntou o que ele queria causar. É assim que se desarma um colega.
 
@@ -282,7 +282,7 @@
 
 **Feirante** : Discutir nada, freguesa. Só falei o que todo mundo sabe: cada um tem um time.
 
-**Helena** : E quem torce pro outro time come o seu pastel?
+**Heitor** : E quem torce pro outro time come o seu pastel?
 
 **Feirante** : Come. Só não come do meu lado.
 
@@ -290,15 +290,15 @@
 
 **Feirante** : Um de queijo, um de carne. E o mesmo preço pros dois.
 
-**Helena** : Pelo menos aqui a regra do mesmo tempo virou mesmo preço.
+**Heitor** : Pelo menos aqui a regra do mesmo tempo virou mesmo preço.
 
 **Bia** : Você não consegue parar, né? Toma a manga, está madura.
 
-**Helena** : Vou parar. Quanto é o quilo?
+**Heitor** : Vou parar. Quanto é o quilo?
 
-**Feirante** : Seis reais, e a dona leva a que está amassada de brinde.
+**Feirante** : Seis reais, e o freguês leva a que está amassada de brinde.
 
-**Helena** : A amassada eu não quero, mas a conversa eu levo pra casa.
+**Heitor** : A amassada eu não quero, mas a conversa eu levo pra casa.
 
 ---
 
@@ -333,11 +333,11 @@
 
 **Sônia** : 또 있어. 그의 친척인 의원이 오늘 아침 구속됐어. 변호인 측은 구속이 불법이라고 해.
 
-**Helena** : 출처가 하나 이상 있나요?
+**Heitor** : 출처가 하나 이상 있나요?
 
 **Regina** : 표결은 의회 공지로 확인됐어요. 구속은 변호인 측과 통신사 두 곳이 확인했고요.
 
-**Helena** : 구속 사유는요? 이제 말할 수 있나요?
+**Heitor** : 구속 사유는요? 이제 말할 수 있나요?
 
 **Regina** : 설명이 엇갈려요. 공식 문서가 올 때까지는 구속됐고 변호인이 이의를 제기한다는 것만 말해요.
 
@@ -353,7 +353,7 @@
 
 **Marco Antônio** : 그럼… 광고 듣고 곧 돌아오겠습니다.
 
-**Helena** : 어느 쪽인지 말 안 하고 편을 들었어요. 다들 자기 편이라고 생각할 거예요.
+**Heitor** : 어느 쪽인지 말 안 하고 편을 들었어요. 다들 자기 편이라고 생각할 거예요.
 
 **Sônia** : 아니면 자기 반대편이라고. 제랄두 씨한테 전화해.
 
@@ -371,11 +371,11 @@
 
 **Marco Antônio** : 편은 말 안 했잖아요!
 
-**Helena** : 옳은 쪽이 하나뿐이라고 하셨어요. 그건 다른 쪽 문을 닫는 거예요.
+**Heitor** : 옳은 쪽이 하나뿐이라고 하셨어요. 그건 다른 쪽 문을 닫는 거예요.
 
-**Marco Antônio** : 너까지, 엘레나?
+**Marco Antônio** : 너까지, 에이토르?
 
-**Helena** : 의견을 가지면 안 된다는 게 아니에요. 마이크 앞에서는 의견의 무게가 달라진다는 거예요.
+**Heitor** : 의견을 가지면 안 된다는 게 아니에요. 마이크 앞에서는 의견의 무게가 달라진다는 거예요.
 
 **Geraldo** : 다음 방송에서 자네가 먼저 바로잡고 시작해. 자책도 반격도 없이.
 
@@ -391,31 +391,31 @@
 
 **Marco Antônio** : 라디오 30년에 인턴한테… 아니, 기자한테 훈계를 듣네.
 
-**Helena** : 훈계가 아니었어요. 걱정이었어요. 싸우지 않고 한마디 해도 될까요?
+**Heitor** : 훈계가 아니었어요. 걱정이었어요. 싸우지 않고 한마디 해도 될까요?
 
 **Marco Antônio** : 해 봐. 빨리. 나 기분 안 좋으니까.
 
-**Helena** : 그 말을 할 때 청취자가 뭘 느끼길 바라셨어요?
+**Heitor** : 그 말을 할 때 청취자가 뭘 느끼길 바라셨어요?
 
 **Marco Antônio** : 내가 보도 자료나 읽는 인형이 아니라는 거. 나한테 중요한 일이라는 거.
 
-**Helena** : 그건 편을 안 고르고도 말할 수 있어요. “온 나라를 흔드는 소식이니, 그만큼 차분히 전하겠습니다.”
+**Heitor** : 그건 편을 안 고르고도 말할 수 있어요. “온 나라를 흔드는 소식이니, 그만큼 차분히 전하겠습니다.”
 
 **Marco Antônio** : 배짱 없는 사람 말 같아.
 
-**Helena** : 양쪽이 자기 편 안 들었다고 화나서 전화해도 버티는 것도 용기예요.
+**Heitor** : 양쪽이 자기 편 안 들었다고 화나서 전화해도 버티는 것도 용기예요.
 
 **Marco Antônio** : 그 말은 어디서 배웠어?
 
-**Helena** : 청취자한테서요. 오늘 아침에 음성이 셋 왔는데, 하나는 당신이 한쪽 편이라 하고 둘은 반대쪽이라 해요.
+**Heitor** : 청취자한테서요. 오늘 아침에 음성이 셋 왔는데, 하나는 당신이 한쪽 편이라 하고 둘은 반대쪽이라 해요.
 
 **Marco Antônio** : 양쪽이 동시에 욕을 해? 거의 신기록이네.
 
-**Helena** : 축하할 일은 아니에요.
+**Heitor** : 축하할 일은 아니에요.
 
 **Marco Antônio** : 알았어. 정정할게. 근데 첫 문장은 네가 써. 난 혼자서는 사과할 줄 몰라.
 
-**Helena** : 쓸게요. 대신 단어는 바꾸세요. 안 그러면 제 원고를 당신이 읽는 것처럼 들려요.
+**Heitor** : 쓸게요. 대신 단어는 바꾸세요. 안 그러면 제 원고를 당신이 읽는 것처럼 들려요.
 
 ### 장면 4. 같은 분량 원칙 — 회의실, 정오
 
@@ -429,17 +429,17 @@
 
 **Cleusa** : 초대 손님은? 한쪽은 법학자, 다른 쪽은 활동가면 벌써 기운 거야, 얘들아(sô).
 
-**Helena** : 그럼 같은 유형으로요. 지지하는 법학자 한 명, 비판하는 법학자 한 명.
+**Heitor** : 그럼 같은 유형으로요. 지지하는 법학자 한 명, 비판하는 법학자 한 명.
 
 **Geraldo** : 한 명만 수락하면?
 
-**Helena** : 한 명만 방송에 내지 않아요. 양쪽 논거를 읽어 드리고, 다른 한쪽은 못 나왔다고 알려요.
+**Heitor** : 한 명만 방송에 내지 않아요. 양쪽 논거를 읽어 드리고, 다른 한쪽은 못 나왔다고 알려요.
 
 **Marco Antônio** : 논거 요약은 누가 해? 잘못 요약하면 그게 벌써 한 표야.
 
 **Geraldo** : 오늘 자네가 한 첫 번째 똑똑한 말이군.
 
-**Helena** : 제가 둘 다 쓰고, 헤지나와 마르쿠가 각자 제일 안 맞는 쪽을 읽어 보는 거예요.
+**Heitor** : 제가 둘 다 쓰고, 헤지나와 마르쿠가 각자 제일 안 맞는 쪽을 읽어 보는 거예요.
 
 **Regina** : 덜 마음에 드는 쪽을 변호할 수 있으면 요약이 공정한 거예요.
 
@@ -447,31 +447,31 @@
 
 **Cleusa** : 그리고 청취자가 생각을 마치게 두는 분별력. 메아리는 줄이고 사실은 늘려.
 
-**Helena** : “메아리는 줄이고 사실은 늘려.” 벽에 붙여도 될까요?
+**Heitor** : “메아리는 줄이고 사실은 늘려.” 벽에 붙여도 될까요?
 
 ### 장면 5. 두 논거 쓰기 — 편집실, 오후
 
-**Helena** : 첫 번째를 읽을게요. “법안 지지 측은 형량이 과도했으며 의회에 이를 재검토할 권한이 있다고 주장합니다.”
+**Heitor** : 첫 번째를 읽을게요. “법안 지지 측은 형량이 과도했으며 의회에 이를 재검토할 권한이 있다고 주장합니다.”
 
 **Tomás** : 국민 화합 얘기가 빠졌어. 그쪽은 그걸 강조하잖아.
 
-**Helena** : “또한 이것이 나라의 긴장을 낮출 수 있다고 주장합니다.” 이제 두 번째.
+**Heitor** : “또한 이것이 나라의 긴장을 낮출 수 있다고 주장합니다.” 이제 두 번째.
 
 **Tomás** : 읽어. 초시계 켜 놨어.
 
-**Helena** : “비판 측은 특정 수혜자를 염두에 둔 법이며 이미 내려진 판결에 손을 댄다고 주장합니다.”
+**Heitor** : “비판 측은 특정 수혜자를 염두에 둔 법이며 이미 내려진 판결에 손을 댄다고 주장합니다.”
 
 **Tomás** : 선례가 될 거란 우려는?
 
-**Helena** : “또한 향후 사건에서 책임 추궁을 약화할 수 있다고 경고합니다.”
+**Heitor** : “또한 향후 사건에서 책임 추궁을 약화할 수 있다고 경고합니다.”
 
 **Regina** : 단어를 셌어요. 첫째는 29개, 둘째는 31개.
 
-**Helena** : 둘째에서 ‘이미’를 빼면 30 대 29예요.
+**Heitor** : 둘째에서 ‘이미’를 빼면 30 대 29예요.
 
 **Regina** : 빼지 마요. ‘이미’는 정보예요, 판결이 있다는 거니까. 첫째에 정보를 담은 단어를 하나 더해요.
 
-**Helena** : “부과된 형량이 과도했다.” ‘부과된’은 정보예요.
+**Heitor** : “부과된 형량이 과도했다.” ‘부과된’은 정보예요.
 
 **Tomás** : 30 대 31. 너 약간 미쳐 가는 거 알아?
 
@@ -481,31 +481,31 @@
 
 **Recepcionista** : 안녕하세요! 회원 등록하시게요?
 
-**Helena** : 네. 요금제가 어떻게 돼요?
+**Heitor** : 네. 요금제가 어떻게 돼요?
 
 **Recepcionista** : 월, 3개월, 1년이 있어요. 1년권이 월 요금은 싼데 해지하면 위약금이 있어요.
 
-**Helena** : 위약금이 얼마예요?
+**Heitor** : 위약금이 얼마예요?
 
 **Recepcionista** : 남은 금액의 20퍼센트요.
 
-**Helena** : 그럼 월 요금제로 할게요. 계획이 예고 없이 바뀌는 일을 하거든요.
+**Heitor** : 그럼 월 요금제로 할게요. 계획이 예고 없이 바뀌는 일을 하거든요.
 
 **Recepcionista** : CPF, 사진 있는 신분증, 그리고 건강 검진서가 필요해요.
 
-**Helena** : 검진서는 최근 거여야 하나요?
+**Heitor** : 검진서는 최근 거여야 하나요?
 
 **Recepcionista** : 6개월 이내요. 없으면 설문지를 작성하고 본인이 책임지시면 돼요.
 
-**Helena** : 검진을 잡는 게 낫겠어요. 제일 한산한 시간이 언제예요?
+**Heitor** : 검진을 잡는 게 낫겠어요. 제일 한산한 시간이 언제예요?
 
 **Recepcionista** : 밤 9시 이후요. 그 전엔 온 도시가 러닝머신에 있어요.
 
-**Helena** : 그럼 제 시간이네요. 직불카드로 낼 수 있나요?
+**Heitor** : 그럼 제 시간이네요. 직불카드로 낼 수 있나요?
 
 **Recepcionista** : 돼요. 친구를 데려오면 첫 달은 할인해 드려요.
 
-**Helena** : 그럼 비아를 데려올게요. 저보다 운동이 더 필요하거든요.
+**Heitor** : 그럼 비아를 데려올게요. 저보다 운동이 더 필요하거든요.
 
 **Recepcionista** : 데려오세요. 대신 친구분 몫까지 약속하진 마세요. 계약은 본인 거니까요.
 
@@ -519,17 +519,17 @@
 
 **Marco Antônio** : 오늘은 사실을 전하고, 양쪽 논거를 같은 시간으로 소개하겠습니다.
 
-**Sônia** : 인이어: 아주 좋아. 엘레나 들어가.
+**Sônia** : 인이어: 아주 좋아. 에이토르 들어가.
 
-**Helena** : 먼저 사실입니다. 의회가 거부권을 뒤집었고, 감형은 법원에서 적용 절차를 밟게 됩니다.
+**Heitor** : 먼저 사실입니다. 의회가 거부권을 뒤집었고, 감형은 법원에서 적용 절차를 밟게 됩니다.
 
 **Marco Antônio** : 구속된 의원은요?
 
-**Helena** : 구속은 어제 확인됐습니다. 변호인 측은 이의를 제기하며, 혐의에 대한 판결은 아직 없습니다.
+**Heitor** : 구속은 어제 확인됐습니다. 변호인 측은 이의를 제기하며, 혐의에 대한 판결은 아직 없습니다.
 
 **Marco Antônio** : 논거로 갑시다. 먼저 지지 측입니다.
 
-**Helena** : 그다음 비판 측입니다. 같은 분량으로요.
+**Heitor** : 그다음 비판 측입니다. 같은 분량으로요.
 
 **Sônia** : 각각 32초. 토마스, 확인해.
 
@@ -543,11 +543,11 @@
 
 **Ouvinte** : 이건 말도 안 된다고. 이쪽이든 저쪽이든 말도 안 된다고.
 
-**Helena** : 안테루 씨, 화가 나시는 건 당연합니다. 설명 중에 어떤 부분이 이해가 안 되셨어요?
+**Heitor** : 안테루 씨, 화가 나시는 건 당연합니다. 설명 중에 어떤 부분이 이해가 안 되셨어요?
 
-**Ouvinte** : 형량은 어떻게 되는 거냐고, 아가씨. 내일 바로 나와?
+**Ouvinte** : 형량은 어떻게 되는 거냐고, 청년. 내일 바로 나와?
 
-**Helena** : 아닙니다. 법은 계산 방식을 바꾸지만 적용은 법원이 건별로 합니다. 저희가 확정해 말할 수 있는 날짜는 없어요.
+**Heitor** : 아닙니다. 법은 계산 방식을 바꾸지만 적용은 법원이 건별로 합니다. 저희가 확정해 말할 수 있는 날짜는 없어요.
 
 **Ouvinte** : 알겠소. 그건 몰랐네.
 
@@ -567,23 +567,23 @@
 
 **Yago** : 댓글이 두 배가 됐어. 절반은 우리를 한쪽에 팔렸다고 하고, 절반은 다른 쪽이래.
 
-**Helena** : 내용에 대해서는 뭐래?
+**Heitor** : 내용에 대해서는 뭐래?
 
 **Yago** : 논거 얘기는 거의 없어. 마르쿠 이름 얘기만 많아.
 
-**Helena** : 그럼 욕마다 답하지 말자. 진짜 질문하는 사람한테만 답해.
+**Heitor** : 그럼 욕마다 답하지 말자. 진짜 질문하는 사람한테만 답해.
 
 **Yago** : 왜 자기네 당을 안 불렀냐고 묻는 사람이 있어.
 
-**Helena** : 어떤 정당도 안 불렀다고, 법학자 두 명을 초청했다고 답해. 이름도 알려 주고.
+**Heitor** : 어떤 정당도 안 불렀다고, 법학자 두 명을 초청했다고 답해. 이름도 알려 주고.
 
 **Yago** : 이건 “산타 히타의 물은 잊게 하려고 그 얘기만 한다”는데.
 
-**Helena** : 그건 좋은 질문이야. 둘 다 다루고, 수도 코너는 월요일에 나가.
+**Heitor** : 그건 좋은 질문이야. 둘 다 다루고, 수도 코너는 월요일에 나가.
 
-**Geraldo** : 엘레나, 어제 마르쿠랑 싸우지 않고 반대한 건 자네뿐이었어.
+**Geraldo** : 에이토르, 어제 마르쿠랑 싸우지 않고 반대한 건 자네뿐이었어.
 
-**Helena** : 속으로는 좀 싸웠던 것 같아요.
+**Heitor** : 속으로는 좀 싸웠던 것 같아요.
 
 **Geraldo** : 속으로는 허용이야. 겉으론 그가 뭘 일으키고 싶었는지 물었지. 동료의 방어를 푸는 방법이 그거야.
 
@@ -593,7 +593,7 @@
 
 **Feirante** : 토론은 무슨. 손님, 다 아는 얘기를 한 거예요. 다들 응원하는 팀이 있다는 거.
 
-**Helena** : 반대 팀 응원하는 사람도 아저씨 파스텔 먹나요?
+**Heitor** : 반대 팀 응원하는 사람도 아저씨 파스텔 먹나요?
 
 **Feirante** : 먹죠. 내 옆에서만 안 먹어요.
 
@@ -601,12 +601,12 @@
 
 **Feirante** : 치즈 하나, 고기 하나. 둘 다 같은 값이에요.
 
-**Helena** : 여기선 '같은 시간'이 '같은 값'이 됐네.
+**Heitor** : 여기선 '같은 시간'이 '같은 값'이 됐네.
 
 **Bia** : 멈출 수가 없구나. 망고 받아, 잘 익었어.
 
-**Helena** : 멈출게. 1kg에 얼마예요?
+**Heitor** : 멈출게. 1kg에 얼마예요?
 
 **Feirante** : 6헤알이에요. 좀 눌린 건 덤으로 드릴게요.
 
-**Helena** : 눌린 건 됐고, 대화는 집에 가져갈게요.
+**Heitor** : 눌린 건 됐고, 대화는 집에 가져갈게요.
